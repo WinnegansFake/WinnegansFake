@@ -41,6 +41,13 @@ export interface LineSegmentationOptions {
   targetLineLen?: number;
 
   /**
+   * Printed lines per page for PPP.LL-indexed works (Finnegans Wake: 36).
+   * When set, pages segment into exactly this many lines by character
+   * proportion so annotation line numbers always anchor to a rendered line.
+   */
+  printedLinesPerPage?: number;
+
+  /**
    * Optional custom text preprocessor / cleanup function.
    */
   cleaner?: (rawText: string, pageNumber?: number) => string;

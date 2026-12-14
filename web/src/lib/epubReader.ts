@@ -13,6 +13,32 @@ export interface ParsedEpubPage {
   sourceFile: string;
 }
 
+/**
+ * Extract the full plain text of an EPUB page document: the text of every
+ * <p> block (bare or classed), tags stripped and entities decoded. Falls
+ * back to stripping tags from the whole document when it has no <p> blocks.
+ * Previously only the first bare <p> was read, so later paragraphs were
+ * unsearchable and unrendered, and pages using <p class="..."> were skipped.
+ */
+function extractPageText(html: string): string {
+  const blocks: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    blocks.push(m[1]);
+  }
+  const combined = blocks.length > 0 ? blocks.join(' ') : html;
+  return combined
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 class BrowserEpubService {
   private zip: JSZip | null = null;
   private opfDir: string = '';
@@ -86,6 +112,24 @@ class BrowserEpubService {
   ): Promise<number> {
     const defaultName = workId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub';
     const finalName = name || defaultName;
+
+    // A failed (re-)parse must never leave a previous book looking loaded:
+    // drop all prior state up-front, and clear again if anything below throws.
+    this.clear();
+    try {
+      return await this.parseFileIntoMap(file, finalName, location, workId);
+    } catch (e) {
+      this.clear();
+      throw e;
+    }
+  }
+
+  private async parseFileIntoMap(
+    file: File | ArrayBuffer,
+    finalName: string,
+    location?: string,
+    workId: string = 'finnegans-wake'
+  ): Promise<number> {
 
     // Compute cryptographic SHA-256 checksum and size
     try {
@@ -200,6 +244,57 @@ class BrowserEpubService {
       return this.pageMap.size;
     }
 
+    if (normWork === 'ulysses' || normWork === 'u') {
+      // Ulysses (Internet Archive 1922 scan): the spine starts at
+      // page_25.html; map spine files sequentially to book pages 1..732.
+      // Never fall through to the Finnegans Wake branch below, which
+      // hardcodes Wake text and a 628-page cap.
+      const p25Idx = this.spine.findIndex((s) => s.includes('page_25.html'));
+      const startIdx = p25Idx >= 0 ? p25Idx : 0;
+      let bookPage = 1;
+      for (let i = startIdx; i < this.spine.length && bookPage <= 732; i++) {
+        const href = this.spine[i];
+        const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
+        const fileEntry = zip.file(fullPath);
+        if (!fileEntry) continue;
+
+        try {
+          const textContent = await fileEntry.async('text');
+          this.pageMap.set(bookPage++, {
+            href,
+            text: extractPageText(textContent),
+          });
+        } catch {
+          continue;
+        }
+      }
+
+      // Generic fallback when the spine is not the IA scan layout: map
+      // substantial spine items sequentially, skipping front/back matter.
+      if (this.pageMap.size === 0) {
+        let pageNum = 1;
+        for (const href of this.spine) {
+          const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
+          const fileEntry = zip.file(fullPath);
+          if (!fileEntry) continue;
+
+          try {
+            const textContent = await fileEntry.async('text');
+            if (textContent.length <= 200 || /toc|colophon/i.test(href)) continue;
+            this.pageMap.set(pageNum++, {
+              href,
+              text: extractPageText(textContent),
+            });
+          } catch {
+            continue;
+          }
+        }
+      }
+
+      this.loaded = true;
+      return this.pageMap.size;
+    }
+
     // Default: Finnegans Wake
     // Front matter
     this.pageMap.set(1, { href: 'page_7.html', text: 'FINNEGANS WAKE' });
@@ -227,10 +322,10 @@ class BrowserEpubService {
           continue;
         }
 
-        const pMatch = textContent.match(/<p>([\s\S]*?)<\/p>/i);
-        if (!pMatch) continue;
-
-        const rawP = pMatch[1].trim();
+        // Extract the full page text from every paragraph, not just the
+        // first bare <p>: later paragraphs were unsearchable and unrendered,
+        // and pages using <p class="..."> were skipped entirely.
+        const rawP = extractPageText(textContent);
         if (rawP.length < 100) continue;
 
         const endMatch = rawP.match(/\b([3-9]|[1-5][0-9]{2}|6[0-2][0-9])\s*$/);
@@ -264,7 +359,7 @@ class BrowserEpubService {
     if (!this.loaded || !this.zip) return null;
 
     const entry = this.pageMap.get(pageNumber);
-    const { book, chapter } = getBookAndChapterInfo(pageNumber);
+    const { book, chapter } = getBookAndChapterInfo(pageNumber, this.loadedWorkId);
 
     if (!entry) {
       return {
@@ -306,8 +401,33 @@ class BrowserEpubService {
     const trailingPagePat = new RegExp(`\\b${pageNum}\\s*$`);
     text = text.replace(trailingPagePat, '').trim();
 
-    const words = text.split(/\s+/);
+    const words = text.split(/\s+/).filter(Boolean);
     const lines: PageLine[] = [];
+
+    // Finnegans Wake annotations are PPP.LL-indexed to the printed edition
+    // (36 lines/page). Segment FW pages into exactly 36 lines, split by
+    // character proportion at word boundaries, so every annotation line
+    // number anchors to a rendered line. The old ~70-char reflow produced
+    // fewer synthetic lines than printed lines, leaving annotations past
+    // the synthetic count with no inline highlight or scroll target.
+    const printedLines = this.loadedWorkId === 'finnegans-wake' ? 36 : 0;
+    if (printedLines > 0 && words.length > printedLines) {
+      const totalChars = words.reduce((n, w) => n + w.length + 1, 0);
+      let wi = 0;
+      for (let ln = 1; ln <= printedLines; ln++) {
+        const target = (totalChars * ln) / printedLines;
+        const start = wi;
+        let acc = words.slice(0, wi).reduce((n, w) => n + w.length + 1, 0);
+        while (wi < words.length && (ln === printedLines || acc < target)) {
+          acc += words[wi].length + 1;
+          wi++;
+        }
+        if (wi === start && wi < words.length) wi++;
+        lines.push({ line: ln, text: words.slice(start, wi).join(' ') });
+      }
+      return lines;
+    }
+
     let currentLine: string[] = [];
     let currentLen = 0;
     const targetLineLen = 70;

@@ -25,7 +25,25 @@ def sha256_file(filepath: Path) -> str:
             h.update(chunk)
     return h.hexdigest()
 
+# Committed expected hashes (metadata/*.json, data_sigs/SHA256SUMS.txt).
+# Regenerating signatures must never bless a download that differs from
+# these: that would hash a corrupt/mutated upstream file as "verified".
+EXPECTED_EPUB_SHA256 = {
+    "finneganswake00joycuoft.epub":
+        "93f80a2bd54e7c804b7cd0e88553315e3ebdba449a8a08dc83cd3a8c0e00e773",
+    "ulysses00joyc_1.epub":
+        "06872aca1d98b412c284c3c8b22afdb09757ec9c702523e3ee75941de5d2010e",
+}
+
 def main():
+    for name, expected in EXPECTED_EPUB_SHA256.items():
+        epub = DATA_DIR / name
+        if epub.exists() and sha256_file(epub) != expected:
+            raise SystemExit(
+                f"ERROR: {epub} does not match the committed expected "
+                f"SHA-256 ({expected}); refusing to regenerate signatures "
+                "over an unverified download."
+            )
     SIGS_DIR.mkdir(parents=True, exist_ok=True)
     
     # Collect all non-hidden, non-generated local cache files in data

@@ -36,6 +36,7 @@ export interface SearchContextType {
   toggleSearch: () => void;
   searchIndex: SearchAnnotationItem[];
   isLoadingIndex: boolean;
+  indexError: string | null;
   loadSearchIndex: () => Promise<void>;
   initialSearchQuery: string;
   navigateHandler: ((page: number, line?: number, workId?: string) => void) | null;
@@ -63,6 +64,10 @@ export function SearchProvider({
   const [initialSearchQuery, setInitialSearchQuery] = useState<string>('');
   const [searchIndex, setSearchIndex] = useState<SearchAnnotationItem[]>([]);
   const [isLoadingIndex, setIsLoadingIndex] = useState<boolean>(false);
+  // Set when the search index fails to load, so a missing index is a visible
+  // error instead of silently empty search results (e.g. a clean deploy
+  // that shipped without web/public/search_index.json).
+  const [indexError, setIndexError] = useState<string | null>(null);
   const [indexLoaded, setIndexLoaded] = useState<boolean>(false);
   const [navigateHandler, setNavigateHandler] = useState<((page: number, line?: number, workId?: string) => void) | null>(null);
   const [epubModalHandler, setEpubModalHandler] = useState<(() => void) | null>(null);
@@ -84,10 +89,17 @@ export function SearchProvider({
       if (res.ok) {
         const data = await res.json();
         setSearchIndex(Array.isArray(data) ? data : []);
+        setIndexError(null);
         setIndexLoaded(true);
+      } else {
+        const message = `Search index failed to load: ${url} returned HTTP ${res.status}`;
+        console.error(message);
+        setIndexError(message);
       }
-    } catch {
-      // Offline fallback: keep empty array
+    } catch (err) {
+      const message = `Could not load search index: ${err instanceof Error ? err.message : String(err)}`;
+      console.error(message, err);
+      setIndexError(message);
     } finally {
       setIsLoadingIndex(false);
     }
@@ -168,6 +180,7 @@ export function SearchProvider({
         toggleSearch,
         searchIndex,
         isLoadingIndex,
+        indexError,
         loadSearchIndex,
         initialSearchQuery,
         navigateHandler,

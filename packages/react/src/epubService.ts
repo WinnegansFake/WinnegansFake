@@ -22,6 +22,32 @@ export interface TextSearchResult {
   matchLength: number;
 }
 
+/**
+ * Extract the full plain text of an EPUB page document: the text of every
+ * <p> block (bare or classed), tags stripped and entities decoded. Falls
+ * back to stripping tags from the whole document when it has no <p> blocks.
+ * Previously only the first bare <p> was read, so later paragraphs were
+ * unsearchable and unrendered, and pages using <p class="..."> were skipped.
+ */
+function extractPageText(html: string): string {
+  const blocks: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    blocks.push(m[1]);
+  }
+  const combined = blocks.length > 0 ? blocks.join(' ') : html;
+  return combined
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export class BrowserEpubService {
   private zip: JSZip | null = null;
   private opfDir: string = '';
@@ -88,6 +114,23 @@ export class BrowserEpubService {
   }
 
   public async parseFile(
+    file: File | ArrayBuffer,
+    name: string = 'work.epub',
+    location?: string,
+    workId: string = 'finnegans-wake'
+  ): Promise<number> {
+    // A failed (re-)parse must never leave a previous book looking loaded:
+    // drop all prior state up-front, and clear again if anything below throws.
+    this.clear();
+    try {
+      return await this.parseFileIntoMap(file, name, location, workId);
+    } catch (e) {
+      this.clear();
+      throw e;
+    }
+  }
+
+  private async parseFileIntoMap(
     file: File | ArrayBuffer,
     name: string = 'work.epub',
     location?: string,
@@ -192,10 +235,10 @@ export class BrowserEpubService {
             continue;
           }
 
-          const pMatch = textContent.match(/<p>([\s\S]*?)<\/p>/i);
-          if (!pMatch) continue;
-
-          const rawP = pMatch[1].trim();
+          // Extract the full page text from every paragraph, not just the
+          // first bare <p>: later paragraphs were unsearchable and unrendered,
+          // and pages using <p class="..."> were skipped entirely.
+          const rawP = extractPageText(textContent);
           if (rawP.length < 100) continue;
 
           const endMatch = rawP.match(/\b([3-9]|[1-5][0-9]{2}|6[0-2][0-9])\s*$/);
@@ -304,8 +347,33 @@ export class BrowserEpubService {
     const trailingPagePat = new RegExp(`\\b${pageNum}\\s*$`);
     text = text.replace(trailingPagePat, '').trim();
 
-    const words = text.split(/\s+/);
+    const words = text.split(/\s+/).filter(Boolean);
     const lines: PageLine[] = [];
+
+    // Finnegans Wake annotations are PPP.LL-indexed to the printed edition
+    // (36 lines/page). Segment FW pages into exactly 36 lines, split by
+    // character proportion at word boundaries, so every annotation line
+    // number anchors to a rendered line. The old ~70-char reflow produced
+    // fewer synthetic lines than printed lines, leaving annotations past
+    // the synthetic count with no inline highlight or scroll target.
+    const printedLines = this.currentWorkId === 'finnegans-wake' ? 36 : 0;
+    if (printedLines > 0 && words.length > printedLines) {
+      const totalChars = words.reduce((n, w) => n + w.length + 1, 0);
+      let wi = 0;
+      for (let ln = 1; ln <= printedLines; ln++) {
+        const target = (totalChars * ln) / printedLines;
+        const start = wi;
+        let acc = words.slice(0, wi).reduce((n, w) => n + w.length + 1, 0);
+        while (wi < words.length && (ln === printedLines || acc < target)) {
+          acc += words[wi].length + 1;
+          wi++;
+        }
+        if (wi === start && wi < words.length) wi++;
+        lines.push({ line: ln, text: words.slice(start, wi).join(' ') });
+      }
+      return lines;
+    }
+
     let currentLine: string[] = [];
     let currentLen = 0;
     const targetLineLen = 70;

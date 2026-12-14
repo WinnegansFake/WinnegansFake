@@ -6,6 +6,32 @@
 import { EpubPageMapper } from './types.js';
 
 /**
+ * Extract the full plain text of an EPUB page document: the text of every
+ * <p> block (bare or classed), tags stripped and entities decoded. Falls
+ * back to stripping tags from the whole document when it has no <p> blocks.
+ * Previously only the first bare <p> was read, so later paragraphs were
+ * unsearchable and unrendered, and pages using <p class="..."> were skipped.
+ */
+function extractPageText(html: string): string {
+  const blocks: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    blocks.push(m[1]);
+  }
+  const combined = blocks.length > 0 ? blocks.join(' ') : html;
+  return combined
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
  * Generic mapper: Maps each spine item in reading order to consecutive page numbers (1..N).
  */
 export class SequentialSpineMapper implements EpubPageMapper {
@@ -115,10 +141,10 @@ export class JoyceanPageMapper implements EpubPageMapper {
           continue;
         }
 
-        const pMatch = textContent.match(/<p>([\s\S]*?)<\/p>/i);
-        if (!pMatch) continue;
-
-        const rawP = pMatch[1].trim();
+        // Extract the full page text from every paragraph, not just the
+        // first bare <p>: later paragraphs were unsearchable and unrendered,
+        // and pages using <p class="..."> were skipped entirely.
+        const rawP = extractPageText(textContent);
         if (rawP.length < 100) continue;
 
         const endMatch = rawP.match(/\b([3-9]|[1-5][0-9]{2}|6[0-2][0-9])\s*$/);
@@ -230,10 +256,10 @@ export class UlyssesEpisodeMapper implements EpubPageMapper {
 
   public getEpisodeInfo(page: number): { part: number; episode: number; title: string } {
     const episodes = [
-      { part: 1, episode: 1, title: 'Telemachus', startPage: 1, endPage: 28 },
-      { part: 1, episode: 2, title: 'Nestor', startPage: 29, endPage: 50 },
-      { part: 1, episode: 3, title: 'Proteus', startPage: 51, endPage: 70 },
-      { part: 2, episode: 4, title: 'Calypso', startPage: 71, endPage: 94 },
+      { part: 1, episode: 1, title: 'Telemachus', startPage: 1, endPage: 27 },
+      { part: 1, episode: 2, title: 'Nestor', startPage: 28, endPage: 37 },
+      { part: 1, episode: 3, title: 'Proteus', startPage: 38, endPage: 52 },
+      { part: 2, episode: 4, title: 'Calypso', startPage: 53, endPage: 94 },
       { part: 2, episode: 5, title: 'Lotus Eaters', startPage: 95, endPage: 116 },
       { part: 2, episode: 6, title: 'Hades', startPage: 117, endPage: 152 },
       { part: 2, episode: 7, title: 'Aeolus', startPage: 153, endPage: 198 },
