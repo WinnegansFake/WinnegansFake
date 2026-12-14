@@ -36,11 +36,16 @@ export const FW_CHAPTER_PAGE_RANGES: Record<string, [number, number]> = {
   '4:1': [591, 628],
 };
 
+// Canonical Ulysses pagination (one canon, enforced): episodes 1-4 use the
+// Wikibooks/1922 pagination the filed corpus actually follows (Calypso
+// starts p.53); episodes 5-18 keep the existing episode-start scheme.
+// Ranges are contiguous and non-overlapping; the old loose overlapping
+// ranges accepted both paginations and hid the misfiling.
 export const ULYSSES_EPISODE_PAGE_RANGES: Record<number, [number, number]> = {
-  1: [1, 28],
-  2: [22, 50],
-  3: [35, 70],
-  4: [51, 94],
+  1: [1, 27],
+  2: [28, 37],
+  3: [38, 52],
+  4: [53, 94],
   5: [95, 116],
   6: [117, 152],
   7: [153, 198],
@@ -81,7 +86,7 @@ export const NEUROMANCER_CHAPTER_PAGE_RANGES: Record<number, [number, number]> =
   21: [261, 265],
   22: [266, 274],
   23: [275, 285],
-  24: [286, 292],
+  24: [286, 292], // printed novel ends p.290; pp.291-292 are filed coda overflow
 };
 
 export function validatePageBoundaries(data: any): string[] {

@@ -52,12 +52,20 @@ export function segmentAnnotatedLine(
     const lowerPhrase = phrase.toLowerCase();
     let searchFrom = 0;
 
+    // Highlight only the first word-boundary occurrence of each phrase:
+    // substring matches inside other words, and highlighting every
+    // occurrence on the line, both mis-anchor the annotation.
+    const isWordChar = (c: string | undefined) => !!c && /[\p{L}\p{N}']/u.test(c);
     while (searchFrom < text.length) {
       const idx = lowerText.indexOf(lowerPhrase, searchFrom);
       if (idx === -1) break;
 
       const end = idx + lowerPhrase.length;
       searchFrom = end;
+
+      if (isWordChar(text[idx - 1]) || isWordChar(text[end])) {
+        continue;
+      }
 
       // Check collision with already claimed ranges
       const collides = occupied.some(([s, e]) => Math.max(idx, s) < Math.min(end, e));
@@ -70,6 +78,7 @@ export function segmentAnnotatedLine(
           phrase,
           annotations: phraseAnns,
         });
+        break;
       }
     }
   }

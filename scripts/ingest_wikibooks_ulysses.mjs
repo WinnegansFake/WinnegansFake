@@ -38,10 +38,10 @@ if (!fs.existsSync(CACHE_DIR)) {
 
 // Canonical episode configurations for Ulysses
 export const EPISODES = [
-  { episode: 1, part: 1, title: 'Telemachus', wikibooksName: 'Telemachus', startPage: 1, endPage: 28 },
-  { episode: 2, part: 1, title: 'Nestor', wikibooksName: 'Nestor', startPage: 29, endPage: 50 },
-  { episode: 3, part: 1, title: 'Proteus', wikibooksName: 'Proteus', startPage: 51, endPage: 70 },
-  { episode: 4, part: 2, title: 'Calypso', wikibooksName: 'Calypso', startPage: 71, endPage: 94 },
+  { episode: 1, part: 1, title: 'Telemachus', wikibooksName: 'Telemachus', startPage: 1, endPage: 27 },
+  { episode: 2, part: 1, title: 'Nestor', wikibooksName: 'Nestor', startPage: 28, endPage: 37 },
+  { episode: 3, part: 1, title: 'Proteus', wikibooksName: 'Proteus', startPage: 38, endPage: 52 },
+  { episode: 4, part: 2, title: 'Calypso', wikibooksName: 'Calypso', startPage: 53, endPage: 94 },
   { episode: 5, part: 2, title: 'Lotus Eaters', wikibooksName: 'Lotus_Eaters', startPage: 95, endPage: 116 },
   { episode: 6, part: 2, title: 'Hades', wikibooksName: 'Hades', startPage: 117, endPage: 152 },
   { episode: 7, part: 2, title: 'Aeolus', wikibooksName: 'Aeolus', startPage: 153, endPage: 198 },
@@ -339,6 +339,16 @@ export function parseWikibooksHtml(html, episodeConfig, pageNum) {
  * Ingests a single page.
  */
 export async function ingestPage(episodeConfig, pageNum, options = {}) {
+  // Range guard: never file a Wikibooks page outside the canonical episode
+  // range (the old script trusted subpage numbers with no guard, which is
+  // how two paginations ended up in one corpus).
+  if (pageNum < episodeConfig.startPage || pageNum > episodeConfig.endPage) {
+    return {
+      success: false,
+      reason: `Page ${pageNum} outside canonical range for episode ${episodeConfig.episode} (${episodeConfig.startPage}-${episodeConfig.endPage})`,
+      pageNum,
+    };
+  }
   const pagePadded = String(pageNum).padStart(3, '0');
   const data = await fetchWikibooksPage(episodeConfig.wikibooksName, pageNum);
 

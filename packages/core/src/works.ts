@@ -470,7 +470,7 @@ export const ULYSSES: WorkDefinition = {
       title: 'Telemachus',
       subtitle: 'Part I: The Telemachiad',
       startPage: 1,
-      endPage: 28,
+      endPage: 27,
       schemaDetails: {
         time: '8:00 AM',
         scene: 'The Tower (Sandycove)',
@@ -487,8 +487,8 @@ export const ULYSSES: WorkDefinition = {
       number: 2,
       title: 'Nestor',
       subtitle: 'Part I: The Telemachiad',
-      startPage: 29,
-      endPage: 50,
+      startPage: 28,
+      endPage: 37,
       schemaDetails: {
         time: '10:00 AM',
         scene: 'The School (Dalkey)',
@@ -505,8 +505,8 @@ export const ULYSSES: WorkDefinition = {
       number: 3,
       title: 'Proteus',
       subtitle: 'Part I: The Telemachiad',
-      startPage: 51,
-      endPage: 70,
+      startPage: 38,
+      endPage: 52,
       schemaDetails: {
         time: '11:00 AM',
         scene: 'The Strand (Sandymount)',
@@ -524,7 +524,7 @@ export const ULYSSES: WorkDefinition = {
       number: 4,
       title: 'Calypso',
       subtitle: 'Part II: The Odyssey',
-      startPage: 71,
+      startPage: 53,
       endPage: 94,
       schemaDetails: {
         time: '8:00 AM',

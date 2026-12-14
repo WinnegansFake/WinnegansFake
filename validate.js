@@ -27,7 +27,10 @@ const PAGE_FILE_PATTERN = /^page_(\d{3,4})\.json$/;
 const DIR_BOOK_PATTERN = /^book_([1-4])$/;
 const DIR_CHAPTER_PATTERN = /^chapter_([1-8])$/;
 
-// Canonical page boundaries per chapter/episode
+// Canonical page boundaries per chapter/episode. Finnegans Wake uses the
+// physical filing canon (Book II from p.217, III from p.400, IV from p.591,
+// divider pages included) that the annotation dirs and works.ts follow;
+// scholarly text-start pages (219/403/593) are recorded in metadata only.
 const FW_CHAPTER_PAGE_RANGES = {
   '1:1': [1, 29],
   '1:2': [30, 47],
@@ -48,25 +51,30 @@ const FW_CHAPTER_PAGE_RANGES = {
   '4:1': [591, 628],
 };
 
+// Canonical Ulysses pagination (one canon, enforced): episodes 1-4 use the
+// Wikibooks/1922 pagination the filed corpus actually follows (Calypso
+// starts p.53); episodes 5-18 keep the existing episode-start scheme.
+// Ranges are contiguous and non-overlapping; the old loose overlapping
+// ranges accepted both paginations and hid the misfiling.
 const ULYSSES_EPISODE_PAGE_RANGES = {
-  1: [1, 28],
-  2: [22, 50],
-  3: [35, 70],
-  4: [51, 94],
-  5: [69, 116],
-  6: [86, 152],
-  7: [115, 198],
-  8: [150, 242],
-  9: [183, 282],
-  10: [215, 328],
-  11: [254, 372],
-  12: [290, 444],
-  13: [346, 486],
-  14: [383, 538],
-  15: [422, 658],
-  16: [566, 702],
-  17: [617, 720],
-  18: [684, 732],
+  1: [1, 27],
+  2: [28, 37],
+  3: [38, 52],
+  4: [53, 94],
+  5: [95, 116],
+  6: [117, 152],
+  7: [153, 198],
+  8: [199, 242],
+  9: [243, 282],
+  10: [283, 328],
+  11: [329, 372],
+  12: [373, 444],
+  13: [445, 486],
+  14: [487, 538],
+  15: [539, 658],
+  16: [659, 702],
+  17: [703, 720],
+  18: [721, 732],
 };
 
 const NEUROMANCER_CHAPTER_PAGE_RANGES = {
@@ -93,7 +101,7 @@ const NEUROMANCER_CHAPTER_PAGE_RANGES = {
   21: [261, 265],
   22: [266, 274],
   23: [275, 285],
-  24: [286, 292],
+  24: [286, 292], // printed novel ends p.290; pp.291-292 are filed coda overflow (see PR notes)
 };
 
 /**

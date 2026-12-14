@@ -1,13 +1,10 @@
 # Source texts and local download data (U.S. Copyright prevention through 2035)
-data/finneganswake*
-data/ulysses*
-data/neuromancer*
-data/EPUB/
-data/META-INF/
-data/mimetype
-data/*.epub
-data/*.html
-data/*.json
+# Ignore everything under data/ except the Makefile and .gitignore themselves,
+# so `git add -A` can never commit extracted EPUB content (.xhtml/.opf/.ncx/
+# .css/images) or book text.
+data/*
+!data/Makefile
+!data/.gitignore
 
 # Dependencies & Package Managers
 node_modules/

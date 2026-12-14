@@ -86,14 +86,18 @@ export function SearchModal({
   const activeEpubWork = workFilter !== 'all' ? workFilter : currentActiveWork;
   const epubLoaded = browserEpub.isLoaded(activeEpubWork);
 
-  // Search through Annotations index with STRICT book filtering
+  // Search through Annotations index with STRICT book filtering.
+  // Index items carry unhyphenated work ids (e.g. "finneganswake") while the
+  // filter defaults to the hyphenated active work id ("finnegans-wake"), so
+  // compare normalized ids or every Finnegans Wake result is dropped.
   const annotationResults = useMemo(() => {
     if (!query.trim() || searchIndex.length === 0) return [];
     const q = query.trim().toLowerCase();
+    const norm = (w?: string) => (w || '').replace(/[-_\s]/g, '').toLowerCase();
 
     return searchIndex.filter((item) => {
-      const itemWork = item.work || 'finnegans-wake';
-      if (workFilter !== 'all' && itemWork !== workFilter) {
+      const itemWork = norm(item.work || 'finnegans-wake');
+      if (workFilter !== 'all' && itemWork !== norm(workFilter)) {
         return false;
       }
 
@@ -205,7 +209,12 @@ export function SearchModal({
 
   const filteredIndex = useMemo(() => {
     if (workFilter === 'all') return searchIndex;
-    return searchIndex.filter((item) => (item.work || 'finnegans-wake') === workFilter);
+    const norm = (w?: string) => (w || '').replace(/[-_\s]/g, '').toLowerCase();
+    const target = norm(workFilter);
+    return searchIndex.filter((item) => {
+      const iw = norm(item.work || 'finnegans-wake');
+      return iw === target;
+    });
   }, [searchIndex, workFilter]);
 
   // Counts for each tab badge computed over the active work scope

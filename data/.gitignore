@@ -1,10 +1,7 @@
-# Never commit any copyrighted source files, epubs, or extracted data
-finneganswake*
-*.epub
-EPUB/
-META-INF/
-mimetype
-*.html
-*.json
+# Never commit any copyrighted source files, epubs, or extracted data.
+# Ignore everything under data/ except this file and the Makefile, so
+# `git add -A` can never commit extracted EPUB content (.xhtml/.opf/.ncx/
+# .css/images) or book text.
+*
 !Makefile
 !.gitignore

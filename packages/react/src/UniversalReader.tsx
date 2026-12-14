@@ -581,6 +581,9 @@ export function UniversalReader({
       return true;
     } catch (err: any) {
       console.error('Error fetching EPUB from URL:', err);
+      // The parse failed: drop the stale "loaded" state (parseFile already
+      // cleared the service) so the reader does not claim a book is loaded.
+      setEpubLoaded(false);
       if (showFeedback) {
         setFeedback({
           type: 'error',
@@ -635,6 +638,9 @@ export function UniversalReader({
       return true;
     } catch (err: any) {
       console.error('Error parsing EPUB file:', err);
+      // The parse failed: drop the stale "loaded" state (parseFile already
+      // cleared the service) so the reader does not claim a book is loaded.
+      setEpubLoaded(false);
       setFeedback({
         type: 'error',
         message: `Failed to parse EPUB archive: ${err.message}`,
@@ -899,7 +905,7 @@ export function UniversalReader({
         toggleCurrentPageRead();
       } else if ((e.key === 'b' || e.key === 'B') && !e.ctrlKey && !e.metaKey && !e.altKey) {
         e.preventDefault();
-        toggleBookmark(currentPage);
+        toggleBookmark(currentPage, undefined, undefined, undefined, currentWorkId);
       } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
         e.preventDefault();
         toggleFullscreen();
@@ -1371,25 +1377,25 @@ export function UniversalReader({
 
             {/* Quick Toggle Bookmark for Current Page */}
             <button
-              onClick={() => toggleBookmark(currentPage)}
+              onClick={() => toggleBookmark(currentPage, undefined, undefined, undefined, currentWorkId)}
               className={`inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
-                isPageBookmarked(currentPage)
+                isPageBookmarked(currentPage, currentWorkId)
                   ? 'bg-amber-950/80 text-amber-300 border-amber-500/60 shadow-sm'
                   : 'bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border-slate-700'
               }`}
               title={
-                isPageBookmarked(currentPage)
+                isPageBookmarked(currentPage, currentWorkId)
                   ? 'Page is bookmarked in cookie (click to remove)'
                   : 'Bookmark current page in cookie'
               }
             >
               <Bookmark
                 className={`w-3.5 h-3.5 ${
-                  isPageBookmarked(currentPage) ? 'fill-amber-400 text-amber-400' : ''
+                  isPageBookmarked(currentPage, currentWorkId) ? 'fill-amber-400 text-amber-400' : ''
                 }`}
               />
               <span className="hidden sm:inline">
-                {isPageBookmarked(currentPage) ? 'Bookmarked' : 'Bookmark'}
+                {isPageBookmarked(currentPage, currentWorkId) ? 'Bookmarked' : 'Bookmark'}
               </span>
             </button>
 
@@ -1843,22 +1849,22 @@ export function UniversalReader({
                       {String(l.line).padStart(2, '0')}
                     </span>
                     {renderAnnotatedLineText(l, lineAnns)}
-                    {isLineBookmarked(currentPage, l.line) && (
+                    {isLineBookmarked(currentPage, l.line, currentWorkId) && (
                       <span className="p-0.5 text-amber-400 mr-1 shrink-0 select-none" title="Line is bookmarked in cookie">
                         <Bookmark className="w-3.5 h-3.5 fill-amber-400" />
                       </span>
                     )}
                     <div className="flex items-center space-x-1 opacity-0 group-hover:opacity-100 transition-opacity ml-1">
                       <button
-                        onClick={() => toggleBookmark(currentPage, l.line, `Line ${l.line}`, l.text)}
+                        onClick={() => toggleBookmark(currentPage, l.line, `Line ${l.line}`, l.text, currentWorkId)}
                         className={`p-1 rounded transition-colors cursor-pointer ${
-                          isLineBookmarked(currentPage, l.line)
+                          isLineBookmarked(currentPage, l.line, currentWorkId)
                             ? 'text-amber-400 fill-amber-400 bg-amber-950/40'
                             : 'text-slate-400 hover:text-amber-400 hover:bg-slate-800'
                         }`}
-                        title={isLineBookmarked(currentPage, l.line) ? 'Remove line bookmark' : 'Bookmark this line in cookie'}
+                        title={isLineBookmarked(currentPage, l.line, currentWorkId) ? 'Remove line bookmark' : 'Bookmark this line in cookie'}
                       >
-                        <Bookmark className={`w-3.5 h-3.5 ${isLineBookmarked(currentPage, l.line) ? 'fill-amber-400' : ''}`} />
+                        <Bookmark className={`w-3.5 h-3.5 ${isLineBookmarked(currentPage, l.line, currentWorkId) ? 'fill-amber-400' : ''}`} />
                       </button>
                       <button
                         onClick={() => setIsCreatingForLine(l.line)}
@@ -2285,25 +2291,25 @@ export function UniversalReader({
 
               {/* Bookmark Toggle in Fullscreen Header */}
               <button
-                onClick={() => toggleBookmark(currentPage)}
+                onClick={() => toggleBookmark(currentPage, undefined, undefined, undefined, currentWorkId)}
                 className={`inline-flex items-center space-x-1 px-2.5 py-1 rounded-lg text-xs border transition-colors cursor-pointer ${
-                  isPageBookmarked(currentPage)
+                  isPageBookmarked(currentPage, currentWorkId)
                     ? 'bg-amber-950/80 text-amber-300 border-amber-500/60 shadow-sm'
                     : 'border-inherit/30 hover:bg-inherit/40 opacity-70 hover:opacity-100'
                 }`}
                 title={
-                  isPageBookmarked(currentPage)
+                  isPageBookmarked(currentPage, currentWorkId)
                     ? 'Page is bookmarked in cookie (click to remove)'
                     : 'Bookmark current page in cookie'
                 }
               >
                 <Bookmark
                   className={`w-3.5 h-3.5 ${
-                    isPageBookmarked(currentPage) ? 'fill-amber-400 text-amber-400' : ''
+                    isPageBookmarked(currentPage, currentWorkId) ? 'fill-amber-400 text-amber-400' : ''
                   }`}
                 />
                 <span className="hidden lg:inline text-[11px] font-mono">
-                  {isPageBookmarked(currentPage) ? 'Bookmarked' : 'Bookmark'}
+                  {isPageBookmarked(currentPage, currentWorkId) ? 'Bookmarked' : 'Bookmark'}
                 </span>
               </button>
 
@@ -2643,22 +2649,22 @@ export function UniversalReader({
                             {String(l.line).padStart(2, '0')}
                           </span>
                           {renderAnnotatedLineText(l, lineAnns)}
-                          {isLineBookmarked(currentPage, l.line) && (
+                          {isLineBookmarked(currentPage, l.line, currentWorkId) && (
                             <span className="p-0.5 text-amber-400 mr-2 shrink-0 select-none pt-1" title="Line is bookmarked in cookie">
                               <Bookmark className="w-3.5 h-3.5 fill-amber-400" />
                             </span>
                           )}
                           <div className="opacity-0 group-hover:opacity-100 transition-opacity ml-1 pt-1">
                             <button
-                              onClick={() => toggleBookmark(currentPage, l.line, `Line ${l.line}`, l.text)}
+                              onClick={() => toggleBookmark(currentPage, l.line, `Line ${l.line}`, l.text, currentWorkId)}
                               className={`p-1 rounded transition-colors cursor-pointer ${
-                                isLineBookmarked(currentPage, l.line)
+                                isLineBookmarked(currentPage, l.line, currentWorkId)
                                   ? 'text-amber-400 fill-amber-400 bg-amber-950/50'
                                   : 'opacity-50 hover:opacity-100 hover:text-amber-400'
                               }`}
-                              title={isLineBookmarked(currentPage, l.line) ? 'Remove line bookmark' : 'Bookmark this line in cookie'}
+                              title={isLineBookmarked(currentPage, l.line, currentWorkId) ? 'Remove line bookmark' : 'Bookmark this line in cookie'}
                             >
-                              <Bookmark className={`w-3.5 h-3.5 ${isLineBookmarked(currentPage, l.line) ? 'fill-amber-400' : ''}`} />
+                              <Bookmark className={`w-3.5 h-3.5 ${isLineBookmarked(currentPage, l.line, currentWorkId) ? 'fill-amber-400' : ''}`} />
                             </button>
                           </div>
                           {hasAnns && (
@@ -3238,25 +3244,25 @@ export function UniversalReader({
               </button>
               <span className="opacity-30">&bull;</span>
               <button
-                onClick={() => toggleBookmark(currentPage)}
+                onClick={() => toggleBookmark(currentPage, undefined, undefined, undefined, currentWorkId)}
                 className={`flex items-center space-x-1 cursor-pointer transition-colors ${
-                  isPageBookmarked(currentPage)
+                  isPageBookmarked(currentPage, currentWorkId)
                     ? 'text-amber-400'
                     : 'opacity-70 hover:opacity-100 hover:text-amber-400'
                 }`}
                 title={
-                  isPageBookmarked(currentPage)
+                  isPageBookmarked(currentPage, currentWorkId)
                     ? 'Page is bookmarked in cookie (click to remove)'
                     : 'Bookmark page in cookie'
                 }
               >
                 <Bookmark
                   className={`w-3.5 h-3.5 ${
-                    isPageBookmarked(currentPage) ? 'fill-amber-400 text-amber-400' : ''
+                    isPageBookmarked(currentPage, currentWorkId) ? 'fill-amber-400 text-amber-400' : ''
                   }`}
                 />
                 <span className="hidden sm:inline font-mono text-[11px]">
-                  {isPageBookmarked(currentPage) ? 'Bookmarked' : 'Bookmark'}
+                  {isPageBookmarked(currentPage, currentWorkId) ? 'Bookmarked' : 'Bookmark'}
                 </span>
               </button>
               <button

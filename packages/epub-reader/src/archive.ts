@@ -130,10 +130,18 @@ export class EpubArchive {
   }
 
   private cleanHtmlToText(html: string): string {
-    const pMatch = html.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
-    const content = pMatch ? pMatch[1] : html.replace(/<[^>]+>/g, ' ');
+    // Extract the text of every <p> block (bare or classed), tags stripped;
+    // previously only the first <p> was read and its inner tags were kept.
+    const blocks: string[] = [];
+    const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(html)) !== null) {
+      blocks.push(m[1]);
+    }
+    const content = blocks.length > 0 ? blocks.join(' ') : html.replace(/<[^>]+>/g, ' ');
 
     return content
+      .replace(/<[^>]+>/g, ' ')
       .replace(/&lt;/g, '<')
       .replace(/&gt;/g, '>')
       .replace(/&amp;/g, '&')
@@ -212,8 +220,27 @@ export class EpubArchive {
       text = text.replace(trailingPagePat, '').trim();
     }
 
-    const words = text.split(/\s+/);
+    const words = text.split(/\s+/).filter(Boolean);
     const lines: Array<{ line: number; text: string }> = [];
+
+    const printedLines = this.lineOptions.printedLinesPerPage ?? 0;
+    if (printedLines > 0 && words.length > printedLines) {
+      const totalChars = words.reduce((n, w) => n + w.length + 1, 0);
+      let wi = 0;
+      let acc = 0;
+      for (let ln = 1; ln <= printedLines; ln++) {
+        const target = (totalChars * ln) / printedLines;
+        const start = wi;
+        while (wi < words.length && (ln === printedLines || acc < target)) {
+          acc += words[wi].length + 1;
+          wi++;
+        }
+        if (wi === start && wi < words.length) wi++;
+        lines.push({ line: ln, text: words.slice(start, wi).join(' ') });
+      }
+      return lines;
+    }
+
     let currentLine: string[] = [];
     let currentLen = 0;
     const targetLineLen = this.lineOptions.targetLineLen ?? 70;
