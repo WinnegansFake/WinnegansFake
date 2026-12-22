@@ -37,10 +37,13 @@ jobs:
       - name: Build Workspace Packages
         run: pnpm build:packages
 
+      # No silent fixture fallback (#9): a failed or corrupt download
+      # fails CI instead of degrading integration tests unnoticed.
       - name: Fetch Source EPUB (for integration tests)
         run: |
           mkdir -p data
-          curl -fSL --retry 3 --connect-timeout 10 -o data/finneganswake00joycuoft.epub "https://archive.org/download/finneganswake00joycuoft/finneganswake00joycuoft.epub" || echo "Archive.org download failed; tests will use offline fixture fallback"
+          curl -fSL --retry 3 --connect-timeout 10 -o data/finneganswake00joycuoft.epub "https://archive.org/download/finneganswake00joycuoft/finneganswake00joycuoft.epub"
+          echo "93f80a2bd54e7c804b7cd0e88553315e3ebdba449a8a08dc83cd3a8c0e00e773  data/finneganswake00joycuoft.epub" | sha256sum -c -
 
       - name: Run Vitest Suite
         run: pnpm test
