@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-dk01",
+      "line_number": 1,
+      "target_phrase": "Day was departing, and the embrowned air",
+      "annotation_text": "Evening above contrasts with Dante's preparation for an inward war of journey and pity. The canto delays entry to Hell so the journey's authority can be examined.",
+      "categories": [
+        "infernal-topography",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Project Gutenberg #1001: Longfellow Inferno",
+          "url": "https://www.gutenberg.org/files/1001/old/1001-0.txt",
+          "source": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "002.32-dk02",
+      "line_number": 32,
+      "target_phrase": "I am not Aeneas, I am not Paul",
+      "annotation_text": "Dante measures himself against Aeneas, who descended for empire's founding, and Paul, caught up to heaven. His objection asks why an ordinary living Florentine should be chosen.",
+      "categories": [
+        "classical-mythology",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.79"
+      ]
+    },
+    {
+      "id": "002.70-dk03",
+      "line_number": 70,
+      "target_phrase": "I am Beatrice, who do urge thee on",
+      "annotation_text": "Beatrice's intervention explains Virgil's arrival and links the journey to love rather than curiosity. She speaks from blessedness yet remains recognisably the woman Dante had known.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.123"
+      ]
+    },
+    {
+      "id": "002.94-dk04",
+      "line_number": 94,
+      "target_phrase": "A gentle Lady is in Heaven",
+      "annotation_text": "Intercession descends from a gracious lady in heaven, usually identified with the Virgin Mary, through Lucia to Beatrice. Grace arrives by mediation before Dante can move at all.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.127-dk05",
+      "line_number": 127,
+      "target_phrase": "Even as the flowerets, by nocturnal chill",
+      "annotation_text": "The flower simile turns restored courage into something natural and fragile, opened by warmth rather than forced. Dante's vernacular moves easily between theology and observed nature.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.142-dk06",
+      "line_number": 142,
+      "target_phrase": "I entered on the deep and savage way",
+      "annotation_text": "After argument and reassurance, the pilgrim finally consents. The plain last line turns decision into movement.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ]
+}

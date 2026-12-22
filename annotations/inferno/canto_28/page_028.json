@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-wounds",
+      "line_number": 1,
+      "target_phrase": "Who could ever tell",
+      "annotation_text": "The poet doubts language can recount the wounds of the schismatics. Mutilated bodies test the vernacular's capacity, and the catalogue that follows is the attempt.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.22-mohammed",
+      "line_number": 22,
+      "target_phrase": "Mahomet",
+      "annotation_text": "Mohammed, split open, is placed among sowers of schism as Dante's medieval Christendom understood Islam. The image reflects a polemical view of religious division, not modern historical judgment.",
+      "categories": [
+        "sinners-and-encounters",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.31-ali",
+      "line_number": 31,
+      "target_phrase": "Ali",
+      "annotation_text": "Ali walks cleft in the face before Mohammed, division reproduced in succession. A devil with a sword reopens wounds as they heal, so schism is endlessly re-enacted.",
+      "categories": [
+        "contrapasso",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.64-pier",
+      "line_number": 64,
+      "target_phrase": "Pier da Medicina",
+      "annotation_text": "Pier da Medicina, who sowed discord between lords, shows his split throat and nose. Political whispering that set rulers at odds becomes a face that cannot present itself whole.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.103-mosca",
+      "line_number": 103,
+      "target_phrase": "Mosca",
+      "annotation_text": "Mosca dei Lamberti's counsel that a thing done has an end helped ignite Florence's Guelph-Ghibelline feud. Dante answers the proverb by adding death to Mosca's kin, making consequence explicit.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.118-bertrand",
+      "line_number": 118,
+      "target_phrase": "Bertrand de Born",
+      "annotation_text": "Bertrand de Born carries his severed head like a lantern for setting Henry the Young King against his father. The brain that divided father and son is divided from the body it governed.",
+      "categories": [
+        "contrapasso",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

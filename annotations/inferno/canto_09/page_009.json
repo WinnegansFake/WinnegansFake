@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.38-dk01",
+      "line_number": 38,
+      "target_phrase": "the three infernal Furies",
+      "annotation_text": "Alecto, Megaera and Tisiphone appear blood-stained on the tower, classical avengers turned guardians of Dis. Their threat escalates the siege.",
+      "categories": [
+        "classical-mythology",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Discover Dante: Inferno VIII-XVII",
+          "url": "https://ahc.leeds.ac.uk/discover-dante/doc/inferno/page/4",
+          "source": "University of Leeds"
+        }
+      ]
+    },
+    {
+      "id": "009.52-dk02",
+      "line_number": 52,
+      "target_phrase": "let Medusa come, and we will turn him into stone",
+      "annotation_text": "Medusa would fix Dante in Hell by petrifying him, an image of hardened despair. Virgil covers Dante's eyes, guidance as physical protection.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.61-dk03",
+      "line_number": 61,
+      "target_phrase": "O ye who have undistempered intellects",
+      "annotation_text": "Dante asks readers to find teaching hidden under strange verses. The poem insists its monsters carry doctrine, not decoration alone.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.80-dk04",
+      "line_number": 80,
+      "target_phrase": "a sound across the turbid waves",
+      "annotation_text": "A heavenly messenger crosses the Styx dry-shod, scattering souls like frogs before a snake. The simile stresses evil's little resistance to divine authority.",
+      "categories": [
+        "theology-scholastic",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.103-dk05",
+      "line_number": 103,
+      "target_phrase": "with a little rod he opened it",
+      "annotation_text": "The angel opens Dis with a wand and rebukes its guardians. No battle follows; the opening is almost contemptuously easy.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.82"
+      ]
+    },
+    {
+      "id": "009.127-dk06",
+      "line_number": 127,
+      "target_phrase": "Here are the Heresiarchs",
+      "annotation_text": "Founders of heresies and followers lie in flaming tombs, like buried with like. Error that divided faith is answered by burning uniformity.",
+      "categories": [
+        "theology-scholastic",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.15"
+      ]
+    }
+  ]
+}

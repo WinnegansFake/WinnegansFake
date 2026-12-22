@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 29,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-grief",
+      "line_number": 1,
+      "target_phrase": "so many people",
+      "annotation_text": "Dante lingers over the schismatics' wounds until Virgil urges him onward. Pity and fascination must yield to the journey's timetable in lower Hell.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "029.25-geri",
+      "line_number": 25,
+      "target_phrase": "Geri del Bello",
+      "annotation_text": "Dante's kinsman Geri del Bello points angrily because his murder remains unavenged by the family. Vendetta honor pursues Dante even here, complicating his pity.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.46-stench",
+      "line_number": 46,
+      "target_phrase": "tenth bolgia",
+      "annotation_text": "The tenth bolgia announces itself by stench before sight, a hospital of falsifiers. Corrupted nature smells as disease when every kind of falsehood rots together.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.73-griffolino",
+      "line_number": 73,
+      "target_phrase": "Griffolino d'Arezzo",
+      "annotation_text": "Griffolino, burned after boasting he could teach flight, is punished not for that jest but for alchemy. False making, not mere boasting, defines the falsifiers of metals.",
+      "categories": [
+        "sinners-and-encounters",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.109-capocchio",
+      "line_number": 109,
+      "target_phrase": "Capocchio",
+      "annotation_text": "Capocchio calls himself an ape of nature for counterfeiting metals by alchemy. Imitation without true generation parodies creation and exposes alchemy as fraud in Dante's scheme.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.121-siena",
+      "line_number": 121,
+      "target_phrase": "Siena",
+      "annotation_text": "The alchemists' exchange turns to Sienese vanity and wasteful brigades. Dante uses diseased falsifiers to satirize civic folly that spends substance on display.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

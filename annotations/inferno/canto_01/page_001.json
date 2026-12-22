@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-dk01",
+      "line_number": 1,
+      "target_phrase": "Midway upon the journey of our life",
+      "annotation_text": "The opening places the pilgrim at a midpoint, conventionally about thirty-five, but the plural 'our' widens one man's crisis into a shared human condition. The dark wood is less a mapped place than a state of lost direction.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.09"
+      ],
+      "external_links": [
+        {
+          "title": "Project Gutenberg #1001: Longfellow Inferno",
+          "url": "https://www.gutenberg.org/files/1001/old/1001-0.txt",
+          "source": "Project Gutenberg"
+        },
+        {
+          "title": "Digital Dante: Inferno 1",
+          "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-1",
+          "source": "Columbia University"
+        }
+      ]
+    },
+    {
+      "id": "001.32-dk02",
+      "line_number": 32,
+      "target_phrase": "A panther light and swift exceedingly",
+      "annotation_text": "The first beast blocks the direct climb toward the sunlit hill, so a seemingly short ascent to virtue proves impossible without a longer descent. The beasts' precise allegories are debated; their dramatic function is clearer than any single label.",
+      "categories": [
+        "infernal-topography",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.49-dk03",
+      "line_number": 49,
+      "target_phrase": "And a she-wolf, that with all hungerings",
+      "annotation_text": "The she-wolf's appetite grows by feeding, making her an emblem of insatiable desire, often linked with avarice. She drives Dante back toward darkness and forces the need for a guide.",
+      "categories": [
+        "contrapasso",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.25"
+      ]
+    },
+    {
+      "id": "001.79-dk04",
+      "line_number": 79,
+      "target_phrase": "Now, art thou that Virgilius",
+      "annotation_text": "Dante recognises Virgil, author of the Aeneid, as both historical poet and figure of human reason at its highest reach. Yet Virgil's own exclusion from Paradise will limit what reason alone can do.",
+      "categories": [
+        "virgil-and-guidance",
+        "classical-mythology",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.79"
+      ]
+    },
+    {
+      "id": "001.101-dk05",
+      "line_number": 101,
+      "target_phrase": "until the Greyhound",
+      "annotation_text": "The prophesied Greyhound who will hunt the she-wolf has attracted many identifications, none secure enough to treat as settled. Its vagueness lets political hope and moral reform overlap.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.136-dk06",
+      "line_number": 136,
+      "target_phrase": "Then he moved on, and I behind him followed",
+      "annotation_text": "The canto ends with a simple act of following, replacing the failed climb with trust in a guide. That posture, repeatedly tested later, becomes the pilgrim's basic discipline.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.142"
+      ]
+    }
+  ]
+}

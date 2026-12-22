@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-dk01",
+      "line_number": 1,
+      "target_phrase": "Pape Satan, pape Satan, aleppe",
+      "annotation_text": "Plutus's garbled cry sounds like language collapsing under rage and greed. Virgil dismisses him by invoking the will authorising the journey.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.94"
+      ],
+      "external_links": [
+        {
+          "title": "Project Gutenberg #1001: Longfellow Inferno",
+          "url": "https://www.gutenberg.org/files/1001/old/1001-0.txt",
+          "source": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "007.25-dk02",
+      "line_number": 25,
+      "target_phrase": "weights they rolled by main force of their breasts",
+      "annotation_text": "Avaricious and prodigal push weights until they collide, shout reproaches, and repeat the circuit. Opposite misuses of wealth share one futile motion.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "007.46-dk03",
+      "line_number": 46,
+      "target_phrase": "clerks were they, who have no covering of hair",
+      "annotation_text": "Many hoarders were clerics, popes and cardinals, a pointed criticism of ecclesiastical greed. Their offices are now unrecognisable, itself a judgment.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "007.73-dk04",
+      "line_number": 73,
+      "target_phrase": "that Fortune, of whom thou speakest",
+      "annotation_text": "Virgil recasts Fortune not as blind goddess but as divine minister redistributing worldly goods. Curses against her mistake providential office for chaos.",
+      "categories": [
+        "theology-scholastic",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "007.109-dk05",
+      "line_number": 109,
+      "target_phrase": "people plunged in that slough",
+      "annotation_text": "In the Styx the wrathful tear at one another on the surface while the sullen gurgle beneath. Anger outward and anger swallowed share one marsh.",
+      "categories": [
+        "contrapasso",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.31"
+      ]
+    },
+    {
+      "id": "007.124-dk06",
+      "line_number": 124,
+      "target_phrase": "We compassed the filthy fen",
+      "annotation_text": "The poets circle the marsh toward the tower summoning Phlegyas next canto. Geography and suspense advance together.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ]
+}

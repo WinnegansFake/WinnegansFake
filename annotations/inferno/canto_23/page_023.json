@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-silent",
+      "line_number": 1,
+      "target_phrase": "Silent, alone, and without company",
+      "annotation_text": "After the devils' noise, silence and Aesop-like fable thinking open the canto. Dante's mind, not only his feet, must learn to anticipate fraud.",
+      "categories": [
+        "vernacular-poetics",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.25-slide",
+      "line_number": 25,
+      "target_phrase": "Virgil seized me",
+      "annotation_text": "Virgil carries Dante and slides down into the sixth bolgia like a mother rescuing a child from fire. Guidance here is bodily and urgent, not only verbal explanation.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.58-cloaks",
+      "line_number": 58,
+      "target_phrase": "cloaks with hoods",
+      "annotation_text": "Hypocrites wear cloaks gilded outside and lead within, bright reputation over crushing inward falsehood. Their slow procession makes pretense a weight carried forever.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.82-jovial",
+      "line_number": 82,
+      "target_phrase": "Catalano and Loderingo",
+      "annotation_text": "The Jovial Friars Catalano and Loderingo were appointed peacemakers in Florence yet are remembered for partisan destruction. Civic reconciliation performed as theater becomes hypocrisy.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.109-caiaphas",
+      "line_number": 109,
+      "target_phrase": "Caiaphas",
+      "annotation_text": "Caiaphas, who counselled that one man should die for the people, lies crucified on the path and is trampled. Expediency dressed as public good is weighed down by every hypocrite who passes.",
+      "categories": [
+        "theology-scholastic",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.142-lieknown",
+      "line_number": 142,
+      "target_phrase": "the bridge",
+      "annotation_text": "Catalano reveals the bridge Malacoda promised was always broken, exposing the devils' lie. Virgil's anger at being duped shows reason's limits among professional deceivers.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.106"
+      ]
+    }
+  ]
+}

@@ -114,7 +114,7 @@ export function UniversalReader({
     return initialWorkId;
   });
 
-  const defaultPage = initialPage || (initialWorkId === 'ulysses' ? 1 : 3);
+  const defaultPage = initialPage || (initialWorkId === 'ulysses' || initialWorkId === 'inferno' ? 1 : 3);
   const [currentPage, setCurrentPage] = useState<number>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
@@ -125,7 +125,7 @@ export function UniversalReader({
       if (!isNaN(p) && p >= 1 && p <= maxP) {
         return p;
       }
-      return initialPage || (workParam === 'ulysses' ? 1 : 3);
+      return initialPage || (workParam === 'ulysses' || workParam === 'inferno' ? 1 : 3);
     }
     return defaultPage;
   });
@@ -350,7 +350,7 @@ export function UniversalReader({
 
       let p = parseInt(params.get('page') || '', 10);
       if (isNaN(p) || p < 1 || p > maxP) {
-        p = workParam === 'ulysses' ? 1 : 3;
+        p = workParam === 'ulysses' || workParam === 'inferno' ? 1 : 3;
       }
       setCurrentPage(p);
       setPageInput(String(p));
@@ -394,7 +394,7 @@ export function UniversalReader({
     if (newWorkId === currentWorkId) return;
     setCurrentWorkId(newWorkId);
     const targetWork = getWork(newWorkId);
-    const startP = newWorkId === 'ulysses' ? 1 : 3;
+    const startP = newWorkId === 'ulysses' || newWorkId === 'inferno' ? 1 : 3;
     setCurrentPage(startP);
     setPageInput(String(startP));
     setAnnotationsData(null); // Clear previous annotations immediately
@@ -1602,7 +1602,7 @@ export function UniversalReader({
                 <div className="flex items-center space-x-2 text-amber-400 font-semibold text-sm">
                   <ShieldCheck className="w-4 h-4" />
                   <span>
-                    {currentWorkId === 'ulysses'
+                    {currentWorkId === 'ulysses' || currentWorkId === 'inferno'
                       ? 'Public Domain Text Notice'
                       : currentWorkId === 'neuromancer' || currentWorkId === 'nm'
                       ? 'International Copyright Protection Notice'
@@ -1610,7 +1610,11 @@ export function UniversalReader({
                   </span>
                 </div>
                 <p className="text-slate-300 leading-relaxed">
-                  {currentWorkId === 'ulysses' ? (
+                  {currentWorkId === 'inferno' ? (
+                    <>
+                      Dante&apos;s <em>Inferno</em> in Longfellow&apos;s 1867 translation is in the <strong>Public Domain</strong>. Annotations are indexed by canto and verse line (Inf. canto.line); load the Project Gutenberg EPUB to read the poem alongside them.
+                    </>
+                  ) : currentWorkId === 'ulysses' ? (
                     <>
                       <em>Ulysses</em> (1922) is in the <strong>Public Domain</strong> worldwide. To read the authentic book text alongside these annotations, load an EPUB scan or use the one-click Internet Archive loader below.
                     </>
@@ -1726,7 +1730,9 @@ export function UniversalReader({
                     ) : (
                       <>
                         <p className="text-[11px] text-slate-400">
-                          {currentWorkId === 'ulysses'
+                          {currentWorkId === 'inferno'
+                            ? 'Get the public-domain Longfellow EPUB from Project Gutenberg (#1001), then load the downloaded file:'
+                            : currentWorkId === 'ulysses'
                             ? 'Grab the 2.0MB 1922 first edition scan directly from Internet Archive:'
                             : 'Grab the 41.8MB 1939 first edition scan directly from Internet Archive:'}
                         </p>
@@ -1736,7 +1742,7 @@ export function UniversalReader({
                           rel="noopener noreferrer"
                           className="block text-center w-full py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition-all cursor-pointer"
                         >
-                          Archive.org Scan ({activeWork?.epubFilename || (currentWorkId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub')})
+                          {currentWorkId === 'inferno' ? 'Project Gutenberg #1001 (Longfellow Inferno)' : `Archive.org Scan (${activeWork?.epubFilename || (currentWorkId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub')})`}
                         </a>
                       </>
                     )}

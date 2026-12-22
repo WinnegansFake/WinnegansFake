@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-newpain",
+      "line_number": 1,
+      "target_phrase": "Of a new pain behoves me to make verses",
+      "annotation_text": "The poet stresses making verses for a new pain, drawing attention to vernacular craft. Each bolgia requires a fresh poetic register for a fresh form of fraud.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "020.19-reversed",
+      "line_number": 19,
+      "target_phrase": "heads reversed",
+      "annotation_text": "Diviners walk with faces turned backward and tears running down their backs. Those who claimed to see ahead are denied forward sight, a precise reversal of their pretended knowledge.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "020.28-pity",
+      "line_number": 28,
+      "target_phrase": "here pity lives when it is dead",
+      "annotation_text": "Virgil rebukes Dante's tears: pity for divinely judged fraud would itself be impious. The line marks the pilgrim's hardening education in lower Hell.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.130"
+      ]
+    },
+    {
+      "id": "020.40-amphiaraus",
+      "line_number": 40,
+      "target_phrase": "Amphiaraus",
+      "annotation_text": "Amphiaraus, the seer swallowed by earth at Thebes, opens a catalogue mixing classical and recent diviners. Ancient prestige offers no exemption from the same twisted neck.",
+      "categories": [
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "020.55-manto",
+      "line_number": 55,
+      "target_phrase": "Manto",
+      "annotation_text": "Manto, daughter of Tiresias, leads Virgil into the founding story of Mantua. The long digression lets Virgil correct false origins for his own city while standing among false prophets.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "020.115-scot",
+      "line_number": 115,
+      "target_phrase": "Michael Scott",
+      "annotation_text": "Michael Scott, astrologer at Frederick II's court, brings divination into Dante's recent intellectual world. Guido Bonatti and Asdente nearby show learned and artisanal forms of the same sin.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

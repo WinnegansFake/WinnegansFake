@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-simon",
+      "line_number": 1,
+      "target_phrase": "O Simon Magus",
+      "annotation_text": "Simon Magus, who tried to buy spiritual power in Acts, gives simony its name. The apostrophe announces that selling sacred office will be judged as theft from God, not ordinary greed.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.31-holes",
+      "line_number": 31,
+      "target_phrase": "holes in the livid stone",
+      "annotation_text": "Simoniacs are planted head-down in rock holes with flames on their soles, an inverted baptism and inverted ordination. Those who turned the Church upside down for money now occupy that posture eternally.",
+      "categories": [
+        "contrapasso",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.70-nicholas",
+      "line_number": 70,
+      "target_phrase": "Pope Nicholas III",
+      "annotation_text": "Nicholas III mistakes Dante for Boniface VIII, expected later in the same hole. The succession of popes stacked in one pit makes corruption institutional, not merely personal.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.85"
+      ]
+    },
+    {
+      "id": "019.90-boniface",
+      "line_number": 90,
+      "target_phrase": "Boniface",
+      "annotation_text": "Nicholas foresees Boniface and then a still fouler pastor, Clement V. Prophecy here is political history written from Hell, where Dante's living enemies are already judged.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.106-rebuke",
+      "line_number": 106,
+      "target_phrase": "ye have made yourselves a god of gold and silver",
+      "annotation_text": "Dante's direct rebuke makes the pilgrim a prophet rather than a tourist. Virgil's approval signals that anger at corrupt prelates can be righteous when it defends sacred office.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.115-donation",
+      "line_number": 115,
+      "target_phrase": "Donation of Constantine",
+      "annotation_text": "Dante blames the supposed Donation of Constantine for enriching the Church and corrupting pastors. Whether forged or not in his view, temporal wealth is presented as the root of simony.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

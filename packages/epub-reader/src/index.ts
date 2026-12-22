@@ -11,6 +11,7 @@ export {
   JoyceanPageMapper,
   UlyssesEpisodeMapper,
   NeuromancerPageMapper,
+  InfernoCantoMapper,
   RegexPaginationMapper,
   CustomOffsetMapper,
   registerMapper,

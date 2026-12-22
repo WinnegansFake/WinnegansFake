@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.01-dk01",
+      "line_number": 1,
+      "target_phrase": "Through me the way is to the city dolent",
+      "annotation_text": "Hell's gate speaks in the first person, presenting itself as a made thing with maker and purpose. The inscription frames punishment as part of a just order, however terrifying.",
+      "categories": [
+        "infernal-topography",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Project Gutenberg #1001: Longfellow Inferno",
+          "url": "https://www.gutenberg.org/files/1001/old/1001-0.txt",
+          "source": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "003.09-dk02",
+      "line_number": 9,
+      "target_phrase": "All hope abandon, ye who enter in",
+      "annotation_text": "The command separates Hell from Purgatory, where suffering still points toward release. For the damned, the future offers no change of state.",
+      "categories": [
+        "theology-scholastic",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.94"
+      ]
+    },
+    {
+      "id": "003.52-dk03",
+      "line_number": 52,
+      "target_phrase": "a banner, whirling round so rapidly",
+      "annotation_text": "The neutrals chase a blank banner, fitting lives that refused commitment to any cause. Stung by insects, they are denied even a recognised place in Hell.",
+      "categories": [
+        "contrapasso",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.60-dk04",
+      "line_number": 60,
+      "target_phrase": "who made through cowardice the great refusal",
+      "annotation_text": "The unnamed figure is most often associated with Pope Celestine V, whose abdication opened the way to Boniface VIII. Dante leaves him unnamed, as if lost identity were part of the punishment.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.94-dk05",
+      "line_number": 94,
+      "target_phrase": "By another way, by other ports",
+      "annotation_text": "Charon, borrowed from classical myth, protests at carrying a living soul and is overruled. Virgil's formula that the journey is willed above becomes a passport through Hell.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.22"
+      ]
+    },
+    {
+      "id": "003.136-dk06",
+      "line_number": 136,
+      "target_phrase": "And as a man whom sleep hath seized I fell",
+      "annotation_text": "Earthquake, wind and red light overwhelm Dante at the Acheron. His swoon marks the threshold between ante-Hell and the circles proper.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.142"
+      ]
+    }
+  ]
+}

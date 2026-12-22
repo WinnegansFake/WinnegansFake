@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.01-dk01",
+      "line_number": 1,
+      "target_phrase": "within a wood not marked by any path",
+      "annotation_text": "The suicides' wood has no path, green leaves or straight branches, nature deformed as their act deformed the self. It inverts canto 1's dark wood.",
+      "categories": [
+        "infernal-topography",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ],
+      "external_links": [
+        {
+          "title": "Dante Worlds: Circle 7, Cantos 12-17",
+          "url": "https://danteworlds.laits.utexas.edu/circle7.html",
+          "source": "UT Austin"
+        }
+      ]
+    },
+    {
+      "id": "013.10-dk02",
+      "line_number": 10,
+      "target_phrase": "the hideous Harpies make their nests",
+      "annotation_text": "Harpies feed on leaves, opening wounds through which souls can speak. Pain becomes the condition of voice.",
+      "categories": [
+        "classical-mythology",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.31-dk03",
+      "line_number": 31,
+      "target_phrase": "from a thorn-tree plucked a little branch",
+      "annotation_text": "Dante breaks a twig and hears the tree cry as blood darkens the wound. Proving the wood's inhabitants by injuring one raises discomfort Virgil must answer.",
+      "categories": [
+        "sinners-and-encounters",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.58-dk04",
+      "line_number": 58,
+      "target_phrase": "I am he who held both keys",
+      "annotation_text": "Pier della Vigna, Frederick II's chancellor, presents himself through the keys of imperial favour. His eloquent defence seeks restored fame on earth.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.118"
+      ]
+    },
+    {
+      "id": "013.94-dk05",
+      "line_number": 94,
+      "target_phrase": "when the fierce soul leaves the body",
+      "annotation_text": "Suicide souls sprout as thorn-trees where Minos casts them. At Judgment they will hang their bodies on their branches, reunion without restoration.",
+      "categories": [
+        "contrapasso",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.142-dk06",
+      "line_number": 142,
+      "target_phrase": "I gathered up the scattered leaves",
+      "annotation_text": "Dante restores torn leaves to an anonymous Florentine suicide. Civic pity survives even where the sin is condemned.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

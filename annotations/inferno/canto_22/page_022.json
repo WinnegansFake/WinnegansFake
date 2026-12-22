@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-trumpets",
+      "line_number": 1,
+      "target_phrase": "I have seen the horsemen moving camp",
+      "annotation_text": "A catalogue of military signals ends by preferring the devils' rude trumpet. Warlike Florence and its factions are implicitly compared to this demonic troop.",
+      "categories": [
+        "vernacular-poetics",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.139"
+      ]
+    },
+    {
+      "id": "022.31-ciampolo",
+      "line_number": 31,
+      "target_phrase": "Ciampolo",
+      "annotation_text": "Ciampolo of Navarre, caught by his hair, bargains by naming other barrators. Even in pitch, corrupt officials trade information for advantage, repeating their earthly habits.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.81-gomita",
+      "line_number": 81,
+      "target_phrase": "Friar Gomita",
+      "annotation_text": "Gomita and Michael Zanche evoke Sardinian graft under Pisan and Genoese rule. Dante maps Italian corruption geographically, island by island and court by court.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.123-dive",
+      "line_number": 123,
+      "target_phrase": "he dived down",
+      "annotation_text": "Ciampolo tricks the Malebranche and dives back into pitch, out-frauding the fraud-police. Hell's devils are not omnipotent administrators but participants in deception.",
+      "categories": [
+        "contrapasso",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.133-brawl",
+      "line_number": 133,
+      "target_phrase": "Alichino and Calcabrina",
+      "annotation_text": "Two devils grapple and fall belimed into the pitch they guarded. The brawl turns punishment into slapstick and gives the poets their chance to slip away.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.151-cooked",
+      "line_number": 151,
+      "target_phrase": "well cooked",
+      "annotation_text": "The devils left cooking in pitch mirror the barrators they tormented. Dante closes the episode by letting tormentors taste their own element, if only briefly.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

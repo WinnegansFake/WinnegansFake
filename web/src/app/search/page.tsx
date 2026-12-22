@@ -23,6 +23,7 @@ import {
   ANALYTICAL_REGISTERS,
   ULYSSES_REGISTERS,
   NEUROMANCER_REGISTERS,
+  INFERNO_REGISTERS,
 } from '@/lib/constants';
 
 const ULYSSES_EPISODES = [
@@ -210,6 +211,10 @@ function SearchPageContent() {
           const info = getBookAndChapterInfo(it.page, 'neuromancer');
           return info.chapter === epNum;
         }
+        if (normWork === 'inferno') {
+          // page = canto
+          return it.page === epNum;
+        }
         return false;
       });
     }
@@ -261,9 +266,10 @@ function SearchPageContent() {
     const norm = (w?: string) => (w || '').replace(/[-_]/g, '').toLowerCase();
     const w = norm(workFilter);
     if (w === 'neuromancer' || w === 'nm') return NEUROMANCER_REGISTERS;
+    if (w === 'inferno' || w === 'inf') return INFERNO_REGISTERS;
     if (w === 'ulysses' || w === 'u') return ULYSSES_REGISTERS;
     if (w === 'finneganswake' || w === 'finnegans-wake' || w === 'fw') return ANALYTICAL_REGISTERS;
-    return [...ANALYTICAL_REGISTERS, ...ULYSSES_REGISTERS, ...NEUROMANCER_REGISTERS];
+    return [...ANALYTICAL_REGISTERS, ...ULYSSES_REGISTERS, ...NEUROMANCER_REGISTERS, ...INFERNO_REGISTERS];
   }, [workFilter]);
 
   const scopeTabs: { id: SearchScope; label: string }[] = [
@@ -282,6 +288,8 @@ function SearchPageContent() {
     { label: 'Leopold Bloom', query: 'bloom', work: 'ulysses' },
     { label: 'Buck Mulligan', query: 'mulligan', work: 'ulysses' },
     { label: 'Wintermute', query: 'wintermute', work: 'neuromancer' },
+    { label: 'Abandon Hope', query: 'abandon', work: 'inferno' },
+    { label: 'Francesca', query: 'francesca', work: 'inferno' },
     { label: 'Viconian Cycles', query: 'vico' },
     { label: 'Molly Bloom', query: 'penelope', work: 'ulysses' },
     { label: 'Case & Molly', query: 'molly', work: 'neuromancer' },
@@ -376,6 +384,16 @@ function SearchPageContent() {
               >
                 Neuromancer
               </button>
+              <button
+                onClick={() => handleWorkChange('inferno')}
+                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
+                  workFilter === 'inferno'
+                    ? 'bg-red-600 text-white font-semibold'
+                    : 'text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                Inferno
+              </button>
             </div>
           </div>
 
@@ -394,6 +412,25 @@ function SearchPageContent() {
                   {NEUROMANCER_CHAPTERS.map((ch) => (
                     <option key={ch.num} value={String(ch.num)}>
                       {ch.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            {workFilter === 'inferno' && (
+              <div className="flex items-center space-x-1.5">
+                <Layers className="w-4 h-4 text-slate-400" />
+                <span className="text-slate-400 font-medium">Canto:</span>
+                <select
+                  value={episodeFilter}
+                  onChange={(e) => handleEpisodeChange(e.target.value)}
+                  className="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1 text-slate-300 text-xs focus:outline-none focus:ring-1 focus:ring-red-500 cursor-pointer"
+                >
+                  <option value="all">All Cantos (1–34)</option>
+                  {Array.from({ length: 34 }, (_, i) => i + 1).map((n) => (
+                    <option key={n} value={String(n)}>
+                      Canto {n}
                     </option>
                   ))}
                 </select>
@@ -548,6 +585,11 @@ function SearchPageContent() {
               workBadgeColor = 'bg-indigo-950/60 text-indigo-300 border-indigo-500/40';
               workLabel = 'Ulysses';
               coordPrefix = 'U';
+            } else if (itWork === 'inferno') {
+              workSlug = 'inferno';
+              workBadgeColor = 'bg-red-950/60 text-red-300 border-red-500/40';
+              workLabel = "Dante's Inferno";
+              coordPrefix = 'Inf.';
             }
 
             const padP = String(item.page).padStart(3, '0');

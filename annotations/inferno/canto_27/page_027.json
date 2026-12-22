@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.01-flame",
+      "line_number": 1,
+      "target_phrase": "flame departed",
+      "annotation_text": "Guido's flame approaches after Ulysses', lowering epic grandeur into Italian factional politics. The same bolgia holds classical and contemporary fraudulent counsel side by side.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.52"
+      ]
+    },
+    {
+      "id": "027.25-romagna",
+      "line_number": 25,
+      "target_phrase": "Romagna",
+      "annotation_text": "Guido asks for news of Romagna, and Dante surveys tyrannies city by city. Hell's residents remain fixed on earthly power even while damned for its misuse.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.61-fox",
+      "line_number": 61,
+      "target_phrase": "deeds were not those of a lion, but of a fox",
+      "annotation_text": "Guido admits his works were fox-like cunning before he took the Franciscan cord to make amends. Conversion is presented as real in intention yet vulnerable to old habits.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.85-boniface",
+      "line_number": 85,
+      "target_phrase": "Boniface VIII",
+      "annotation_text": "Boniface solicits Guido's counsel against the Colonna at Palestrina, promising absolution in advance. A pope using spiritual pardon as political payment repeats simony in another key.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.70"
+      ]
+    },
+    {
+      "id": "027.100-promise",
+      "line_number": 100,
+      "target_phrase": "long promise and short keeping",
+      "annotation_text": "Guido's advice, long promise and short fulfilment, wins Palestrina by betrayed terms. The maxim is fraudulent counsel distilled into a proverb.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.112-cherub",
+      "line_number": 112,
+      "target_phrase": "black cherub",
+      "annotation_text": "A black cherub defeats Saint Francis' claim by logic: one cannot repent and will the sin at once. Scholastic contradiction exposes advance absolution as impossible.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

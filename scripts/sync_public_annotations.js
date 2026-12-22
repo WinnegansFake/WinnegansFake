@@ -100,6 +100,7 @@ function syncAnnotations() {
                 episode: content.episode !== undefined ? content.episode : undefined,
                 part: content.part !== undefined ? content.part : undefined,
                 chapter: content.chapter !== undefined ? content.chapter : undefined,
+                canto: content.canto !== undefined ? content.canto : undefined,
                 book: content.book !== undefined ? content.book : undefined,
                 lemma,
                 quote: ann.quote || lemma,
@@ -141,6 +142,7 @@ function syncAnnotations() {
     finneganswake: 628,
     ulysses: 732,
     neuromancer: 290,
+    inferno: 34, // canto = page unit
   };
 
   for (const [wId, total] of Object.entries(canonicalTotals)) {
@@ -198,7 +200,7 @@ function syncAnnotations() {
             coverageMatrix.pages[workId].push({
               page: pageNum,
               book: content.book || content.part,
-              chapter: content.chapter || content.episode,
+              chapter: content.chapter || content.episode || content.canto,
               count,
               density,
               annotatedLines: Array.from(lines).sort((a,b) => a-b),
@@ -242,10 +244,12 @@ function syncAnnotations() {
   const fwIndex = searchIndex.filter((item) => item.work === 'finneganswake');
   const ulyssesIndex = searchIndex.filter((item) => item.work === 'ulysses');
   const nmIndex = searchIndex.filter((item) => item.work === 'neuromancer');
+  const infernoIndex = searchIndex.filter((item) => item.work === 'inferno');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_finneganswake.json'), JSON.stringify(fwIndex), 'utf8');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_ulysses.json'), JSON.stringify(ulyssesIndex), 'utf8');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_neuromancer.json'), JSON.stringify(nmIndex), 'utf8');
-  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (FW: ${fwIndex.length}, Ulysses: ${ulyssesIndex.length}, Neuromancer: ${nmIndex.length})`);
+  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_inferno.json'), JSON.stringify(infernoIndex), 'utf8');
+  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (FW: ${fwIndex.length}, Ulysses: ${ulyssesIndex.length}, Neuromancer: ${nmIndex.length}, Inferno: ${infernoIndex.length})`);
 
   // Write works.json catalog
   let allWorks = [];
@@ -260,6 +264,7 @@ function syncAnnotations() {
       { id: 'finnegans-wake', title: 'Finnegans Wake', totalPages: 628 },
       { id: 'ulysses', title: 'Ulysses', totalPages: 732 },
       { id: 'neuromancer', title: 'Neuromancer', totalPages: 290 },
+      { id: 'inferno', title: "Dante's Inferno", totalPages: 34 },
     ];
   }
 

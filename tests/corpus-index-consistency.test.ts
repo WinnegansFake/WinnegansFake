@@ -16,6 +16,7 @@ const WORKS = [
   { dir: 'finneganswake', index: 'search_index_finneganswake.json' },
   { dir: 'neuromancer', index: 'search_index_neuromancer.json' },
   { dir: 'ulysses', index: 'search_index_ulysses.json' },
+  { dir: 'inferno', index: 'search_index_inferno.json' },
 ];
 
 function corpusStats(dir: string) {

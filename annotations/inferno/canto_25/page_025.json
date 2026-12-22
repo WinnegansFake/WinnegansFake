@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-figs",
+      "line_number": 1,
+      "target_phrase": "making figs",
+      "annotation_text": "Vanni raises both hands in an obscene fig gesture against God and is silenced by serpents. Blasphemy is the thieves' bolgia pushed to open rebellion, and it is immediately bound.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.97"
+      ]
+    },
+    {
+      "id": "025.25-cacus",
+      "line_number": 25,
+      "target_phrase": "Cacus",
+      "annotation_text": "The centaur Cacus, who stole Hercules' cattle, patrols the thieves with a dragon on his shoulders. Classical theft is enlisted to punish modern Florentine theft.",
+      "categories": [
+        "classical-mythology",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.49-fusion",
+      "line_number": 49,
+      "target_phrase": "Agnello",
+      "annotation_text": "Agnello and the serpent Cianfa fuse into a single ambiguous creature, neither man nor snake. Theft of identity is answered by loss of distinct human form.",
+      "categories": [
+        "contrapasso",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.79-exchange",
+      "line_number": 79,
+      "target_phrase": "Buoso",
+      "annotation_text": "Buoso and a serpent exchange shapes, man becoming reptile as reptile becomes man. Dante makes metamorphosis a circulation of stolen substance, endlessly unsettled.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.97-ovid",
+      "line_number": 97,
+      "target_phrase": "Let Ovid be silent",
+      "annotation_text": "Dante tells Ovid and Lucan to be silent, claiming his transformations surpass classical metamorphosis. The vernacular poet openly competes with Latin epic authority.",
+      "categories": [
+        "vernacular-poetics",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.140-florentines",
+      "line_number": 140,
+      "target_phrase": "five Florentines",
+      "annotation_text": "The named thieves are Florentines, preparing the next canto's shame-filled apostrophe to Florence. Civic pride collapses when the city's citizens populate Hell's ditches.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    }
+  ]
+}

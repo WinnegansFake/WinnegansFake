@@ -52,7 +52,7 @@ export function CoverageHeatmap() {
   const [data, setData] = useState<CoverageMatrixData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [selectedWork, setSelectedWork] = useState<'finneganswake' | 'ulysses' | 'neuromancer'>('finneganswake');
+  const [selectedWork, setSelectedWork] = useState<'finneganswake' | 'ulysses' | 'neuromancer' | 'inferno'>('finneganswake');
   const [densityFilter, setDensityFilter] = useState<'all' | 'rich' | 'standard' | 'sparse' | 'empty'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedPage, setSelectedPage] = useState<PageCoverage | null>(null);
@@ -251,6 +251,19 @@ export function CoverageHeatmap() {
           >
             Neuromancer (290 pp)
           </button>
+          <button
+            onClick={() => {
+              setSelectedWork('inferno');
+              setSelectedPage(null);
+            }}
+            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+              selectedWork === 'inferno'
+                ? 'bg-red-600 text-white shadow-lg shadow-red-600/20'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            Inferno (34 cantos)
+          </button>
         </div>
       </div>
 
@@ -260,7 +273,7 @@ export function CoverageHeatmap() {
           <span className="text-xs text-slate-400 uppercase tracking-wider font-semibold">Total Pages</span>
           <div className="text-2xl font-mono font-bold text-white mt-1">{stats.totalPages}</div>
           <div className="text-xs text-slate-500 mt-1">
-            {selectedWork === 'finneganswake' ? '1939 Viking / Faber' : selectedWork === 'ulysses' ? '1922 Shakespeare & Co.' : '1984 Ace Science Fiction'}
+            {selectedWork === 'finneganswake' ? '1939 Viking / Faber' : selectedWork === 'ulysses' ? '1922 Shakespeare & Co.' : selectedWork === 'neuromancer' ? '1984 Ace Science Fiction' : 'Longfellow 1867, canto.line'}
           </div>
         </div>
 

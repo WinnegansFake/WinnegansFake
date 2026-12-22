@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 11,
+  "page_number": 11,
+  "annotations": [
+    {
+      "id": "011.08-dk01",
+      "line_number": 8,
+      "target_phrase": "Pope Anastasius I hold",
+      "annotation_text": "Anastasius's tomb marks the heretics' edge while the poets pause from the stench below. The delay lets Virgil map what lies beneath.",
+      "categories": [
+        "theology-scholastic",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Discover Dante: Inferno VIII-XVII",
+          "url": "https://ahc.leeds.ac.uk/discover-dante/doc/inferno/page/4",
+          "source": "University of Leeds"
+        }
+      ]
+    },
+    {
+      "id": "011.22-dk02",
+      "line_number": 22,
+      "target_phrase": "Of every malice that wins hate in Heaven",
+      "annotation_text": "Virgil divides lower Hell by injustice: fraud, abusing reason, is hated more than force. Moral architecture becomes explicit.",
+      "categories": [
+        "theology-scholastic",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "011.49-dk03",
+      "line_number": 49,
+      "target_phrase": "Sodom and Cahors",
+      "annotation_text": "Sodom and Cahors are shorthand for sins against nature and usury. The pairing prepares the third ring of violence, cantos 14 to 17.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.22",
+        "017.43"
+      ]
+    },
+    {
+      "id": "011.79-dk04",
+      "line_number": 79,
+      "target_phrase": "Incontinence, malice, and insane bestiality",
+      "annotation_text": "Drawing on Aristotle's Ethics, Virgil explains why incontinence above Dis is punished less than malice. Pagan philosophy clarifies a Christian Hell's ordering.",
+      "categories": [
+        "theology-scholastic",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.131"
+      ]
+    },
+    {
+      "id": "011.97-dk05",
+      "line_number": 97,
+      "target_phrase": "Nature takes her course from Intellect Divine",
+      "annotation_text": "Art follows nature and nature divine intellect, so usury offends by making money breed unnaturally. Economics is linked to creation's order.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.43"
+      ]
+    },
+    {
+      "id": "011.115-dk06",
+      "line_number": 115,
+      "target_phrase": "the fishes are quivering on the horizon",
+      "annotation_text": "Virgil ends the lecture by noting the stars and urging descent. Explanation must give way to experience.",
+      "categories": [
+        "virgil-and-guidance",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

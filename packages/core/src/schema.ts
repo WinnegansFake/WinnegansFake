@@ -17,7 +17,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
   const {
     maxTargetPhraseLength = 150,
     minAnnotationTextLength = 10,
-    maxLinesPerPage = 50,
+    maxLinesPerPage = 200,
     maxPageNumber = 2000,
   } = options;
 
@@ -54,6 +54,10 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
         type: ["integer", "string"],
         description: "Episode or subdivision identifier."
       },
+      canto: {
+        type: ["integer", "string"],
+        description: "Canto number (Dante's Inferno: 1-34, equal to page_number)."
+      },
       page_number: {
         type: "integer",
         minimum: 1,
@@ -75,7 +79,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
           properties: {
             id: {
               type: "string",
-              pattern: "^\\d{1,4}\\.\\d{1,2}(-[a-zA-Z0-9_-]+)?$",
+              pattern: "^\\d{1,4}\\.\\d{1,3}(-[a-zA-Z0-9_-]+)?$",
               description: "Unique annotation ID formatted as PPP.LL or PPP.LL-suffix."
             },
             line_number: {
@@ -108,7 +112,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
               type: "array",
               items: {
                 type: "string",
-                pattern: "^\\d{1,4}\\.\\d{1,2}$"
+                pattern: "^\\d{1,4}\\.\\d{1,3}$"
               },
               description: "Coordinates of related passages (e.g. PPP.LL)."
             },

@@ -1,3 +1,5 @@
+import { INFERNO } from '@winnegans/core';
+
 export interface AnalyticalRegister {
   id: string;
   name: string;
@@ -196,14 +198,17 @@ export {
   FINNEGANS_WAKE,
   ULYSSES,
   NEUROMANCER,
+  INFERNO,
   ARCHIVE_EPUB_URL,
   FW_FALLBACK_EPUB_URL,
   ULYSSES_EPUB_URL,
   NEUROMANCER_EPUB_URL,
+  INFERNO_EPUB_URL,
   GITHUB_REPO_URL,
   FINNEGANS_WAKE_REGISTERS,
   ULYSSES_REGISTERS,
   NEUROMANCER_REGISTERS,
+  INFERNO_REGISTERS,
   type WorkDefinition,
   type AlternateEpubSource,
   type DivisionInfo,
@@ -227,6 +232,19 @@ export function getBookAndChapterInfo(page: number, workId: string = 'finnegans-
   schemaDetails?: Record<string, string | undefined>;
 } {
   const normWork = workId.replace(/[-_\s]/g, '').toLowerCase();
+
+  if (normWork === 'inferno' || normWork === 'inf' || normWork === 'dante') {
+    // page = canto number; division data lives in the core registry
+    const div = INFERNO.divisions.find((d) => page >= d.startPage && page <= d.endPage) || INFERNO.divisions[0];
+    return {
+      book: 1,
+      chapter: typeof div.number === 'number' ? div.number : page,
+      bookRoman: 'I',
+      chapterTitle: div.title,
+      subtitle: div.subtitle,
+      schemaDetails: div.schemaDetails,
+    };
+  }
 
   if (normWork === 'neuromancer' || normWork === 'nm') {
     const chapters = [
