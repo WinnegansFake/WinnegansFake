@@ -77,6 +77,17 @@ const ULYSSES_EPISODE_PAGE_RANGES = {
   18: [721, 732],
 };
 
+// Dante's Inferno: canto = page unit (page_number = canto 1-34),
+// line_number = verse line. Line counts per canto (Longfellow lineation =
+// Italian lineation; 4,720 lines total, each canto 3n+1 lines).
+const INFERNO_CANTO_LINE_COUNTS = {
+  1: 136, 2: 142, 3: 136, 4: 151, 5: 142, 6: 115, 7: 130, 8: 130,
+  9: 133, 10: 136, 11: 115, 12: 139, 13: 151, 14: 142, 15: 124, 16: 136,
+  17: 136, 18: 136, 19: 133, 20: 130, 21: 139, 22: 151, 23: 148, 24: 151,
+  25: 151, 26: 142, 27: 136, 28: 142, 29: 139, 30: 148, 31: 145, 32: 139,
+  33: 157, 34: 139,
+};
+
 const NEUROMANCER_CHAPTER_PAGE_RANGES = {
   1: [1, 29],
   2: [30, 45],
@@ -143,6 +154,7 @@ function validateFile(filePath, validator, schema) {
   let expectedChap = null;
   let expectedPart = null;
   let expectedEpisode = null;
+  let expectedCanto = null;
   let expectedPage = null;
 
   const isLegacyFW = DIR_BOOK_PATTERN.test(parts[1]);
@@ -190,10 +202,12 @@ function validateFile(filePath, validator, schema) {
       const epM = /^episode_(\d+)$/.exec(seg);
       const bookM = /^book_(\d+)$/.exec(seg);
       const chapM = /^chapter_(\d+)$/.exec(seg);
+      const cantoM = /^canto_(\d+)$/.exec(seg);
       if (partM) expectedPart = parseInt(partM[1], 10);
       else if (epM) expectedEpisode = parseInt(epM[1], 10);
       else if (bookM) expectedBook = parseInt(bookM[1], 10);
       else if (chapM) expectedChap = parseInt(chapM[1], 10);
+      else if (cantoM) expectedCanto = parseInt(cantoM[1], 10);
     }
   }
 
@@ -249,6 +263,9 @@ function validateFile(filePath, validator, schema) {
     if (expectedChap !== null && data.chapter !== undefined && data.chapter !== expectedChap) {
       errors.push(`Mismatch in '${relPath}': chapter folder is ${expectedChap} but JSON 'chapter' is ${data.chapter}.`);
     }
+    if (expectedCanto !== null && data.canto !== undefined && data.canto !== expectedCanto) {
+      errors.push(`Mismatch in '${relPath}': canto folder is ${expectedCanto} but JSON 'canto' is ${data.canto}.`);
+    }
   }
 
   if (expectedPage !== null && data.page_number !== expectedPage) {
@@ -272,6 +289,13 @@ function validateFile(filePath, validator, schema) {
     if (range && (data.page_number < range[0] || data.page_number > range[1])) {
       errors.push(
         `Boundary violation in '${relPath}': page ${data.page_number} is outside canonical range for Episode ${data.episode} (${range[0]}–${range[1]}).`
+      );
+    }
+  } else if (workNormalized === 'inferno') {
+    // Canto = page unit: page_number must equal canto, 1-34.
+    if (!data.canto || data.page_number !== data.canto || !INFERNO_CANTO_LINE_COUNTS[data.canto]) {
+      errors.push(
+        `Boundary violation in '${relPath}': Inferno page_number (${data.page_number}) must equal canto (${data.canto}), 1-34.`
       );
     }
   } else if (workNormalized === 'neuromancer' && data.chapter) {
@@ -315,6 +339,15 @@ function validateFile(filePath, validator, schema) {
       );
     }
     prevLine = lineNum;
+
+    // Inferno: verse line must exist in the canto
+    if (workNormalized === 'inferno' && data.canto && INFERNO_CANTO_LINE_COUNTS[data.canto]) {
+      if (lineNum < 1 || lineNum > INFERNO_CANTO_LINE_COUNTS[data.canto]) {
+        errors.push(
+          `Boundary violation in '${relPath}': line ${lineNum} is outside Inferno Canto ${data.canto} (1-${INFERNO_CANTO_LINE_COUNTS[data.canto]}).`
+        );
+      }
+    }
 
     // Strict target_phrase length safeguard to avoid pasting copyrighted chunks
     if (target.length > MAX_TARGET_PHRASE_LEN) {

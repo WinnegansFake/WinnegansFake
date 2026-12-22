@@ -9,7 +9,7 @@ Inspired by this [tiktok video](https://www.tiktok.com/@lily76412/video/76619245
 ### 🌐 Live Static Website: [winnegansfake.com](https://winnegansfake.com)
 
 Visit the complete interactive static site deployed on GitHub Pages:
-- **[Interactive Scholarly Reader](https://winnegansfake.com/reader/)**: Browse all 630 pages of *Finnegans Wake*, 18 episodes of *Ulysses*, and 24 chapters of *Neuromancer* with specialized analytical registers.
+- **[Interactive Scholarly Reader](https://winnegansfake.com/reader/)**: Browse all 630 pages of *Finnegans Wake*, 18 episodes of *Ulysses*, 24 chapters of *Neuromancer*, and 34 cantos of Dante's *Inferno* (Longfellow translation, indexed by canto and line, Inf. canto.line) with specialized analytical registers.
 - **[Universal Works Library](https://winnegansfake.com/library/)**: Explore the catalog spanning Joyce's modernist epics and Gibson's cyberpunk milestone.
 - **[Neuromancer Matrix Dossier](https://winnegansfake.com/schemas/neuromancer/)**: Interactive schemata for William Gibson's *Neuromancer* (1984), exploring the Tessier-Ashpool dynasty in Villa Straylight, the Wintermute/Neuromancer AI duality, and Sprawl cyberpunk argot.
 - **[Ulysses Schemata Explorer](https://winnegansfake.com/schemas/ulysses/)**: Complete Linati and Gilbert schema matrices mapping all 18 episodes with Homeric correspondences and somatic techniques.
@@ -110,6 +110,7 @@ Because copyrighted text cannot be hosted directly in this repository, the web a
 - **James Joyce's *Finnegans Wake* (1939):** Under United States copyright law (specifically the 1998 Sonny Bono Copyright Term Extension Act), works published with notice between 1929 and 1977 remain protected for 95 years from the publication date. Consequently, *Finnegans Wake* remains under U.S. copyright protection **through December 31, 2035**, entering the public domain on January 1, 2036.
 - **William Gibson's *Neuromancer* (1984):** Protected under international copyright law (© 1984 by William Gibson). No novel text or source EPUB binaries are stored in git.
 - **James Joyce's *Ulysses* (1922):** In the **Public Domain** worldwide.
+- **Dante Alighieri's *Inferno* (c. 1314), Longfellow translation (1867):** In the **Public Domain**; annotations are indexed by canto and verse line (`Inf. canto.line`, stored as `page_number` = canto, `line_number` = line).
 
 ### Why the Local Source Files MUST Stay Gitignored
 To protect the project, its contributors, and the public repository from copyright infringement and DMCA takedowns:

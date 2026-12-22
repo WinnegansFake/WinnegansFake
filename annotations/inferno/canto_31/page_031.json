@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.01-tongue",
+      "line_number": 1,
+      "target_phrase": "One and the selfsame tongue",
+      "annotation_text": "Virgil's tongue first wounds Dante with rebuke then heals him with explanation. Guidance includes correction that stings before it restores.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.130"
+      ]
+    },
+    {
+      "id": "031.19-towers",
+      "line_number": 19,
+      "target_phrase": "towers",
+      "annotation_text": "Dante mistakes giants for towers around a walled city, then corrects sight as they approach. Scale in lower Hell deceives until reason and Virgil rename what is seen.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.58-nimrod",
+      "line_number": 58,
+      "target_phrase": "Nimrod",
+      "annotation_text": "Nimrod's face is like the pinecone at St Peter's, linking Babel's pride to contemporary Rome. The giant blamed for confused languages now speaks only confusion.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.67-raphel",
+      "line_number": 67,
+      "target_phrase": "Raphel mai amecche zabi almi",
+      "annotation_text": "Nimrod's unintelligible cry is the anti-language of Babel preserved in Hell. Dante invents sound without sense to show pride dissolving communication.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.91-ephialtes",
+      "line_number": 91,
+      "target_phrase": "Ephialtes",
+      "annotation_text": "Ephialtes, chained for warring against the gods, shakes in rage and terrifies Dante. Rebellion against heaven ends in immobilized bulk at Hell's rim.",
+      "categories": [
+        "classical-mythology",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.130-antaeus",
+      "line_number": 130,
+      "target_phrase": "Antaeus",
+      "annotation_text": "Antaeus, unchained, stoops and lowers the poets to Cocytus after Virgil promises fame. Even a giant's strength is enlisted by rhetoric when Dante's future poem is the reward.",
+      "categories": [
+        "virgil-and-guidance",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.28"
+      ]
+    }
+  ]
+}

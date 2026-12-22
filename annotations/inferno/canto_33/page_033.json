@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 33,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.01-mouth",
+      "line_number": 1,
+      "target_phrase": "mouth uplifted from his grim repast",
+      "annotation_text": "Ugolino lifts his mouth from Ruggieri's skull and wipes it on the hair, a bestial table gesture. His speech will turn that horror into a narrative demanding pity and judgment.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.124"
+      ],
+      "external_links": [
+        {
+          "title": "Inferno 33 - Digital Dante",
+          "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-33",
+          "source": "Digital Dante, Columbia University"
+        }
+      ]
+    },
+    {
+      "id": "033.13-names",
+      "line_number": 13,
+      "target_phrase": "Count Ugolino",
+      "annotation_text": "Ugolino names himself and Archbishop Ruggieri, framing trust betrayed in Pisa. He seeks infamy for his enemy more than absolution for his own treachery.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.37-dream",
+      "line_number": 37,
+      "target_phrase": "dream",
+      "annotation_text": "Ugolino dreams Ruggieri as huntsman with hounds pursuing a wolf and cubs. The dream translates factional politics into predation on a family.",
+      "categories": [
+        "vernacular-poetics",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.67-tower",
+      "line_number": 67,
+      "target_phrase": "tower of famine",
+      "annotation_text": "In the locked tower Ugolino's sons and grandsons die one by one and offer their flesh to their father. Dante insists the children are innocent, sharpening condemnation of Pisa.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.109-alberigo",
+      "line_number": 109,
+      "target_phrase": "Friar Alberigo",
+      "annotation_text": "In Ptolomea, Alberigo, who murdered guests at table, begs Dante to clear ice from his eyes. Dante promises, learns his name, and refuses, calling rudeness courtesy to such a traitor.",
+      "categories": [
+        "contrapasso",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.121-beforedeath",
+      "line_number": 121,
+      "target_phrase": "soul falls into Hell before death",
+      "annotation_text": "Alberigo explains that guest-traitors' souls drop to Hell at once while demons animate their living bodies. Dante invents an undead category to mark betrayal of hospitality as already final.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

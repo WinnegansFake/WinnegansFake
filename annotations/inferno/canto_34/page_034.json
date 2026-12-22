@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 34,
+  "page_number": 34,
+  "annotations": [
+    {
+      "id": "034.01-vexilla",
+      "line_number": 1,
+      "target_phrase": "Vexilla Regis prodeunt Inferni",
+      "annotation_text": "Virgil parodies the hymn to Christ's banners: the banners of Hell's king advance. Lucifer is an anti-Christ at the center, approached through liturgical inversion.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Inferno 34 - Digital Dante",
+          "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-34",
+          "source": "Digital Dante, Columbia University"
+        }
+      ]
+    },
+    {
+      "id": "034.10-judecca",
+      "line_number": 10,
+      "target_phrase": "Judecca",
+      "annotation_text": "In Judecca traitors to lords and benefactors are wholly covered in ice like straw in glass. The deepest betrayal permits neither speech nor movement, only fixed posture.",
+      "categories": [
+        "infernal-topography",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.121"
+      ]
+    },
+    {
+      "id": "034.28-emperor",
+      "line_number": 28,
+      "target_phrase": "emperor of the dolorous kingdom",
+      "annotation_text": "Lucifer, emperor of the sorrowful kingdom, rises from the ice larger than giants are to Dante. Empire parodied at Hell's center contrasts with the ordered empire Dante hoped for on earth.",
+      "categories": [
+        "infernal-topography",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.130"
+      ]
+    },
+    {
+      "id": "034.37-faces",
+      "line_number": 37,
+      "target_phrase": "three faces",
+      "annotation_text": "Lucifer has three faces and six bat wings whose wind freezes Cocytus. A perverse trinity, he produces cold and immobility where God produces love and motion.",
+      "categories": [
+        "theology-scholastic",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.61-judas",
+      "line_number": 61,
+      "target_phrase": "Judas Iscariot",
+      "annotation_text": "The central mouth chews Judas headfirst, while Brutus and Cassius hang from the side mouths. Betrayal of Christ and of Caesar, Dante's twin authorities, meet in one punishment.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.139-stars",
+      "line_number": 139,
+      "target_phrase": "Thence we came forth to rebehold the stars",
+      "annotation_text": "After climbing past Earth's center and through a hidden passage, the poets emerge to see stars again. Every canticle ends on stars, turning Hell's exit toward ordered light.",
+      "categories": [
+        "infernal-topography",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.125"
+      ]
+    }
+  ]
+}

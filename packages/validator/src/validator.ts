@@ -89,6 +89,14 @@ export const NEUROMANCER_CHAPTER_PAGE_RANGES: Record<number, [number, number]> =
   24: [286, 292], // printed novel ends p.290; pp.291-292 are filed coda overflow
 };
 
+export const INFERNO_CANTO_LINE_COUNTS: Record<number, number> = {
+  1: 136, 2: 142, 3: 136, 4: 151, 5: 142, 6: 115, 7: 130, 8: 130,
+  9: 133, 10: 136, 11: 115, 12: 139, 13: 151, 14: 142, 15: 124, 16: 136,
+  17: 136, 18: 136, 19: 133, 20: 130, 21: 139, 22: 151, 23: 148, 24: 151,
+  25: 151, 26: 142, 27: 136, 28: 142, 29: 139, 30: 148, 31: 145, 32: 139,
+  33: 157, 34: 139,
+};
+
 export function validatePageBoundaries(data: any): string[] {
   const errors: string[] = [];
   const norm = (w: string | undefined) => (w || '').replace(/[-_]/g, '').toLowerCase();
@@ -107,6 +115,17 @@ export function validatePageBoundaries(data: any): string[] {
     const range = ULYSSES_EPISODE_PAGE_RANGES[data.episode];
     if (range && (pageNum < range[0] || pageNum > range[1])) {
       errors.push(`Page ${pageNum} is outside canonical range for Episode ${data.episode} (${range[0]}–${range[1]}).`);
+    }
+  } else if (work === 'inferno') {
+    if (!data.canto || pageNum !== data.canto || !INFERNO_CANTO_LINE_COUNTS[data.canto]) {
+      errors.push(`Inferno page_number (${pageNum}) must equal canto (${data.canto}), 1-34.`);
+    } else if (Array.isArray(data.annotations)) {
+      for (const ann of data.annotations) {
+        if (typeof ann?.line_number === 'number' &&
+            (ann.line_number < 1 || ann.line_number > INFERNO_CANTO_LINE_COUNTS[data.canto])) {
+          errors.push(`Line ${ann.line_number} is outside Inferno Canto ${data.canto} (1-${INFERNO_CANTO_LINE_COUNTS[data.canto]}).`);
+        }
+      }
     }
   } else if (work === 'neuromancer' && data.chapter) {
     const range = NEUROMANCER_CHAPTER_PAGE_RANGES[data.chapter];
@@ -137,7 +156,7 @@ export interface ValidatorOptions {
 
   /**
    * Maximum allowed line number on a page.
-   * Default: 50.
+   * Default: 200 (Inferno cantos run 115-157 verse lines).
    */
   maxLinesPerPage?: number;
 
@@ -181,7 +200,7 @@ export class AnnotationValidator {
   constructor(options: ValidatorOptions = {}) {
     const maxTargetPhraseLength = options.maxTargetPhraseLength ?? 150;
     const minAnnotationTextLength = options.minAnnotationTextLength ?? 10;
-    const maxLinesPerPage = options.maxLinesPerPage ?? 50;
+    const maxLinesPerPage = options.maxLinesPerPage ?? 200;
 
     const schema = options.schema ?? getPageAnnotationJsonSchema({
       maxTargetPhraseLength,

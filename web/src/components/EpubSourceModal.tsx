@@ -121,8 +121,8 @@ export function EpubSourceModal({
       ? [
           {
             label:
-              activeWork.id === 'neuromancer' || activeWork.id === 'nm'
-                ? 'bdebooks.com Neuromancer Book Page'
+              activeWork.id === 'neuromancer' || activeWork.id === 'nm' || activeWork.id === 'inferno'
+                ? activeWork.id === 'inferno' ? 'Project Gutenberg #1001 (Longfellow Inferno)' : 'bdebooks.com Neuromancer Book Page'
                 : `Internet Archive Public Scan (${
                     activeWork.epubSizeBytes
                       ? (activeWork.epubSizeBytes / 1048576).toFixed(1) + ' MB'
@@ -130,8 +130,8 @@ export function EpubSourceModal({
                   })`,
             url: activeWork.defaultEpubUrl,
             description:
-              activeWork.id === 'neuromancer' || activeWork.id === 'nm'
-                ? 'Visit bdebooks.com to download the EPUB version, then load the downloaded file via the "Select EPUB File" tab'
+              activeWork.id === 'neuromancer' || activeWork.id === 'nm' || activeWork.id === 'inferno'
+                ? activeWork.id === 'inferno' ? 'Visit Project Gutenberg to download the EPUB edition, then load the downloaded file via the "Select EPUB File" tab' : 'Visit bdebooks.com to download the EPUB version, then load the downloaded file via the "Select EPUB File" tab'
                 : `Direct scan download from ${activeWork.archiveUrl || 'Internet Archive'}`,
           },
         ]

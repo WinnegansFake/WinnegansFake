@@ -1,0 +1,200 @@
+{
+    "author": "Dante Alighieri",
+    "cantos": [
+        {
+            "canto": 1,
+            "lines": 136,
+            "title": "The Dark Wood"
+        },
+        {
+            "canto": 2,
+            "lines": 142,
+            "title": "The Descent"
+        },
+        {
+            "canto": 3,
+            "lines": 136,
+            "title": "The Gate of Hell"
+        },
+        {
+            "canto": 4,
+            "lines": 151,
+            "title": "Limbo"
+        },
+        {
+            "canto": 5,
+            "lines": 142,
+            "title": "The Lustful"
+        },
+        {
+            "canto": 6,
+            "lines": 115,
+            "title": "The Gluttonous"
+        },
+        {
+            "canto": 7,
+            "lines": 130,
+            "title": "Avarice, Prodigality, and Wrath"
+        },
+        {
+            "canto": 8,
+            "lines": 130,
+            "title": "The City of Dis"
+        },
+        {
+            "canto": 9,
+            "lines": 133,
+            "title": "The Furies and the Angel"
+        },
+        {
+            "canto": 10,
+            "lines": 136,
+            "title": "The Heretics"
+        },
+        {
+            "canto": 11,
+            "lines": 115,
+            "title": "The Architecture of Hell"
+        },
+        {
+            "canto": 12,
+            "lines": 139,
+            "title": "Violence Against Neighbors"
+        },
+        {
+            "canto": 13,
+            "lines": 151,
+            "title": "The Wood of the Suicides"
+        },
+        {
+            "canto": 14,
+            "lines": 142,
+            "title": "Blasphemers, Sodomites, Usurers"
+        },
+        {
+            "canto": 15,
+            "lines": 124,
+            "title": "Brunetto Latini"
+        },
+        {
+            "canto": 16,
+            "lines": 136,
+            "title": "The Three Florentines"
+        },
+        {
+            "canto": 17,
+            "lines": 136,
+            "title": "Geryon"
+        },
+        {
+            "canto": 18,
+            "lines": 136,
+            "title": "Panderers and Flatterers"
+        },
+        {
+            "canto": 19,
+            "lines": 133,
+            "title": "The Simoniacs"
+        },
+        {
+            "canto": 20,
+            "lines": 130,
+            "title": "The Diviners"
+        },
+        {
+            "canto": 21,
+            "lines": 139,
+            "title": "The Barrators"
+        },
+        {
+            "canto": 22,
+            "lines": 151,
+            "title": "Ciampolo of Navarre"
+        },
+        {
+            "canto": 23,
+            "lines": 148,
+            "title": "The Hypocrites"
+        },
+        {
+            "canto": 24,
+            "lines": 151,
+            "title": "The Thieves"
+        },
+        {
+            "canto": 25,
+            "lines": 151,
+            "title": "Thieves Transformed"
+        },
+        {
+            "canto": 26,
+            "lines": 142,
+            "title": "Ulysses"
+        },
+        {
+            "canto": 27,
+            "lines": 136,
+            "title": "Guido da Montefeltro"
+        },
+        {
+            "canto": 28,
+            "lines": 142,
+            "title": "Sowers of Discord"
+        },
+        {
+            "canto": 29,
+            "lines": 139,
+            "title": "The Falsifiers"
+        },
+        {
+            "canto": 30,
+            "lines": 148,
+            "title": "Master Adam and Sinon"
+        },
+        {
+            "canto": 31,
+            "lines": 145,
+            "title": "The Giants"
+        },
+        {
+            "canto": 32,
+            "lines": 139,
+            "title": "Caina and Antenora"
+        },
+        {
+            "canto": 33,
+            "lines": 157,
+            "title": "Count Ugolino"
+        },
+        {
+            "canto": 34,
+            "lines": 139,
+            "title": "Lucifer"
+        }
+    ],
+    "copyright": {
+        "isPublicDomain": true,
+        "notice": "Dante Alighieri (1265-1321); Henry Wadsworth Longfellow's translation (1867) is in the public domain.",
+        "status": "Public Domain"
+    },
+    "edition": "Divine Comedy, Longfellow's Translation, Hell (Project Gutenberg #1001)",
+    "epub": {
+        "completeComedyUrl": "https://www.gutenberg.org/ebooks/1004",
+        "filename": "inferno-longfellow.epub",
+        "note": "Public-domain Longfellow text. No canonical EPUB hash is recorded yet; download the EPUB edition from the Project Gutenberg page.",
+        "sourceUrl": "https://www.gutenberg.org/ebooks/1001"
+    },
+    "id": "inferno",
+    "pagination": {
+        "citationFormat": "Inf. {page}.{line}",
+        "endPage": 34,
+        "note": "Canto = page unit: page_number is the canto (1-34), line_number is the verse line within the canto. 4,720 lines total.",
+        "startPage": 1,
+        "totalPages": 34
+    },
+    "publisher": "Project Gutenberg",
+    "title": "Dante's Inferno",
+    "translationYear": 1867,
+    "translator": "Henry Wadsworth Longfellow",
+    "year": 1314
+}

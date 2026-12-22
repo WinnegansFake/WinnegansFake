@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-spring",
+      "line_number": 1,
+      "target_phrase": "In that part of the youthful year",
+      "annotation_text": "A seasonal opening about frost mistaken for snow frames Dante's misreading of Virgil's face. Appearance and reality, the canto's concern, begin with weather and expression.",
+      "categories": [
+        "vernacular-poetics",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.25-climb",
+      "line_number": 25,
+      "target_phrase": "climb the ruined bridge",
+      "annotation_text": "The ruined bridge forces a hard climb from hypocrites to thieves. Virgil urges Dante to conquer sloth with fame, turning physical ascent into moral discipline.",
+      "categories": [
+        "virgil-and-guidance",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.79-serpents",
+      "line_number": 79,
+      "target_phrase": "serpents",
+      "annotation_text": "Thieves run naked among serpents with hands bound behind them by snakes. Those who stole others' goods lose even control of their own bodies and shapes.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.97-vanni",
+      "line_number": 97,
+      "target_phrase": "Vanni Fucci",
+      "annotation_text": "Vanni Fucci of Pistoia is bitten, burns to ash, and reforms like a phoenix. Regeneration here is not resurrection to glory but renewal for repeated punishment.",
+      "categories": [
+        "sinners-and-encounters",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.124-sacristy",
+      "line_number": 124,
+      "target_phrase": "sacristy of Saint James",
+      "annotation_text": "Vanni confesses stealing sacred vessels from Pistoia's sacristy, a theft compounded by sacrilege and another man's blame. His shame at being found here fuels his malice toward Dante.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.140-prophecy",
+      "line_number": 140,
+      "target_phrase": "Whites and Blacks",
+      "annotation_text": "Vanni prophesies Pistoia's Whites expelled, Florence's Blacks prevailing, and Dante's party suffering. A thief's spite becomes a vehicle for political foreknowledge Dante must endure.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

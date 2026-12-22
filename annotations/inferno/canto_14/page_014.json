@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.08-dk01",
+      "line_number": 8,
+      "target_phrase": "a plain that from its bed rejects all plants",
+      "annotation_text": "Burning sand under falling fire forms the third ring of violence. Posture distinguishes blasphemers, sodomites and usurers in one landscape.",
+      "categories": [
+        "infernal-topography",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Dante Worlds: Circle 7, Cantos 12-17",
+          "url": "https://danteworlds.laits.utexas.edu/circle7.html",
+          "source": "UT Austin"
+        }
+      ]
+    },
+    {
+      "id": "014.43-dk02",
+      "line_number": 43,
+      "target_phrase": "What I was living, that am I dead",
+      "annotation_text": "Capaneus, struck down for defying Jove at Thebes, insists death has not changed him. Unrepentant pride is both identity and torment.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.73-dk03",
+      "line_number": 73,
+      "target_phrase": "a little stream that gushes from the wood",
+      "annotation_text": "The blood-stream's mist quenches fire above the dyke path. Hell's rivers connect regions physically and morally.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.28"
+      ]
+    },
+    {
+      "id": "014.94-dk04",
+      "line_number": 94,
+      "target_phrase": "within the mountain stands a great old man",
+      "annotation_text": "The Old Man of Crete, metals declining from gold to clay, weeps tears forming Hell's rivers. History's decay is given one monumental body.",
+      "categories": [
+        "classical-mythology",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.112-dk05",
+      "line_number": 112,
+      "target_phrase": "Acheron, Styx, and Phlegethon",
+      "annotation_text": "Virgil names the infernal rivers flowing from the Old Man's tears toward Cocytus. Mythic geography becomes a system of sorrow flowing downward.",
+      "categories": [
+        "infernal-topography",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.94"
+      ]
+    },
+    {
+      "id": "014.142-dk06",
+      "line_number": 142,
+      "target_phrase": "where souls repair to lave themselves",
+      "annotation_text": "Lethe is in Purgatory, where repented sin is washed away, not here. Some waters cleanse rather than punish.",
+      "categories": [
+        "theology-scholastic",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

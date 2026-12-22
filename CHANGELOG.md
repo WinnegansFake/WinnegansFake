@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.0] - 2026-12-21
+
+### Added
+- **Dante Alighieri's *Inferno* (Longfellow translation, 1867) as the fourth work**:
+  - Indexed by canto and verse line (`Inf. canto.line`): `page_number` is the canto (1-34), `line_number` is the actual line within the canto (4,720 lines total). Schema, `validate.js`, and the validator package extended for canto files and line numbers above 60.
+  - 34 canto annotation files with original glosses across eight registers: `infernal-topography`, `contrapasso`, `classical-mythology`, `theology-scholastic`, `florentine-politics`, `virgil-and-guidance`, `vernacular-poetics`, and `sinners-and-encounters`.
+  - Registry, metadata, search index, reader/EPUB canto mapping, and tests wired following the Neuromancer/Ulysses patterns; work id is `inferno` everywhere.
+
+---
+
 ## [2.2.0] - 2026-09-28
 
 ### Added

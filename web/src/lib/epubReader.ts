@@ -244,6 +244,39 @@ class BrowserEpubService {
       return this.pageMap.size;
     }
 
+    if (normWork === 'inferno' || normWork === 'inf' || normWork === 'dante') {
+      // Inferno (Longfellow, Project Gutenberg #1001): canto = page unit.
+      // Gutenberg EPUBs may carry one spine document per canto or a few
+      // large documents; split the combined text on canto headings when
+      // present, else map substantial spine items sequentially, cap 34.
+      // Never fall through to the Finnegans Wake branch (628-page cap).
+      const items: Array<{ href: string; text: string }> = [];
+      for (const href of this.spine) {
+        if (/toc|colophon|cover/i.test(href)) continue;
+        const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
+        const fileEntry = zip.file(fullPath);
+        if (!fileEntry) continue;
+        try {
+          const text = extractPageText(await fileEntry.async('text'));
+          if (text.length > 200) items.push({ href, text });
+        } catch { continue; }
+      }
+      const combined = items.map((i) => i.text).join(' ');
+      const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
+        .map((t) => t.trim()).filter((t) => t.length > 200);
+      if (parts.length >= 30) {
+        parts.slice(0, 34).forEach((text, idx) => {
+          this.pageMap.set(idx + 1, { href: items[0]?.href || '', text });
+        });
+      } else {
+        items.slice(0, 34).forEach((item, idx) => {
+          this.pageMap.set(idx + 1, { href: item.href, text: item.text });
+        });
+      }
+      this.loaded = true;
+      return this.pageMap.size;
+    }
+
     if (normWork === 'ulysses' || normWork === 'u') {
       // Ulysses (Internet Archive 1922 scan): the spine starts at
       // page_25.html; map spine files sequentially to book pages 1..732.
@@ -410,7 +443,9 @@ class BrowserEpubService {
     // number anchors to a rendered line. The old ~70-char reflow produced
     // fewer synthetic lines than printed lines, leaving annotations past
     // the synthetic count with no inline highlight or scroll target.
-    const printedLines = this.loadedWorkId === 'finnegans-wake' ? 36 : 0;
+    const infernoLineCounts = [136,142,136,151,142,115,130,130,133,136,115,139,151,142,124,136,136,136,133,130,139,151,148,151,151,142,136,142,139,148,145,139,157,139];
+    const printedLines = this.loadedWorkId === 'finnegans-wake' ? 36
+      : (this.loadedWorkId === 'inferno' ? (infernoLineCounts[pageNum - 1] || 0) : 0);
     if (printedLines > 0 && words.length > printedLines) {
       const totalChars = words.reduce((n, w) => n + w.length + 1, 0);
       let wi = 0;

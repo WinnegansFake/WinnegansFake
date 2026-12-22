@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 10,
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.15-dk01",
+      "line_number": 15,
+      "target_phrase": "Epicurus and all his followers",
+      "annotation_text": "Epicureans who taught the soul dies with the body lie in tombs sealed after Judgment. Denying an afterlife, they are confined to the grave they thought final.",
+      "categories": [
+        "theology-scholastic",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.127"
+      ],
+      "external_links": [
+        {
+          "title": "Discover Dante: Inferno VIII-XVII",
+          "url": "https://ahc.leeds.ac.uk/discover-dante/doc/inferno/page/4",
+          "source": "University of Leeds"
+        }
+      ]
+    },
+    {
+      "id": "010.22-dk02",
+      "line_number": 22,
+      "target_phrase": "O Tuscan, who through the city of fire",
+      "annotation_text": "Farinata recognises Dante by Florentine speech before lineage. Accent, party and family drive the encounter from its first words.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "010.52-dk03",
+      "line_number": 52,
+      "target_phrase": "a shade rose up beside him",
+      "annotation_text": "Cavalcante interrupts, anxious for his son Guido, Dante's friend and fellow poet. Paternal love cuts across Farinata's party-minded pride.",
+      "categories": [
+        "sinners-and-encounters",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "010.79-dk04",
+      "line_number": 79,
+      "target_phrase": "before fifty moons have been rekindled",
+      "annotation_text": "Farinata predicts Dante's exile within a few years. Prophecy makes Florence's violence personal rather than merely historical.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.64"
+      ]
+    },
+    {
+      "id": "010.100-dk05",
+      "line_number": 100,
+      "target_phrase": "we see, like those who have imperfect sight",
+      "annotation_text": "The damned perceive distant future but not present, so Cavalcante misunderstands Guido's state. Their partial vision is itself a torment.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "010.118-dk06",
+      "line_number": 118,
+      "target_phrase": "Frederick the Second",
+      "annotation_text": "Farinata names Emperor Frederick II and Cardinal Ubaldini among the Epicureans. Imperial and ecclesiastical rank offer no exemption.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

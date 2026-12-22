@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-athamas",
+      "line_number": 1,
+      "target_phrase": "Juno",
+      "annotation_text": "Classical madness, Athamas killing his child and Hecuba barking in grief, opens the falsifiers of persons. Mythic frenzy frames impersonation as a loss of human identity.",
+      "categories": [
+        "classical-mythology",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.25-schicchi",
+      "line_number": 25,
+      "target_phrase": "Gianni Schicchi",
+      "annotation_text": "Gianni Schicchi impersonated a dead man to dictate a will, and Myrrha disguised herself to lie with her father. Both run biting like swine, personhood falsified into animal rage.",
+      "categories": [
+        "sinners-and-encounters",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.49-adam",
+      "line_number": 49,
+      "target_phrase": "Master Adam",
+      "annotation_text": "Master Adam, counterfeiter of Florentine florins, is dropsical and thirsty, his belly like a lute. False coin that should circulate value leaves its maker swollen and dry.",
+      "categories": [
+        "contrapasso",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.73-romena",
+      "line_number": 73,
+      "target_phrase": "Romena",
+      "annotation_text": "Adam names the Romena counts who induced him to falsify gold coin with alloy. Aristocratic patrons share blame, but the craftsman's hands still bear the punishment.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.97-sinon",
+      "line_number": 97,
+      "target_phrase": "Sinon",
+      "annotation_text": "Sinon of Troy, whose lies brought in the wooden horse, quarrels with Potiphar's wife, false accuser of Joseph. Falsifiers of words keep lying and accusing in Hell.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.52"
+      ]
+    },
+    {
+      "id": "030.130-rebuke30",
+      "line_number": 130,
+      "target_phrase": "Virgil rebukes Dante",
+      "annotation_text": "Virgil sharply rebukes Dante for listening to the vulgar quarrel, and Dante burns with shame. Curiosity about base fraud must be disciplined before the descent to treachery.",
+      "categories": [
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.28"
+      ]
+    }
+  ]
+}

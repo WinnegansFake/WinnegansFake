@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 26,
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.01-florence",
+      "line_number": 1,
+      "target_phrase": "Rejoice, O Florence",
+      "annotation_text": "The sarcastic rejoicing over Florence's greatness frames Ulysses with civic ambition beating wings over sea and land. Florence and the Greek hero share restless expansion beyond limits.",
+      "categories": [
+        "florentine-politics",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.140"
+      ],
+      "external_links": [
+        {
+          "title": "Inferno 26 - Digital Dante",
+          "url": "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-26",
+          "source": "Digital Dante, Columbia University"
+        }
+      ]
+    },
+    {
+      "id": "026.25-fireflies",
+      "line_number": 25,
+      "target_phrase": "fireflies",
+      "annotation_text": "Evil counsellors move as flames like fireflies in a valley at dusk, beautiful and innumerable. Fraudulent counsel, once hidden in courts, now hides the counsellor inside fire.",
+      "categories": [
+        "infernal-topography",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "026.52-doubleflame",
+      "line_number": 52,
+      "target_phrase": "Ulysses and Diomed",
+      "annotation_text": "Ulysses and Diomedes share a forked flame for the horse, Achilles' recruitment, and the Palladium theft. Joint fraud binds them as joint anger bound them in war.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "026.79-virgilspeaks",
+      "line_number": 79,
+      "target_phrase": "Virgil",
+      "annotation_text": "Virgil insists on speaking to the Greeks because they might disdain Dante's speech. Classical decorum still governs access to classical heroes, even in Hell.",
+      "categories": [
+        "virgil-and-guidance",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "026.118-oration",
+      "line_number": 118,
+      "target_phrase": "Consider ye the seed from which ye sprang",
+      "annotation_text": "Ulysses' little oration urges aged companions not to live as brutes but to pursue virtue and knowledge. Its nobility makes the fraudulent persuasion more, not less, dangerous.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "026.125-oarswings",
+      "line_number": 125,
+      "target_phrase": "we made wings of our oars",
+      "annotation_text": "Oars become wings for the mad flight beyond Hercules' pillars toward the mountain of Purgatory. Desire for experience, unguided by grace, ends in shipwreck within sight of salvation.",
+      "categories": [
+        "classical-mythology",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Digital Dante, Columbia University, Commento Baroliniano"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.139"
+      ]
+    }
+  ]
+}

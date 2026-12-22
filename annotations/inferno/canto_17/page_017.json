@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-dk01",
+      "line_number": 1,
+      "target_phrase": "Behold the beast with the pointed tail",
+      "annotation_text": "Virgil introduces Geryon as emblem of fraud before fraud's circle begins. The pointed tail announces hidden harm.",
+      "categories": [
+        "classical-mythology",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.22"
+      ],
+      "external_links": [
+        {
+          "title": "Dante Worlds: Circle 7, Cantos 12-17",
+          "url": "https://danteworlds.laits.utexas.edu/circle7.html",
+          "source": "UT Austin"
+        }
+      ]
+    },
+    {
+      "id": "017.10-dk02",
+      "line_number": 10,
+      "target_phrase": "the face was as the face of a just man",
+      "annotation_text": "An honest human face fronts serpent body and scorpion sting: fraud as fair appearance over venom. The composite monster teaches by anatomy.",
+      "categories": [
+        "contrapasso",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.43-dk03",
+      "line_number": 43,
+      "target_phrase": "where sat the sorrowing people",
+      "annotation_text": "Usurers sit swatting fire and soil while Virgil negotiates with Geryon. Dante inspects them alone and briefly, a small independence within guidance.",
+      "categories": [
+        "sinners-and-encounters",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.97"
+      ]
+    },
+    {
+      "id": "017.58-dk04",
+      "line_number": 58,
+      "target_phrase": "a purse hung from every neck",
+      "annotation_text": "Each purse bears a family emblem and eyes feed on it as money once fed attention. Identity is reduced to heraldry and bag.",
+      "categories": [
+        "contrapasso",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.91-dk05",
+      "line_number": 91,
+      "target_phrase": "Geryon, move now",
+      "annotation_text": "Mounted behind Virgil, Dante fears like Phaethon or Icarus as Geryon launches into the abyss. Classical falls frame an authorised descent.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.136-dk06",
+      "line_number": 136,
+      "target_phrase": "as an arrow from the string",
+      "annotation_text": "Set down at Malebolge's foot, Geryon vanishes like a shot arrow. The poets stand at fraud's threshold, where language becomes treacherous.",
+      "categories": [
+        "infernal-topography",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

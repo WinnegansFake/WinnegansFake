@@ -393,6 +393,17 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
             </button>
             <button
               type="button"
+              onClick={() => setWorkFilter('inferno')}
+              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+                workFilter === 'inferno'
+                  ? 'bg-red-500/20 text-red-300 border border-red-500/40 font-semibold'
+                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+              }`}
+            >
+              Inferno
+            </button>
+            <button
+              type="button"
               onClick={() => setWorkFilter('all')}
               className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
                 workFilter === 'all'
@@ -570,6 +581,8 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
                                 ? 'bg-cyan-950 text-cyan-300 border border-cyan-500/40'
                                 : workId === 'ulysses' || workId === 'u'
                                 ? 'bg-indigo-950 text-indigo-300 border border-indigo-500/40'
+                                : workId === 'inferno'
+                                ? 'bg-red-950 text-red-300 border border-red-500/40'
                                 : 'bg-emerald-950 text-emerald-300 border border-emerald-500/40'
                             }`}
                           >
@@ -577,6 +590,8 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
                               ? 'NEUROMANCER'
                               : workId === 'ulysses' || workId === 'u'
                               ? 'ULYSSES'
+                              : workId === 'inferno'
+                              ? 'INFERNO'
                               : 'FINNEGANS WAKE'}
                           </span>
                         )}

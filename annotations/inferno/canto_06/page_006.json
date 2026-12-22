@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.07-dk01",
+      "line_number": 7,
+      "target_phrase": "In the third circle I arrive, of showers",
+      "annotation_text": "Cold rain, hail and snow fall without variation on the gluttonous in mire. Appetite that sought refinement ends in undifferentiated filth.",
+      "categories": [
+        "contrapasso",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Project Gutenberg #1001: Longfellow Inferno",
+          "url": "https://www.gutenberg.org/files/1001/old/1001-0.txt",
+          "source": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "006.13-dk02",
+      "line_number": 13,
+      "target_phrase": "Cerberus, monster cruel and uncouth",
+      "annotation_text": "Three-headed Cerberus claws the shades and is silenced by earth thrown into his mouths. A creature of appetite is distracted by a mouthful of dirt.",
+      "categories": [
+        "classical-mythology",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.52-dk03",
+      "line_number": 52,
+      "target_phrase": "Ye citizens were wont to name me Ciacco",
+      "annotation_text": "Ciacco, a nickname suggesting a hog, is the first Florentine Dante converses with in Hell. Personal recognition immediately opens onto civic prophecy.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.64-dk04",
+      "line_number": 64,
+      "target_phrase": "After long contention they will come to blood",
+      "annotation_text": "Ciacco foretells Florence's factional violence and rival expulsions. Prophecy in Hell sharpens blame rather than offering escape.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.79"
+      ]
+    },
+    {
+      "id": "006.94-dk05",
+      "line_number": 94,
+      "target_phrase": "He rouses up no more on this side the trumpet",
+      "annotation_text": "After the Last Judgment the damned resume their bodies and feel pain more fully. Perfection of the person intensifies their state.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.11"
+      ]
+    },
+    {
+      "id": "006.115-dk06",
+      "line_number": 115,
+      "target_phrase": "Plutus, the great enemy",
+      "annotation_text": "The canto ends at the descent to Plutus, guardian of the fourth circle. The abrupt name acts as a cliffhanger between mire and weights.",
+      "categories": [
+        "infernal-topography",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ]
+}

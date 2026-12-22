@@ -959,6 +959,167 @@ export const NEUROMANCER: WorkDefinition = {
   registers: NEUROMANCER_REGISTERS,
 };
 
+
+/**
+ * Analytical registers for Dante's Inferno
+ */
+export const INFERNO_REGISTERS: AnalyticalRegister[] = [
+  {
+    id: 'infernal-topography',
+    name: 'Infernal Topography & Architecture',
+    category: 'Spatial & Structural',
+    description: 'The nine circles, Malebolge bolgias, rivers (Acheron, Styx, Phlegethon, Cocytus), walls, bridges, and the funnel geometry of Hell.',
+    color: 'red',
+    badgeClass: 'bg-red-950/60 text-red-300 border-red-500/40',
+    icon: 'MapPin'
+  },
+  {
+    id: 'contrapasso',
+    name: 'Contrapasso & Divine Justice',
+    category: 'Theological & Moral',
+    description: 'Punishments mirroring or inverting the sin: whirlwind for lust, lead cloaks for hypocrisy, ice for treachery.',
+    color: 'amber',
+    badgeClass: 'bg-amber-950/60 text-amber-300 border-amber-500/40',
+    icon: 'Scale'
+  },
+  {
+    id: 'classical-mythology',
+    name: 'Classical Mythology & Antiquity',
+    category: 'Literary & Historical',
+    description: 'Virgil’s Aeneid, Ovid, Lucan, Homer, and pagan figures (Charon, Minos, Cerberus, Geryon) baptized into Christian Hell.',
+    color: 'indigo',
+    badgeClass: 'bg-indigo-950/60 text-indigo-300 border-indigo-500/40',
+    icon: 'Landmark'
+  },
+  {
+    id: 'theology-scholastic',
+    name: 'Theology & Scholastic Philosophy',
+    category: 'Religious & Philosophical',
+    description: 'Aquinas, Aristotle’s Ethics, free will, grace, providence, and the moral taxonomy Virgil expounds in Canto XI.',
+    color: 'purple',
+    badgeClass: 'bg-purple-950/60 text-purple-300 border-purple-500/40',
+    icon: 'Sparkles'
+  },
+  {
+    id: 'florentine-politics',
+    name: 'Florentine Politics & Exile',
+    category: 'Historical & Political',
+    description: 'Guelfs and Ghibellines, Ciacco, Farinata, Brunetto, Boniface VIII, and Dante’s exile foretold inside Hell.',
+    color: 'rose',
+    badgeClass: 'bg-rose-950/60 text-rose-300 border-rose-500/40',
+    icon: 'Building2'
+  },
+  {
+    id: 'virgil-and-guidance',
+    name: 'Virgil & Guidance',
+    category: 'Narrative & Allegorical',
+    description: 'Reason guiding the pilgrim: Virgil’s authority, limits, rebukes, tenderness, and the three blessed ladies behind him.',
+    color: 'emerald',
+    badgeClass: 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40',
+    icon: 'Compass'
+  },
+  {
+    id: 'vernacular-poetics',
+    name: 'Vernacular Poetics & Terza Rima',
+    category: 'Linguistic & Stylistic',
+    description: 'Florentine vernacular, interlocking tercets, direct address to the reader, and Dante’s claims for his poem.',
+    color: 'sky',
+    badgeClass: 'bg-sky-950/60 text-sky-300 border-sky-500/40',
+    icon: 'Feather'
+  },
+  {
+    id: 'sinners-and-encounters',
+    name: 'Sinners & Encounters',
+    category: 'Character & Narrative',
+    description: 'Named souls and their self-telling: Francesca, Farinata, Pier della Vigna, Ulysses, Ugolino, and the pilgrim’s pity or scorn.',
+    color: 'orange',
+    badgeClass: 'bg-orange-950/60 text-orange-300 border-orange-500/40',
+    icon: 'Users'
+  }
+];
+
+/**
+ * Dante Alighieri's Inferno (c. 1308-1314), Longfellow translation (1867).
+ * Indexing design: canto = page unit. page_number is the canto (1-34) and
+ * line_number is the actual verse line within the canto, so the existing
+ * PPP.LL scheme reads directly as the standard citation Inf. canto.line
+ * (e.g. 003.09 = Inferno III.9). totalPages is therefore 34, not a print
+ * pagination; divisions are cantos with startPage = endPage = canto number.
+ */
+export const INFERNO: WorkDefinition = {
+  id: 'inferno',
+  title: "Dante's Inferno",
+  shortTitle: 'Inf.',
+  author: 'Dante Alighieri',
+  year: 1314,
+  language: 'en',
+  description: 'The first canticle of the Divine Comedy in Henry Wadsworth Longfellow\'s public-domain 1867 translation: 34 cantos, 4,720 lines, indexed by canto and line.',
+  isPublicDomain: true,
+  copyrightNotice: 'Dante Alighieri (1265-1321); Longfellow translation (1867) is in the public domain. Scholarly annotations distributed under CC BY-SA 4.0.',
+  totalPages: 34,
+  startPage: 1,
+  divisionType: 'canto',
+  citationFormat: 'Inf. {page}.{line}',
+  defaultEpubUrl: 'https://www.gutenberg.org/ebooks/1001',
+  archiveId: '1001',
+  archiveUrl: 'https://www.gutenberg.org/ebooks/1001',
+  epubFilename: 'inferno-longfellow.epub',
+  alternateEpubUrls: [
+    {
+      label: 'Project Gutenberg #1001 (Longfellow Inferno)',
+      url: 'https://www.gutenberg.org/ebooks/1001',
+      type: 'landing_page',
+      note: 'Public-domain Longfellow translation; download the EPUB edition from this page',
+    },
+    {
+      label: 'Project Gutenberg #1004 (Complete Divine Comedy, Longfellow)',
+      url: 'https://www.gutenberg.org/ebooks/1004',
+      type: 'landing_page',
+      note: 'All three canticles in Longfellow\'s translation',
+    },
+  ],
+  annotationsPath: 'annotations/inferno',
+  coverColor: 'red',
+  divisions: [
+    { id: '1', number: 1, title: 'Canto I: The Dark Wood', subtitle: 'Prologue: the midway wood and the three beasts', startPage: 1, endPage: 1, schemaDetails: { scene: 'Prologue: the midway wood and the three beasts', lines: '136' } },
+    { id: '2', number: 2, title: 'Canto II: The Descent', subtitle: 'Virgil, Beatrice, and the three blessed ladies', startPage: 2, endPage: 2, schemaDetails: { scene: 'Virgil, Beatrice, and the three blessed ladies', lines: '142' } },
+    { id: '3', number: 3, title: 'Canto III: The Gate of Hell', subtitle: 'The indifferent and Charon at the Acheron', startPage: 3, endPage: 3, schemaDetails: { scene: 'The indifferent and Charon at the Acheron', lines: '136' } },
+    { id: '4', number: 4, title: 'Canto IV: Limbo', subtitle: 'First Circle: virtuous pagans and the noble castle', startPage: 4, endPage: 4, schemaDetails: { scene: 'First Circle: virtuous pagans and the noble castle', lines: '151' } },
+    { id: '5', number: 5, title: 'Canto V: The Lustful', subtitle: 'Second Circle: Minos, the whirlwind, Francesca da Rimini', startPage: 5, endPage: 5, schemaDetails: { scene: 'Second Circle: Minos, the whirlwind, Francesca da Rimini', lines: '142' } },
+    { id: '6', number: 6, title: 'Canto VI: The Gluttonous', subtitle: 'Third Circle: Cerberus, the rain, Ciacco', startPage: 6, endPage: 6, schemaDetails: { scene: 'Third Circle: Cerberus, the rain, Ciacco', lines: '115' } },
+    { id: '7', number: 7, title: 'Canto VII: Avarice, Prodigality, and Wrath', subtitle: 'Fourth and Fifth Circles: Plutus and the Styx', startPage: 7, endPage: 7, schemaDetails: { scene: 'Fourth and Fifth Circles: Plutus and the Styx', lines: '130' } },
+    { id: '8', number: 8, title: 'Canto VIII: The City of Dis', subtitle: 'Phlegyas, Filippo Argenti, the walls of Dis', startPage: 8, endPage: 8, schemaDetails: { scene: 'Phlegyas, Filippo Argenti, the walls of Dis', lines: '130' } },
+    { id: '9', number: 9, title: 'Canto IX: The Furies and the Angel', subtitle: 'Medusa threatened; the heavenly messenger', startPage: 9, endPage: 9, schemaDetails: { scene: 'Medusa threatened; the heavenly messenger', lines: '133' } },
+    { id: '10', number: 10, title: 'Canto X: The Heretics', subtitle: 'Sixth Circle: Farinata and Cavalcante', startPage: 10, endPage: 10, schemaDetails: { scene: 'Sixth Circle: Farinata and Cavalcante', lines: '136' } },
+    { id: '11', number: 11, title: 'Canto XI: The Architecture of Hell', subtitle: 'Virgil explains the circles of violence and fraud', startPage: 11, endPage: 11, schemaDetails: { scene: 'Virgil explains the circles of violence and fraud', lines: '115' } },
+    { id: '12', number: 12, title: 'Canto XII: Violence Against Neighbors', subtitle: 'Seventh Circle: the Minotaur and the Phlegethon', startPage: 12, endPage: 12, schemaDetails: { scene: 'Seventh Circle: the Minotaur and the Phlegethon', lines: '139' } },
+    { id: '13', number: 13, title: 'Canto XIII: The Wood of the Suicides', subtitle: 'Pier della Vigna and the Harpies', startPage: 13, endPage: 13, schemaDetails: { scene: 'Pier della Vigna and the Harpies', lines: '151' } },
+    { id: '14', number: 14, title: 'Canto XIV: Blasphemers, Sodomites, Usurers', subtitle: 'The burning sand and Capaneus', startPage: 14, endPage: 14, schemaDetails: { scene: 'The burning sand and Capaneus', lines: '142' } },
+    { id: '15', number: 15, title: 'Canto XV: Brunetto Latini', subtitle: 'Sodomites on the sand; Dante’s old teacher', startPage: 15, endPage: 15, schemaDetails: { scene: 'Sodomites on the sand; Dante’s old teacher', lines: '124' } },
+    { id: '16', number: 16, title: 'Canto XVI: The Three Florentines', subtitle: 'Usurers and the cord; Geryon summoned', startPage: 16, endPage: 16, schemaDetails: { scene: 'Usurers and the cord; Geryon summoned', lines: '136' } },
+    { id: '17', number: 17, title: 'Canto XVII: Geryon', subtitle: 'The beast of fraud; descent to Malebolge', startPage: 17, endPage: 17, schemaDetails: { scene: 'The beast of fraud; descent to Malebolge', lines: '136' } },
+    { id: '18', number: 18, title: 'Canto XVIII: Panderers and Flatterers', subtitle: 'Malebolge, Bolgias 1-2: Jason, Thaïs', startPage: 18, endPage: 18, schemaDetails: { scene: 'Malebolge, Bolgias 1-2: Jason, Thaïs', lines: '136' } },
+    { id: '19', number: 19, title: 'Canto XIX: The Simoniacs', subtitle: 'Bolgia 3: Pope Nicholas III head-down', startPage: 19, endPage: 19, schemaDetails: { scene: 'Bolgia 3: Pope Nicholas III head-down', lines: '133' } },
+    { id: '20', number: 20, title: 'Canto XX: The Diviners', subtitle: 'Bolgia 4: heads twisted backward; Manto', startPage: 20, endPage: 20, schemaDetails: { scene: 'Bolgia 4: heads twisted backward; Manto', lines: '130' } },
+    { id: '21', number: 21, title: 'Canto XXI: The Barrators', subtitle: 'Bolgia 5: boiling pitch and the Malebranche', startPage: 21, endPage: 21, schemaDetails: { scene: 'Bolgia 5: boiling pitch and the Malebranche', lines: '139' } },
+    { id: '22', number: 22, title: 'Canto XXII: Ciampolo of Navarre', subtitle: 'Bolgia 5: the barrator escapes the demons', startPage: 22, endPage: 22, schemaDetails: { scene: 'Bolgia 5: the barrator escapes the demons', lines: '151' } },
+    { id: '23', number: 23, title: 'Canto XXIII: The Hypocrites', subtitle: 'Bolgia 6: leaden cloaks; Caiaphas', startPage: 23, endPage: 23, schemaDetails: { scene: 'Bolgia 6: leaden cloaks; Caiaphas', lines: '148' } },
+    { id: '24', number: 24, title: 'Canto XXIV: The Thieves', subtitle: 'Bolgia 7: serpents and Vanni Fucci', startPage: 24, endPage: 24, schemaDetails: { scene: 'Bolgia 7: serpents and Vanni Fucci', lines: '151' } },
+    { id: '25', number: 25, title: 'Canto XXV: Thieves Transformed', subtitle: 'Bolgia 7: metamorphoses of men and serpents', startPage: 25, endPage: 25, schemaDetails: { scene: 'Bolgia 7: metamorphoses of men and serpents', lines: '151' } },
+    { id: '26', number: 26, title: 'Canto XXVI: Ulysses', subtitle: 'Bolgia 8: evil counsellors; the last voyage', startPage: 26, endPage: 26, schemaDetails: { scene: 'Bolgia 8: evil counsellors; the last voyage', lines: '142' } },
+    { id: '27', number: 27, title: 'Canto XXVII: Guido da Montefeltro', subtitle: 'Bolgia 8: the fox, Boniface VIII, the black cherub', startPage: 27, endPage: 27, schemaDetails: { scene: 'Bolgia 8: the fox, Boniface VIII, the black cherub', lines: '136' } },
+    { id: '28', number: 28, title: 'Canto XXVIII: Sowers of Discord', subtitle: 'Bolgia 9: Muhammad, Bertran de Born', startPage: 28, endPage: 28, schemaDetails: { scene: 'Bolgia 9: Muhammad, Bertran de Born', lines: '142' } },
+    { id: '29', number: 29, title: 'Canto XXIX: The Falsifiers', subtitle: 'Bolgia 10: alchemists and counterfeiters', startPage: 29, endPage: 29, schemaDetails: { scene: 'Bolgia 10: alchemists and counterfeiters', lines: '139' } },
+    { id: '30', number: 30, title: 'Canto XXX: Master Adam and Sinon', subtitle: 'Bolgia 10: dropsy, fever, the quarrel', startPage: 30, endPage: 30, schemaDetails: { scene: 'Bolgia 10: dropsy, fever, the quarrel', lines: '148' } },
+    { id: '31', number: 31, title: 'Canto XXXI: The Giants', subtitle: 'Nimrod, Ephialtes, Antaeus; descent to Cocytus', startPage: 31, endPage: 31, schemaDetails: { scene: 'Nimrod, Ephialtes, Antaeus; descent to Cocytus', lines: '145' } },
+    { id: '32', number: 32, title: 'Canto XXXII: Caina and Antenora', subtitle: 'Ninth Circle: traitors to kin and country', startPage: 32, endPage: 32, schemaDetails: { scene: 'Ninth Circle: traitors to kin and country', lines: '139' } },
+    { id: '33', number: 33, title: 'Canto XXXIII: Count Ugolino', subtitle: 'Antenora and Ptolomea: Ugolino, Alberigo', startPage: 33, endPage: 33, schemaDetails: { scene: 'Antenora and Ptolomea: Ugolino, Alberigo', lines: '157' } },
+    { id: '34', number: 34, title: 'Canto XXXIV: Lucifer', subtitle: 'Judecca: Judas, Brutus, Cassius; ascent to the stars', startPage: 34, endPage: 34, schemaDetails: { scene: 'Judecca: Judas, Brutus, Cassius; ascent to the stars', lines: '139' } },
+  ],
+  registers: INFERNO_REGISTERS,
+};
+export const INFERNO_EPUB_URL = "https://www.gutenberg.org/ebooks/1001";
+
 /**
  * Universal Library Catalog
  */
@@ -973,6 +1134,8 @@ const LIBRARY_WORKS: Map<string, WorkDefinition> = new Map([
   [NEUROMANCER.id, NEUROMANCER],
   ['neuromancer', NEUROMANCER],
   ['nm', NEUROMANCER],
+  [INFERNO.id, INFERNO],
+  ['inferno', INFERNO],
 ]);
 
 /**
@@ -990,7 +1153,7 @@ export function getWork(id?: string): WorkDefinition {
  * Retrieve all registered works in the library.
  */
 export function getAllWorks(): WorkDefinition[] {
-  return [FINNEGANS_WAKE, ULYSSES, NEUROMANCER];
+  return [FINNEGANS_WAKE, ULYSSES, NEUROMANCER, INFERNO];
 }
 
 /**
@@ -1104,6 +1267,20 @@ export function getBookAndChapterInfo(
       book: partNum,
       chapter: chNum,
       bookRoman: romans[partNum - 1] || 'I',
+      chapterTitle: div.title,
+      subtitle: div.subtitle,
+      schemaDetails: div.schemaDetails,
+    };
+  }
+
+  if (normId === 'inferno' || normId === 'inf') {
+    // page = canto number (see INFERNO indexing design)
+    const div = getWorkDivision(work, page);
+    const cantoNum = typeof div.number === 'number' ? div.number : parseInt(String(div.number), 10) || 1;
+    return {
+      book: 1,
+      chapter: cantoNum,
+      bookRoman: 'I',
       chapterTitle: div.title,
       subtitle: div.subtitle,
       schemaDetails: div.schemaDetails,

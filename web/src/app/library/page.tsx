@@ -37,8 +37,8 @@ export default function LibraryPage() {
       title: 'Divina Commedia',
       author: 'Dante Alighieri',
       year: 'c. 1308–1320',
-      structure: '3 Cantiche (Inferno, Purgatorio, Paradiso), 100 Cantos',
-      status: 'In Curation',
+      structure: 'Inferno live (34 cantos, Longfellow); Purgatorio & Paradiso to come',
+      status: 'Inferno Live',
       description: 'The monumental medieval journey through Hell, Purgatory, and Paradise, structured around the four senses of scriptural exegesis and Ptolemaic-Aristotelian cosmology.',
       registers: ['Fourfold Allegory', 'Florentine Topography & Guelf Politics', 'Thomistic Theology', 'Terza Rima Metrics'],
       accentColor: 'rose',
@@ -192,7 +192,7 @@ export default function LibraryPage() {
                     Decoupled Coordinate Corpus
                   </span>
                   <span className="px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 backdrop-blur-sm">
-                    3 Active Editions
+                    4 Active Editions
                   </span>
                 </div>
               </div>

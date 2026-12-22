@@ -460,6 +460,38 @@ export class NeuromancerPageMapper implements EpubPageMapper {
   }
 }
 
+/**
+ * Page Mapper for Dante's Inferno (Longfellow translation).
+ * Canto = page unit (1-34): split combined spine text on canto headings
+ * when present, else map substantial spine items sequentially.
+ */
+export class InfernoCantoMapper implements EpubPageMapper {
+  public readonly name = 'inferno-canto';
+
+  public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
+    const pageMap = new Map<number, { href: string; text: string }>();
+    const spine = archive.getSpine();
+    const items: Array<{ href: string; text: string }> = [];
+    for (const href of spine) {
+      if (/toc|colophon|cover/i.test(href)) continue;
+      try {
+        const rawHtml = await archive.getText(href);
+        const text = rawHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        if (text.length > 200) items.push({ href, text });
+      } catch { continue; }
+    }
+    const combined = items.map((i) => i.text).join(' ');
+    const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
+      .map((t) => t.trim()).filter((t) => t.length > 200);
+    if (parts.length >= 30) {
+      parts.slice(0, 34).forEach((text, idx) => pageMap.set(idx + 1, { href: items[0]?.href || '', text }));
+    } else {
+      items.slice(0, 34).forEach((item, idx) => pageMap.set(idx + 1, { href: item.href, text: item.text }));
+    }
+    return pageMap;
+  }
+}
+
 /** Runtime registry for work-specific page mappers */
 const WORK_MAPPERS = new Map<string, EpubPageMapper>();
 
@@ -478,6 +510,9 @@ export function getMapperForWork(workId?: string): EpubPageMapper {
   const normalized = workId.toLowerCase().trim();
   if (WORK_MAPPERS.has(normalized)) {
     return WORK_MAPPERS.get(normalized)!;
+  }
+  if (normalized === 'inferno' || normalized === 'inf' || normalized === 'dante') {
+    return new InfernoCantoMapper();
   }
   if (normalized === 'neuromancer' || normalized === 'nm') {
     return new NeuromancerPageMapper();

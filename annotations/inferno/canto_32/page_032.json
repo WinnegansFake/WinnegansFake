@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 32,
+  "page_number": 32,
+  "annotations": [
+    {
+      "id": "032.01-rhymes",
+      "line_number": 1,
+      "target_phrase": "rhymes both rough and stridulous",
+      "annotation_text": "Dante wishes for harsh rhymes fit for the dismal hole at the universe's bottom. Style must roughen as subject matter reaches treachery frozen in ice.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Circle 9 Cantos 31-34 - Danteworlds",
+          "url": "https://danteworlds.laits.utexas.edu/circle9.html",
+          "source": "University of Texas at Austin"
+        }
+      ]
+    },
+    {
+      "id": "032.22-lake",
+      "line_number": 22,
+      "target_phrase": "frozen lake",
+      "annotation_text": "Cocytus is a lake like glass, not fire, because treachery extinguishes love's warmth. Traitors are fixed at depths matching the bonds they betrayed.",
+      "categories": [
+        "infernal-topography",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.40-caina",
+      "line_number": 40,
+      "target_phrase": "Caina",
+      "annotation_text": "Caina, named for Cain, holds traitors to kin with heads above ice and teeth chattering. The Alberti brothers butt heads face to face, fraternal hatred made posture.",
+      "categories": [
+        "infernal-topography",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.73-bocca",
+      "line_number": 73,
+      "target_phrase": "Bocca degli Abati",
+      "annotation_text": "Dante kicks Bocca, who betrayed Florence at Montaperti by cutting the standard-bearer's hand. The pilgrim's violence shows how far his pity has been schooled away.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.97-hair",
+      "line_number": 97,
+      "target_phrase": "tore his hair",
+      "annotation_text": "Dante tears Bocca's hair to force his name, and another traitor betrays Bocca in turn. In Antenora, even naming follows the logic of betrayal.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.124-gnawing",
+      "line_number": 124,
+      "target_phrase": "gnawing",
+      "annotation_text": "Two traitors frozen in one hole, one gnawing the other's skull, close the canto as a cliffhanger. Cannibal appetite introduces Ugolino's story of starvation and revenge.",
+      "categories": [
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds, University of Texas at Austin, Circle 9 cantos 31-34"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    }
+  ]
+}

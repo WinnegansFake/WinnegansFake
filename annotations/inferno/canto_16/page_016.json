@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-dk01",
+      "line_number": 1,
+      "target_phrase": "the rumbling of the water falling",
+      "annotation_text": "The Phlegethon waterfall's sound reaches Dante before the next encounter, linking plain to abyss. Hearing precedes sight at a threshold.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "external_links": [
+        {
+          "title": "Dante Worlds: Circle 7, Cantos 12-17",
+          "url": "https://danteworlds.laits.utexas.edu/circle7.html",
+          "source": "UT Austin"
+        }
+      ]
+    },
+    {
+      "id": "016.22-dk02",
+      "line_number": 22,
+      "target_phrase": "three shades together started",
+      "annotation_text": "Three Florentines leave their company to greet Dante, recognising his dress and speech. Their courtesy contrasts with the fire they run through.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.30"
+      ]
+    },
+    {
+      "id": "016.73-dk03",
+      "line_number": 73,
+      "target_phrase": "new people and sudden gains",
+      "annotation_text": "Dante blames Florence's new wealth and rapid change for pride and excess. The shades' question becomes a diagnosis of civic corruption.",
+      "categories": [
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.64"
+      ]
+    },
+    {
+      "id": "016.94-dk04",
+      "line_number": 94,
+      "target_phrase": "a cord I had begirt about me",
+      "annotation_text": "Dante's cord, sometimes read as a Franciscan sign, is thrown into the abyss as signal. Its meaning is debated; its function is to summon what comes.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "UT Austin Dante Worlds, Inferno circle summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.106-dk05",
+      "line_number": 106,
+      "target_phrase": "I cannot conceal it from thee, Reader",
+      "annotation_text": "The narrator swears by his poem's truth that a figure swam up through thick air. Direct address marks the marvel as a test of belief.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "Digital Dante, Columbia University, Inferno commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.61"
+      ]
+    },
+    {
+      "id": "016.130-dk06",
+      "line_number": 130,
+      "target_phrase": "as a swimmer rising from below",
+      "annotation_text": "Geryon approaches like a swimmer, ordinary similes stretched over an impossible creature. The canto ends before naming him, suspending recognition.",
+      "categories": [
+        "classical-mythology",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1001 (1867)",
+        "University of Leeds, Discover Dante: Inferno"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ]
+}

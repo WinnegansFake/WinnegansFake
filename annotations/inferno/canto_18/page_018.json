@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.01-malebolge",
+      "line_number": 1,
+      "target_phrase": "There is a place in Hell called Malebolge",
+      "annotation_text": "Malebolge, the eighth circle, is a stone amphitheatre of ten concentric ditches for fraud. Its ordered bridges and banks parody a city, making deception look like civic architecture rather than chaos.",
+      "categories": [
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.61"
+      ],
+      "external_links": [
+        {
+          "title": "Infernal Rome Inferno 18 and 27 - ThinkND",
+          "url": "https://think.nd.edu/bq/rbc-1-4/",
+          "source": "University of Notre Dame"
+        }
+      ]
+    },
+    {
+      "id": "018.28-jubilee",
+      "line_number": 28,
+      "target_phrase": "as the Romans, for the army multitudinous",
+      "annotation_text": "The two-way traffic of panders and seducers recalls pilgrims crossing a Roman bridge in the Jubilee year 1300. Dante sets his counter-pilgrimage against Boniface VIII's Rome from the start of Malebolge.",
+      "categories": [
+        "florentine-politics",
+        "infernal-topography"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.70"
+      ]
+    },
+    {
+      "id": "018.50-venedico",
+      "line_number": 50,
+      "target_phrase": "Venedico Caccianimico",
+      "annotation_text": "Venedico is named for procuring his own sister, a betrayal of kinship for advantage. The whipping devils drive such brokers onward as they once drove others into shame.",
+      "categories": [
+        "sinners-and-encounters",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "018.83-jason",
+      "line_number": 83,
+      "target_phrase": "Jason",
+      "annotation_text": "Jason, who won the Golden Fleece and abandoned Hypsipyle and Medea, turns heroic epic into a record of seduction. Dante demotes classical glory when it rests on broken faith.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.52"
+      ]
+    },
+    {
+      "id": "018.115-alessio",
+      "line_number": 115,
+      "target_phrase": "Alessio Interminelli",
+      "annotation_text": "In the second ditch flatterers sink in excrement, the fitting medium for speech that sweetened corruption. Alessio's inability to cleanse himself shows flattery as filth that clings to the speaker.",
+      "categories": [
+        "contrapasso",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "018.133-thais",
+      "line_number": 133,
+      "target_phrase": "Thais",
+      "annotation_text": "Thais, the courtesan from classical comedy, answers exaggerated praise with exaggerated thanks. Her brief exchange distils flattery into a transaction where neither party speaks truthfully.",
+      "categories": [
+        "classical-mythology",
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "ThinkND, University of Notre Dame, Infernal Rome: Inferno 18 and 27"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

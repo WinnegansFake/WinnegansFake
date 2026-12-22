@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "work": "inferno",
+  "canto": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-bridge",
+      "line_number": 1,
+      "target_phrase": "From bridge to bridge",
+      "annotation_text": "The poets move bridge to bridge over the fifth bolgia, still trusting Malebolge's infrastructure. That trust will prove misplaced when devils lie about a broken bridge.",
+      "categories": [
+        "infernal-topography",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.142"
+      ]
+    },
+    {
+      "id": "021.16-pitch",
+      "line_number": 16,
+      "target_phrase": "boiling pitch",
+      "annotation_text": "Barrators, who sold public office and justice, boil in pitch like shipyard caulkers' tar. Hidden dealings become a sticky black medium in which no one can surface cleanly.",
+      "categories": [
+        "contrapasso"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.37-zita",
+      "line_number": 37,
+      "target_phrase": "Elder of Santa Zita",
+      "annotation_text": "A devil throws in a newly dead magistrate from Lucca, called by the saint of that city. Contemporary civic corruption arrives in Hell in real time, without waiting for history.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.76-malacoda",
+      "line_number": 76,
+      "target_phrase": "Malacoda",
+      "annotation_text": "Malacoda, Evil Tail, negotiates with Virgil in a parody of safe-conduct diplomacy. His courtesy is fraudulent counsel in demonic form, suited to the circle of fraud.",
+      "categories": [
+        "virgil-and-guidance",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.112"
+      ]
+    },
+    {
+      "id": "021.106-brokenbridge",
+      "line_number": 106,
+      "target_phrase": "the bridge is broken",
+      "annotation_text": "Malacoda claims a bridge fell at the Crucifixion earthquake and offers an escort instead. The lie tests whether Virgil's classical reason can read a Christian Hell that deceives.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.142"
+      ]
+    },
+    {
+      "id": "021.139-signal",
+      "line_number": 139,
+      "target_phrase": "he made a trumpet of his rear",
+      "annotation_text": "The canto ends with a devil's obscene trumpet signal, dropping epic diction into farce. Dante's vernacular can encompass grotesque comedy without leaving theological seriousness behind.",
+      "categories": [
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation and notes, Inferno (1867), Project Gutenberg #1001",
+        "Danteworlds / open university Inferno summaries consulted 2026-12-21"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}
