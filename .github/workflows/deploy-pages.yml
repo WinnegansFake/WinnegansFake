@@ -42,6 +42,19 @@ jobs:
       - name: Run Schema & Copyright Validation
         run: node validate.js
 
+      # Deploy gate (#10): production must not ship on a red suite. Lint and
+      # tests run in the deploy job itself, before the build, so a failure
+      # blocks the Pages deploy (previously validate-pr.yml ran in parallel
+      # with no needs: relationship and could fail while deploy went live).
+      - name: Lint
+        run: pnpm lint
+
+      - name: Build Workspace Packages
+        run: pnpm build:packages
+
+      - name: Run Vitest Suite
+        run: pnpm test
+
       - name: Build static site export
         env:
           NEXT_PUBLIC_BASE_PATH: ""
@@ -59,7 +72,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: winnegansfake.com 
+      url: winnegansfake.com
       #url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy to GitHub Pages
