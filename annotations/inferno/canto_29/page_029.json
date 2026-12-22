@@ -7,7 +7,7 @@
     {
       "id": "029.01-grief",
       "line_number": 1,
-      "target_phrase": "so many people",
+      "target_phrase": "The many people and the divers wounds",
       "annotation_text": "Dante lingers over the schismatics' wounds until Virgil urges him onward. Pity and fascination must yield to the journey's timetable in lower Hell.",
       "categories": [
         "virgil-and-guidance"
@@ -24,8 +24,8 @@
       ]
     },
     {
-      "id": "029.25-geri",
-      "line_number": 25,
+      "id": "029.27-geri",
+      "line_number": 27,
       "target_phrase": "Geri del Bello",
       "annotation_text": "Dante's kinsman Geri del Bello points angrily because his murder remains unavenged by the family. Vendetta honor pursues Dante even here, complicating his pity.",
       "categories": [
@@ -43,7 +43,7 @@
     {
       "id": "029.46-stench",
       "line_number": 46,
-      "target_phrase": "tenth bolgia",
+      "target_phrase": "What pain would be, if from the hospitals",
       "annotation_text": "The tenth bolgia announces itself by stench before sight, a hospital of falsifiers. Corrupted nature smells as disease when every kind of falsehood rots together.",
       "categories": [
         "infernal-topography"
@@ -59,7 +59,7 @@
     {
       "id": "029.73-griffolino",
       "line_number": 73,
-      "target_phrase": "Griffolino d'Arezzo",
+      "target_phrase": "I saw two sitting leaned against each other",
       "annotation_text": "Griffolino, burned after boasting he could teach flight, is punished not for that jest but for alchemy. False making, not mere boasting, defines the falsifiers of metals.",
       "categories": [
         "sinners-and-encounters",
@@ -76,7 +76,7 @@
     {
       "id": "029.109-capocchio",
       "line_number": 109,
-      "target_phrase": "Capocchio",
+      "target_phrase": "I of Arezzo was,” one made reply",
       "annotation_text": "Capocchio calls himself an ape of nature for counterfeiting metals by alchemy. Imitation without true generation parodies creation and exposes alchemy as fraud in Dante's scheme.",
       "categories": [
         "theology-scholastic",
@@ -91,9 +91,9 @@
       ]
     },
     {
-      "id": "029.121-siena",
-      "line_number": 121,
-      "target_phrase": "Siena",
+      "id": "029.122-siena",
+      "line_number": 122,
+      "target_phrase": "So vain a people as the Sienese",
       "annotation_text": "The alchemists' exchange turns to Sienese vanity and wasteful brigades. Dante uses diseased falsifiers to satirize civic folly that spends substance on display.",
       "categories": [
         "florentine-politics"

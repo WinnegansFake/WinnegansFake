@@ -86,7 +86,7 @@ export const NEUROMANCER_CHAPTER_PAGE_RANGES: Record<number, [number, number]> =
   21: [261, 265],
   22: [266, 274],
   23: [275, 285],
-  24: [286, 292], // printed novel ends p.290; pp.291-292 are filed coda overflow
+  24: [286, 290], // printed novel ends p.290; no pp.291-292 coda (former overflow annotations refiled to p.290)
 };
 
 export const INFERNO_CANTO_LINE_COUNTS: Record<number, number> = {
@@ -155,6 +155,12 @@ export interface ValidatorOptions {
   minAnnotationTextLength?: number;
 
   /**
+   * Maximum characters permitted in annotation gloss text.
+   * Default: 2000 (corpus max at cap introduction: 876).
+   */
+  maxAnnotationTextLength?: number;
+
+  /**
    * Maximum allowed line number on a page.
    * Default: 200 (Inferno cantos run 115-157 verse lines).
    */
@@ -200,11 +206,13 @@ export class AnnotationValidator {
   constructor(options: ValidatorOptions = {}) {
     const maxTargetPhraseLength = options.maxTargetPhraseLength ?? 150;
     const minAnnotationTextLength = options.minAnnotationTextLength ?? 10;
+    const maxAnnotationTextLength = options.maxAnnotationTextLength ?? 2000;
     const maxLinesPerPage = options.maxLinesPerPage ?? 200;
 
     const schema = options.schema ?? getPageAnnotationJsonSchema({
       maxTargetPhraseLength,
       minAnnotationTextLength,
+      maxAnnotationTextLength,
       maxLinesPerPage,
     });
 
@@ -212,6 +220,7 @@ export class AnnotationValidator {
       schema,
       maxTargetPhraseLength,
       minAnnotationTextLength,
+      maxAnnotationTextLength,
       maxLinesPerPage,
       forbidNewlinesInPhrase: options.forbidNewlinesInPhrase ?? true,
       requireNonDecreasingLines: options.requireNonDecreasingLines ?? true,
@@ -318,6 +327,18 @@ export class AnnotationValidator {
           filePath,
           id: annId,
           message: `Target phrase exceeds max allowed length of ${this.options.maxTargetPhraseLength} characters (${target.length} chars). Do not include full copyrighted sentences.`,
+          severity: 'error',
+        });
+      }
+
+      // annotation_text length cap (schema also enforces; explicit
+      // check gives a clearer message and covers custom schemas)
+      const annotationText = typeof ann.annotation_text === 'string' ? ann.annotation_text : '';
+      if (annotationText.length > this.options.maxAnnotationTextLength) {
+        issues.push({
+          filePath,
+          id: annId,
+          message: `Annotation text exceeds max allowed length of ${this.options.maxAnnotationTextLength} characters (${annotationText.length} chars). Keep glosses concise.`,
           severity: 'error',
         });
       }

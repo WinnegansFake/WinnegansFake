@@ -16,6 +16,7 @@ import {
   ShieldCheck,
   Copy,
   ExternalLink,
+  ShieldAlert,
 } from 'lucide-react';
 import {
   CookieDuration,
@@ -38,6 +39,19 @@ export interface EpubPreset {
   description: string;
 }
 
+/** Passed when the user explicitly overrides a checksum mismatch (or a
+ * checksum that could not be computed) in the override dialog. */
+export interface EpubHashOverrideOptions {
+  allowHashMismatch?: boolean;
+}
+
+interface PendingHashOverride {
+  kind: 'file' | 'url';
+  file?: File;
+  url?: string;
+  message: string;
+}
+
 interface EpubSourceModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -45,10 +59,19 @@ interface EpubSourceModalProps {
   isLoaded: boolean;
   loadedFileName: string;
   loadedSha256?: string;
-  isVerifiedCanonical?: boolean;
   savedCookiePayload: EpubCookiePayload | null;
-  onLoadFromUrl: (url: string, duration: CookieDuration, customDays?: number) => Promise<boolean>;
-  onSelectLocalFile: (file: File, duration: CookieDuration, customDays?: number) => Promise<boolean>;
+  onLoadFromUrl: (
+    url: string,
+    duration: CookieDuration,
+    customDays?: number,
+    options?: EpubHashOverrideOptions
+  ) => Promise<boolean>;
+  onSelectLocalFile: (
+    file: File,
+    duration: CookieDuration,
+    customDays?: number,
+    options?: EpubHashOverrideOptions
+  ) => Promise<boolean>;
   onClearCookie: () => void;
   workId?: string;
   work?: WorkDefinition;
@@ -62,7 +85,6 @@ export function EpubSourceModal({
   isLoaded,
   loadedFileName,
   loadedSha256,
-  isVerifiedCanonical,
   savedCookiePayload,
   onLoadFromUrl,
   onSelectLocalFile,
@@ -86,10 +108,29 @@ export function EpubSourceModal({
     text: string;
   } | null>(null);
   const [showCookieDetails, setShowCookieDetails] = useState<boolean>(false);
-  const [showSignatures, setShowSignatures] = useState<boolean>(true);
+  const [showChecksums, setShowChecksums] = useState<boolean>(true);
+  const [pendingOverride, setPendingOverride] = useState<PendingHashOverride | null>(null);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   const fileInputRef = React.useRef<HTMLInputElement>(null);
+
+  const activeWork = work || getWork(workId);
+
+  // Reset stale input/status whenever the modal (re)opens or the work
+  // changes while open: the URL field must not keep showing the previous
+  // work's location. Render-adjustment pattern, as elsewhere in the app.
+  const openKey = isOpen ? activeWork.id : '';
+  const [prevOpenKey, setPrevOpenKey] = useState<string>('');
+  if (openKey !== prevOpenKey) {
+    setPrevOpenKey(openKey);
+    if (openKey) {
+      setInputUrl(savedCookiePayload?.location || currentLocation || '');
+      setSelectedDuration(savedCookiePayload?.duration || 'forever');
+      setInputCustomDays(savedCookiePayload?.customDays || 365);
+      setStatusMessage(null);
+      setPendingOverride(null);
+    }
+  }
 
   if (!isOpen) return null;
 
@@ -102,8 +143,6 @@ export function EpubSourceModal({
     'forever',
     'custom',
   ];
-
-  const activeWork = work || getWork(workId);
 
   const presets: EpubPreset[] = customPresets || [
     {
@@ -130,7 +169,7 @@ export function EpubSourceModal({
             url: activeWork.defaultEpubUrl,
             description:
               activeWork.id === 'neuromancer' || activeWork.id === 'nm' || activeWork.id === 'inferno'
-                ? activeWork.id === 'inferno' ? 'Visit Project Gutenberg to download the EPUB edition, then load the downloaded file via the "Select EPUB File" tab' : 'Visit bdebooks.com to download the EPUB version, then load the downloaded file via the "Select EPUB File" tab'
+                ? activeWork.id === 'inferno' ? 'Download the EPUB (no images) edition — the canonical checksum pin — then load the downloaded file via Option 2; the with-images variant will checksum-mismatch and need the override' : 'Visit bdebooks.com to download the EPUB version, then load the downloaded file via the "Select EPUB File" tab'
                 : `Direct scan download from ${activeWork.archiveUrl || 'Internet Archive'}`,
           },
         ]
@@ -147,10 +186,41 @@ export function EpubSourceModal({
     }
   };
 
-  const handleFetchUrl = async (urlToLoad: string) => {
+  const isHashError = (err: unknown): err is Error =>
+    err instanceof Error &&
+    (err.name === 'EpubHashMismatchError' || err.name === 'EpubHashVerificationError');
+
+  const handleFetchUrl = async (urlToLoad: string, options?: EpubHashOverrideOptions) => {
     const target = urlToLoad.trim();
     if (!target) {
       setStatusMessage({ type: 'error', text: 'Please enter a valid URL or path.' });
+      return;
+    }
+
+    // Remote EPUBs must come over HTTPS (a plain-http mirror could serve
+    // substituted bytes; the checksum pin is the backstop, not a reason
+    // to allow it). Local dev servers and relative paths stay allowed.
+    const isLocalHttp = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/|$)/i.test(target);
+    if (/^http:\/\//i.test(target) && !isLocalHttp) {
+      setStatusMessage({
+        type: 'error',
+        text: 'Refusing plain-http EPUB URL: use an https:// mirror (http is only allowed for localhost dev servers).',
+      });
+      return;
+    }
+    if (/^[a-z][a-z0-9+.-]*:/i.test(target) && !/^https:\/\//i.test(target) && !isLocalHttp) {
+      setStatusMessage({
+        type: 'error',
+        text: 'Unsupported URL scheme: use an https:// URL, an http://localhost dev server, or a relative path.',
+      });
+      return;
+    }
+
+    if (target.includes('gutenberg.org/ebooks/')) {
+      setStatusMessage({
+        type: 'error',
+        text: 'Project Gutenberg sends no CORS headers, so the EPUB cannot be fetched in-browser. Please open the link below in a new tab, download the EPUB (no images) edition — that is the canonical checksum pin; the with-images variant will checksum-mismatch — and select the downloaded file in "Option 2: Select Local File", where its SHA-256 checksum is verified.',
+      });
       return;
     }
 
@@ -168,15 +238,23 @@ export function EpubSourceModal({
       const ok = await onLoadFromUrl(
         target,
         selectedDuration,
-        selectedDuration === 'custom' ? inputCustomDays : undefined
+        selectedDuration === 'custom' ? inputCustomDays : undefined,
+        options
       );
       if (ok) {
         setStatusMessage({
           type: 'success',
-          text: `Successfully loaded EPUB and saved location in cookie (${getDurationLabel(
-            selectedDuration,
-            inputCustomDays
-          )})!`,
+          text: options?.allowHashMismatch
+            ? 'Loaded EPUB with checksum override: its SHA-256 does not match the canonical pin, so page/line coordinates may not line up.'
+            : activeWork.epubSha256
+              ? `Loaded EPUB; SHA-256 checksum matched the canonical pin. Saved location in cookie (${getDurationLabel(
+                  selectedDuration,
+                  inputCustomDays
+                )}).`
+              : `Successfully loaded EPUB and saved location in cookie (${getDurationLabel(
+                  selectedDuration,
+                  inputCustomDays
+                )})!`,
         });
         setTimeout(() => {
           onClose();
@@ -187,92 +265,181 @@ export function EpubSourceModal({
           text: 'Failed to fetch or parse EPUB from specified URL. Check CORS or URL validity.',
         });
       }
-    } catch (err: any) {
-      setStatusMessage({
-        type: 'error',
-        text: err?.message || 'Error fetching EPUB from URL.',
-      });
+    } catch (err: unknown) {
+      if (isHashError(err) && !options?.allowHashMismatch) {
+        // Fail closed: the book was not loaded. Offer the explicit
+        // override instead of silently accepting a different edition.
+        setPendingOverride({ kind: 'url', url: target, message: err.message });
+        setStatusMessage({ type: 'error', text: err.message });
+      } else {
+        setStatusMessage({
+          type: 'error',
+          text: err instanceof Error ? err.message : 'Error fetching EPUB from URL.',
+        });
+      }
     } finally {
       setLoading(false);
+    }
+  };
+
+  const loadLocalFile = async (
+    file: File,
+    computedSha256: string,
+    options?: EpubHashOverrideOptions
+  ) => {
+    const isMatch = Boolean(
+      activeWork.epubSha256 &&
+        computedSha256 &&
+        computedSha256.toLowerCase() === activeWork.epubSha256.toLowerCase()
+    );
+    const ok = await onSelectLocalFile(
+      file,
+      selectedDuration,
+      selectedDuration === 'custom' ? inputCustomDays : undefined,
+      options
+    );
+    if (ok) {
+      if (isMatch) {
+        setStatusMessage({
+          type: 'success',
+          text: `✅ Canonical edition checksum matched (SHA-256 ${computedSha256.slice(
+            0,
+            16
+          )}…). Loaded "${file.name}".`,
+        });
+      } else if (options?.allowHashMismatch) {
+        setStatusMessage({
+          type: 'info',
+          text: `⚠️ Loaded "${file.name}" with checksum override${
+            computedSha256 ? ` (SHA-256 ${computedSha256.slice(0, 16)}…)` : ' (checksum unavailable)'
+          }. This is not the pinned canonical edition, so page/line coordinates may not line up.`,
+        });
+      } else if (computedSha256) {
+        setStatusMessage({
+          type: 'info',
+          text: `ℹ️ Loaded "${file.name}" (SHA-256 ${computedSha256.slice(
+            0,
+            16
+          )}…). No canonical checksum pin is registered for this work, so the file was not checksum-checked against one.`,
+        });
+      } else {
+        setStatusMessage({
+          type: 'info',
+          text: `Loaded "${file.name}", but its SHA-256 checksum could not be computed in this browser, so the file was not checksum-checked.`,
+        });
+      }
+      setTimeout(() => {
+        onClose();
+      }, 1500);
     }
   };
 
   const handleFileInputChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
+    // Allow re-selecting the same file after cancelling an override.
+    e.target.value = '';
     if (!file) return;
 
     setLoading(true);
     setStatusMessage(null);
+    setPendingOverride(null);
     try {
-      // Calculate SHA-256 client-side using Web Crypto
+      // Calculate SHA-256 checksum client-side using Web Crypto. A plain
+      // checksum, not a signature: it can only show byte-identity with
+      // the pinned canonical file.
       let computedSha256 = '';
-      if (typeof window !== 'undefined' && window.crypto && window.crypto.subtle) {
-        try {
-          const buffer = await file.arrayBuffer();
-          const hashBuf = await window.crypto.subtle.digest('SHA-256', buffer);
-          const hashArr = Array.from(new Uint8Array(hashBuf));
-          computedSha256 = hashArr.map((b) => b.toString(16).padStart(2, '0')).join('');
-        } catch (hashErr) {
-          console.warn('Could not compute SHA-256:', hashErr);
+      let hashError: unknown = null;
+      try {
+        if (typeof window === 'undefined' || !window.crypto || !window.crypto.subtle) {
+          throw new Error('Web Crypto (crypto.subtle) is unavailable in this context');
+        }
+        const buffer = await file.arrayBuffer();
+        const hashBuf = await window.crypto.subtle.digest('SHA-256', buffer);
+        const hashArr = Array.from(new Uint8Array(hashBuf));
+        computedSha256 = hashArr.map((b) => b.toString(16).padStart(2, '0')).join('');
+      } catch (err) {
+        hashError = err;
+      }
+
+      if (activeWork.epubSha256) {
+        if (!computedSha256) {
+          const message =
+            `Could not compute this file's SHA-256 checksum` +
+            (hashError instanceof Error ? ` (${hashError.message})` : '') +
+            `, so it cannot be checked against the canonical edition checksum ` +
+            `(${activeWork.epubSha256.slice(0, 16)}…). The book was not loaded.`;
+          setPendingOverride({ kind: 'file', file, message });
+          setStatusMessage({ type: 'error', text: message });
+          return;
+        }
+        if (computedSha256.toLowerCase() !== activeWork.epubSha256.toLowerCase()) {
+          const message =
+            `EPUB checksum mismatch: "${file.name}" has SHA-256 ${computedSha256.slice(0, 16)}…, ` +
+            `which does not match the canonical edition checksum ${activeWork.epubSha256.slice(0, 16)}…. ` +
+            `It may be a different edition/variant, so page/line coordinates may not line up. ` +
+            `The book was not loaded.`;
+          setPendingOverride({ kind: 'file', file, message });
+          setStatusMessage({ type: 'error', text: message });
+          return;
         }
       }
 
-      const isMatch =
-        activeWork.epubSha256 && computedSha256
-          ? computedSha256.toLowerCase() === activeWork.epubSha256.toLowerCase()
-          : false;
-
-      const ok = await onSelectLocalFile(
-        file,
-        selectedDuration,
-        selectedDuration === 'custom' ? inputCustomDays : undefined
-      );
-
-      if (ok) {
-        if (isMatch) {
-          setStatusMessage({
-            type: 'success',
-            text: `✅ Verified Canonical Edition! Cryptographic SHA-256 matched (${computedSha256.slice(
-              0,
-              16
-            )}...). Loaded "${file.name}"!`,
-          });
-        } else if (computedSha256) {
-          setStatusMessage({
-            type: 'info',
-            text: `ℹ️ Loaded "${file.name}" (SHA-256: ${computedSha256.slice(
-              0,
-              16
-            )}...). Custom/alternate edition detected. Internal page anchors and chapters will be mapped.`,
-          });
-        } else {
-          setStatusMessage({
-            type: 'success',
-            text: `Loaded "${file.name}" and remembered in cookie (${getDurationLabel(
-              selectedDuration,
-              inputCustomDays
-            )})!`,
-          });
-        }
-        setTimeout(() => {
-          onClose();
-        }, 1500);
-      }
-    } catch (err: any) {
+      await loadLocalFile(file, computedSha256);
+    } catch (err: unknown) {
       setStatusMessage({
         type: 'error',
-        text: err?.message || 'Error parsing EPUB file.',
+        text: err instanceof Error ? err.message : 'Error parsing EPUB file.',
       });
     } finally {
       setLoading(false);
     }
   };
 
-  const isHashVerified = Boolean(
+  const confirmHashOverride = async () => {
+    const pending = pendingOverride;
+    if (!pending) return;
+    setPendingOverride(null);
+    if (pending.kind === 'url' && pending.url) {
+      await handleFetchUrl(pending.url, { allowHashMismatch: true });
+    } else if (pending.kind === 'file' && pending.file) {
+      setLoading(true);
+      try {
+        // Recompute for the status line; the service re-checks and the
+        // override flag is what lets it through.
+        let computedSha256 = '';
+        try {
+          const buffer = await pending.file.arrayBuffer();
+          const hashBuf = await window.crypto.subtle.digest('SHA-256', buffer);
+          computedSha256 = Array.from(new Uint8Array(hashBuf))
+            .map((b) => b.toString(16).padStart(2, '0'))
+            .join('');
+        } catch {
+          computedSha256 = '';
+        }
+        await loadLocalFile(pending.file, computedSha256, { allowHashMismatch: true });
+      } catch (err: unknown) {
+        setStatusMessage({
+          type: 'error',
+          text: err instanceof Error ? err.message : 'Error parsing EPUB file.',
+        });
+      } finally {
+        setLoading(false);
+      }
+    }
+  };
+
+  const isChecksumMatched = Boolean(
     isLoaded &&
       loadedSha256 &&
       activeWork.epubSha256 &&
       loadedSha256.toLowerCase() === activeWork.epubSha256.toLowerCase()
+  );
+
+  // Mirror links are https-only: a plain-http mirror could serve
+  // substituted bytes, and the checksum pin is a backstop, not a
+  // substitute for transport integrity.
+  const mirrorSources = (activeWork.alternateEpubUrls || []).filter((source) =>
+    source.url.startsWith('https://')
   );
 
   const previewCookie = {
@@ -305,7 +472,7 @@ export function EpubSourceModal({
             </div>
             <div>
               <h2 id="epub-modal-title" className="text-base sm:text-lg font-serif font-bold">
-                EPUB Source & Cryptographic Verification
+                EPUB Source & Checksum Verification
               </h2>
               <p className="text-xs opacity-75 font-mono">
                 {activeWork.title} &bull; Zero-Copyright Client Architecture
@@ -335,16 +502,30 @@ export function EpubSourceModal({
               </span>
             )}
 
-            {isLoaded && isHashVerified && (
+            {isLoaded && isChecksumMatched && (
               <span className="px-2 py-0.5 rounded bg-emerald-900/80 text-emerald-200 border border-emerald-400/50 font-mono text-[11px] flex items-center space-x-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                <span>Canonical Signature Verified</span>
+                <span>Canonical Checksum Matched</span>
               </span>
             )}
 
-            {isLoaded && loadedSha256 && !isHashVerified && (
+            {isLoaded && loadedSha256 && activeWork.epubSha256 && !isChecksumMatched && (
+              <span className="px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-500/40 font-mono text-[10px] flex items-center space-x-1">
+                <ShieldAlert className="w-3.5 h-3.5 text-amber-400" />
+                <span>Checksum differs from canonical pin (SHA-256: {loadedSha256.slice(0, 12)}…)</span>
+              </span>
+            )}
+
+            {isLoaded && loadedSha256 && !activeWork.epubSha256 && (
               <span className="px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-500/40 font-mono text-[10px] flex items-center space-x-1">
-                <span>SHA-256: {loadedSha256.slice(0, 12)}...</span>
+                <span>SHA-256: {loadedSha256.slice(0, 12)}… (no canonical pin registered)</span>
+              </span>
+            )}
+
+            {isLoaded && !loadedSha256 && (
+              <span className="px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-500/40 font-mono text-[10px] flex items-center space-x-1">
+                <ShieldAlert className="w-3.5 h-3.5 text-amber-400" />
+                <span>Checksum unavailable — file was not checksum-checked</span>
               </span>
             )}
           </div>
@@ -358,24 +539,62 @@ export function EpubSourceModal({
 
         {/* Modal Body */}
         <div className="flex-1 overflow-y-auto p-5 space-y-5">
-          {/* Method 1: Alternate Verified Mirrors & Download Links */}
-          {activeWork.alternateEpubUrls && activeWork.alternateEpubUrls.length > 0 && (
+          {/* Checksum override dialog: shown when a load was refused
+              because the SHA-256 checksum mismatched the canonical pin
+              (or could not be computed). Nothing loads until the user
+              explicitly confirms. */}
+          {pendingOverride && (
+            <div
+              role="alertdialog"
+              aria-label="Checksum mismatch override"
+              className="p-4 rounded-xl border border-amber-500/50 bg-amber-950/30 space-y-3"
+            >
+              <div className="flex items-center space-x-2 text-xs font-mono uppercase tracking-wider text-amber-400 font-semibold">
+                <ShieldAlert className="w-4 h-4" />
+                <span>Checksum Check Failed — Book Not Loaded</span>
+              </div>
+              <p className="text-xs opacity-90 leading-relaxed">{pendingOverride.message}</p>
+              <p className="text-[11px] opacity-75 leading-relaxed">
+                Loading anyway means annotations may anchor to the wrong pages/lines. Only
+                override if you know this edition&apos;s pagination matches.
+              </p>
+              <div className="flex items-center space-x-2">
+                <button
+                  type="button"
+                  onClick={confirmHashOverride}
+                  disabled={loading}
+                  className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-600 hover:bg-amber-500 disabled:opacity-50 text-white transition-colors cursor-pointer"
+                >
+                  Load anyway (checksum override)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setPendingOverride(null)}
+                  className="px-3 py-1.5 rounded-lg text-xs font-medium border border-inherit/40 hover:bg-inherit/40 transition-colors cursor-pointer"
+                >
+                  Cancel
+                </button>
+              </div>
+            </div>
+          )}
+          {/* Method 1: Download Mirrors & Alternate Links (https only) */}
+          {mirrorSources.length > 0 && (
             <div className="p-4 rounded-xl border border-cyan-500/30 bg-cyan-950/20 space-y-3">
               <div className="flex items-center justify-between">
                 <label className="flex items-center space-x-2 text-xs font-mono uppercase tracking-wider text-cyan-400 font-semibold">
                   <ExternalLink className="w-4 h-4" />
-                  <span>Verified Download Mirrors & Alternate Links</span>
+                  <span>Download Mirrors & Alternate Links</span>
                 </label>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-900/60 text-cyan-200 border border-cyan-400/30">
                   Zero-Copyright External Sourcing
                 </span>
               </div>
               <p className="text-xs opacity-80 leading-relaxed">
-                Because copyrighted book text is never hosted on WinnegansFake, download the EPUB from any of the verified mirrors below, then load the file via <strong>Option 2: Select Local File</strong>:
+                Because copyrighted book text is never hosted on WinnegansFake, download the EPUB from any of the mirrors below, then load the file via <strong>Option 2: Select Local File</strong>:
               </p>
 
               <div className="space-y-2 pt-1">
-                {activeWork.alternateEpubUrls.map((source: AlternateEpubSource, idx: number) => (
+                {mirrorSources.map((source: AlternateEpubSource, idx: number) => (
                   <div
                     key={idx}
                     className="p-3 rounded-lg border border-inherit/30 bg-black/40 hover:border-cyan-500/50 transition-all flex items-start justify-between gap-3 text-xs"
@@ -388,11 +607,20 @@ export function EpubSourceModal({
                             {source.type.replace('_', ' ')}
                           </span>
                         )}
-                        {source.sha256 && (
-                          <span className="px-1.5 py-0.5 rounded text-[10px] font-mono bg-emerald-950 text-emerald-300 border border-emerald-500/40">
-                            Exact SHA-256 Match
-                          </span>
-                        )}
+                        {source.sha256 &&
+                          activeWork.epubSha256 &&
+                          source.sha256.toLowerCase() === activeWork.epubSha256.toLowerCase() && (
+                            <span className="px-1.5 py-0.5 rounded text-[10px] font-mono bg-emerald-950 text-emerald-300 border border-emerald-500/40">
+                              Matches canonical SHA-256 checksum
+                            </span>
+                          )}
+                        {source.sha256 &&
+                          activeWork.epubSha256 &&
+                          source.sha256.toLowerCase() !== activeWork.epubSha256.toLowerCase() && (
+                            <span className="px-1.5 py-0.5 rounded text-[10px] font-mono bg-amber-950 text-amber-300 border border-amber-500/40">
+                              Checksum differs from canonical pin
+                            </span>
+                          )}
                       </div>
                       {source.note && (
                         <p className="text-[11px] opacity-75 mt-1 leading-snug">
@@ -438,14 +666,14 @@ export function EpubSourceModal({
           <div className="p-4 rounded-xl border border-indigo-500/30 bg-indigo-950/20 space-y-3">
             <label className="flex items-center space-x-2 text-xs font-mono uppercase tracking-wider text-indigo-400 font-semibold">
               <FolderOpen className="w-4 h-4" />
-              <span>Option 2: Select Local File on Disk (Instant Verification)</span>
+              <span>Option 2: Select Local File on Disk (Checksum Checked)</span>
             </label>
             <p className="text-xs opacity-75 leading-relaxed">
               Select an EPUB from your local drive (e.g.{' '}
               <code className="font-mono text-cyan-400">
                 data/{activeWork.epubFilename || `${activeWork.id}.epub`}
               </code>{' '}
-              or your Downloads folder). The browser will calculate its cryptographic SHA-256 hash using the Web Crypto API to verify calibration.
+              or your Downloads folder). The browser will calculate its SHA-256 checksum using the Web Crypto API and compare it with the canonical pin; a mismatch refuses the load unless you explicitly override. A checksum match only shows the file is byte-identical to the pinned edition — it is not a signature and does not prove who produced the file.
             </p>
             <input
               type="file"
@@ -473,24 +701,24 @@ export function EpubSourceModal({
             </div>
           </div>
 
-          {/* Cryptographic Signatures & Fingerprints Accordion */}
+          {/* Canonical Checksums Accordion */}
           <div className="p-4 rounded-xl border border-inherit/30 bg-inherit/30 space-y-3">
             <button
               type="button"
-              onClick={() => setShowSignatures(!showSignatures)}
+              onClick={() => setShowChecksums(!showChecksums)}
               className="w-full flex items-center justify-between text-xs font-mono uppercase tracking-wider text-emerald-400 font-semibold cursor-pointer"
             >
               <div className="flex items-center space-x-2">
                 <ShieldCheck className="w-4 h-4" />
-                <span>Canonical Cryptographic Signatures & Verification</span>
+                <span>Canonical Checksums (SHA-256 / MD5)</span>
               </div>
-              {showSignatures ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+              {showChecksums ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
             </button>
 
-            {showSignatures && (
+            {showChecksums && (
               <div className="space-y-3 pt-2 text-xs">
                 <p className="text-[11px] opacity-75 leading-relaxed">
-                  WinnegansFake verifies that your personal copy matches the exact page numbering and coordinate line mapping used by our scholarly annotations.
+                  These are plain checksums, not signatures: comparing your copy&apos;s SHA-256 against the pin shows whether it is byte-identical to the edition whose page numbering and coordinate line mapping our scholarly annotations use. It proves nothing about who produced the file.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-mono">

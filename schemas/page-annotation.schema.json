@@ -90,7 +90,8 @@
           "annotation_text": {
             "type": "string",
             "minLength": 10,
-            "description": "Critical analysis, motif breakdown, linguistic etymology, or literary gloss."
+            "maxLength": 2000,
+            "description": "Critical analysis, motif breakdown, linguistic etymology, or literary gloss. Capped at 2000 chars (corpus max at cap introduction: 876) to keep glosses gloss-sized and bound payload/abuse surface."
           },
           "categories": {
             "type": "array",

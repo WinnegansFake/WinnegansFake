@@ -23,32 +23,37 @@
     "startPage": 1,
     "endPage": 628,
     "firstTextPage": 3,
-    "firstTextPageFile": "EPUB/page_17.html"
+    "firstTextPageFile": "EPUB/page_17.html",
+    "canon": "Physical filing canon: Book I pp.1-216, II pp.217-399, III pp.400-590, IV pp.591-628 (divider pages filed with the following book), matching annotation dirs, works.ts and both validators. Scholarly text-start pages are 3/219/403/593 (textStartPage per book)."
   },
   "books": [
     {
       "book": 1,
       "chapters": 8,
-      "pageRange": "3\u2013216",
-      "viconianAge": "Theocratic / Divine Age (Parents, Thunder, The Fall)"
+      "pageRange": "1–216",
+      "viconianAge": "Theocratic / Divine Age (Parents, Thunder, The Fall)",
+      "textStartPage": 3
     },
     {
       "book": 2,
       "chapters": 4,
-      "pageRange": "219\u2013399",
-      "viconianAge": "Aristocratic / Heroic Age (Children, Games, Nightlessons, Pub)"
+      "pageRange": "217–399",
+      "viconianAge": "Aristocratic / Heroic Age (Children, Games, Nightlessons, Pub)",
+      "textStartPage": 219
     },
     {
       "book": 3,
       "chapters": 4,
-      "pageRange": "403\u2013590",
-      "viconianAge": "Democratic / Human Age (The People, Shaun, Inquest, Bedchamber)"
+      "pageRange": "400–590",
+      "viconianAge": "Democratic / Human Age (The People, Shaun, Inquest, Bedchamber)",
+      "textStartPage": 403
     },
     {
       "book": 4,
       "chapters": 1,
-      "pageRange": "593\u2013628",
-      "viconianAge": "Ricorso (Dawn, Resurrection, Anna Livia's Soliloquy)"
+      "pageRange": "591–628",
+      "viconianAge": "Ricorso (Dawn, Resurrection, Anna Livia's Soliloquy)",
+      "textStartPage": 593
     }
   ]
 }

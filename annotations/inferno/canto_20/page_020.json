@@ -23,8 +23,8 @@
     {
       "id": "020.19-reversed",
       "line_number": 19,
-      "target_phrase": "heads reversed",
-      "annotation_text": "Diviners walk with faces turned backward and tears running down their backs. Those who claimed to see ahead are denied forward sight, a precise reversal of their pretended knowledge.",
+      "target_phrase": "As God may let thee, Reader, gather fruit",
+      "annotation_text": "Heads reversed — Diviners walk with faces turned backward and tears running down their backs. Those who claimed to see ahead are denied forward sight, a precise reversal of their pretended knowledge.",
       "categories": [
         "contrapasso"
       ],
@@ -39,7 +39,7 @@
     {
       "id": "020.28-pity",
       "line_number": 28,
-      "target_phrase": "here pity lives when it is dead",
+      "target_phrase": "Here pity lives when it is wholly dead",
       "annotation_text": "Virgil rebukes Dante's tears: pity for divinely judged fraud would itself be impious. The line marks the pilgrim's hardening education in lower Hell.",
       "categories": [
         "virgil-and-guidance",
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "id": "020.40-amphiaraus",
-      "line_number": 40,
+      "id": "020.34-amphiaraus",
+      "line_number": 34,
       "target_phrase": "Amphiaraus",
       "annotation_text": "Amphiaraus, the seer swallowed by earth at Thebes, opens a catalogue mixing classical and recent diviners. Ancient prestige offers no exemption from the same twisted neck.",
       "categories": [
@@ -90,8 +90,8 @@
       ]
     },
     {
-      "id": "020.115-scot",
-      "line_number": 115,
+      "id": "020.116-scot",
+      "line_number": 116,
       "target_phrase": "Michael Scott",
       "annotation_text": "Michael Scott, astrologer at Frederick II's court, brings divination into Dante's recent intellectual world. Guido Bonatti and Asdente nearby show learned and artisanal forms of the same sin.",
       "categories": [

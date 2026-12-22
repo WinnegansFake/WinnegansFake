@@ -22,6 +22,13 @@ const ANNOTATIONS_DIR = path.join(REPO_ROOT, 'annotations');
 // Guardrail: Maximum characters permitted in target_phrase to prevent text leak
 const MAX_TARGET_PHRASE_LEN = 150;
 
+// Guardrail: Maximum characters permitted in annotation_text. Corpus max
+// at cap introduction was 876 chars; 2000 leaves >2x headroom while
+// keeping glosses gloss-sized. Mirrors schemas/page-annotation.schema.json
+// (the schema check alone would catch this; the explicit check gives a
+// clearer contributor-facing message).
+const MAX_ANNOTATION_TEXT_LEN = 2000;
+
 // Regex patterns for directory and file conventions
 const PAGE_FILE_PATTERN = /^page_(\d{3,4})\.json$/;
 const DIR_BOOK_PATTERN = /^book_([1-4])$/;
@@ -112,7 +119,7 @@ const NEUROMANCER_CHAPTER_PAGE_RANGES = {
   21: [261, 265],
   22: [266, 274],
   23: [275, 285],
-  24: [286, 292], // printed novel ends p.290; pp.291-292 are filed coda overflow (see PR notes)
+  24: [286, 290], // printed novel ends p.290; no pp.291-292 coda (former overflow annotations refiled to p.290)
 };
 
 /**
@@ -354,6 +361,15 @@ function validateFile(filePath, validator, schema) {
       errors.push(
         `target_phrase in '${relPath}' for ID '${annId}' exceeds maximum allowed length of ${MAX_TARGET_PHRASE_LEN} chars. ` +
           'Do NOT store full sentences or book passages (U.S. copyright protection).'
+      );
+    }
+
+    // annotation_text length cap
+    const annotationText = typeof ann.annotation_text === 'string' ? ann.annotation_text : '';
+    if (annotationText.length > MAX_ANNOTATION_TEXT_LEN) {
+      errors.push(
+        `annotation_text in '${relPath}' for ID '${annId}' exceeds maximum allowed length of ${MAX_ANNOTATION_TEXT_LEN} chars (${annotationText.length} chars). ` +
+          'Keep glosses concise; split long analysis across annotations or link a source.'
       );
     }
 

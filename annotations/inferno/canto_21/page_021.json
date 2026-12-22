@@ -21,13 +21,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "023.142"
+        "023.136"
       ]
     },
     {
-      "id": "021.16-pitch",
-      "line_number": 16,
-      "target_phrase": "boiling pitch",
+      "id": "021.17-pitch",
+      "line_number": 17,
+      "target_phrase": "boiling down below there a dense pitch",
       "annotation_text": "Barrators, who sold public office and justice, boil in pitch like shipyard caulkers' tar. Hidden dealings become a sticky black medium in which no one can surface cleanly.",
       "categories": [
         "contrapasso"
@@ -41,10 +41,10 @@
       ]
     },
     {
-      "id": "021.37-zita",
-      "line_number": 37,
-      "target_phrase": "Elder of Santa Zita",
-      "annotation_text": "A devil throws in a newly dead magistrate from Lucca, called by the saint of that city. Contemporary civic corruption arrives in Hell in real time, without waiting for history.",
+      "id": "021.38-zita",
+      "line_number": 38,
+      "target_phrase": "one of the elders of Saint Zita",
+      "annotation_text": "Elder of Santa Zita — A devil throws in a newly dead magistrate from Lucca, called by the saint of that city. Contemporary civic corruption arrives in Hell in real time, without waiting for history.",
       "categories": [
         "florentine-politics",
         "sinners-and-encounters"
@@ -74,13 +74,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "027.112"
+        "027.113"
       ]
     },
     {
-      "id": "021.106-brokenbridge",
-      "line_number": 106,
-      "target_phrase": "the bridge is broken",
+      "id": "021.108-brokenbridge",
+      "line_number": 108,
+      "target_phrase": "All shattered, at the bottom, the sixth arch",
       "annotation_text": "Malacoda claims a bridge fell at the Crucifixion earthquake and offers an escort instead. The lie tests whether Virgil's classical reason can read a Christian Hell that deceives.",
       "categories": [
         "virgil-and-guidance",
@@ -94,13 +94,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "023.142"
+        "023.136"
       ]
     },
     {
       "id": "021.139-signal",
       "line_number": 139,
-      "target_phrase": "he made a trumpet of his rear",
+      "target_phrase": "he had made a trumpet of his rump",
       "annotation_text": "The canto ends with a devil's obscene trumpet signal, dropping epic diction into farce. Dante's vernacular can encompass grotesque comedy without leaving theological seriousness behind.",
       "categories": [
         "vernacular-poetics"

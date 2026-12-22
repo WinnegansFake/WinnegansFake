@@ -5,9 +5,9 @@
   "page_number": 25,
   "annotations": [
     {
-      "id": "025.01-figs",
-      "line_number": 1,
-      "target_phrase": "making figs",
+      "id": "025.02-figs",
+      "line_number": 2,
+      "target_phrase": "Lifted his hands aloft with both the figs",
       "annotation_text": "Vanni raises both hands in an obscene fig gesture against God and is silenced by serpents. Blasphemy is the thieves' bolgia pushed to open rebellion, and it is immediately bound.",
       "categories": [
         "sinners-and-encounters",
@@ -42,8 +42,8 @@
       ]
     },
     {
-      "id": "025.49-fusion",
-      "line_number": 49,
+      "id": "025.68-fusion",
+      "line_number": 68,
       "target_phrase": "Agnello",
       "annotation_text": "Agnello and the serpent Cianfa fuse into a single ambiguous creature, neither man nor snake. Theft of identity is answered by loss of distinct human form.",
       "categories": [
@@ -61,7 +61,7 @@
     {
       "id": "025.79-exchange",
       "line_number": 79,
-      "target_phrase": "Buoso",
+      "target_phrase": "Even as a lizard, under the great scourge",
       "annotation_text": "Buoso and a serpent exchange shapes, man becoming reptile as reptile becomes man. Dante makes metamorphosis a circulation of stolen substance, endlessly unsettled.",
       "categories": [
         "contrapasso"
@@ -77,7 +77,7 @@
     {
       "id": "025.97-ovid",
       "line_number": 97,
-      "target_phrase": "Let Ovid be silent",
+      "target_phrase": "Be silent Ovid, of Cadmus and Arethusa",
       "annotation_text": "Dante tells Ovid and Lucan to be silent, claiming his transformations surpass classical metamorphosis. The vernacular poet openly competes with Latin epic authority.",
       "categories": [
         "vernacular-poetics",
@@ -94,8 +94,8 @@
     {
       "id": "025.140-florentines",
       "line_number": 140,
-      "target_phrase": "five Florentines",
-      "annotation_text": "The named thieves are Florentines, preparing the next canto's shame-filled apostrophe to Florence. Civic pride collapses when the city's citizens populate Hell's ditches.",
+      "target_phrase": "I’ll have Buoso run",
+      "annotation_text": "Five Florentines — The named thieves are Florentines, preparing the next canto's shame-filled apostrophe to Florence. Civic pride collapses when the city's citizens populate Hell's ditches.",
       "categories": [
         "florentine-politics"
       ],

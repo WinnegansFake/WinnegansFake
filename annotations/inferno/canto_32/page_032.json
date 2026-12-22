@@ -28,9 +28,9 @@
       ]
     },
     {
-      "id": "032.22-lake",
-      "line_number": 22,
-      "target_phrase": "frozen lake",
+      "id": "032.23-lake",
+      "line_number": 23,
+      "target_phrase": "underfoot a lake, that from the frost",
       "annotation_text": "Cocytus is a lake like glass, not fire, because treachery extinguishes love's warmth. Traitors are fixed at depths matching the bonds they betrayed.",
       "categories": [
         "infernal-topography",
@@ -45,8 +45,8 @@
       ]
     },
     {
-      "id": "032.40-caina",
-      "line_number": 40,
+      "id": "032.58-caina",
+      "line_number": 58,
       "target_phrase": "Caina",
       "annotation_text": "Caina, named for Cain, holds traitors to kin with heads above ice and teeth chattering. The Alberti brothers butt heads face to face, fraternal hatred made posture.",
       "categories": [
@@ -64,7 +64,7 @@
     {
       "id": "032.73-bocca",
       "line_number": 73,
-      "target_phrase": "Bocca degli Abati",
+      "target_phrase": "while we were advancing tow’rds the middle",
       "annotation_text": "Dante kicks Bocca, who betrayed Florence at Montaperti by cutting the standard-bearer's hand. The pilgrim's violence shows how far his pity has been schooled away.",
       "categories": [
         "florentine-politics",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "id": "032.97-hair",
-      "line_number": 97,
-      "target_phrase": "tore his hair",
+      "id": "032.104-hair",
+      "line_number": 104,
+      "target_phrase": "more than one shock of it had pulled out",
       "annotation_text": "Dante tears Bocca's hair to force his name, and another traitor betrays Bocca in turn. In Antenora, even naming follows the logic of betrayal.",
       "categories": [
         "sinners-and-encounters"
@@ -97,7 +97,7 @@
     {
       "id": "032.124-gnawing",
       "line_number": 124,
-      "target_phrase": "gnawing",
+      "target_phrase": "Already we had gone away from him",
       "annotation_text": "Two traitors frozen in one hole, one gnawing the other's skull, close the canto as a cliffhanger. Cannibal appetite introduces Ugolino's story of starvation and revenge.",
       "categories": [
         "sinners-and-encounters"

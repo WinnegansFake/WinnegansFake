@@ -23,12 +23,69 @@ function extractPageText(html: string): string {
   return combined
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+
+/** Roman numeral (I..XXXIV) to integer, or NaN. */
+function romanToInt(roman: string): number {
+  const vals: Record<string, number> = { I: 1, V: 5, X: 10, L: 50 };
+  let total = 0;
+  for (let i = 0; i < roman.length; i++) {
+    const cur = vals[roman[i]] || 0;
+    const next = vals[roman[i + 1]] || 0;
+    total += cur < next ? -cur : cur;
+  }
+  return total || NaN;
+}
+
+/**
+ * Canto number from a spine document's <title>/<h1>/<h2> heading
+ * (Gutenberg #1001: <title>Inferno: Canto XVII</title> and
+ * <h2>Inferno: Canto XVII</h2>). Headings only: the front-matter
+ * document lists every canto in its Contents links, and
+ * extractPageText() drops <h2> text entirely, which is why splitting
+ * the extracted text on "Canto <roman>" never fired.
+ */
+function cantoNumberFromHeadings(html: string): number {
+  const headings = html.match(/<(?:title|h1|h2)\b[^>]*>[\s\S]*?<\/(?:title|h1|h2)>/gi) || [];
+  for (const h of headings) {
+    const text = h.replace(/<[^>]+>/g, ' ');
+    const m = text.match(/\bCanto\s+([IVXL]+)\b/i);
+    if (m) return romanToInt(m[1].toUpperCase());
+  }
+  return NaN;
+}
+
+/**
+ * Verse lines of a canto document: each tercet is a <p> whose lines are
+ * separated by <br/>. Preserving the breaks keeps rendered line N equal
+ * to verse line N instead of a character-proportional approximation.
+ */
+function extractVerseLines(html: string): string[] {
+  const lines: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    for (const part of m[1].split(/<br\s*\/?>/i)) {
+      const text = part
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/&nbsp;/g, ' ')
+        .replace(/&quot;/g, '"')
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (text) lines.push(text);
+    }
+  }
+  return lines;
 }
 
 /**
@@ -437,10 +494,10 @@ export class NeuromancerPageMapper implements EpubPageMapper {
           const cleanText = chunkHtml
             .replace(/<[^>]+>/g, ' ')
             .replace(/&nbsp;/g, ' ')
-            .replace(/&amp;/g, '&')
             .replace(/&quot;/g, '"')
             .replace(/&lt;/g, '<')
             .replace(/&gt;/g, '>')
+            .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
             .replace(/\s+/g, ' ')
             .trim();
 
@@ -480,6 +537,23 @@ export class InfernoCantoMapper implements EpubPageMapper {
         if (text.length > 200) items.push({ href, text });
       } catch { continue; }
     }
+    // Primary: one spine document per canto, identified by its heading.
+    // Splitting the combined stripped text also split on the Contents
+    // summaries in the front matter, shifting every canto by two.
+    for (const href of spine) {
+      if (/toc|colophon|cover/i.test(href)) continue;
+      try {
+        const rawHtml = await archive.getText(href);
+        const canto = cantoNumberFromHeadings(rawHtml);
+        if (!(canto >= 1 && canto <= 34)) continue;
+        const verseLines = extractVerseLines(rawHtml);
+        if (verseLines.length >= 50) {
+          pageMap.set(canto, { href, text: verseLines.join('\n') });
+        }
+      } catch { continue; }
+    }
+    if (pageMap.size >= 30) return pageMap;
+    pageMap.clear();
     const combined = items.map((i) => i.text).join(' ');
     const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
       .map((t) => t.trim()).filter((t) => t.length > 200);

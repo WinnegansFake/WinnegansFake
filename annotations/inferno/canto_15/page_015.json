@@ -5,9 +5,9 @@
   "page_number": 15,
   "annotations": [
     {
-      "id": "015.22-dk01",
-      "line_number": 22,
-      "target_phrase": "one seized me by the hem",
+      "id": "015.23-dk01",
+      "line_number": 23,
+      "target_phrase": "some one I was recognised, who seized",
       "annotation_text": "A runner violent against nature grabs Dante's garment and peers at him. The group must keep moving, so conversation happens at pace.",
       "categories": [
         "sinners-and-encounters",
@@ -31,7 +31,7 @@
     {
       "id": "015.30-dk02",
       "line_number": 30,
-      "target_phrase": "Ser Brunetto, and are you here",
+      "target_phrase": "Are you here, Ser Brunetto",
       "annotation_text": "Brunetto Latini, Dante's mentor in rhetoric and civic writing, is greeted with reverent astonishment. Affection and condemnation coexist.",
       "categories": [
         "sinners-and-encounters",
@@ -49,7 +49,7 @@
     {
       "id": "015.55-dk03",
       "line_number": 55,
-      "target_phrase": "if thou follow thy star",
+      "target_phrase": "If thou thy star do follow",
       "annotation_text": "Brunetto prophesies glory and exile, urging Dante to hold his course despite Florence. A damned teacher still gives needed counsel.",
       "categories": [
         "florentine-politics",
@@ -69,7 +69,7 @@
     {
       "id": "015.82-dk04",
       "line_number": 82,
-      "target_phrase": "in my mind is fixed, and touches now my heart",
+      "target_phrase": "in my mind is fixed, and touches now",
       "annotation_text": "Dante recalls Brunetto's paternal image and teaching on making oneself eternal through work. Gratitude is stated fully, not retracted by his place.",
       "categories": [
         "vernacular-poetics",
@@ -84,9 +84,9 @@
       ]
     },
     {
-      "id": "015.106-dk05",
-      "line_number": 106,
-      "target_phrase": "Priscian goes with that sorry crowd",
+      "id": "015.109-dk05",
+      "line_number": 109,
+      "target_phrase": "Priscian goes yonder with that wretched crowd",
       "annotation_text": "Brunetto names scholars including Priscian and Francesco d'Accorso among his company. Learning does not exempt anyone from this ring.",
       "categories": [
         "sinners-and-encounters",
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "id": "015.124-dk06",
-      "line_number": 124,
-      "target_phrase": "like one who runs for the green cloth",
+      "id": "015.122-dk06",
+      "line_number": 122,
+      "target_phrase": "run for the Green Mantle",
       "annotation_text": "Brunetto rejoins his troop like a competitor for a prize cloth at Verona. The simile grants a last flash of energy and dignity.",
       "categories": [
         "sinners-and-encounters",

@@ -20,8 +20,9 @@ import {
   Cpu,
   Zap,
   RotateCw,
+  Flame,
 } from 'lucide-react';
-import { getAllWorks, FINNEGANS_WAKE, ULYSSES, NEUROMANCER } from '@/lib/constants';
+import { getAllWorks, FINNEGANS_WAKE, ULYSSES, NEUROMANCER, INFERNO } from '@/lib/constants';
 
 export const metadata = {
   title: 'Library Catalog | WinnegansFake Universal Digital Humanities',
@@ -175,6 +176,13 @@ export default function LibraryPage() {
                 >
                   <Terminal className="w-4 h-4 text-cyan-400" />
                   <span>Neuromancer Matrix Dossier</span>
+                </Link>
+                <Link
+                  href="/schemas/inferno"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-red-500/10 border border-red-500/30 text-red-300 hover:bg-red-500/20 text-sm font-medium transition-colors"
+                >
+                  <Flame className="w-4 h-4 text-red-400" />
+                  <span>Inferno Dossier & Doré Plates</span>
                 </Link>
               </div>
             </div>
@@ -565,6 +573,121 @@ export default function LibraryPage() {
                 </div>
               </div>
             </div>
+
+            {/* Inferno Card — hero engraving: Gustave Doré (1832–1883), Plate 8,
+                Canto III, the Gate of Hell (1861), public domain via Wikimedia Commons */}
+            <div className="rounded-2xl bg-slate-900/80 border border-red-500/40 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden shadow-2xl shadow-red-950/20 group hover:border-red-500/70 transition-all">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-red-500/5 rounded-full blur-3xl pointer-events-none" />
+
+              {/* Card Artwork Banner */}
+              <div className="-mx-6 -mt-6 sm:-mx-8 sm:-mt-8 mb-6 h-44 overflow-hidden relative">
+                <img
+                  src="/images/inferno-hero.jpg"
+                  alt="Dante's Inferno - Doré engraving of Dante and Virgil before the Gate of Hell"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
+                <div className="absolute top-3 left-3 bg-red-950/80 border border-red-500/40 text-red-300 font-mono text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                  Inf. I.1–XXXIV.139
+                </div>
+              </div>
+
+              <div className="space-y-6 relative z-10">
+                <div className="flex items-start justify-between">
+                  <div>
+                    <div className="flex items-center space-x-2 mb-1">
+                      <span className="text-xs font-mono uppercase tracking-wider text-red-400 font-semibold">
+                        Medieval Epic
+                      </span>
+                      <span className="bg-emerald-950/80 text-emerald-300 border border-emerald-500/40 text-[11px] px-2 py-0.5 rounded-full font-mono">
+                        Public Domain (1867)
+                      </span>
+                    </div>
+                    <h3 className="text-3xl font-serif font-black text-white group-hover:text-red-300 transition-colors">
+                      Dante&apos;s Inferno
+                    </h3>
+                    <p className="text-slate-400 text-sm">Dante Alighieri (c. 1314), trans. Longfellow (1867)</p>
+                  </div>
+                  <div className="w-12 h-12 rounded-xl bg-red-950/80 border border-red-500/30 flex items-center justify-center text-red-400 font-serif font-black text-xl">
+                    Inf.
+                  </div>
+                </div>
+
+                <p className="text-slate-300 text-sm leading-relaxed">
+                  The first canticle of the <em>Divine Comedy</em>: Virgil guides the pilgrim down
+                  through the nine circles, from the dark wood and the gate of &ldquo;All hope
+                  abandon&rdquo; to Lucifer frozen at the centre of the earth — indexed by canto and
+                  line, exactly as scholarship cites it.
+                </p>
+
+                {/* Specs Grid */}
+                <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-3 text-xs">
+                  <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800">
+                    <span className="text-slate-500 block">Structure</span>
+                    <span className="font-semibold text-slate-200">34 Cantos</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800">
+                    <span className="text-slate-500 block">Lines</span>
+                    <span className="font-semibold text-slate-200">4,720</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800">
+                    <span className="text-slate-500 block">Citation</span>
+                    <span className="font-mono text-red-400">Inf. 3.9</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800">
+                    <span className="text-slate-500 block">Status</span>
+                    <span className="font-semibold text-red-400 flex items-center space-x-1">
+                      <CheckCircle2 className="w-3 h-3" />
+                      <span>204 Notes</span>
+                    </span>
+                  </div>
+                </div>
+
+                {/* Registers preview */}
+                <div>
+                  <span className="text-xs text-slate-400 block mb-2 font-medium">
+                    8 Infernal Registers:
+                  </span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {INFERNO.registers.slice(0, 5).map((reg) => (
+                      <span
+                        key={reg.id}
+                        className="text-[11px] px-2 py-0.5 rounded-md bg-slate-800/80 text-slate-300 border border-slate-700/60"
+                      >
+                        {reg.name.split(' ')[0]} {reg.name.split(' ')[1] || ''}
+                      </span>
+                    ))}
+                    <span className="text-[11px] px-2 py-0.5 rounded-md bg-red-950/40 text-red-400 border border-red-500/20">
+                      +3 more
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Link */}
+              <div className="pt-6 border-t border-slate-800/80 mt-6 flex items-center justify-between">
+                <div className="flex items-center space-x-2 text-xs text-slate-400">
+                  <Globe className="w-4 h-4 text-emerald-400" />
+                  <span>Public Domain · Doré 1861</span>
+                </div>
+                <div className="flex items-center space-x-2">
+                  <Link
+                    href="/schemas/inferno"
+                    className="inline-flex items-center space-x-1 px-2.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-red-300 font-medium text-xs transition-colors border border-red-500/30"
+                  >
+                    <Flame className="w-3.5 h-3.5" />
+                    <span>Dossier</span>
+                  </Link>
+                  <Link
+                    href="/reader?work=inferno&page=1"
+                    className="inline-flex items-center space-x-2 px-3.5 py-2 rounded-lg bg-red-600 hover:bg-red-500 text-white font-medium text-sm transition-all shadow-lg shadow-red-950/40 hover:scale-[1.02]"
+                  >
+                    <span>Open Reader</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -652,7 +775,7 @@ export default function LibraryPage() {
               <h3 className="font-serif font-bold text-white text-base">Standard Coordinate System</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
                 Every passage maps to an immutable printed coordinate (<code className="text-emerald-400">PPP.LL</code>).
-                For <em>Finnegans Wake</em>, 1939 pagination (pp. 1–628). For <em>Ulysses</em>, 1922 first edition (pp. 1–732). For <em>Neuromancer</em>, Ace 1984 pagination (pp. 3–290).
+                For <em>Finnegans Wake</em>, 1939 pagination (pp. 1–628). For <em>Ulysses</em>, 1922 first edition (pp. 1–732). For <em>Neuromancer</em>, Ace 1984 pagination (pp. 3–290). For the <em>Inferno</em>, the poem&apos;s own coordinates: canto.line (<code className="text-red-400">Inf. 3.9</code>).
               </p>
             </div>
 

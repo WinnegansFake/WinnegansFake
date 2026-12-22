@@ -47,8 +47,8 @@
       ]
     },
     {
-      "id": "033.37-dream",
-      "line_number": 37,
+      "id": "033.26-dream",
+      "line_number": 26,
       "target_phrase": "dream",
       "annotation_text": "Ugolino dreams Ruggieri as huntsman with hounds pursuing a wolf and cubs. The dream translates factional politics into predation on a family.",
       "categories": [
@@ -66,7 +66,7 @@
     {
       "id": "033.67-tower",
       "line_number": 67,
-      "target_phrase": "tower of famine",
+      "target_phrase": "When we had come unto the fourth day, Gaddo",
       "annotation_text": "In the locked tower Ugolino's sons and grandsons die one by one and offer their flesh to their father. Dante insists the children are innocent, sharpening condemnation of Pisa.",
       "categories": [
         "sinners-and-encounters",
@@ -83,7 +83,7 @@
     {
       "id": "033.109-alberigo",
       "line_number": 109,
-      "target_phrase": "Friar Alberigo",
+      "target_phrase": "one of the wretches of the frozen crust",
       "annotation_text": "In Ptolomea, Alberigo, who murdered guests at table, begs Dante to clear ice from his eyes. Dante promises, learns his name, and refuses, calling rudeness courtesy to such a traitor.",
       "categories": [
         "contrapasso",
@@ -100,7 +100,7 @@
     {
       "id": "033.121-beforedeath",
       "line_number": 121,
-      "target_phrase": "soul falls into Hell before death",
+      "target_phrase": "now art thou, too, dead",
       "annotation_text": "Alberigo explains that guest-traitors' souls drop to Hell at once while demons animate their living bodies. Dante invents an undead category to mark betrayal of hospitality as already final.",
       "categories": [
         "theology-scholastic"

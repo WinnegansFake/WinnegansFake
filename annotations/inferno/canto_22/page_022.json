@@ -7,7 +7,7 @@
     {
       "id": "022.01-trumpets",
       "line_number": 1,
-      "target_phrase": "I have seen the horsemen moving camp",
+      "target_phrase": "I have erewhile seen horsemen moving camp",
       "annotation_text": "A catalogue of military signals ends by preferring the devils' rude trumpet. Warlike Florence and its factions are implicitly compared to this demonic troop.",
       "categories": [
         "vernacular-poetics",
@@ -27,7 +27,7 @@
     {
       "id": "022.31-ciampolo",
       "line_number": 31,
-      "target_phrase": "Ciampolo",
+      "target_phrase": "I saw, and still my heart doth shudder",
       "annotation_text": "Ciampolo of Navarre, caught by his hair, bargains by naming other barrators. Even in pitch, corrupt officials trade information for advantage, repeating their earthly habits.",
       "categories": [
         "sinners-and-encounters"
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "id": "022.123-dive",
-      "line_number": 123,
-      "target_phrase": "he dived down",
+      "id": "022.128-dive",
+      "line_number": 128,
+      "target_phrase": "the other one went under",
       "annotation_text": "Ciampolo tricks the Malebranche and dives back into pitch, out-frauding the fraud-police. Hell's devils are not omnipotent administrators but participants in deception.",
       "categories": [
         "contrapasso",
@@ -76,8 +76,8 @@
     {
       "id": "022.133-brawl",
       "line_number": 133,
-      "target_phrase": "Alichino and Calcabrina",
-      "annotation_text": "Two devils grapple and fall belimed into the pitch they guarded. The brawl turns punishment into slapstick and gives the poets their chance to slip away.",
+      "target_phrase": "Infuriate at the mockery, Calcabrina",
+      "annotation_text": "Alichino and Calcabrina — Two devils grapple and fall belimed into the pitch they guarded. The brawl turns punishment into slapstick and gives the poets their chance to slip away.",
       "categories": [
         "infernal-topography"
       ],
@@ -92,7 +92,7 @@
     {
       "id": "022.151-cooked",
       "line_number": 151,
-      "target_phrase": "well cooked",
+      "target_phrase": "in this manner busied did we leave them",
       "annotation_text": "The devils left cooking in pitch mirror the barrators they tormented. Dante closes the episode by letting tormentors taste their own element, if only briefly.",
       "categories": [
         "contrapasso"

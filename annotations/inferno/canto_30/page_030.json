@@ -24,7 +24,7 @@
     {
       "id": "030.25-schicchi",
       "line_number": 25,
-      "target_phrase": "Gianni Schicchi",
+      "target_phrase": "I beheld two shadows pale and naked",
       "annotation_text": "Gianni Schicchi impersonated a dead man to dictate a will, and Myrrha disguised herself to lie with her father. Both run biting like swine, personhood falsified into animal rage.",
       "categories": [
         "sinners-and-encounters",
@@ -41,7 +41,7 @@
     {
       "id": "030.49-adam",
       "line_number": 49,
-      "target_phrase": "Master Adam",
+      "target_phrase": "I saw one made in fashion of a lute",
       "annotation_text": "Master Adam, counterfeiter of Florentine florins, is dropsical and thirsty, his belly like a lute. False coin that should circulate value leaves its maker swollen and dry.",
       "categories": [
         "contrapasso",
@@ -72,8 +72,8 @@
       ]
     },
     {
-      "id": "030.97-sinon",
-      "line_number": 97,
+      "id": "030.98-sinon",
+      "line_number": 98,
       "target_phrase": "Sinon",
       "annotation_text": "Sinon of Troy, whose lies brought in the wooden horse, quarrels with Potiphar's wife, false accuser of Joseph. Falsifiers of words keep lying and accusing in Hell.",
       "categories": [
@@ -88,13 +88,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "026.52"
+        "026.56"
       ]
     },
     {
       "id": "030.130-rebuke30",
       "line_number": 130,
-      "target_phrase": "Virgil rebukes Dante",
+      "target_phrase": "In listening to them was I wholly fixed",
       "annotation_text": "Virgil sharply rebukes Dante for listening to the vulgar quarrel, and Dante burns with shame. Curiosity about base fraud must be disciplined before the descent to treachery.",
       "categories": [
         "virgil-and-guidance"

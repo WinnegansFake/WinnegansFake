@@ -22,9 +22,9 @@
       ]
     },
     {
-      "id": "024.25-climb",
-      "line_number": 25,
-      "target_phrase": "climb the ruined bridge",
+      "id": "024.19-climb",
+      "line_number": 19,
+      "target_phrase": "we came unto the ruined bridge",
       "annotation_text": "The ruined bridge forces a hard climb from hypocrites to thieves. Virgil urges Dante to conquer sloth with fame, turning physical ascent into moral discipline.",
       "categories": [
         "virgil-and-guidance",
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "id": "024.79-serpents",
-      "line_number": 79,
+      "id": "024.83-serpents",
+      "line_number": 83,
       "target_phrase": "serpents",
       "annotation_text": "Thieves run naked among serpents with hands bound behind them by snakes. Those who stole others' goods lose even control of their own bodies and shapes.",
       "categories": [
@@ -57,7 +57,7 @@
     {
       "id": "024.97-vanni",
       "line_number": 97,
-      "target_phrase": "Vanni Fucci",
+      "target_phrase": "at one who was upon our side",
       "annotation_text": "Vanni Fucci of Pistoia is bitten, burns to ash, and reforms like a phoenix. Regeneration here is not resurrection to glory but renewal for repeated punishment.",
       "categories": [
         "sinners-and-encounters",
@@ -71,14 +71,14 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "025.01"
+        "025.02"
       ]
     },
     {
       "id": "024.124-sacristy",
       "line_number": 124,
-      "target_phrase": "sacristy of Saint James",
-      "annotation_text": "Vanni confesses stealing sacred vessels from Pistoia's sacristy, a theft compounded by sacrilege and another man's blame. His shame at being found here fuels his malice toward Dante.",
+      "target_phrase": "A bestial life, and not a human, pleased me",
+      "annotation_text": "Sacristy of Saint James — Vanni confesses stealing sacred vessels from Pistoia's sacristy, a theft compounded by sacrilege and another man's blame. His shame at being found here fuels his malice toward Dante.",
       "categories": [
         "sinners-and-encounters",
         "theology-scholastic"
@@ -94,7 +94,7 @@
     {
       "id": "024.140-prophecy",
       "line_number": 140,
-      "target_phrase": "Whites and Blacks",
+      "target_phrase": "thou mayst not such a sight enjoy",
       "annotation_text": "Vanni prophesies Pistoia's Whites expelled, Florence's Blacks prevailing, and Dante's party suffering. A thief's spite becomes a vehicle for political foreknowledge Dante must endure.",
       "categories": [
         "florentine-politics"

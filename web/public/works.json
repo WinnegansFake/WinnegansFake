@@ -223,7 +223,7 @@
         "id": "sigla-archetypal",
         "name": "Sigla & Archetypal Characters",
         "category": "Genetic & Structural",
-        "description": "Joyce's Buffalo notebook sigla: \u2210 (HCE), \u0394 (ALP), \u228f (Shem), \u2290 (Shaun), \u22a3 (Issy), \u22a5 (Mamalujo), and S.",
+        "description": "Joyce's Buffalo notebook sigla: ∐ (HCE), Δ (ALP), ⊏ (Shem), ⊐ (Shaun), ⊣ (Issy), ⊥ (Mamalujo), and S.",
         "color": "rose",
         "badgeClass": "bg-rose-950/60 text-rose-300 border-rose-500/40",
         "icon": "Key"
@@ -232,7 +232,7 @@
         "id": "irish-mythology",
         "name": "Irish Mythology & Celtic Folklore",
         "category": "Cultural & Mythological",
-        "description": "Finn MacCool, Brian Boru, Tuatha D\u00e9 Danann, the Book of Kells, and Irish heroic sagas.",
+        "description": "Finn MacCool, Brian Boru, Tuatha Dé Danann, the Book of Kells, and Irish heroic sagas.",
         "color": "green",
         "badgeClass": "bg-green-950/60 text-green-300 border-green-500/40",
         "icon": "Crown"
@@ -408,7 +408,7 @@
         "title": "Telemachus",
         "subtitle": "Part I: The Telemachiad",
         "startPage": 1,
-        "endPage": 28,
+        "endPage": 27,
         "schemaDetails": {
           "time": "8:00 AM",
           "scene": "The Tower (Sandycove)",
@@ -425,8 +425,8 @@
         "number": 2,
         "title": "Nestor",
         "subtitle": "Part I: The Telemachiad",
-        "startPage": 29,
-        "endPage": 50,
+        "startPage": 28,
+        "endPage": 37,
         "schemaDetails": {
           "time": "10:00 AM",
           "scene": "The School (Dalkey)",
@@ -443,8 +443,8 @@
         "number": 3,
         "title": "Proteus",
         "subtitle": "Part I: The Telemachiad",
-        "startPage": 51,
-        "endPage": 70,
+        "startPage": 38,
+        "endPage": 52,
         "schemaDetails": {
           "time": "11:00 AM",
           "scene": "The Strand (Sandymount)",
@@ -461,7 +461,7 @@
         "number": 4,
         "title": "Calypso",
         "subtitle": "Part II: The Odyssey",
-        "startPage": 71,
+        "startPage": 53,
         "endPage": 94,
         "schemaDetails": {
           "time": "8:00 AM",
@@ -786,7 +786,7 @@
         "id": "irish-nationalism",
         "name": "Irish Nationalism & Politics",
         "category": "Historical & Political",
-        "description": "Parnell, the Citizen, Arthur Griffith, Sinn F\u00e9in, Fenianism, British imperial occupation, and Gaelic revival.",
+        "description": "Parnell, the Citizen, Arthur Griffith, Sinn Féin, Fenianism, British imperial occupation, and Gaelic revival.",
         "color": "emerald",
         "badgeClass": "bg-emerald-950/60 text-emerald-300 border-emerald-500/40",
         "icon": "Shield"
@@ -829,7 +829,7 @@
     "language": "en",
     "description": "William Gibson's Hugo, Nebula, and Philip K. Dick Award-winning masterpiece that pioneered cyberpunk, coined cyberspace, and mapped the matrix.",
     "isPublicDomain": false,
-    "copyrightNotice": "Copyright \u00a9 1984 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader.",
+    "copyrightNotice": "Copyright © 1984 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader.",
     "totalPages": 290,
     "startPage": 3,
     "divisionType": "part",
@@ -1277,13 +1277,23 @@
     "defaultEpubUrl": "https://www.gutenberg.org/ebooks/1001",
     "archiveId": "1001",
     "archiveUrl": "https://www.gutenberg.org/ebooks/1001",
-    "epubFilename": "inferno-longfellow.epub",
+    "epubFilename": "pg1001.epub",
+    "epubSha256": "156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac",
+    "epubMd5": "0a2f2e83f0e725467f6fca70da7bae1a",
+    "epubSizeBytes": 205998,
     "alternateEpubUrls": [
+      {
+        "label": "Project Gutenberg #1001 EPUB, no images (canonical checksum)",
+        "url": "https://www.gutenberg.org/ebooks/1001.epub.noimages",
+        "type": "direct_download",
+        "note": "The pinned canonical file (pg1001.epub). Gutenberg sends no CORS headers, so download it, then load the file via \"Select Local File\" — its SHA-256 checksum is verified against the pin.",
+        "sha256": "156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac"
+      },
       {
         "label": "Project Gutenberg #1001 (Longfellow Inferno)",
         "url": "https://www.gutenberg.org/ebooks/1001",
         "type": "landing_page",
-        "note": "Public-domain Longfellow translation; download the EPUB edition from this page"
+        "note": "Public-domain Longfellow translation; download the EPUB (no-images) edition from this page"
       },
       {
         "label": "Project Gutenberg #1004 (Complete Divine Comedy, Longfellow)",
@@ -1467,11 +1477,11 @@
         "id": "15",
         "number": 15,
         "title": "Canto XV: Brunetto Latini",
-        "subtitle": "Sodomites on the sand; Dante\u2019s old teacher",
+        "subtitle": "Sodomites on the sand; Dante’s old teacher",
         "startPage": 15,
         "endPage": 15,
         "schemaDetails": {
-          "scene": "Sodomites on the sand; Dante\u2019s old teacher",
+          "scene": "Sodomites on the sand; Dante’s old teacher",
           "lines": "124"
         }
       },
@@ -1503,11 +1513,11 @@
         "id": "18",
         "number": 18,
         "title": "Canto XVIII: Panderers and Flatterers",
-        "subtitle": "Malebolge, Bolgias 1-2: Jason, Tha\u00efs",
+        "subtitle": "Malebolge, Bolgias 1-2: Jason, Thaïs",
         "startPage": 18,
         "endPage": 18,
         "schemaDetails": {
-          "scene": "Malebolge, Bolgias 1-2: Jason, Tha\u00efs",
+          "scene": "Malebolge, Bolgias 1-2: Jason, Thaïs",
           "lines": "136"
         }
       },
@@ -1727,7 +1737,7 @@
         "id": "classical-mythology",
         "name": "Classical Mythology & Antiquity",
         "category": "Literary & Historical",
-        "description": "Virgil\u2019s Aeneid, Ovid, Lucan, Homer, and pagan figures (Charon, Minos, Cerberus, Geryon) baptized into Christian Hell.",
+        "description": "Virgil’s Aeneid, Ovid, Lucan, Homer, and pagan figures (Charon, Minos, Cerberus, Geryon) baptized into Christian Hell.",
         "color": "indigo",
         "badgeClass": "bg-indigo-950/60 text-indigo-300 border-indigo-500/40",
         "icon": "Landmark"
@@ -1736,7 +1746,7 @@
         "id": "theology-scholastic",
         "name": "Theology & Scholastic Philosophy",
         "category": "Religious & Philosophical",
-        "description": "Aquinas, Aristotle\u2019s Ethics, free will, grace, providence, and the moral taxonomy Virgil expounds in Canto XI.",
+        "description": "Aquinas, Aristotle’s Ethics, free will, grace, providence, and the moral taxonomy Virgil expounds in Canto XI.",
         "color": "purple",
         "badgeClass": "bg-purple-950/60 text-purple-300 border-purple-500/40",
         "icon": "Sparkles"
@@ -1745,7 +1755,7 @@
         "id": "florentine-politics",
         "name": "Florentine Politics & Exile",
         "category": "Historical & Political",
-        "description": "Guelfs and Ghibellines, Ciacco, Farinata, Brunetto, Boniface VIII, and Dante\u2019s exile foretold inside Hell.",
+        "description": "Guelfs and Ghibellines, Ciacco, Farinata, Brunetto, Boniface VIII, and Dante’s exile foretold inside Hell.",
         "color": "rose",
         "badgeClass": "bg-rose-950/60 text-rose-300 border-rose-500/40",
         "icon": "Building2"
@@ -1754,7 +1764,7 @@
         "id": "virgil-and-guidance",
         "name": "Virgil & Guidance",
         "category": "Narrative & Allegorical",
-        "description": "Reason guiding the pilgrim: Virgil\u2019s authority, limits, rebukes, tenderness, and the three blessed ladies behind him.",
+        "description": "Reason guiding the pilgrim: Virgil’s authority, limits, rebukes, tenderness, and the three blessed ladies behind him.",
         "color": "emerald",
         "badgeClass": "bg-emerald-950/60 text-emerald-300 border-emerald-500/40",
         "icon": "Compass"
@@ -1763,7 +1773,7 @@
         "id": "vernacular-poetics",
         "name": "Vernacular Poetics & Terza Rima",
         "category": "Linguistic & Stylistic",
-        "description": "Florentine vernacular, interlocking tercets, direct address to the reader, and Dante\u2019s claims for his poem.",
+        "description": "Florentine vernacular, interlocking tercets, direct address to the reader, and Dante’s claims for his poem.",
         "color": "sky",
         "badgeClass": "bg-sky-950/60 text-sky-300 border-sky-500/40",
         "icon": "Feather"
@@ -1772,7 +1782,7 @@
         "id": "sinners-and-encounters",
         "name": "Sinners & Encounters",
         "category": "Character & Narrative",
-        "description": "Named souls and their self-telling: Francesca, Farinata, Pier della Vigna, Ulysses, Ugolino, and the pilgrim\u2019s pity or scorn.",
+        "description": "Named souls and their self-telling: Francesca, Farinata, Pier della Vigna, Ulysses, Ugolino, and the pilgrim’s pity or scorn.",
         "color": "orange",
         "badgeClass": "bg-orange-950/60 text-orange-300 border-orange-500/40",
         "icon": "Users"

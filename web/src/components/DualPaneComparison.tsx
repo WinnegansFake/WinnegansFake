@@ -50,6 +50,9 @@ export function DualPaneComparison({
   const [secondaryLoading, setSecondaryLoading] = useState<boolean>(false);
   const [secondaryActiveLine, setSecondaryActiveLine] = useState<number | null>(null);
   const [primaryActiveLine, setPrimaryActiveLine] = useState<number | null>(null);
+  // Only the active (last clicked/focused) pane's player answers the 'R'
+  // shortcut; otherwise one keypress toggles both players at once.
+  const [activePane, setActivePane] = useState<'primary' | 'secondary'>('primary');
   const [activePreset, setActivePreset] = useState<'ouroboros' | 'intertextual' | 'custom'>(
     primaryPage === 3 || primaryPage === 628 ? 'ouroboros' : 'custom'
   );
@@ -194,7 +197,11 @@ export function DualPaneComparison({
       {/* Side-by-Side Viewport */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
         {/* ================= LEFT PANE (PRIMARY) ================= */}
-        <div className="wf-reader-viewport border border-slate-800 rounded-2xl p-5 shadow-xl space-y-4">
+        <div
+          className="wf-reader-viewport border border-slate-800 rounded-2xl p-5 shadow-xl space-y-4"
+          onClick={() => setActivePane('primary')}
+          onFocus={() => setActivePane('primary')}
+        >
           <div className="flex items-center justify-between pb-3 border-b border-slate-800">
             <div>
               <span className="text-[10px] font-mono text-emerald-400 uppercase font-bold tracking-wider">
@@ -243,6 +250,7 @@ export function DualPaneComparison({
                   }))
             }
             onActiveLineChange={setPrimaryActiveLine}
+            keyboardShortcutEnabled={activePane === 'primary'}
           />
 
           {/* Left Text / Lines View */}
@@ -285,7 +293,11 @@ export function DualPaneComparison({
         </div>
 
         {/* ================= RIGHT PANE (SECONDARY) ================= */}
-        <div className="wf-reader-viewport border border-slate-800 rounded-2xl p-5 shadow-xl space-y-4">
+        <div
+          className="wf-reader-viewport border border-slate-800 rounded-2xl p-5 shadow-xl space-y-4"
+          onClick={() => setActivePane('secondary')}
+          onFocus={() => setActivePane('secondary')}
+        >
           <div className="flex items-center justify-between pb-3 border-b border-slate-800">
             <div>
               <span className="text-[10px] font-mono text-sky-400 uppercase font-bold tracking-wider">
@@ -342,6 +354,7 @@ export function DualPaneComparison({
                 : `Line ${a.line_number}: ${a.annotation_text || ''}`,
             }))}
             onActiveLineChange={setSecondaryActiveLine}
+            keyboardShortcutEnabled={activePane === 'secondary'}
           />
 
           {/* Right Text / Annotations View */}

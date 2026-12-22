@@ -179,10 +179,17 @@
     },
     "edition": "Divine Comedy, Longfellow's Translation, Hell (Project Gutenberg #1001)",
     "epub": {
+        "checksums": {
+            "md5": "0a2f2e83f0e725467f6fca70da7bae1a",
+            "sha256": "156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac",
+            "size_bytes": 205998
+        },
         "completeComedyUrl": "https://www.gutenberg.org/ebooks/1004",
-        "filename": "inferno-longfellow.epub",
-        "note": "Public-domain Longfellow text. No canonical EPUB hash is recorded yet; download the EPUB edition from the Project Gutenberg page.",
-        "sourceUrl": "https://www.gutenberg.org/ebooks/1001"
+        "directUrl": "https://www.gutenberg.org/ebooks/1001.epub.noimages",
+        "filename": "pg1001.epub",
+        "note": "Public-domain Longfellow text. Canonical pin is the Project Gutenberg #1001 EPUB without images (pg1001.epub), hashed 2026-12-22; checksums are plain SHA-256/MD5 digests, not signatures. The with-images variant (pg1001-images.epub, sha256 d929bc8ad32fc3985e3ed6f6ce64a06be7ecb0c473c072e987c4b68d21c33cb7) will checksum-mismatch and needs the explicit load override. Gutenberg sends no CORS headers: download the file, then select it in the reader, where its checksum is verified.",
+        "sourceUrl": "https://www.gutenberg.org/ebooks/1001",
+        "variant": "noimages"
     },
     "id": "inferno",
     "pagination": {

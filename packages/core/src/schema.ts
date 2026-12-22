@@ -6,6 +6,7 @@
 export interface SchemaCustomizationOptions {
   maxTargetPhraseLength?: number;
   minAnnotationTextLength?: number;
+  maxAnnotationTextLength?: number;
   maxLinesPerPage?: number;
   maxPageNumber?: number;
 }
@@ -17,6 +18,10 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
   const {
     maxTargetPhraseLength = 150,
     minAnnotationTextLength = 10,
+    // Corpus max at cap introduction was 876 chars; 2000 keeps glosses
+    // gloss-sized while leaving >2x headroom. Mirrors
+    // schemas/page-annotation.schema.json.
+    maxAnnotationTextLength = 2000,
     maxLinesPerPage = 200,
     maxPageNumber = 2000,
   } = options;
@@ -97,6 +102,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
             annotation_text: {
               type: "string",
               minLength: minAnnotationTextLength,
+              maxLength: maxAnnotationTextLength,
               description: "Scholarly commentary, gloss, translation, or critical note."
             },
             categories: {

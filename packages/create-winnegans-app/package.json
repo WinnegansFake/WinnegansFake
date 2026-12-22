@@ -1,6 +1,6 @@
 {
   "name": "create-winnegans-app",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Scaffold a crowdsourced, zero-copyright digital humanities annotation platform for any literary library",
   "bin": {
     "create-winnegans-app": "./bin/index.js"

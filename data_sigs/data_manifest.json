@@ -1,6 +1,13 @@
 {
   "total_files": 1047,
   "generated_from": "data/",
+  "checksum_note": "Plain SHA-256 checksums, not signatures: a match shows byte-identity with the pinned edition, not provenance. Entries cover the extracted Finnegans Wake tree; canonical EPUB pins for all works are in canonical_epub_sha256 and data_sigs/SHA256SUMS.txt.",
+  "canonical_epub_sha256": {
+    "finneganswake00joycuoft.epub": "93f80a2bd54e7c804b7cd0e88553315e3ebdba449a8a08dc83cd3a8c0e00e773",
+    "ulysses00joyc_1.epub": "06872aca1d98b412c284c3c8b22afdb09757ec9c702523e3ee75941de5d2010e",
+    "neuromancer.epub": "d9126751d244b5299f683f527904eeb3883a3fb1e66eab4a3ee524bdbe98944f",
+    "pg1001.epub": "156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac"
+  },
   "files": [
     {
       "path": "EPUB/content.opf",
@@ -5224,8 +5231,8 @@
     },
     {
       "path": "Makefile",
-      "sha256": "c1d1f8f43da0c249f966d880f75818bf394129e79de1ebab912b591fda2209f2",
-      "size_bytes": 154
+      "sha256": "02b2e9682a9b778a2096904d153d39a5ee672d7b38cadf76d3c60c85f3071df4",
+      "size_bytes": 1808
     },
     {
       "path": "finneganswake00joycuoft.epub",

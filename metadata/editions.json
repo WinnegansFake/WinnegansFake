@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/editions.schema.json",
   "version": "1.0.0",
-  "description": "Cryptographically verified master catalog of canonical source EPUB editions hosted on Internet Archive.",
+  "description": "Checksum-pinned catalog of canonical source EPUB editions (plain SHA-256 checksums, not signatures).",
   "editions": [
     {
       "id": "ulysses",

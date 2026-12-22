@@ -51,7 +51,7 @@ export interface WorkDefinition {
   archiveId?: string; // e.g. "ulysses00joyc_1" or "finneganswake00joycuoft"
   archiveUrl?: string; // e.g. "https://archive.org/details/ulysses00joyc_1"
   epubFilename?: string; // e.g. "ulysses00joyc_1.epub"
-  epubSha256?: string; // SHA-256 digest of canonical archive scan EPUB
+  epubSha256?: string; // SHA-256 checksum pin of the canonical EPUB file (a checksum, not a signature: matching it proves byte-identity with the pinned file, not provenance)
   epubMd5?: string; // MD5 digest of canonical archive scan EPUB
   epubSizeBytes?: number; // File size in bytes
   calibreUuid?: string; // Calibre UUID if standard electronic release
@@ -1063,13 +1063,30 @@ export const INFERNO: WorkDefinition = {
   defaultEpubUrl: 'https://www.gutenberg.org/ebooks/1001',
   archiveId: '1001',
   archiveUrl: 'https://www.gutenberg.org/ebooks/1001',
-  epubFilename: 'inferno-longfellow.epub',
+  epubFilename: 'pg1001.epub',
+  // Canonical pin: Project Gutenberg #1001 EPUB *without* images
+  // (ebooks/1001.epub.noimages, served as cache/epub/1001/pg1001.epub),
+  // hashed 2026-12-22. The with-images variant (pg1001-images.epub,
+  // SHA-256 d929bc8ad32fc3985e3ed6f6ce64a06be7ecb0c473c072e987c4b68d21c33cb7)
+  // is a different file and will checksum-mismatch; loading it requires
+  // the explicit override. Gutenberg regenerates EPUBs occasionally, so
+  // a future re-download may also mismatch until this pin is refreshed.
+  epubSha256: '156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac',
+  epubMd5: '0a2f2e83f0e725467f6fca70da7bae1a',
+  epubSizeBytes: 205998,
   alternateEpubUrls: [
+    {
+      label: 'Project Gutenberg #1001 EPUB, no images (canonical checksum)',
+      url: 'https://www.gutenberg.org/ebooks/1001.epub.noimages',
+      type: 'direct_download',
+      note: 'The pinned canonical file (pg1001.epub). Gutenberg sends no CORS headers, so download it, then load the file via "Select Local File" — its SHA-256 checksum is verified against the pin.',
+      sha256: '156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac',
+    },
     {
       label: 'Project Gutenberg #1001 (Longfellow Inferno)',
       url: 'https://www.gutenberg.org/ebooks/1001',
       type: 'landing_page',
-      note: 'Public-domain Longfellow translation; download the EPUB edition from this page',
+      note: 'Public-domain Longfellow translation; download the EPUB (no-images) edition from this page',
     },
     {
       label: 'Project Gutenberg #1004 (Complete Divine Comedy, Longfellow)',

@@ -32,9 +32,9 @@
       ]
     },
     {
-      "id": "026.25-fireflies",
-      "line_number": 25,
-      "target_phrase": "fireflies",
+      "id": "026.29-fireflies",
+      "line_number": 29,
+      "target_phrase": "Seeth the glow-worms down along the valley",
       "annotation_text": "Evil counsellors move as flames like fireflies in a valley at dusk, beautiful and innumerable. Fraudulent counsel, once hidden in courts, now hides the counsellor inside fire.",
       "categories": [
         "infernal-topography",
@@ -49,8 +49,8 @@
       ]
     },
     {
-      "id": "026.52-doubleflame",
-      "line_number": 52,
+      "id": "026.56-doubleflame",
+      "line_number": 56,
       "target_phrase": "Ulysses and Diomed",
       "annotation_text": "Ulysses and Diomedes share a forked flame for the horse, Achilles' recruitment, and the Palladium theft. Joint fraud binds them as joint anger bound them in war.",
       "categories": [
@@ -68,7 +68,7 @@
     {
       "id": "026.79-virgilspeaks",
       "line_number": 79,
-      "target_phrase": "Virgil",
+      "target_phrase": "O ye, who are twofold within one fire",
       "annotation_text": "Virgil insists on speaking to the Greeks because they might disdain Dante's speech. Classical decorum still governs access to classical heroes, even in Hell.",
       "categories": [
         "virgil-and-guidance",
@@ -102,7 +102,7 @@
     {
       "id": "026.125-oarswings",
       "line_number": 125,
-      "target_phrase": "we made wings of our oars",
+      "target_phrase": "We of the oars made wings for our mad flight",
       "annotation_text": "Oars become wings for the mad flight beyond Hercules' pillars toward the mountain of Purgatory. Desire for experience, unguided by grace, ends in shipwreck within sight of salvation.",
       "categories": [
         "classical-mythology",
