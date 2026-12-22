@@ -95,13 +95,19 @@ export function GithubPrModal({
   const [copiedLink, setCopiedLink] = useState<boolean>(false);
   const [copiedJson, setCopiedJson] = useState<boolean>(false);
 
-  // Initialize saved token & metadata when modal opens
-  useEffect(() => {
+  // Initialize saved token & metadata when modal opens (adjust during
+  // render per React docs, rather than in an effect). Keyed by the
+  // annotation being submitted so re-renders while open don't clobber edits.
+  const openSyncKey = isOpen
+    ? `open:${pageNumber}:${annotation.id}:${activeWork.id}`
+    : 'closed';
+  const [prevOpenSyncKey, setPrevOpenSyncKey] = useState<string>('closed');
+  if (openSyncKey !== prevOpenSyncKey) {
+    setPrevOpenSyncKey(openSyncKey);
     if (isOpen) {
       const savedToken = getSavedGithubToken();
       const savedUser = getSavedGithubUser();
       const freshMeta = generateDefaultPrMetadata(pageNumber, annotation, activeWork);
-
 
       setBranchName(freshMeta.branchName);
       setPrTitle(freshMeta.prTitle);
@@ -117,25 +123,34 @@ export function GithubPrModal({
           setCurrentUser(savedUser);
           setActiveStep('review');
         } else {
-          // Verify saved token
           setIsVerifying(true);
-          verifyGithubToken(savedToken)
-            .then((u) => {
-              setCurrentUser(u);
-              saveGithubToken(savedToken, true, u);
-              setActiveStep('review');
-            })
-            .catch((err) => {
-              setAuthError(err.message);
-              setActiveStep('auth');
-            })
-            .finally(() => setIsVerifying(false));
         }
       } else {
         setActiveStep('auth');
       }
     }
-  }, [isOpen, pageNumber, annotation]);
+  }
+
+  // Verify a saved token that has no cached user profile (async only).
+  useEffect(() => {
+    if (!isOpen) return;
+    const savedToken = getSavedGithubToken();
+    const savedUser = getSavedGithubUser();
+    if (savedToken && !savedUser) {
+      verifyGithubToken(savedToken)
+        .then((u) => {
+          setCurrentUser(u);
+          saveGithubToken(savedToken, true, u);
+          setActiveStep('review');
+        })
+        .catch((err: unknown) => {
+          setAuthError(err instanceof Error ? err.message : 'Token verification failed.');
+          setActiveStep('auth');
+        })
+        .finally(() => setIsVerifying(false));
+    }
+    // Runs once per open/annotation, matching openSyncKey above.
+  }, [isOpen, openSyncKey]);
 
   if (!isOpen) return null;
 
@@ -157,8 +172,8 @@ export function GithubPrModal({
       setCurrentUser(user);
       saveGithubToken(tokenInput.trim(), rememberToken, user);
       setActiveStep('review');
-    } catch (err: any) {
-      setAuthError(err.message || 'Token verification failed.');
+    } catch (err: unknown) {
+      setAuthError(err instanceof Error ? err.message : 'Token verification failed.');
     } finally {
       setIsVerifying(false);
     }
@@ -210,11 +225,11 @@ export function GithubPrModal({
       if (onPrCreated) {
         onPrCreated(result.prUrl, result.prNumber);
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       setSubmissionStatus({
         step: 'error',
         message: 'Pull Request submission failed.',
-        details: err.message || 'An unexpected error occurred while communicating with GitHub.',
+        details: err instanceof Error ? err.message : 'An unexpected error occurred while communicating with GitHub.',
       });
     }
   };

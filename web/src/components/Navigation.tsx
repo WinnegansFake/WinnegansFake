@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
@@ -64,11 +64,13 @@ export function Navigation() {
   const { bookmarks, setShowBookmarksModal } = useBookmarks();
   const { openSearch } = useSearch();
 
-  // Close mobile menu on route change
-  useEffect(() => {
+  // Close mobile menu on route change (adjust during render, not an effect)
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
     setMobileMenuOpen(false);
     setOpenDropdown(null);
-  }, [pathname]);
+  }
 
   const navSections: NavSection[] = [
     {

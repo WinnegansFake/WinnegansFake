@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {
   BookOpen,
@@ -190,14 +190,14 @@ export function DissertationViewer({ content, dissertation }: DissertationViewer
     return content.trim().split(/\s+/).length;
   }, [content]);
 
-  const markdownComponents = useMemo(() => ({
-    h1: ({ node, ...props }: any) => (
+  const markdownComponents = useMemo<Components>(() => ({
+    h1: ({ node, ...props }) => (
       <h1
         className="text-2xl sm:text-3xl font-serif font-bold text-white border-b border-slate-800 pb-3 mt-8 mb-4 tracking-tight"
         {...props}
       />
     ),
-    h2: ({ node, children, ...props }: any) => {
+    h2: ({ node, children, ...props }) => {
       const text = String(children);
       const id = text
         .toLowerCase()
@@ -213,7 +213,7 @@ export function DissertationViewer({ content, dissertation }: DissertationViewer
         </h2>
       );
     },
-    h3: ({ node, children, ...props }: any) => {
+    h3: ({ node, children, ...props }) => {
       const text = String(children);
       const id = text
         .toLowerCase()
@@ -229,36 +229,36 @@ export function DissertationViewer({ content, dissertation }: DissertationViewer
         </h3>
       );
     },
-    h4: ({ node, ...props }: any) => (
+    h4: ({ node, ...props }) => (
       <h4
         className="text-base font-serif font-semibold text-slate-200 mt-4 mb-2"
         {...props}
       />
     ),
-    p: ({ node, ...props }: any) => (
+    p: ({ node, ...props }) => (
       <p className="mb-4 leading-relaxed text-slate-300" {...props} />
     ),
-    blockquote: ({ node, ...props }: any) => (
+    blockquote: ({ node, ...props }) => (
       <blockquote
         className="border-l-4 border-emerald-500/60 pl-4 py-1.5 my-4 bg-slate-950/60 rounded-r-lg italic text-slate-300 font-serif"
         {...props}
       />
     ),
-    table: ({ node, ...props }: any) => (
+    table: ({ node, ...props }) => (
       <div className="overflow-x-auto my-6 border border-slate-800 rounded-xl">
         <table className="w-full text-left border-collapse text-xs sm:text-sm" {...props} />
       </div>
     ),
-    thead: ({ node, ...props }: any) => (
+    thead: ({ node, ...props }) => (
       <thead className="bg-slate-950 text-emerald-400 font-mono text-xs border-b border-slate-800" {...props} />
     ),
-    th: ({ node, ...props }: any) => (
+    th: ({ node, ...props }) => (
       <th className="p-3 font-semibold tracking-wider" {...props} />
     ),
-    td: ({ node, ...props }: any) => (
+    td: ({ node, ...props }) => (
       <td className="p-3 border-b border-slate-800/60 text-slate-300 align-top" {...props} />
     ),
-    code: ({ node, className, children, ...props }: any) => {
+    code: ({ node, className, children, ...props }) => {
       return (
         <code
           className="font-mono text-xs bg-slate-950 text-emerald-300 px-1.5 py-0.5 rounded border border-slate-800"
@@ -268,29 +268,29 @@ export function DissertationViewer({ content, dissertation }: DissertationViewer
         </code>
       );
     },
-    pre: ({ node, ...props }: any) => (
+    pre: ({ node, ...props }) => (
       <pre
         className="p-4 rounded-xl bg-slate-950 border border-slate-800 overflow-x-auto my-4 text-xs font-mono text-slate-200"
         {...props}
       />
     ),
-    ul: ({ node, ...props }: any) => (
+    ul: ({ node, ...props }) => (
       <ul className="list-disc pl-5 space-y-1.5 my-3" {...props} />
     ),
-    ol: ({ node, ...props }: any) => (
+    ol: ({ node, ...props }) => (
       <ol className="list-decimal pl-5 space-y-1.5 my-3" {...props} />
     ),
-    hr: ({ node, ...props }: any) => (
+    hr: ({ node, ...props }) => (
       <hr className="border-slate-800 my-8" {...props} />
     ),
-    a: ({ node, ...props }: any) => (
+    a: ({ node, ...props }) => (
       <a
         className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 transition-colors"
         {...props}
       />
     ),
-    img: ({ node, src, alt, ...props }: any) => {
-      let resolvedSrc = src || '';
+    img: ({ node, src, alt, ...props }) => {
+      let resolvedSrc = typeof src === 'string' ? src : '';
       if (resolvedSrc.startsWith('figures/')) {
         resolvedSrc = `${getBasePath()}/${resolvedSrc}`;
       } else if (resolvedSrc.startsWith('/figures/')) {

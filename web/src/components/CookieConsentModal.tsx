@@ -171,7 +171,7 @@ export function CookieConsentModal() {
             onClick={() => dismissCookiePrompt()}
             className="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-medium text-slate-400 hover:text-white hover:bg-slate-800 border border-transparent transition-all"
           >
-            Don't Save (Session Temporary)
+            Don&apos;t Save (Session Temporary)
           </button>
           <button
             type="button"

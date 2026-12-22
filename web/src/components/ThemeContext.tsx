@@ -6,7 +6,7 @@ import React, {
   useState,
   useEffect,
   useCallback,
-  useRef,
+  useSyncExternalStore,
   ReactNode,
 } from 'react';
 import {
@@ -51,18 +51,24 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [overrides, setOverrides] = useState<CustomThemeOverrides>({});
   const [hasStoredCookie, setHasStoredCookie] = useState<boolean>(false);
   const [storedCookieDuration, setStoredCookieDuration] = useState<CookieDuration | null>(null);
-  const [isMounted, setIsMounted] = useState<boolean>(false);
+  // false during SSR/hydration, true once mounted on the client.
+  const isMounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
 
   // Cookie Prompt Modal State
   const [pendingCookieChange, setPendingCookieChange] = useState<boolean>(false);
   const [proposedThemeId, setProposedThemeId] = useState<string | null>(null);
   const [proposedOverrides, setProposedOverrides] = useState<CustomThemeOverrides | null>(null);
 
-  const initialMountDone = useRef<boolean>(false);
-
-  // Load from cookie or local state on mount
-  useEffect(() => {
-    setIsMounted(true);
+  // Load from cookie on mount. Cookies are client-only, so this runs as a
+  // one-time render adjustment on the first mounted render; the effect
+  // below then applies the resulting theme variables to the document.
+  const [themeHydrated, setThemeHydrated] = useState<boolean>(false);
+  if (isMounted && !themeHydrated) {
+    setThemeHydrated(true);
     const cookieData = readThemeCookie();
     if (cookieData && cookieData.themeId) {
       setThemeId(cookieData.themeId);
@@ -71,20 +77,13 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       if (cookieData.overrides) {
         setOverrides(cookieData.overrides);
       }
-      const theme = getThemeById(cookieData.themeId);
-      applyThemeVariables({ theme, overrides: cookieData.overrides });
-    } else {
-      const defaultTheme = getThemeById(DEFAULT_THEME_ID);
-      applyThemeVariables({ theme: defaultTheme });
     }
-    initialMountDone.current = true;
-  }, []);
+  }
 
   const currentTheme = getThemeById(themeId);
 
-  // Apply CSS variables when theme or overrides change
+  // Apply CSS variables on mount and when theme or overrides change
   useEffect(() => {
-    if (!initialMountDone.current) return;
     applyThemeVariables({ theme: currentTheme, overrides });
   }, [currentTheme, overrides]);
 

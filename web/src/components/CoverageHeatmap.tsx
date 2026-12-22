@@ -65,8 +65,8 @@ export function CoverageHeatmap() {
         if (!res.ok) throw new Error(`HTTP error ${res.status}`);
         const json: CoverageMatrixData = await res.json();
         setData(json);
-      } catch (err: any) {
-        setError(err.message || 'Failed to load coverage matrix');
+      } catch (err: unknown) {
+        setError(err instanceof Error ? err.message : 'Failed to load coverage matrix');
       } finally {
         setLoading(false);
       }

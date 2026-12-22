@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { AnnotationItem } from '@/types/annotations';
 import { Save, Trash2, X, AlertCircle, CheckCircle2, GitPullRequest } from 'lucide-react';
 import { GithubPrModal } from './GithubPrModal';
@@ -29,21 +29,22 @@ export function InlineEditor({
   const [categoriesStr, setCategoriesStr] = useState(annotation.categories.join(', '));
   const [crossRefsStr, setCrossRefsStr] = useState((annotation.cross_references || []).join(', '));
   const [sourcesStr, setSourcesStr] = useState((annotation.sources || []).join('\n'));
-  const [contributorsStr, setContributorsStr] = useState(annotation.contributors.join(', '));
+  const [contributorsStr, setContributorsStr] = useState(() => {
+    const joined = annotation.contributors.join(', ');
+    // Auto-populate contributor if GitHub user is authenticated. The editor
+    // only mounts after a user action, so reading storage here is safe.
+    if (isNew && !joined.trim()) {
+      const user = getSavedGithubUser();
+      if (user) return user.login;
+    }
+    return joined;
+  });
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   // GitHub PR modal states
   const [prModalOpen, setPrModalOpen] = useState(false);
   const [pendingPrItem, setPendingPrItem] = useState<AnnotationItem | null>(null);
-
-  // Auto-populate contributor if GitHub user is authenticated
-  useEffect(() => {
-    const user = getSavedGithubUser();
-    if (user && isNew && !contributorsStr.trim()) {
-      setContributorsStr(user.login);
-    }
-  }, [isNew, contributorsStr]);
 
   const validateAndConstructItem = (): AnnotationItem | null => {
     setError(null);
@@ -117,8 +118,8 @@ export function InlineEditor({
     setSaving(true);
     try {
       await onSave(updatedItem);
-    } catch (err: any) {
-      setError(err.message || 'Failed to save annotation.');
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Failed to save annotation.');
     } finally {
       setSaving(false);
     }

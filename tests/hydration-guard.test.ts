@@ -23,12 +23,15 @@ describe('SSR Hydration Safety & Guard Suite', () => {
     expect(fs.existsSync(themeContextPath)).toBe(true);
     const themeContextSrc = fs.readFileSync(themeContextPath, 'utf8');
 
-    // Must declare isMounted in context interface and state
+    // Must declare isMounted in context interface
     expect(themeContextSrc).toContain('isMounted: boolean');
-    expect(themeContextSrc).toMatch(/const\s*\[\s*isMounted\s*,\s*setIsMounted\s*\]\s*=\s*useState<\s*boolean\s*>\(\s*false\s*\)/);
-    
-    // Must set isMounted to true inside useEffect after client mount
-    expect(themeContextSrc).toMatch(/useEffect\(\s*\(\)\s*=>\s*\{[^}]*setIsMounted\(\s*true\s*\)/s);
+
+    // Must derive isMounted via useSyncExternalStore: false for the server
+    // snapshot (SSR/hydration) and true once mounted on the client. This
+    // replaced the useState+useEffect pattern, which the react-hooks
+    // set-state-in-effect lint rule rejects.
+    expect(themeContextSrc).toMatch(/const\s+isMounted\s*=\s*useSyncExternalStore\(/);
+    expect(themeContextSrc).toMatch(/useSyncExternalStore\(\s*\(\)\s*=>\s*\(\)\s*=>\s*\{\},\s*\(\)\s*=>\s*true,\s*\(\)\s*=>\s*false\s*\)/s);
   });
 
   it('verifies ThemeSwitcher guards SSR button text and styling with isMounted', () => {

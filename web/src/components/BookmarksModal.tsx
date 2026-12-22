@@ -55,11 +55,16 @@ export function BookmarksModal({
   const [copiedNotification, setCopiedNotification] = useState<string | null>(null);
   const [showCookieDetails, setShowCookieDetails] = useState<boolean>(false);
 
-  React.useEffect(() => {
+  // Reset the work filter to the current work whenever the modal opens or
+  // the current work changes (adjust during render, not an effect).
+  const [prevWorkSyncKey, setPrevWorkSyncKey] = useState<string | null>(null);
+  const workSyncKey = `${showBookmarksModal ? 'open' : 'closed'}:${currentWorkId ?? ''}`;
+  if (workSyncKey !== prevWorkSyncKey) {
+    setPrevWorkSyncKey(workSyncKey);
     if (currentWorkId) {
       setWorkFilter(currentWorkId);
     }
-  }, [currentWorkId, showBookmarksModal]);
+  }
 
   if (!showBookmarksModal) return null;
 

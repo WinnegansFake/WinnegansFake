@@ -84,21 +84,37 @@ export default function ContributePage() {
   const [authError, setAuthError] = useState<string | null>(null);
   const [authSuccess, setAuthSuccess] = useState<string | null>(null);
 
-  React.useEffect(() => {
+  // Hydrate saved credentials after mount (localStorage is client-only, so
+  // the server render must start empty). Adjusting state during the first
+  // client render avoids a cascading effect render.
+  const isMounted = React.useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
+  const [credentialsHydrated, setCredentialsHydrated] = useState(false);
+  if (isMounted && !credentialsHydrated) {
+    setCredentialsHydrated(true);
     const saved = getSavedGithubToken();
     const user = getSavedGithubUser();
     if (saved) {
       setTokenInput(saved);
       if (user) {
         setCurrentUser(user);
-      } else {
-        verifyGithubToken(saved)
-          .then((u) => {
-            setCurrentUser(u);
-            saveGithubToken(saved, true, u);
-          })
-          .catch(() => {});
       }
+    }
+  }
+
+  React.useEffect(() => {
+    const saved = getSavedGithubToken();
+    const user = getSavedGithubUser();
+    if (saved && !user) {
+      verifyGithubToken(saved)
+        .then((u) => {
+          setCurrentUser(u);
+          saveGithubToken(saved, true, u);
+        })
+        .catch(() => {});
     }
   }, []);
 
@@ -113,8 +129,8 @@ export default function ContributePage() {
       setCurrentUser(user);
       saveGithubToken(tokenInput.trim(), rememberToken, user);
       setAuthSuccess(`Authenticated as @${user.login}! In-browser Pull Request submissions are now unlocked across the Interactive Reader.`);
-    } catch (err: any) {
-      setAuthError(err.message || 'Verification failed.');
+    } catch (err: unknown) {
+      setAuthError(err instanceof Error ? err.message : 'Verification failed.');
     } finally {
       setIsVerifying(false);
     }

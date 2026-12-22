@@ -188,10 +188,10 @@ export function EpubSourceModal({
           text: 'Failed to fetch or parse EPUB from specified URL. Check CORS or URL validity.',
         });
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       setStatusMessage({
         type: 'error',
-        text: err?.message || 'Error fetching EPUB from URL.',
+        text: err instanceof Error ? err.message : 'Error fetching EPUB from URL.',
       });
     } finally {
       setLoading(false);
@@ -259,10 +259,10 @@ export function EpubSourceModal({
           onClose();
         }, 1500);
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       setStatusMessage({
         type: 'error',
-        text: err?.message || 'Error parsing EPUB file.',
+        text: err instanceof Error ? err.message : 'Error parsing EPUB file.',
       });
     } finally {
       setLoading(false);

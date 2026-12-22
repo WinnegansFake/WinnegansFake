@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useRef, useMemo } from 'react';
+import React, { useState, useEffect, useRef, useMemo, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { AnnotationItem, PageAnnotationsData, PageLine } from '@/types/annotations';
 import { InlineEditor } from './InlineEditor';
@@ -154,17 +154,23 @@ export function UniversalReader({
   const [readPages, setReadPages] = useState<number[]>([]);
   const [isDualPane, setIsDualPane] = useState<boolean>(false);
 
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      try {
-        const stored = localStorage.getItem(`wf_read_pages_${currentWorkId}`);
-        if (stored) setReadPages(JSON.parse(stored));
-        else setReadPages([]);
-      } catch {
-        setReadPages([]);
-      }
+  // Load read progress from localStorage after mount and whenever the work
+  // changes (render adjustment; localStorage is client-only).
+  const isMounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
+  const [readPagesWorkId, setReadPagesWorkId] = useState<string | null>(null);
+  if (isMounted && readPagesWorkId !== currentWorkId) {
+    setReadPagesWorkId(currentWorkId);
+    try {
+      const stored = localStorage.getItem(`wf_read_pages_${currentWorkId}`);
+      setReadPages(stored ? JSON.parse(stored) : []);
+    } catch {
+      setReadPages([]);
     }
-  }, [currentWorkId]);
+  }
 
   const toggleCurrentPageRead = () => {
     setReadPages((prev) => {
@@ -217,6 +223,19 @@ export function UniversalReader({
   const [editingId, setEditingId] = useState<string | null>(null);
   const [isCreatingForLine, setIsCreatingForLine] = useState<number | null>(null);
   const [isCreatingInPanel, setIsCreatingInPanel] = useState<boolean>(false);
+  // Generated in the open-creator event handlers (not during render) so the
+  // draft annotation id stays stable across re-renders of the editor.
+  const [draftAnnotationId, setDraftAnnotationId] = useState<string>('');
+  const beginCreatingAnnotation = (line: number | null) => {
+    setDraftAnnotationId(
+      `${String(currentPage).padStart(3, '0')}.${String(line || 1).padStart(2, '0')}-${Math.random().toString(16).substring(2, 6)}`
+    );
+    if (line !== null) {
+      setIsCreatingForLine(line);
+    } else {
+      setIsCreatingInPanel(true);
+    }
+  };
   const [selectedAnnotationId, setSelectedAnnotationId] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<{ type: 'success' | 'error' | 'info'; message: string } | null>(null);
   const [copiedSnippet, setCopiedSnippet] = useState(false);
@@ -262,12 +281,12 @@ export function UniversalReader({
     }
 
     try {
-      let json: any = null;
+      let json: (Omit<PageAnnotationsData, 'annotations'> & { annotations?: AnnotationItem[] }) | null = null;
       for (const url of candidateUrls) {
         try {
           const res = await fetch(url);
           if (res.ok) {
-            const parsed = await res.json();
+            const parsed = (await res.json()) as Omit<PageAnnotationsData, 'annotations'> & { annotations?: AnnotationItem[] };
             const fileWork = parsed.work || (isFW ? 'finneganswake' : '');
             const isMatch = isFW ? (normWork(fileWork) === 'finneganswake') : (fileWork === activeWorkId);
             if (isMatch) {
@@ -287,7 +306,7 @@ export function UniversalReader({
       if (json) {
         // Extra safeguard: filter out any individual annotations tagged for a different work
         const validAnnotations = (json.annotations || []).filter(
-          (ann: any) => !ann.work || ann.work === activeWorkId
+          (ann) => !ann.work || ann.work === activeWorkId
         );
         setAnnotationsData({
           ...json,
@@ -306,7 +325,7 @@ export function UniversalReader({
           annotations: [],
         });
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       if (reqId !== loadRequestIdRef.current) return;
       console.error(`Failed to load annotations for ${activeWorkId} page ${page}:`, err);
       const { book, chapter } = getBookAndChapterInfo(page, activeWorkId);
@@ -339,55 +358,64 @@ export function UniversalReader({
     }
   };
 
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const params = new URLSearchParams(window.location.search);
-      const workParam = params.get('work') || 'finnegans-wake';
-      setCurrentWorkId(workParam);
-
-      const targetWork = getWork(workParam);
-      const maxP = targetWork.totalPages || 628;
-
-      let p = parseInt(params.get('page') || '', 10);
-      if (isNaN(p) || p < 1 || p > maxP) {
-        p = workParam === 'ulysses' || workParam === 'inferno' ? 1 : 3;
-      }
-      setCurrentPage(p);
-      setPageInput(String(p));
-      loadPageData(p, workParam);
-
-      const l = parseInt(params.get('line') || '', 10);
-      if (!isNaN(l)) {
-        setTimeout(() => {
-          const el = document.getElementById(`line-${l}`);
-          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }, 350);
-      }
-
-      // Check for saved EPUB location in cookie strictly for THIS work
-      const saved = readEpubCookie(workParam);
-      if (saved && saved.location) {
-        setSavedEpubCookie(saved);
-        setEpubLocation(saved.location);
-        if (
-          saved.location.startsWith('http://') ||
-          saved.location.startsWith('https://') ||
-          saved.location.startsWith('/')
-        ) {
-          loadEpubFromUrl(saved.location, saved.duration, saved.customDays, false, workParam).catch((err) => {
-            console.warn('Auto-loading saved EPUB URL failed:', err);
-          });
-        }
-      } else {
-        setSavedEpubCookie(null);
-        setEpubLocation('');
-      }
+  // Hydrate saved-EPUB cookie state after mount (cookies are client-only).
+  // Initial work/page already come from the URL in their state initializers.
+  const [epubCookieHydrated, setEpubCookieHydrated] = useState<boolean>(false);
+  if (isMounted && !epubCookieHydrated) {
+    setEpubCookieHydrated(true);
+    const saved = readEpubCookie(currentWorkId);
+    if (saved && saved.location) {
+      setSavedEpubCookie(saved);
+      setEpubLocation(saved.location);
     }
+  }
+
+  // On mount: scroll to a ?line= target and auto-load a saved EPUB URL.
+  // External-system actions only; no synchronous state updates here.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const workParam = params.get('work') || initialWorkId;
+
+    const l = parseInt(params.get('line') || '', 10);
+    if (!isNaN(l)) {
+      setTimeout(() => {
+        const el = document.getElementById(`line-${l}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 350);
+    }
+
+    const saved = readEpubCookie(workParam);
+    if (
+      saved &&
+      saved.location &&
+      (saved.location.startsWith('http://') ||
+        saved.location.startsWith('https://') ||
+        saved.location.startsWith('/'))
+    ) {
+      loadEpubFromUrl(saved.location, saved.duration, saved.customDays, false, workParam).catch((err) => {
+        console.warn('Auto-loading saved EPUB URL failed:', err);
+      });
+    }
+    // Mount-only: loadEpubFromUrl is a hoisted function declaration and
+    // initialWorkId is the mount-time prop.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  useEffect(() => {
-    loadPageData(currentPage, currentWorkId);
+  // Keep the page input in sync when the page changes (render adjustment;
+  // user typing between page changes is untouched).
+  const [prevPageForInput, setPrevPageForInput] = useState<number>(currentPage);
+  if (currentPage !== prevPageForInput) {
+    setPrevPageForInput(currentPage);
     setPageInput(String(currentPage));
+  }
+
+  useEffect(() => {
+    // Data fetching for the new page/work: loadPageData is async and its
+    // synchronous prologue only sets loading/reset state for the fetch.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    loadPageData(currentPage, currentWorkId);
+    // loadPageData is redefined each render; page/work are its real inputs.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentPage, currentWorkId]);
 
   const switchWork = (newWorkId: string) => {
@@ -507,13 +535,13 @@ export function UniversalReader({
   };
 
   // Load EPUB from URL with user-specified duration saved in cookie
-  const loadEpubFromUrl = async (
+  async function loadEpubFromUrl(
     url: string,
     duration: CookieDuration = 'forever',
     customDays?: number,
     showFeedback: boolean = true,
     workIdToUse?: string
-  ): Promise<boolean> => {
+  ): Promise<boolean> {
     const activeWorkId = workIdToUse || currentWorkId;
     try {
       setLoading(true);
@@ -552,7 +580,7 @@ export function UniversalReader({
         });
       }
       return true;
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error('Error fetching EPUB from URL:', err);
       // The parse failed: drop the stale "loaded" state (parseFile already
       // cleared the service) so the reader does not claim a book is loaded.
@@ -560,14 +588,14 @@ export function UniversalReader({
       if (showFeedback) {
         setFeedback({
           type: 'error',
-          message: `Failed to fetch EPUB: ${err.message}`,
+          message: `Failed to fetch EPUB: ${err instanceof Error ? err.message : String(err)}`,
         });
       }
       return false;
     } finally {
       setLoading(false);
     }
-  };
+  }
 
   // Load EPUB from local File and remember reference in cookie
   const loadEpubFromFile = async (
@@ -609,14 +637,14 @@ export function UniversalReader({
         message: `Successfully loaded ${file.name} (${pageCount} pages parsed) and remembered in cookie (${getDurationLabel(duration, customDays)})!`,
       });
       return true;
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error('Error parsing EPUB file:', err);
       // The parse failed: drop the stale "loaded" state (parseFile already
       // cleared the service) so the reader does not claim a book is loaded.
       setEpubLoaded(false);
       setFeedback({
         type: 'error',
-        message: `Failed to parse EPUB archive: ${err.message}`,
+        message: `Failed to parse EPUB archive: ${err instanceof Error ? err.message : String(err)}`,
       });
       return false;
     } finally {
@@ -1364,7 +1392,7 @@ export function UniversalReader({
             </Link>
 
             <button
-              onClick={() => setIsCreatingInPanel(!isCreatingInPanel)}
+              onClick={() => (isCreatingInPanel ? setIsCreatingInPanel(false) : beginCreatingAnnotation(null))}
               className="inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-emerald-400 hover:text-emerald-300 border border-slate-700 transition-colors cursor-pointer"
             >
               <PlusCircle className="w-3.5 h-3.5" />
@@ -1874,7 +1902,7 @@ export function UniversalReader({
                         <Bookmark className={`w-3.5 h-3.5 ${isLineBookmarked(currentPage, l.line, currentWorkId) ? 'fill-amber-400' : ''}`} />
                       </button>
                       <button
-                        onClick={() => setIsCreatingForLine(l.line)}
+                        onClick={() => beginCreatingAnnotation(l.line)}
                         className="p-1 rounded text-slate-400 hover:text-emerald-400 hover:bg-slate-800 cursor-pointer"
                         title="Add annotation for this line"
                       >
@@ -1920,7 +1948,7 @@ export function UniversalReader({
               </span>
             </div>
             <button
-              onClick={() => setIsCreatingInPanel(true)}
+              onClick={() => beginCreatingAnnotation(null)}
               className="inline-flex items-center space-x-1 px-2.5 py-1 rounded-lg text-xs bg-emerald-950/80 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-900/60 transition-colors"
               title="Add a new annotation to page"
             >
@@ -2148,7 +2176,7 @@ export function UniversalReader({
             <InlineEditor
               pageNumber={currentPage}
               annotation={{
-                id: `${String(currentPage).padStart(3, '0')}.${String(isCreatingForLine || 1).padStart(2, '0')}-${Math.random().toString(16).substring(2, 6)}`,
+                id: draftAnnotationId,
                 line_number: isCreatingForLine || 1,
                 target_phrase: '',
                 annotation_text: '',
@@ -2178,7 +2206,7 @@ export function UniversalReader({
                   </button>
                 ) : (
                   <button
-                    onClick={() => setIsCreatingInPanel(true)}
+                    onClick={() => beginCreatingAnnotation(null)}
                     className="text-emerald-400 hover:underline text-xs"
                   >
                     + Add an annotation for this page

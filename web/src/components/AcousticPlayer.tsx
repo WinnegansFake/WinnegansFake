@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useSyncExternalStore } from 'react';
 import {
   Volume2,
   VolumeX,
@@ -175,6 +175,17 @@ export function AcousticPlayer({
     return id;
   };
 
+  // Prepare effective lines list with friendly fallback if empty
+  const effectiveLines: PageLine[] =
+    lines && lines.length > 0
+      ? lines
+      : [
+          {
+            line: 1,
+            text: `Page ${pageNumber} of ${getWorkTitle(workId)}. No local book text is currently loaded. To read full book lines aloud, load your local EPUB in browser memory, or view pages with scholarly annotations.`,
+          },
+        ];
+
   // Safe voice loader
   const loadVoices = useCallback(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return [];
@@ -200,21 +211,46 @@ export function AcousticPlayer({
     }
   }, []);
 
+  // If Web Speech is unavailable, fall back to acoustic mode. Checked once
+  // after mount (speechSynthesis is client-only) via render adjustment.
+  const isMounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
+  const [speechSupportChecked, setSpeechSupportChecked] = useState<boolean>(false);
+  if (isMounted && !speechSupportChecked) {
+    setSpeechSupportChecked(true);
+    if (!('speechSynthesis' in window)) {
+      setMode('acoustic');
+      setNoticeMessage('Web Speech is not supported in this browser environment. Acoustic Tone Synthesizer activated.');
+    } else {
+      loadVoices();
+    }
+  }
+
+  // Clear transient playback notice/state when the page or work changes
+  // (adjust during render; stopping the external speech engine stays in
+  // the effect below).
+  const pageKey = `${workId}:${pageNumber}`;
+  const [prevPageKey, setPrevPageKey] = useState<string>(pageKey);
+  if (pageKey !== prevPageKey) {
+    setPrevPageKey(pageKey);
+    setNoticeMessage(null);
+    setHistoricAudioPlaying(false);
+  }
+
   // Initialize voices
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      setMode('acoustic');
-      setNoticeMessage('Web Speech is not supported in this browser environment. Acoustic Tone Synthesizer activated.');
       return;
     }
 
-    const avail = loadVoices();
-    if (avail.length === 0) {
-      // Chrome/Firefox asynchronously load voices
-      window.speechSynthesis.onvoiceschanged = () => {
-        loadVoices();
-      };
-    }
+    // Chrome/Firefox asynchronously load voices; initial load happened in
+    // the mount render adjustment above, this subscribes for late arrivals.
+    window.speechSynthesis.onvoiceschanged = () => {
+      loadVoices();
+    };
 
     return () => {
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
@@ -231,9 +267,10 @@ export function AcousticPlayer({
     if (historicAudioRef.current) {
       historicAudioRef.current.pause();
       historicAudioRef.current.currentTime = 0;
-      setHistoricAudioPlaying(false);
     }
-    setNoticeMessage(null);
+    // handleStop is a hoisted function declaration; it only touches refs,
+    // state setters, and onActiveLineChange from the page-change render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pageNumber, workId]);
 
   // Global watchdog to unstick Chromium SpeechSynthesis
@@ -258,8 +295,7 @@ export function AcousticPlayer({
   }, [isPlaying, isPaused, mode]);
 
   // Web Audio Acoustic fallback reading loop
-  const playAcousticLine = useCallback(
-    (idx: number, lineList: PageLine[]) => {
+  function playAcousticLine(idx: number, lineList: PageLine[]) {
       if (!isPlayingRef.current || isPausedRef.current) return;
       if (idx >= lineList.length) {
         handleStop();
@@ -289,13 +325,10 @@ export function AcousticPlayer({
       acousticTimerRef.current = setTimeout(() => {
         playAcousticLine(idx + 1, lineList);
       }, tempoDelay);
-    },
-    [onActiveLineChange]
-  );
+  }
 
   // Line-by-line speech synthesis
-  const speakNextLine = useCallback(
-    (idx: number, lineList: PageLine[]) => {
+  function speakNextLine(idx: number, lineList: PageLine[]) {
       if (typeof window === 'undefined') return;
 
       // Handle fallback mode
@@ -389,12 +422,10 @@ export function AcousticPlayer({
         setNoticeMessage('Speech synthesis call failed. Switched to Acoustic Tone Synthesizer.');
         playAcousticLine(idx, lineList);
       }
-    },
-    [selectedVoiceURI, onActiveLineChange, playAcousticLine]
-  );
+  }
 
   // Play button handler
-  const handlePlay = () => {
+  function handlePlay() {
     if (testTonePlaying) setTestTonePlaying(false);
 
     // Play subtle pleasant start chime to unlock AudioContext
@@ -426,9 +457,9 @@ export function AcousticPlayer({
     // If lines are empty (e.g. no EPUB loaded on unannotated page), synthesize an informative overview line
     const targetLines = effectiveLines;
     speakNextLine(0, targetLines);
-  };
+  }
 
-  const handlePause = () => {
+  function handlePause() {
     if (isPlaying) {
       if (mode === 'speech' && typeof window !== 'undefined' && 'speechSynthesis' in window) {
         window.speechSynthesis.pause();
@@ -438,9 +469,9 @@ export function AcousticPlayer({
       }
       setIsPaused(true);
     }
-  };
+  }
 
-  const handleStop = () => {
+  function handleStop() {
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
@@ -455,7 +486,7 @@ export function AcousticPlayer({
     setIsPaused(false);
     setCurrentLineIdx(-1);
     if (onActiveLineChange) onActiveLineChange(null);
-  };
+  }
 
   // Dedicated Audio Test Chime
   const handleTestAudio = async () => {
@@ -487,7 +518,10 @@ export function AcousticPlayer({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
+    // No dependency array: re-subscribing each render keeps handlePlay /
+    // handlePause closures fresh (the old [] deps froze first-render state,
+    // so the 'R' shortcut could act on stale playing/paused values).
+  });
 
   // Historic Joyce audio recording handler
   const toggleHistoricAudio = () => {
@@ -510,17 +544,6 @@ export function AcousticPlayer({
         });
     }
   };
-
-  // Prepare effective lines list with friendly fallback if empty
-  const effectiveLines: PageLine[] =
-    lines && lines.length > 0
-      ? lines
-      : [
-          {
-            line: 1,
-            text: `Page ${pageNumber} of ${getWorkTitle(workId)}. No local book text is currently loaded. To read full book lines aloud, load your local EPUB in browser memory, or view pages with scholarly annotations.`,
-          },
-        ];
 
   return (
     <div className="bg-slate-900/90 border border-slate-800 rounded-xl p-2.5 shadow-sm text-xs">

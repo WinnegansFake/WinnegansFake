@@ -51,33 +51,46 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsContainerRef = useRef<HTMLDivElement>(null);
 
-  // Sync active work when modal opens or workId changes
-  useEffect(() => {
+  // Sync active work when modal opens or workId changes (adjust during
+  // render per React docs, rather than in effects, to avoid cascades).
+  const workSyncKey = `${isSearchOpen ? 'open' : 'closed'}:${workId ?? ''}:${activeWorkId ?? ''}`;
+  const [prevWorkSyncKey, setPrevWorkSyncKey] = useState<string | null>(null);
+  if (workSyncKey !== prevWorkSyncKey) {
+    setPrevWorkSyncKey(workSyncKey);
     if (workId) {
       setWorkFilter(workId);
     } else if (activeWorkId) {
       setWorkFilter(activeWorkId);
     }
-  }, [workId, activeWorkId, isSearchOpen]);
+  }
 
   // Sync initial query when opened
+  const querySyncKey = isSearchOpen ? `open:${initialSearchQuery ?? ''}` : 'closed';
+  const [prevQuerySyncKey, setPrevQuerySyncKey] = useState<string>('closed');
+  if (querySyncKey !== prevQuerySyncKey) {
+    setPrevQuerySyncKey(querySyncKey);
+    if (isSearchOpen && initialSearchQuery) {
+      setQuery(initialSearchQuery);
+    }
+  }
+
   useEffect(() => {
     if (isSearchOpen) {
       loadSearchIndex();
-      if (initialSearchQuery) {
-        setQuery(initialSearchQuery);
-      }
       setTimeout(() => {
         inputRef.current?.focus();
         inputRef.current?.select();
       }, 50);
     }
-  }, [isSearchOpen, initialSearchQuery, loadSearchIndex]);
+  }, [isSearchOpen, loadSearchIndex]);
 
   // Reset selected index when query or scope or workFilter changes
-  useEffect(() => {
+  const selectionSyncKey = `${query}\u0000${searchScope}\u0000${workFilter}`;
+  const [prevSelectionSyncKey, setPrevSelectionSyncKey] = useState(selectionSyncKey);
+  if (selectionSyncKey !== prevSelectionSyncKey) {
+    setPrevSelectionSyncKey(selectionSyncKey);
     setSelectedIndex(0);
-  }, [query, searchScope, workFilter]);
+  }
 
   const activeEpubWork = workFilter !== 'all' ? workFilter : currentActiveWork;
   const epubLoaded = browserEpub.isLoaded(activeEpubWork);
@@ -265,7 +278,7 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
     } else if (e.key === 'Enter' && combinedResults[selectedIndex]) {
       e.preventDefault();
       const r = combinedResults[selectedIndex];
-      handleNavigate(r.page, r.line, (r as any).work);
+      handleNavigate(r.page, r.line, r.work);
     }
   };
 
@@ -557,7 +570,7 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
 
               {combinedResults.map((res, idx) => {
                 const isSelected = idx === selectedIndex;
-                const workId = (res as any).work || 'finnegans-wake';
+                const workId = res.work || 'finnegans-wake';
                 const info = getBookAndChapterInfo(res.page, workId);
 
                 return (

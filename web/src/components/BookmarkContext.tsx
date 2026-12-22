@@ -4,9 +4,8 @@ import React, {
   createContext,
   useContext,
   useState,
-  useEffect,
   useCallback,
-  useRef,
+  useSyncExternalStore,
   ReactNode,
 } from 'react';
 import {
@@ -64,14 +63,19 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
   const [hasStoredCookie, setHasStoredCookie] = useState<boolean>(false);
   const [storedCookieDuration, setStoredCookieDuration] = useState<CookieDuration | null>(null);
   const [showBookmarksModal, setShowBookmarksModal] = useState<boolean>(false);
-  const [isMounted, setIsMounted] = useState<boolean>(false);
+  // false during SSR/hydration, true once mounted on the client.
+  const isMounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
 
-  const initialMountDone = useRef<boolean>(false);
-
-  // Load bookmarks on mount: first check cookie, then localStorage backup
-  useEffect(() => {
-    setIsMounted(true);
-
+  // Load bookmarks on mount: first check cookie, then localStorage backup.
+  // Cookies/localStorage are client-only, so this runs as a one-time
+  // render adjustment on the first mounted render instead of an effect.
+  const [bookmarksHydrated, setBookmarksHydrated] = useState<boolean>(false);
+  if (isMounted && !bookmarksHydrated) {
+    setBookmarksHydrated(true);
     const cookieData = readBookmarkCookie();
     if (cookieData && Array.isArray(cookieData.bookmarks) && cookieData.bookmarks.length > 0) {
       setBookmarks(cookieData.bookmarks);
@@ -98,8 +102,7 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
       }
     }
 
-    initialMountDone.current = true;
-  }, []);
+  }
 
   // Save to cookie and localStorage whenever bookmarks or duration settings change
   const persistBookmarks = useCallback(

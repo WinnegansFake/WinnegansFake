@@ -90,8 +90,8 @@ export async function writePageAnnotations(data: PageAnnotationsData): Promise<{
       const errMsgs = result.errors.map((e) => `${e.property}: ${e.message}`);
       return { success: false, errors: errMsgs };
     }
-  } catch (err: any) {
-    return { success: false, errors: [`Schema validation failed: ${err.message}`] };
+  } catch (err: unknown) {
+    return { success: false, errors: [`Schema validation failed: ${err instanceof Error ? err.message : String(err)}`] };
   }
 
   // Ensure annotations are sorted by line_number

@@ -249,7 +249,7 @@ export function DualPaneComparison({
           <div className="space-y-2 max-h-[460px] overflow-y-auto pr-1 custom-scrollbar">
             {primaryLines.length > 0 ? (
               primaryLines.map((l) => {
-                const lineNum = l.line ?? (l as any).line_number ?? 1;
+                const lineNum = l.line ?? (l as PageLine & { line_number?: number }).line_number ?? 1;
                 const isSpoken = primaryActiveLine === lineNum;
                 return (
                   <div

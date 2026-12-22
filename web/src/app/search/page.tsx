@@ -91,21 +91,23 @@ function SearchPageContent() {
   const [items, setItems] = useState<SearchAnnotationItem[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
 
-  // Sync state when URL params change
-  useEffect(() => {
-    if (searchParams) {
-      const q = searchParams.get('q');
-      const w = searchParams.get('work');
-      const ep = searchParams.get('episode');
-      const s = searchParams.get('scope') as SearchScope;
-      const r = searchParams.get('register');
-      if (q !== null) setQuery(q);
-      if (w) setWorkFilter(w);
-      if (ep) setEpisodeFilter(ep);
-      if (s) setScope(s);
-      if (r) setRegisterFilter(r);
-    }
-  }, [searchParams]);
+  // Sync state when URL params change (adjust during render per React docs,
+  // rather than in an effect, to avoid a cascading render).
+  const paramsString = searchParams?.toString() ?? '';
+  const [prevParamsString, setPrevParamsString] = useState(paramsString);
+  if (searchParams && paramsString !== prevParamsString) {
+    setPrevParamsString(paramsString);
+    const q = searchParams.get('q');
+    const w = searchParams.get('work');
+    const ep = searchParams.get('episode');
+    const s = searchParams.get('scope') as SearchScope;
+    const r = searchParams.get('register');
+    if (q !== null) setQuery(q);
+    if (w) setWorkFilter(w);
+    if (ep) setEpisodeFilter(ep);
+    if (s) setScope(s);
+    if (r) setRegisterFilter(r);
+  }
 
   // Load search index
   useEffect(() => {
@@ -511,7 +513,7 @@ function SearchPageContent() {
                 className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-emerald-500/40 text-xs text-slate-300 hover:text-emerald-300 transition-all cursor-pointer shadow-sm"
               >
                 <span>{sug.label}</span>
-                <span className="text-[10px] text-slate-500 font-mono">"{sug.query}"</span>
+                <span className="text-[10px] text-slate-500 font-mono">&quot;{sug.query}&quot;</span>
               </button>
             ))}
           </div>
@@ -529,7 +531,7 @@ function SearchPageContent() {
               {results.length === 1 ? 'annotation' : 'annotations'}
               {query && (
                 <>
-                  {' '}for "<span className="text-emerald-400">{query}</span>"
+                  {' '}for &quot;<span className="text-emerald-400">{query}</span>&quot;
                 </>
               )}
             </span>
@@ -562,7 +564,7 @@ function SearchPageContent() {
         <div className="py-16 text-center space-y-3 bg-slate-900/30 rounded-2xl border border-slate-800/60 p-8">
           <p className="text-base text-slate-300 font-medium">No annotations found</p>
           <p className="text-xs text-slate-500 max-w-md mx-auto">
-            Try broadening your search terms, selecting "All Works", or searching for a specific page coordinate like 003.01.
+            Try broadening your search terms, selecting &quot;All Works&quot;, or searching for a specific page coordinate like 003.01.
           </p>
         </div>
       ) : (
@@ -629,7 +631,7 @@ function SearchPageContent() {
 
                   {/* Lemma / Target Phrase */}
                   <div className="font-serif font-semibold text-base text-slate-100 group-hover:text-emerald-300 transition-colors">
-                    "{item.lemma}"
+                    &quot;{item.lemma}&quot;
                   </div>
 
                   {/* Annotation Gloss Text */}
