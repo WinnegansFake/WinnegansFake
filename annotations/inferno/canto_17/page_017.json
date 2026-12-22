@@ -7,7 +7,7 @@
     {
       "id": "017.01-dk01",
       "line_number": 1,
-      "target_phrase": "Behold the beast with the pointed tail",
+      "target_phrase": "Behold the monster with the pointed tail",
       "annotation_text": "Virgil introduces Geryon as emblem of fraud before fraud's circle begins. The pointed tail announces hidden harm.",
       "categories": [
         "classical-mythology",
@@ -49,9 +49,9 @@
       ]
     },
     {
-      "id": "017.43-dk03",
-      "line_number": 43,
-      "target_phrase": "where sat the sorrowing people",
+      "id": "017.45-dk03",
+      "line_number": 45,
+      "target_phrase": "where sat the melancholy folk",
       "annotation_text": "Usurers sit swatting fire and soil while Virgil negotiates with Geryon. Dante inspects them alone and briefly, a small independence within guidance.",
       "categories": [
         "sinners-and-encounters",
@@ -65,13 +65,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "011.97"
+        "011.99"
       ]
     },
     {
-      "id": "017.58-dk04",
-      "line_number": 58,
-      "target_phrase": "a purse hung from every neck",
+      "id": "017.55-dk04",
+      "line_number": 55,
+      "target_phrase": "from the neck of each there hung a pouch",
       "annotation_text": "Each purse bears a family emblem and eyes feed on it as money once fed attention. Identity is reduced to heraldry and bag.",
       "categories": [
         "contrapasso",
@@ -86,9 +86,9 @@
       ]
     },
     {
-      "id": "017.91-dk05",
-      "line_number": 91,
-      "target_phrase": "Geryon, move now",
+      "id": "017.97-dk05",
+      "line_number": 97,
+      "target_phrase": "Now, Geryon, bestir thyself",
       "annotation_text": "Mounted behind Virgil, Dante fears like Phaethon or Icarus as Geryon launches into the abyss. Classical falls frame an authorised descent.",
       "categories": [
         "classical-mythology",
@@ -105,7 +105,7 @@
     {
       "id": "017.136-dk06",
       "line_number": 136,
-      "target_phrase": "as an arrow from the string",
+      "target_phrase": "arrow from the string",
       "annotation_text": "Set down at Malebolge's foot, Geryon vanishes like a shot arrow. The poets stand at fraud's threshold, where language becomes treacherous.",
       "categories": [
         "infernal-topography",

@@ -7,7 +7,7 @@
     {
       "id": "005.04-dk01",
       "line_number": 4,
-      "target_phrase": "There Minos stands, horrible",
+      "target_phrase": "There standeth Minos horribly",
       "annotation_text": "Minos judges by wrapping his tail to show the circle assigned, turning discernment into a grotesque bodily sign. Classical judge and Christian demon are fused.",
       "categories": [
         "classical-mythology",
@@ -51,7 +51,7 @@
     {
       "id": "005.73-dk03",
       "line_number": 73,
-      "target_phrase": "O Poet, willingly speak would I to those two",
+      "target_phrase": "O Poet, willingly",
       "annotation_text": "Dante singles out the paired lovers who seem lighter on the wind, and Virgil tells him to summon them by the love that drives them. The method risks the sympathy the encounter will test.",
       "categories": [
         "sinners-and-encounters",
@@ -116,7 +116,7 @@
       ],
       "cross_references": [
         "003.136",
-        "008.31"
+        "008.32"
       ]
     }
   ]

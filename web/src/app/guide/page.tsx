@@ -260,7 +260,7 @@ cd WinnegansFake"
           <div className="space-y-2">
             <div className="flex items-center space-x-2 text-sm font-semibold text-white">
               <span className="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 font-mono flex items-center justify-center text-xs">4</span>
-              <span>Verify Cryptographic Signatures &amp; Generate Index</span>
+              <span>Verify SHA-256 Checksums &amp; Generate Index</span>
             </div>
             <p className="text-xs text-slate-300 pl-8">
               Verify the SHA-256 hashes of the downloaded EPUB to ensure data integrity, and calibrate printed page coordinates:

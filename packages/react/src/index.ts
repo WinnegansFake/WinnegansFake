@@ -11,7 +11,7 @@ export { UniversalReader as WakeReader } from './UniversalReader';
 export { DissertationViewer, type DissertationViewerProps } from './DissertationViewer';
 
 // Interactive Modals & Dialogs
-export { EpubSourceModal, type EpubPreset } from './EpubSourceModal';
+export { EpubSourceModal, type EpubPreset, type EpubHashOverrideOptions } from './EpubSourceModal';
 export { BookmarksModal, type BookmarksModalProps } from './BookmarksModal';
 export { SearchModal, type SearchModalProps } from './SearchModal';
 export { GithubPrModal } from './GithubPrModal';
@@ -49,6 +49,10 @@ export {
 export {
   browserEpub,
   BrowserEpubService,
+  EpubHashMismatchError,
+  EpubHashVerificationError,
+  MAX_EPUB_BYTES,
+  type EpubLoadOptions,
   type ParsedEpubPage,
   type TextSearchResult,
 } from './epubService';

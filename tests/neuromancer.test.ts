@@ -84,7 +84,7 @@ describe('Neuromancer (1984) Integration & Zero-Copyright Architecture', () => {
       expect(getPageFilePath(50, NEUROMANCER)).toBe('annotations/neuromancer/part_02/chapter_03/page_050.json');
     });
 
-    it('should specify exact cryptographic signatures and alternate mirrors', () => {
+    it('should specify exact SHA-256 checksum pins and alternate mirrors', () => {
       expect(NEUROMANCER.epubSha256).toBe('d9126751d244b5299f683f527904eeb3883a3fb1e66eab4a3ee524bdbe98944f');
       expect(NEUROMANCER.epubMd5).toBe('cb50fb42dfbe448d2d6edb49f70f591d');
       expect(NEUROMANCER.epubSizeBytes).toBe(396263);
@@ -144,6 +144,9 @@ describe('Neuromancer (1984) Integration & Zero-Copyright Architecture', () => {
         const data = JSON.parse(fs.readFileSync(file, 'utf-8'));
         expect(data.work).toBe('neuromancer');
         expect(data.page_number).toBeGreaterThanOrEqual(3);
+        // Printed novel ends p.290 (totalPages / ch.24 endPage): no
+        // pp.291-292 coda overflow may be filed beyond it.
+        expect(data.page_number).toBeLessThanOrEqual(NEUROMANCER.totalPages);
         if (data.part) partsFound.add(Number(data.part));
         if (data.chapter) chaptersFound.add(Number(data.chapter));
 

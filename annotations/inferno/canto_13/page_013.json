@@ -5,9 +5,9 @@
   "page_number": 13,
   "annotations": [
     {
-      "id": "013.01-dk01",
-      "line_number": 1,
-      "target_phrase": "within a wood not marked by any path",
+      "id": "013.03-dk01",
+      "line_number": 3,
+      "target_phrase": "not marked by any path whatever",
       "annotation_text": "The suicides' wood has no path, green leaves or straight branches, nature deformed as their act deformed the self. It inverts canto 1's dark wood.",
       "categories": [
         "infernal-topography",
@@ -49,9 +49,9 @@
       ]
     },
     {
-      "id": "013.31-dk03",
-      "line_number": 31,
-      "target_phrase": "from a thorn-tree plucked a little branch",
+      "id": "013.32-dk03",
+      "line_number": 32,
+      "target_phrase": "plucked a branchlet off from a great thorn",
       "annotation_text": "Dante breaks a twig and hears the tree cry as blood darkens the wound. Proving the wood's inhabitants by injuring one raises discomfort Virgil must answer.",
       "categories": [
         "sinners-and-encounters",
@@ -68,7 +68,7 @@
     {
       "id": "013.58-dk04",
       "line_number": 58,
-      "target_phrase": "I am he who held both keys",
+      "target_phrase": "I am the one who both keys had in keeping",
       "annotation_text": "Pier della Vigna, Frederick II's chancellor, presents himself through the keys of imperial favour. His eloquent defence seeks restored fame on earth.",
       "categories": [
         "sinners-and-encounters",
@@ -82,13 +82,13 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "010.118"
+        "010.119"
       ]
     },
     {
       "id": "013.94-dk05",
       "line_number": 94,
-      "target_phrase": "when the fierce soul leaves the body",
+      "target_phrase": "When the exasperated soul abandons",
       "annotation_text": "Suicide souls sprout as thorn-trees where Minos casts them. At Judgment they will hang their bodies on their branches, reunion without restoration.",
       "categories": [
         "contrapasso",
@@ -105,7 +105,7 @@
     {
       "id": "013.142-dk06",
       "line_number": 142,
-      "target_phrase": "I gathered up the scattered leaves",
+      "target_phrase": "Gather them up beneath the dismal bush",
       "annotation_text": "Dante restores torn leaves to an anonymous Florentine suicide. Civic pity survives even where the sin is condemned.",
       "categories": [
         "florentine-politics",

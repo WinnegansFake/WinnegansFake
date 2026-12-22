@@ -31,7 +31,7 @@
     {
       "id": "009.52-dk02",
       "line_number": 52,
-      "target_phrase": "let Medusa come, and we will turn him into stone",
+      "target_phrase": "Medusa come, so we to stone will change him",
       "annotation_text": "Medusa would fix Dante in Hell by petrifying him, an image of hardened despair. Virgil covers Dante's eyes, guidance as physical protection.",
       "categories": [
         "classical-mythology",
@@ -65,7 +65,7 @@
     {
       "id": "009.80-dk04",
       "line_number": 80,
-      "target_phrase": "a sound across the turbid waves",
+      "target_phrase": "fleeing from before one who on foot",
       "annotation_text": "A heavenly messenger crosses the Styx dry-shod, scattering souls like frogs before a snake. The simile stresses evil's little resistance to divine authority.",
       "categories": [
         "theology-scholastic",
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "id": "009.103-dk05",
-      "line_number": 103,
-      "target_phrase": "with a little rod he opened it",
+      "id": "009.89-dk05",
+      "line_number": 89,
+      "target_phrase": "with a little rod",
       "annotation_text": "The angel opens Dis with a wand and rebukes its guardians. No battle follows; the opening is almost contemptuously easy.",
       "categories": [
         "theology-scholastic",
@@ -116,7 +116,7 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "010.15"
+        "010.14"
       ]
     }
   ]

@@ -31,7 +31,7 @@
     {
       "id": "034.10-judecca",
       "line_number": 10,
-      "target_phrase": "Judecca",
+      "target_phrase": "Now was I, and with fear in verse I put it",
       "annotation_text": "In Judecca traitors to lords and benefactors are wholly covered in ice like straw in glass. The deepest betrayal permits neither speech nor movement, only fixed posture.",
       "categories": [
         "infernal-topography",
@@ -51,7 +51,7 @@
     {
       "id": "034.28-emperor",
       "line_number": 28,
-      "target_phrase": "emperor of the dolorous kingdom",
+      "target_phrase": "The Emperor of the kingdom dolorous",
       "annotation_text": "Lucifer, emperor of the sorrowful kingdom, rises from the ice larger than giants are to Dante. Empire parodied at Hell's center contrasts with the ordered empire Dante hoped for on earth.",
       "categories": [
         "infernal-topography",
@@ -69,8 +69,8 @@
       ]
     },
     {
-      "id": "034.37-faces",
-      "line_number": 37,
+      "id": "034.38-faces",
+      "line_number": 38,
       "target_phrase": "three faces",
       "annotation_text": "Lucifer has three faces and six bat wings whose wind freezes Cocytus. A perverse trinity, he produces cold and immobility where God produces love and motion.",
       "categories": [
@@ -86,8 +86,8 @@
       ]
     },
     {
-      "id": "034.61-judas",
-      "line_number": 61,
+      "id": "034.62-judas",
+      "line_number": 62,
       "target_phrase": "Judas Iscariot",
       "annotation_text": "The central mouth chews Judas headfirst, while Brutus and Cassius hang from the side mouths. Betrayal of Christ and of Caesar, Dante's twin authorities, meet in one punishment.",
       "categories": [

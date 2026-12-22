@@ -27,6 +27,28 @@
       ]
     },
     {
+      "id": "290.03-sh04",
+      "line_number": 3,
+      "target_phrase": "the shuriken buried in the wall screen, silver star and static",
+      "annotation_text": "The final material image: Case's steel shuriken embedded in the video display screen. The physical throwing star piercing the electronic monitor unites the street's lethal violence with the electronic medium, serving as a permanent memorial to his journey.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [
+        "010.05",
+        "290.02"
+      ],
+      "sources": [
+        "Olsen, Lance. William Gibson. Borgo Press, 1992.",
+        "Brians, Paul. Study Guide for William Gibson: Neuromancer (1984). WSU."
+      ],
+      "contributors": [
+        "cyberpunk-scholar",
+        "open-wake-editor"
+      ]
+    },
+    {
       "id": "290.04-np01",
       "line_number": 4,
       "target_phrase": "new pancreas and liver, the rest on a new Ono-Sendai and a ticket back to the Sprawl",
@@ -41,6 +63,29 @@
       ],
       "sources": [
         "Gibson, William. Neuromancer. Ace Books, 1984, p. 290."
+      ],
+      "contributors": [
+        "cyberpunk-scholar",
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "290.05-cs05",
+      "line_number": 5,
+      "target_phrase": "Case back in the Sprawl, new pancreas, new liver, new Ono-Sendai",
+      "annotation_text": "With his cut of the payout from Zurich, Case returns to the Sprawl. He purchases a fresh cyberdeck and replaces his damaged biological organs, resuming his profession as a console cowboy, but forever transformed by having touched the mind of the matrix.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [
+        "006.02",
+        "046.01",
+        "290.04"
+      ],
+      "sources": [
+        "Brians, Paul. Study Guide for William Gibson: Neuromancer (1984). WSU.",
+        "Murphy, Graham J. William Gibson's Neuromancer: A Critical Companion. Palgrave, 2024."
       ],
       "contributors": [
         "cyberpunk-scholar",
@@ -84,6 +129,52 @@
       ],
       "sources": [
         "Gibson, William. Neuromancer. Ace Books, 1984, p. 290."
+      ],
+      "contributors": [
+        "cyberpunk-scholar",
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "290.08-df05",
+      "line_number": 8,
+      "target_phrase": "erasing the Dixie Flatline construct, keeping his promise to Pauley",
+      "annotation_text": "Case honors his pact with McCoy Pauley: he overwrites and deletes the Dixie Flatline ROM cassette. By granting Pauley his sought-after oblivion, Case performs an act of moral loyalty that distinguishes him from the sociopathic corporate powers he served.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "hardboiled-noir-intertext"
+      ],
+      "cross_references": [
+        "077.02",
+        "082.06",
+        "290.07"
+      ],
+      "sources": [
+        "Hayles, N. Katherine. How We Became Posthuman. (1999).",
+        "McCaffery, Larry. Storming the Reality Studio. Duke UP, 1991."
+      ],
+      "contributors": [
+        "cyberpunk-scholar",
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "290.09-fn02",
+      "line_number": 9,
+      "target_phrase": "the matrix shining, laughter lingering in the nonspace of the mind",
+      "annotation_text": "The closing philosophical note of the novel: the matrix continues to hum with infinite life. Though Case returns to the physical street, a part of his consciousness remains intertwined with Linda Lee, Neuromancer, and the immortal laughter of the Flatline across the network.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [
+        "056.02",
+        "290.06",
+        "290.07"
+      ],
+      "sources": [
+        "Bukatman, Scott. Terminal Identity. Duke UP, 1993.",
+        "Murphy, Graham J. William Gibson's Neuromancer: A Critical Companion. Palgrave, 2024."
       ],
       "contributors": [
         "cyberpunk-scholar",

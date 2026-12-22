@@ -1,6 +1,6 @@
-# Library Edition Metadata & Cryptographic Integrity
+# Library Edition Metadata & Checksum Integrity
 
-This directory provides authoritative, machine-readable metadata and cryptographic checksums for the canonical literary editions integrated into the WinnegansFake platform.
+This directory provides machine-readable metadata and SHA-256 checksum pins for the canonical literary editions integrated into the WinnegansFake platform. These are plain checksums, not signatures: a match shows a file is byte-identical to the pinned edition and proves nothing about who produced it.
 
 ---
 
@@ -9,7 +9,7 @@ This directory provides authoritative, machine-readable metadata and cryptograph
 Under the WinnegansFake zero-copyright architecture:
 - **No copyrighted prose or book texts are committed to version control.**
 - Canonical source EPUBs remain strictly external or local under `data/` (which is gitignored).
-- All files in this directory (`metadata/`) consist exclusively of non-copyrightable factual bibliographic data, mathematical coordinates, structural schemas, and cryptographic hash digests (SHA-256, SHA-1, MD5).
+- All files in this directory (`metadata/`) consist exclusively of non-copyrightable factual bibliographic data, mathematical coordinates, structural schemas, and checksum digests (SHA-256, SHA-1, MD5).
 
 ---
 
@@ -40,11 +40,26 @@ Under the WinnegansFake zero-copyright architecture:
 - **MD5:** `882eade4ca44389a4882b73c0c6ff5d4`
 - **Pagination:** 628 pages (1939 canonical pagination, starting at page 3 with `EPUB/page_17.html`).
 
+### 3. *Dante's Inferno* (Longfellow translation, 1867)
+- **Status:** Public Domain.
+- **Project Gutenberg:** [#1001](https://www.gutenberg.org/ebooks/1001) — canonical pin is the EPUB *without* images (`pg1001.epub`, direct: https://www.gutenberg.org/ebooks/1001.epub.noimages). The with-images variant is a different file and will checksum-mismatch.
+- **Filename:** `pg1001.epub`
+- **File Size:** 205,998 bytes
+- **SHA-256:** `156b6cde8c5289203e0acd1529def8570ed56a7e054dae6d6d676004bd9adaac`
+- **MD5:** `0a2f2e83f0e725467f6fca70da7bae1a`
+- **Pagination:** Canto = page unit (34 cantos, verse line = line number).
+
 ---
 
 ## 🛠️ Verification Command
 
-To verify local source files in `data/` against this manifest:
+To verify local source files in `data/` against the checksum pins
+(`data_sigs/SHA256SUMS.txt` and `metadata/SHA256SUMS.txt` are identical
+copies covering all four works; `verify_data.py` also verifies the
+1047-entry extracted-tree manifest and cross-checks these metadata pins):
 ```bash
+python3 verify_data.py            # strict: missing downloads fail
+python3 verify_data.py --allow-missing   # partial: verify what's present
+# or, for the sums list alone:
 sha256sum -c metadata/SHA256SUMS.txt
 ```

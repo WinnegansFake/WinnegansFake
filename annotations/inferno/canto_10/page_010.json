@@ -5,9 +5,9 @@
   "page_number": 10,
   "annotations": [
     {
-      "id": "010.15-dk01",
-      "line_number": 15,
-      "target_phrase": "Epicurus and all his followers",
+      "id": "010.14-dk01",
+      "line_number": 14,
+      "target_phrase": "Epicurus all his followers",
       "annotation_text": "Epicureans who taught the soul dies with the body lie in tombs sealed after Judgment. Denying an afterlife, they are confined to the grave they thought final.",
       "categories": [
         "theology-scholastic",
@@ -34,7 +34,7 @@
     {
       "id": "010.22-dk02",
       "line_number": 22,
-      "target_phrase": "O Tuscan, who through the city of fire",
+      "target_phrase": "O Tuscan, thou who through the city of fire",
       "annotation_text": "Farinata recognises Dante by Florentine speech before lineage. Accent, party and family drive the encounter from its first words.",
       "categories": [
         "florentine-politics",
@@ -51,7 +51,7 @@
     {
       "id": "010.52-dk03",
       "line_number": 52,
-      "target_phrase": "a shade rose up beside him",
+      "target_phrase": "there uprose upon the sight, uncovered",
       "annotation_text": "Cavalcante interrupts, anxious for his son Guido, Dante's friend and fellow poet. Paternal love cuts across Farinata's party-minded pride.",
       "categories": [
         "sinners-and-encounters",
@@ -68,7 +68,7 @@
     {
       "id": "010.79-dk04",
       "line_number": 79,
-      "target_phrase": "before fifty moons have been rekindled",
+      "target_phrase": "fifty times shall not rekindled be",
       "annotation_text": "Farinata predicts Dante's exile within a few years. Prophecy makes Florence's violence personal rather than merely historical.",
       "categories": [
         "florentine-politics"
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "id": "010.118-dk06",
-      "line_number": 118,
-      "target_phrase": "Frederick the Second",
+      "id": "010.119-dk06",
+      "line_number": 119,
+      "target_phrase": "the second Frederick",
       "annotation_text": "Farinata names Emperor Frederick II and Cardinal Ubaldini among the Epicureans. Imperial and ecclesiastical rank offer no exemption.",
       "categories": [
         "florentine-politics",

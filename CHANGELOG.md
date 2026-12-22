@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.5.0] - 2026-12-22
+
+### Added
+- **Inferno dossier and library hero**: `/schemas/inferno` dossier page (nine circles, eight registers, 34 cantos, indexing/EPUB guide) and a library hero card, illustrated with public-domain Gustave Doré engravings (1861, via Wikimedia Commons).
+- **Canonical Inferno EPUB checksum pin**: Project Gutenberg #1001 no-images EPUB (`pg1001.epub`) SHA-256 pinned in the registry and metadata and verified on load.
+
+### Fixed
+- **Inferno EPUB loading**: heading-based canto mapping (page N is now Canto N; front matter no longer shifts every canto and Canto XXXIV is reachable), verse lines preserved so line N is verse line N, and the Gutenberg preset now routes to download-then-select instead of fetching the landing page.
+- **Inferno annotation anchors**: all 204 target phrases are now verbatim Longfellow on their claimed line, so reader highlights land; topic labels preserved in glosses.
+- **Neuromancer coda overflow**: pp.291–292 annotations were ingest-spacing errors duplicating p.290 topics (the novel ends at p.290); refiled onto p.290 and validators tightened to the declared pagination.
+- **Audio/crypto hardening**: EPUB checksum mismatch now refuses to load without an explicit override (file, URL, and auto-load paths), "signatures" relabeled honestly as checksums, `verify_data.py` actually verifies the manifest and all-works sums, the historic Joyce recording button renders again, speech chunking/voice-listener/Web-Audio-failure fixes, https-only mirrors with an honest verified badge, `annotation_text` length cap, EPUB size caps, and DualPane keyboard scoping.
+
+### Changed
+- Behavior: mismatched or unverifiable EPUBs require an explicit override; plain-http EPUB URLs and oversize EPUBs are refused; `verify_data.py` strict mode fails on missing downloads.
+
+---
+
 ## [2.4.0] - 2026-12-21
 
 ### Added

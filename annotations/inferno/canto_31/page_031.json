@@ -24,8 +24,8 @@
       ]
     },
     {
-      "id": "031.19-towers",
-      "line_number": 19,
+      "id": "031.20-towers",
+      "line_number": 20,
       "target_phrase": "towers",
       "annotation_text": "Dante mistakes giants for towers around a walled city, then corrects sight as they approach. Scale in lower Hell deceives until reason and Virgil rename what is seen.",
       "categories": [
@@ -42,7 +42,7 @@
     {
       "id": "031.58-nimrod",
       "line_number": 58,
-      "target_phrase": "Nimrod",
+      "target_phrase": "His face appeared to me as long and large",
       "annotation_text": "Nimrod's face is like the pinecone at St Peter's, linking Babel's pride to contemporary Rome. The giant blamed for confused languages now speaks only confusion.",
       "categories": [
         "theology-scholastic",
@@ -59,7 +59,7 @@
     {
       "id": "031.67-raphel",
       "line_number": 67,
-      "target_phrase": "Raphel mai amecche zabi almi",
+      "target_phrase": "Raphael mai amech izabi almi",
       "annotation_text": "Nimrod's unintelligible cry is the anti-language of Babel preserved in Hell. Dante invents sound without sense to show pride dissolving communication.",
       "categories": [
         "vernacular-poetics",
@@ -74,8 +74,8 @@
       ]
     },
     {
-      "id": "031.91-ephialtes",
-      "line_number": 91,
+      "id": "031.94-ephialtes",
+      "line_number": 94,
       "target_phrase": "Ephialtes",
       "annotation_text": "Ephialtes, chained for warring against the gods, shakes in rage and terrifies Dante. Rebellion against heaven ends in immobilized bulk at Hell's rim.",
       "categories": [
@@ -93,7 +93,7 @@
     {
       "id": "031.130-antaeus",
       "line_number": 130,
-      "target_phrase": "Antaeus",
+      "target_phrase": "So said the Master; and in haste the other",
       "annotation_text": "Antaeus, unchained, stoops and lowers the poets to Cocytus after Virgil promises fame. Even a giant's strength is enlisted by rhetoric when Dante's future poem is the reward.",
       "categories": [
         "virgil-and-guidance",

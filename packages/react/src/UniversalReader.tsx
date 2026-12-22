@@ -163,7 +163,6 @@ export function UniversalReader({
   const [loading, setLoading] = useState<boolean>(true);
   const [epubLoaded, setEpubLoaded] = useState<boolean>(false);
   const [epubFileName, setEpubFileName] = useState<string>('');
-  const [rawHtml, setRawHtml] = useState<string | null>(null);
   const [viewMode, setViewMode] = useState<'line-indexed' | 'raw-epub'>('line-indexed');
   const [epubModalOpen, setEpubModalOpen] = useState<boolean>(false);
   const [savedEpubCookie, setSavedEpubCookie] = useState<EpubCookiePayload | null>(null);
@@ -352,12 +351,10 @@ export function UniversalReader({
       const pageData = await browserEpub.getPage(page);
       if (reqId === loadRequestIdRef.current && pageData) {
         setLines(pageData.lines);
-        setRawHtml(pageData.rawHtml);
       }
     } else {
       if (reqId === loadRequestIdRef.current) {
         setLines([]);
-        setRawHtml(null);
       }
     }
 
@@ -433,7 +430,6 @@ export function UniversalReader({
       setEpubFileName('');
       setEpubLocation('');
       setLines([]);
-      setRawHtml(null);
 
       // Attempt to auto-load cookie for new work if one was saved
       const savedForNew = readEpubCookie(newWorkId);
@@ -533,13 +529,19 @@ export function UniversalReader({
     }
   };
 
+
+  const isEpubHashError = (err: unknown): err is Error =>
+    err instanceof Error &&
+    (err.name === 'EpubHashMismatchError' || err.name === 'EpubHashVerificationError');
+
   // Load EPUB from URL with user-specified duration saved in cookie
   const loadEpubFromUrl = async (
     url: string,
     duration: CookieDuration = 'forever',
     customDays?: number,
     showFeedback: boolean = true,
-    workIdToUse?: string
+    workIdToUse?: string,
+    options?: { allowHashMismatch?: boolean }
   ): Promise<boolean> => {
     const activeWorkId = workIdToUse || currentWorkId;
     try {
@@ -547,7 +549,7 @@ export function UniversalReader({
       if (showFeedback) {
         setFeedback({ type: 'info', message: `Fetching and indexing EPUB from ${url}...` });
       }
-      const pageCount = await browserEpub.parseFromUrl(url, undefined, activeWorkId);
+      const pageCount = await browserEpub.parseFromUrl(url, undefined, activeWorkId, options);
       setEpubLoaded(true);
       const fname = browserEpub.getLoadedFileName();
       setEpubFileName(fname);
@@ -569,7 +571,6 @@ export function UniversalReader({
       const pageData = await browserEpub.getPage(currentPage);
       if (pageData) {
         setLines(pageData.lines);
-        setRawHtml(pageData.rawHtml);
       }
 
       if (showFeedback) {
@@ -579,15 +580,27 @@ export function UniversalReader({
         });
       }
       return true;
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error('Error fetching EPUB from URL:', err);
       // The parse failed: drop the stale "loaded" state (parseFile already
       // cleared the service) so the reader does not claim a book is loaded.
       setEpubLoaded(false);
+      if (isEpubHashError(err)) {
+        // Checksum mismatch / unverifiable: fail closed and surface it.
+        // Rethrow so EpubSourceModal can offer the explicit override;
+        // non-modal callers catch and the feedback explains the path.
+        if (showFeedback) {
+          setFeedback({
+            type: 'error',
+            message: `${err.message} Open EPUB Source to load it with an explicit checksum override.`,
+          });
+        }
+        throw err;
+      }
       if (showFeedback) {
         setFeedback({
           type: 'error',
-          message: `Failed to fetch EPUB: ${err.message}`,
+          message: `Failed to fetch EPUB: ${err instanceof Error ? err.message : String(err)}`,
         });
       }
       return false;
@@ -601,13 +614,14 @@ export function UniversalReader({
     file: File,
     duration: CookieDuration = 'forever',
     customDays?: number,
-    workIdToUse?: string
+    workIdToUse?: string,
+    options?: { allowHashMismatch?: boolean }
   ): Promise<boolean> => {
     const activeWorkId = workIdToUse || currentWorkId;
     try {
       setLoading(true);
       setFeedback({ type: 'info', message: `Unpacking and indexing ${file.name} in browser memory...` });
-      const pageCount = await browserEpub.parseFile(file, file.name, undefined, activeWorkId);
+      const pageCount = await browserEpub.parseFile(file, file.name, undefined, activeWorkId, options);
       setEpubLoaded(true);
       setEpubFileName(file.name);
       setEpubLocation(file.name);
@@ -628,7 +642,6 @@ export function UniversalReader({
       const pageData = await browserEpub.getPage(currentPage);
       if (pageData) {
         setLines(pageData.lines);
-        setRawHtml(pageData.rawHtml);
       }
 
       setFeedback({
@@ -636,14 +649,21 @@ export function UniversalReader({
         message: `Successfully loaded ${file.name} (${pageCount} pages parsed) and remembered in cookie (${getDurationLabel(duration, customDays)})!`,
       });
       return true;
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error('Error parsing EPUB file:', err);
       // The parse failed: drop the stale "loaded" state (parseFile already
       // cleared the service) so the reader does not claim a book is loaded.
       setEpubLoaded(false);
+      if (isEpubHashError(err)) {
+        setFeedback({
+          type: 'error',
+          message: `${err.message} Re-select the file in EPUB Source to load it with an explicit checksum override.`,
+        });
+        throw err;
+      }
       setFeedback({
         type: 'error',
-        message: `Failed to parse EPUB archive: ${err.message}`,
+        message: `Failed to parse EPUB archive: ${err instanceof Error ? err.message : String(err)}`,
       });
       return false;
     } finally {
@@ -661,7 +681,13 @@ export function UniversalReader({
   const handleEpubFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
     if (!files || files.length === 0) return;
-    await loadEpubFromFile(files[0]);
+    try {
+      await loadEpubFromFile(files[0]);
+    } catch (err) {
+      // Checksum refusal: feedback is set; open EPUB Source so the user
+      // can re-select the file and explicitly override if they choose.
+      if (isEpubHashError(err)) setEpubModalOpen(true);
+    }
   };
 
   // Save annotation (in-memory update with export capability)
@@ -1642,7 +1668,7 @@ export function UniversalReader({
                     <div className="flex items-center space-x-2">
                       {savedEpubCookie.location.startsWith('http') || savedEpubCookie.location.startsWith('/') ? (
                         <button
-                          onClick={() => loadEpubFromUrl(savedEpubCookie.location, savedEpubCookie.duration, savedEpubCookie.customDays)}
+                          onClick={() => { loadEpubFromUrl(savedEpubCookie.location, savedEpubCookie.duration, savedEpubCookie.customDays).catch(() => { /* feedback already shown */ }); }}
                           className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition-all shadow-sm cursor-pointer"
                         >
                           Load from Saved Location
@@ -2493,7 +2519,7 @@ export function UniversalReader({
                           </div>
                           {(savedEpubCookie.location.startsWith('http') || savedEpubCookie.location.startsWith('/')) && (
                             <button
-                              onClick={() => loadEpubFromUrl(savedEpubCookie.location, savedEpubCookie.duration, savedEpubCookie.customDays)}
+                              onClick={() => { loadEpubFromUrl(savedEpubCookie.location, savedEpubCookie.duration, savedEpubCookie.customDays).catch(() => { /* feedback already shown */ }); }}
                               className="px-2.5 py-1 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-sans font-medium shrink-0 cursor-pointer"
                             >
                               Load Now
@@ -3325,16 +3351,13 @@ export function UniversalReader({
         isLoaded={epubLoaded}
         loadedFileName={epubFileName}
         loadedSha256={browserEpub.getLoadedSha256()}
-        isVerifiedCanonical={
-          Boolean(
-            activeWork.epubSha256 &&
-              browserEpub.getLoadedSha256() &&
-              browserEpub.getLoadedSha256().toLowerCase() === activeWork.epubSha256.toLowerCase()
-          )
-        }
         savedCookiePayload={savedEpubCookie}
-        onLoadFromUrl={loadEpubFromUrl}
-        onSelectLocalFile={loadEpubFromFile}
+        onLoadFromUrl={(url, duration, customDays, options) =>
+          loadEpubFromUrl(url, duration, customDays, true, undefined, options)
+        }
+        onSelectLocalFile={(file, duration, customDays, options) =>
+          loadEpubFromFile(file, duration, customDays, undefined, options)
+        }
         onClearCookie={handleClearEpubCookie}
         workId={currentWorkId}
         work={activeWork}

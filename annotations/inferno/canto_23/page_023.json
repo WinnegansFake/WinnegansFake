@@ -22,9 +22,9 @@
       ]
     },
     {
-      "id": "023.25-slide",
-      "line_number": 25,
-      "target_phrase": "Virgil seized me",
+      "id": "023.37-slide",
+      "line_number": 37,
+      "target_phrase": "My Leader on a sudden seized me up",
       "annotation_text": "Virgil carries Dante and slides down into the sixth bolgia like a mother rescuing a child from fire. Guidance here is bodily and urgent, not only verbal explanation.",
       "categories": [
         "virgil-and-guidance"
@@ -38,9 +38,9 @@
       ]
     },
     {
-      "id": "023.58-cloaks",
-      "line_number": 58,
-      "target_phrase": "cloaks with hoods",
+      "id": "023.61-cloaks",
+      "line_number": 61,
+      "target_phrase": "mantles with the hoods low down",
       "annotation_text": "Hypocrites wear cloaks gilded outside and lead within, bright reputation over crushing inward falsehood. Their slow procession makes pretense a weight carried forever.",
       "categories": [
         "contrapasso"
@@ -54,9 +54,9 @@
       ]
     },
     {
-      "id": "023.82-jovial",
-      "line_number": 82,
-      "target_phrase": "Catalano and Loderingo",
+      "id": "023.104-jovial",
+      "line_number": 104,
+      "target_phrase": "I Catalano, and he Loderingo",
       "annotation_text": "The Jovial Friars Catalano and Loderingo were appointed peacemakers in Florence yet are remembered for partisan destruction. Civic reconciliation performed as theater becomes hypocrisy.",
       "categories": [
         "florentine-politics",
@@ -73,7 +73,7 @@
     {
       "id": "023.109-caiaphas",
       "line_number": 109,
-      "target_phrase": "Caiaphas",
+      "target_phrase": "O Friars,” began I, “your iniquitous",
       "annotation_text": "Caiaphas, who counselled that one man should die for the people, lies crucified on the path and is trampled. Expediency dressed as public good is weighed down by every hypocrite who passes.",
       "categories": [
         "theology-scholastic",
@@ -88,9 +88,9 @@
       ]
     },
     {
-      "id": "023.142-lieknown",
-      "line_number": 142,
-      "target_phrase": "the bridge",
+      "id": "023.136-lieknown",
+      "line_number": 136,
+      "target_phrase": "’tis broken, and does not bridge it",
       "annotation_text": "Catalano reveals the bridge Malacoda promised was always broken, exposing the devils' lie. Virgil's anger at being duped shows reason's limits among professional deceivers.",
       "categories": [
         "virgil-and-guidance"
@@ -103,7 +103,7 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "021.106"
+        "021.108"
       ]
     }
   ]

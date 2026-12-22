@@ -5,9 +5,9 @@
   "page_number": 16,
   "annotations": [
     {
-      "id": "016.01-dk01",
-      "line_number": 1,
-      "target_phrase": "the rumbling of the water falling",
+      "id": "016.02-dk01",
+      "line_number": 2,
+      "target_phrase": "water falling into the next round",
       "annotation_text": "The Phlegethon waterfall's sound reaches Dante before the next encounter, linking plain to abyss. Hearing precedes sight at a threshold.",
       "categories": [
         "infernal-topography"
@@ -28,9 +28,9 @@
       ]
     },
     {
-      "id": "016.22-dk02",
-      "line_number": 22,
-      "target_phrase": "three shades together started",
+      "id": "016.04-dk02",
+      "line_number": 4,
+      "target_phrase": "shadows three together started forth",
       "annotation_text": "Three Florentines leave their company to greet Dante, recognising his dress and speech. Their courtesy contrasts with the fire they run through.",
       "categories": [
         "florentine-politics",
@@ -50,7 +50,7 @@
     {
       "id": "016.73-dk03",
       "line_number": 73,
-      "target_phrase": "new people and sudden gains",
+      "target_phrase": "new inhabitants and the sudden gains",
       "annotation_text": "Dante blames Florence's new wealth and rapid change for pride and excess. The shades' question becomes a diagnosis of civic corruption.",
       "categories": [
         "florentine-politics"
@@ -67,9 +67,9 @@
       ]
     },
     {
-      "id": "016.94-dk04",
-      "line_number": 94,
-      "target_phrase": "a cord I had begirt about me",
+      "id": "016.106-dk04",
+      "line_number": 106,
+      "target_phrase": "I had a cord around about me girt",
       "annotation_text": "Dante's cord, sometimes read as a Franciscan sign, is thrown into the abyss as signal. Its meaning is debated; its function is to summon what comes.",
       "categories": [
         "theology-scholastic",
@@ -87,9 +87,9 @@
       ]
     },
     {
-      "id": "016.106-dk05",
-      "line_number": 106,
-      "target_phrase": "I cannot conceal it from thee, Reader",
+      "id": "016.127-dk05",
+      "line_number": 127,
+      "target_phrase": "But here I cannot; and, Reader",
       "annotation_text": "The narrator swears by his poem's truth that a figure swam up through thick air. Direct address marks the marvel as a test of belief.",
       "categories": [
         "vernacular-poetics"
@@ -106,9 +106,9 @@
       ]
     },
     {
-      "id": "016.130-dk06",
-      "line_number": 130,
-      "target_phrase": "as a swimmer rising from below",
+      "id": "016.131-dk06",
+      "line_number": 131,
+      "target_phrase": "I saw a figure swimming upward come",
       "annotation_text": "Geryon approaches like a swimmer, ordinary similes stretched over an impossible creature. The canto ends before naming him, suspending recognition.",
       "categories": [
         "classical-mythology",

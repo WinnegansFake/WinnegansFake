@@ -15,6 +15,7 @@ import {
   ExternalLink,
   ShieldCheck,
   Cpu,
+  Flame,
 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -65,6 +66,27 @@ export default function SchemasHubPage() {
         'Wintermute vs Neuromancer dual-AI consciousness architecture',
         'Hardware specs (Ono-Sendai Cyberspace 7, Kuang 11, Braun pistol)',
         'Sprawl street slang & tech etymological glossary (ICE, Simstim, Deck)',
+      ],
+    },
+    {
+      id: 'inferno-dossier',
+      title: 'Inferno Dossier: Circles, Contrapasso & Doré',
+      work: "Dante's Inferno (c. 1314)",
+      author: 'Dante Alighieri, trans. Longfellow (1867)',
+      href: '/schemas/inferno',
+      readerHref: '/reader?work=inferno&page=1',
+      icon: Flame,
+      badge: '34 Cantos &bull; 204 Annotations &bull; canto.line Indexing',
+      accentColor: 'red',
+      badgeClass: 'bg-red-950/80 text-red-300 border-red-500/40',
+      borderClass: 'border-red-500/30 hover:border-red-500/60',
+      description:
+        'The nine circles mapped as moral architecture: contrapasso, Malebolge, the frozen Cocytus, and Gustave Doré’s 1861 engravings, glossed in Longfellow’s public-domain translation and indexed by canto and line (Inf. III.9).',
+      features: [
+        'Nine circles + vestibule, with contrapasso and presiding figures',
+        '8 analytical registers (topography, theology, Florentine politics…)',
+        'All 34 cantos, 4,720 lines, 204 annotations',
+        'Doré plates (public domain) & Gutenberg #1001 EPUB loading guide',
       ],
     },
     {
@@ -181,7 +203,7 @@ export default function SchemasHubPage() {
           </h1>
 
           <p className="max-w-4xl text-slate-300 text-base sm:text-lg leading-relaxed">
-            Encyclopedic literature requires architectural blueprints. Explore our five specialized visual hermeneutic instruments, designed to illuminate structural archetypes, cosmological cycles, genetic sigla, somatic body schemas, and cyberpunk cyberspace topologies across the WinnegansFake corpus.
+            Encyclopedic literature requires architectural blueprints. Explore our six specialized visual hermeneutic instruments, designed to illuminate structural archetypes, cosmological cycles, genetic sigla, somatic body schemas, cyberpunk cyberspace topologies, and the moral architecture of Dante’s Hell across the WinnegansFake corpus.
           </p>
         </div>
 

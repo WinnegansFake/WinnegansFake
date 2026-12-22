@@ -144,10 +144,10 @@ export class EpubArchive {
       .replace(/<[^>]+>/g, ' ')
       .replace(/&lt;/g, '<')
       .replace(/&gt;/g, '>')
-      .replace(/&amp;/g, '&')
       .replace(/&quot;/g, '"')
       .replace(/&#39;/g, "'")
       .replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
       .replace(/\s+/g, ' ')
       .trim();
   }
@@ -206,8 +206,8 @@ export class EpubArchive {
     let text = rawText
       .replace(/&lt;/g, '<')
       .replace(/&gt;/g, '>')
-      .replace(/&amp;/g, '&')
-      .replace(/&quot;/g, '"');
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, '&');  // &amp; last: avoid double-decode
 
     if (this.lineOptions.cleaner) {
       text = this.lineOptions.cleaner(text, pageNum);
@@ -222,6 +222,13 @@ export class EpubArchive {
 
     const words = text.split(/\s+/).filter(Boolean);
     const lines: Array<{ line: number; text: string }> = [];
+
+    // Text stored with preserved line breaks (Inferno verse lines):
+    // rendered line N is source line N exactly.
+    if (rawText.includes('\n')) {
+      return rawText.split('\n').map((t) => t.trim()).filter(Boolean)
+        .map((t, idx) => ({ line: idx + 1, text: t }));
+    }
 
     const printedLines = this.lineOptions.printedLinesPerPage ?? 0;
     if (printedLines > 0 && words.length > printedLines) {

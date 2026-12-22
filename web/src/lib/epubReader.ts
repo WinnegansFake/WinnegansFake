@@ -2,7 +2,7 @@
 
 import JSZip from 'jszip';
 import { PageLine } from '@/types/annotations';
-import { getBookAndChapterInfo } from './constants';
+import { getBookAndChapterInfo, getWork } from './constants';
 
 export interface ParsedEpubPage {
   pageNumber: number;
@@ -28,15 +28,133 @@ function extractPageText(html: string): string {
     blocks.push(m[1]);
   }
   const combined = blocks.length > 0 ? blocks.join(' ') : html;
-  return combined
-    .replace(/<[^>]+>/g, ' ')
+  return decodeEntities(combined.replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+
+/** Roman numeral (I..XXXIV) to integer, or NaN. */
+function romanToInt(roman: string): number {
+  const vals: Record<string, number> = { I: 1, V: 5, X: 10, L: 50 };
+  let total = 0;
+  for (let i = 0; i < roman.length; i++) {
+    const cur = vals[roman[i]] || 0;
+    const next = vals[roman[i + 1]] || 0;
+    total += cur < next ? -cur : cur;
+  }
+  return total || NaN;
+}
+
+/**
+ * Canto number from a spine document's <title>/<h1>/<h2> heading
+ * (Gutenberg #1001: <title>Inferno: Canto XVII</title> and
+ * <h2>Inferno: Canto XVII</h2>). Headings only: the front-matter
+ * document lists every canto in its Contents links, and
+ * extractPageText() drops <h2> text entirely, which is why splitting
+ * the extracted text on "Canto <roman>" never fired.
+ */
+function cantoNumberFromHeadings(html: string): number {
+  const headings = html.match(/<(?:title|h1|h2)\b[^>]*>[\s\S]*?<\/(?:title|h1|h2)>/gi) || [];
+  for (const h of headings) {
+    const text = h.replace(/<[^>]+>/g, ' ');
+    const m = text.match(/\bCanto\s+([IVXL]+)\b/i);
+    if (m) return romanToInt(m[1].toUpperCase());
+  }
+  return NaN;
+}
+
+/**
+ * Verse lines of a canto document: each tercet is a <p> whose lines are
+ * separated by <br/>. Preserving the breaks keeps rendered line N equal
+ * to verse line N instead of a character-proportional approximation.
+ */
+function extractVerseLines(html: string): string[] {
+  const lines: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    for (const part of m[1].split(/<br\s*\/?>/i)) {
+      const text = decodeEntities(part.replace(/<[^>]+>/g, ' '))
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (text) lines.push(text);
+    }
+  }
+  return lines;
+}
+
+
+/** Hard cap on EPUB size (compressed fetch/file and total uncompressed
+ * zip entries). The largest canonical edition (Finnegans Wake scan) is
+ * ~42 MB; 100 MB leaves headroom while refusing zip-bomb-scale inputs
+ * before they exhaust browser memory. */
+export const MAX_EPUB_BYTES = 100 * 1024 * 1024;
+
+export interface EpubLoadOptions {
+  /** Explicit user override: load even if the SHA-256 checksum does not
+   * match the canonical edition (or could not be computed). Only set
+   * after the user confirms in the override dialog. */
+  allowHashMismatch?: boolean;
+  /** Expected canonical SHA-256; defaults to the works-registry pin. */
+  expectedSha256?: string;
+}
+
+/** The file's SHA-256 does not match the canonical edition pin. The load
+ * is refused (fail closed) unless the user explicitly overrides. A
+ * checksum match only shows the bytes are identical to the pinned file;
+ * it is not a signature and proves nothing about who produced them. */
+export class EpubHashMismatchError extends Error {
+  readonly expectedSha256: string;
+  readonly actualSha256: string;
+  constructor(expectedSha256: string, actualSha256: string) {
+    super(
+      `EPUB checksum mismatch: this file's SHA-256 (${actualSha256.slice(0, 16)}…) ` +
+      `does not match the canonical edition checksum (${expectedSha256.slice(0, 16)}…). ` +
+      `It may be a different edition/variant, so page/line coordinates may not line up. ` +
+      `The book was not loaded.`
+    );
+    this.name = 'EpubHashMismatchError';
+    this.expectedSha256 = expectedSha256;
+    this.actualSha256 = actualSha256;
+  }
+}
+
+/** A canonical checksum is pinned but SHA-256 could not be computed, so
+ * the file cannot be checked. Refused unless the user overrides. */
+export class EpubHashVerificationError extends Error {
+  readonly expectedSha256: string;
+  constructor(expectedSha256: string, cause?: unknown) {
+    super(
+      `Could not compute this EPUB's SHA-256 checksum` +
+      (cause instanceof Error ? ` (${cause.message})` : '') +
+      `, so it cannot be checked against the canonical edition checksum ` +
+      `(${expectedSha256.slice(0, 16)}…). The book was not loaded.`
+    );
+    this.name = 'EpubHashVerificationError';
+    this.expectedSha256 = expectedSha256;
+  }
+}
+
+/** Decode the handful of HTML entities EPUB text carries. &amp; must be
+ * decoded LAST: decoding it first turns "&amp;lt;" into "&lt;" and then
+ * into "<" (double-decode), corrupting text that literally discusses
+ * entities. */
+function decodeEntities(text: string): string {
+  return text
     .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
-    .replace(/\s+/g, ' ')
-    .trim();
+    .replace(/&amp;/g, '&');
+}
+
+function escapeHtml(text: string): string {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 }
 
 class BrowserEpubService {
@@ -93,22 +211,39 @@ class BrowserEpubService {
     return this.sourceLocation || this.fileName;
   }
 
-  public async parseFromUrl(url: string, name?: string, workId: string = 'finnegans-wake'): Promise<number> {
+  public async parseFromUrl(
+    url: string,
+    name?: string,
+    workId: string = 'finnegans-wake',
+    options: EpubLoadOptions = {}
+  ): Promise<number> {
     const res = await fetch(url);
     if (!res.ok) {
       throw new Error(`Failed to fetch EPUB from ${url} (HTTP ${res.status}: ${res.statusText})`);
     }
+    const declared = Number(res.headers.get('content-length') || 0);
+    if (declared > MAX_EPUB_BYTES) {
+      throw new Error(
+        `EPUB at ${url} declares ${declared} bytes, over the ${MAX_EPUB_BYTES}-byte safety cap; refusing to download it.`
+      );
+    }
     const buffer = await res.arrayBuffer();
+    if (buffer.byteLength > MAX_EPUB_BYTES) {
+      throw new Error(
+        `EPUB at ${url} is ${buffer.byteLength} bytes, over the ${MAX_EPUB_BYTES}-byte safety cap; refusing to load it.`
+      );
+    }
     const derivedName = name || url.split('/').pop()?.split('?')[0] || (workId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub');
     this.sourceLocation = url;
-    return this.parseFile(buffer, derivedName, url, workId);
+    return this.parseFile(buffer, derivedName, url, workId, options);
   }
 
   public async parseFile(
     file: File | ArrayBuffer,
     name?: string,
     location?: string,
-    workId: string = 'finnegans-wake'
+    workId: string = 'finnegans-wake',
+    options: EpubLoadOptions = {}
   ): Promise<number> {
     const defaultName = workId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub';
     const finalName = name || defaultName;
@@ -117,7 +252,7 @@ class BrowserEpubService {
     // drop all prior state up-front, and clear again if anything below throws.
     this.clear();
     try {
-      return await this.parseFileIntoMap(file, finalName, location, workId);
+      return await this.parseFileIntoMap(file, finalName, location, workId, options);
     } catch (e) {
       this.clear();
       throw e;
@@ -128,31 +263,96 @@ class BrowserEpubService {
     file: File | ArrayBuffer,
     finalName: string,
     location?: string,
-    workId: string = 'finnegans-wake'
+    workId: string = 'finnegans-wake',
+    options: EpubLoadOptions = {}
   ): Promise<number> {
 
-    // Compute cryptographic SHA-256 checksum and size
+    // Size cap before hashing/unpacking anything.
+    const inputBytes =
+      file instanceof ArrayBuffer
+        ? file.byteLength
+        : typeof File !== 'undefined' && file instanceof File
+          ? file.size
+          : 0;
+    if (inputBytes > MAX_EPUB_BYTES) {
+      throw new Error(
+        `EPUB is ${inputBytes} bytes, over the ${MAX_EPUB_BYTES}-byte safety cap; refusing to load it.`
+      );
+    }
+    this.loadedSizeBytes = inputBytes;
+
+    // Canonical checksum pin for this work, if one is registered. getWork
+    // falls back to Finnegans Wake for unknown ids, so only trust the pin
+    // when the registry entry actually is the requested work (or alias).
+    const normId = (id: string) => id.replace(/[-_\s]/g, '').toLowerCase();
+    const aliases: Record<string, string[]> = {
+      'finnegans-wake': ['finneganswake', 'fw'],
+      ulysses: ['ulysses', 'u'],
+      neuromancer: ['neuromancer', 'nm'],
+      inferno: ['inferno', 'inf', 'dante'],
+    };
+    const registryWork = getWork(workId);
+    const registryPin =
+      normId(registryWork.id) === normId(workId) ||
+      (aliases[registryWork.id] || []).includes(normId(workId))
+        ? registryWork.epubSha256
+        : undefined;
+    const expectedSha256 = (options.expectedSha256 || registryPin || '').toLowerCase();
+
+    // Compute the SHA-256 checksum. This is a plain checksum, not a
+    // signature: matching it shows the bytes equal the pinned file,
+    // nothing about provenance. When a pin exists, a mismatch — or a
+    // failure to compute the hash at all — refuses the load (fail
+    // closed) unless the user explicitly overrode in the dialog.
+    let hashError: unknown = null;
     try {
-      if (typeof window !== 'undefined' && window.crypto && window.crypto.subtle) {
-        let arrayBuf: ArrayBuffer | null = null;
-        if (file instanceof ArrayBuffer) {
-          arrayBuf = file;
-          this.loadedSizeBytes = arrayBuf.byteLength;
-        } else if (typeof File !== 'undefined' && file instanceof File) {
-          this.loadedSizeBytes = file.size;
-          arrayBuf = await file.arrayBuffer();
-        }
-        if (arrayBuf) {
-          const hashBuf = await window.crypto.subtle.digest('SHA-256', arrayBuf);
-          const hashArr = Array.from(new Uint8Array(hashBuf));
-          this.loadedSha256 = hashArr.map((b) => b.toString(16).padStart(2, '0')).join('');
-        }
+      if (typeof window === 'undefined' || !window.crypto || !window.crypto.subtle) {
+        throw new Error('Web Crypto (crypto.subtle) is unavailable in this context');
       }
+      const arrayBuf =
+        file instanceof ArrayBuffer ? file : await (file as File).arrayBuffer();
+      const hashBuf = await window.crypto.subtle.digest('SHA-256', arrayBuf);
+      const hashArr = Array.from(new Uint8Array(hashBuf));
+      this.loadedSha256 = hashArr.map((b) => b.toString(16).padStart(2, '0')).join('');
     } catch (e) {
-      console.warn('Could not compute EPUB SHA-256 hash:', e);
+      hashError = e;
+      this.loadedSha256 = '';
+    }
+    if (expectedSha256 && !options.allowHashMismatch) {
+      if (hashError || !this.loadedSha256) {
+        throw new EpubHashVerificationError(expectedSha256, hashError);
+      }
+      if (this.loadedSha256.toLowerCase() !== expectedSha256) {
+        throw new EpubHashMismatchError(expectedSha256, this.loadedSha256);
+      }
+    } else if (hashError) {
+      // No pin to check against (or user overrode): still surface it in
+      // the console; the modal reports "checksum unavailable" to the user.
+      console.warn('Could not compute EPUB SHA-256 checksum:', hashError);
     }
 
     const zip = await JSZip.loadAsync(file);
+    // Zip-bomb guard: cap entry count and total uncompressed size using
+    // the sizes declared in the archive directory, before inflating.
+    const zipEntries = Object.values(zip.files).filter((e) => !e.dir);
+    if (zipEntries.length > 10000) {
+      throw new Error(
+        `EPUB archive contains ${zipEntries.length} files, over the 10000-file safety cap; refusing to load it.`
+      );
+    }
+    let uncompressedTotal = 0;
+    for (const entry of zipEntries) {
+      const declared = (entry as unknown as { _data?: { uncompressedSize?: number } })
+        ._data?.uncompressedSize;
+      if (typeof declared === 'number') {
+        uncompressedTotal += declared;
+        if (declared > MAX_EPUB_BYTES || uncompressedTotal > MAX_EPUB_BYTES) {
+          throw new Error(
+            `EPUB archive expands past the ${MAX_EPUB_BYTES}-byte safety cap; refusing to load it.`
+          );
+        }
+      }
+    }
     this.zip = zip;
     this.fileName = finalName;
     this.sourceLocation = location || (typeof File !== 'undefined' && file instanceof File ? file.name : finalName);
@@ -222,10 +422,10 @@ class BrowserEpubService {
             const cleanText = chunkHtml
               .replace(/<[^>]+>/g, ' ')
               .replace(/&nbsp;/g, ' ')
-              .replace(/&amp;/g, '&')
               .replace(/&quot;/g, '"')
               .replace(/&lt;/g, '<')
               .replace(/&gt;/g, '>')
+              .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
               .replace(/\s+/g, ' ')
               .trim();
 
@@ -261,17 +461,39 @@ class BrowserEpubService {
           if (text.length > 200) items.push({ href, text });
         } catch { continue; }
       }
-      const combined = items.map((i) => i.text).join(' ');
-      const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
-        .map((t) => t.trim()).filter((t) => t.length > 200);
-      if (parts.length >= 30) {
-        parts.slice(0, 34).forEach((text, idx) => {
-          this.pageMap.set(idx + 1, { href: items[0]?.href || '', text });
-        });
-      } else {
-        items.slice(0, 34).forEach((item, idx) => {
-          this.pageMap.set(idx + 1, { href: item.href, text: item.text });
-        });
+      // Primary: one spine document per canto, identified by its
+      // heading. Front matter has no canto heading and is skipped, so
+      // page N is canto N (the sequential fallback below shifted every
+      // canto by one and dropped Canto XXXIV).
+      for (const href of this.spine) {
+        if (/toc|colophon|cover/i.test(href)) continue;
+        const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
+        const fileEntry = zip.file(fullPath);
+        if (!fileEntry) continue;
+        try {
+          const rawHtml = await fileEntry.async('text');
+          const canto = cantoNumberFromHeadings(rawHtml);
+          if (!(canto >= 1 && canto <= 34)) continue;
+          const verseLines = extractVerseLines(rawHtml);
+          if (verseLines.length >= 50) {
+            this.pageMap.set(canto, { href, text: verseLines.join('\n') });
+          }
+        } catch { continue; }
+      }
+      if (this.pageMap.size < 30) {
+        this.pageMap.clear();
+        const combined = items.map((i) => i.text).join(' ');
+        const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
+          .map((t) => t.trim()).filter((t) => t.length > 200);
+        if (parts.length >= 30) {
+          parts.slice(0, 34).forEach((text, idx) => {
+            this.pageMap.set(idx + 1, { href: items[0]?.href || '', text });
+          });
+        } else {
+          items.slice(0, 34).forEach((item, idx) => {
+            this.pageMap.set(idx + 1, { href: item.href, text: item.text });
+          });
+        }
       }
       this.loaded = true;
       return this.pageMap.size;
@@ -407,7 +629,7 @@ class BrowserEpubService {
 
     const fullPath = this.opfDir ? `${this.opfDir}/${entry.href}` : entry.href;
     const fileEntry = this.zip.file(fullPath);
-    const rawHtml = fileEntry ? await fileEntry.async('text') : `<p>${entry.text}</p>`;
+    const rawHtml = fileEntry ? await fileEntry.async('text') : `<p>${escapeHtml(entry.text)}</p>`;
     const lines = this.segmentLines(entry.text, pageNumber);
 
     return {
@@ -424,8 +646,8 @@ class BrowserEpubService {
     let text = rawText
       .replace(/&lt;/g, '<')
       .replace(/&gt;/g, '>')
-      .replace(/&amp;/g, '&')
-      .replace(/&quot;/g, '"');
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, '&');  // &amp; last: avoid double-decode
 
     if (this.loadedWorkId === 'finnegans-wake' && pageNum === 3 && text.startsWith('7 riverrun')) {
       text = text.substring(2);
@@ -436,6 +658,13 @@ class BrowserEpubService {
 
     const words = text.split(/\s+/).filter(Boolean);
     const lines: PageLine[] = [];
+
+    // Inferno text is stored as verse lines joined by '\n' (see
+    // extractVerseLines): rendered line N is verse line N exactly.
+    if (rawText.includes('\n')) {
+      return rawText.split('\n').map((t) => t.trim()).filter(Boolean)
+        .map((t, idx) => ({ line: idx + 1, text: t }));
+    }
 
     // Finnegans Wake annotations are PPP.LL-indexed to the printed edition
     // (36 lines/page). Segment FW pages into exactly 36 lines, split by

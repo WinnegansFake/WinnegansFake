@@ -25,6 +25,10 @@ export interface AcousticPlayerProps {
   workId: string;
   lines: PageLine[];
   onActiveLineChange?: (lineNum: number | null) => void;
+  /** Set false when another mounted player owns the 'R' shortcut (e.g.
+   * the inactive pane in DualPaneComparison) so one keypress does not
+   * toggle two players at once. Defaults to true. */
+  keyboardShortcutEnabled?: boolean;
 }
 
 // Web Audio API helper for instant acoustic chimes and fallback tones
@@ -32,24 +36,28 @@ function playWebAudioTone(
   type: 'start' | 'test' | 'line',
   customFreq?: number,
   volume: number = 1.0
-): Promise<void> {
+): Promise<boolean> {
   return new Promise((resolve) => {
     if (typeof window === 'undefined') {
-      resolve();
+      resolve(false);
       return;
     }
     const AudioContextClass =
       window.AudioContext ||
       (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     if (!AudioContextClass) {
-      resolve();
+      console.warn('[AcousticPlayer] Web Audio API unavailable in this browser.');
+      resolve(false);
       return;
     }
 
     try {
       const ctx = new AudioContextClass();
       if (ctx.state === 'suspended') {
-        ctx.resume().catch(() => {});
+        ctx.resume().catch((err) => {
+          console.warn('[AcousticPlayer] AudioContext resume failed:', err);
+          resolve(false);
+        });
       }
 
       const now = ctx.currentTime;
@@ -77,7 +85,7 @@ function playWebAudioTone(
 
         setTimeout(() => {
           ctx.close().catch(() => {});
-          resolve();
+          resolve(true);
         }, 600);
       } else if (type === 'start') {
         // Soft welcoming start chime (A4: 440Hz -> E5: 659.25Hz)
@@ -95,7 +103,7 @@ function playWebAudioTone(
 
         setTimeout(() => {
           ctx.close().catch(() => {});
-          resolve();
+          resolve(true);
         }, 400);
       } else {
         // Line acoustic resonance tone
@@ -113,14 +121,60 @@ function playWebAudioTone(
 
         setTimeout(() => {
           ctx.close().catch(() => {});
-          resolve();
+          resolve(true);
         }, 500);
       }
     } catch (err) {
-      console.warn('[AcousticPlayer] Web Audio playback warning:', err);
-      resolve();
+      console.warn('[AcousticPlayer] Web Audio playback failed:', err);
+      resolve(false);
     }
   });
+}
+
+
+/**
+ * Split a long line into speech-sized chunks. Several speech engines
+ * (notably Chrome's) stall or truncate utterances beyond ~200 chars, so
+ * long Wake lines / annotation glosses are spoken as sequential chunks
+ * at sentence boundaries where possible, else word boundaries.
+ */
+function chunkTextForSpeech(text: string, maxChars: number = 180): string[] {
+  const trimmed = text.trim();
+  if (trimmed.length <= maxChars) return trimmed ? [trimmed] : [];
+  const sentences = trimmed.match(/[^.!?;]+[.!?;]+\s*|[^.!?;]+$/g) || [trimmed];
+  const chunks: string[] = [];
+  let current = '';
+  const pushWords = (segment: string) => {
+    for (const word of segment.split(/\s+/).filter(Boolean)) {
+      if (current && current.length + 1 + word.length > maxChars) {
+        chunks.push(current);
+        current = word;
+      } else {
+        current = current ? `${current} ${word}` : word;
+      }
+      // A single word longer than the cap is hard-split rather than
+      // handed to the engine whole.
+      while (current.length > maxChars) {
+        chunks.push(current.slice(0, maxChars));
+        current = current.slice(maxChars);
+      }
+    }
+  };
+  for (const sentence of sentences) {
+    const seg = sentence.trim();
+    if (!seg) continue;
+    if (seg.length > maxChars) {
+      if (current) { chunks.push(current); current = ''; }
+      pushWords(seg);
+    } else if (current && current.length + 1 + seg.length > maxChars) {
+      chunks.push(current);
+      current = seg;
+    } else {
+      current = current ? `${current} ${seg}` : seg;
+    }
+  }
+  if (current) chunks.push(current);
+  return chunks;
 }
 
 export function AcousticPlayer({
@@ -128,6 +182,7 @@ export function AcousticPlayer({
   workId,
   lines,
   onActiveLineChange,
+  keyboardShortcutEnabled = true,
 }: AcousticPlayerProps) {
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [isPaused, setIsPaused] = useState<boolean>(false);
@@ -164,7 +219,13 @@ export function AcousticPlayer({
     isMutedRef.current = isMuted;
   }, [isPlaying, isPaused, mode, rate, volume, isMuted]);
 
-  const isAlpPage = workId === 'finneganswake' && pageNumber >= 213 && pageNumber <= 216;
+  const normWorkId = workId.toLowerCase().replace(/[-_\s]/g, '');
+  // Callers pass 'finnegans-wake'; the old exact 'finneganswake' check
+  // never matched, so the Joyce recording button never appeared.
+  const isAlpPage =
+    (normWorkId === 'finneganswake' || normWorkId === 'fw') &&
+    pageNumber >= 213 &&
+    pageNumber <= 216;
 
   // Format friendly work title
   const getWorkTitle = (id: string): string => {
@@ -172,6 +233,7 @@ export function AcousticPlayer({
     if (clean.includes('finnegan')) return 'Finnegans Wake';
     if (clean.includes('ulysses')) return 'Ulysses';
     if (clean.includes('neuromancer') || clean === 'nm') return 'Neuromancer';
+    if (clean.includes('inferno') || clean === 'inf' || clean === 'dante') return "Dante's Inferno";
     return id;
   };
 
@@ -248,13 +310,19 @@ export function AcousticPlayer({
 
     // Chrome/Firefox asynchronously load voices; initial load happened in
     // the mount render adjustment above, this subscribes for late arrivals.
-    window.speechSynthesis.onvoiceschanged = () => {
+    // addEventListener (not onvoiceschanged assignment) so a second
+    // mounted player (DualPane) does not clobber this one's handler.
+    const onVoicesChanged = () => {
       loadVoices();
     };
+    window.speechSynthesis.addEventListener('voiceschanged', onVoicesChanged);
 
     return () => {
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
+        window.speechSynthesis.removeEventListener('voiceschanged', onVoicesChanged);
+        // Only cancel speech this instance started; another mounted
+        // player may be speaking.
+        if (isPlayingRef.current) window.speechSynthesis.cancel();
       }
       if (watchdogTimerRef.current) clearInterval(watchdogTimerRef.current);
       if (acousticTimerRef.current) clearTimeout(acousticTimerRef.current);
@@ -315,7 +383,14 @@ export function AcousticPlayer({
       const toneFreq = pentatonicScales[idx % pentatonicScales.length];
       const currentVol = isMutedRef.current ? 0 : volumeRef.current;
 
-      playWebAudioTone('line', toneFreq, currentVol);
+      void playWebAudioTone('line', toneFreq, currentVol).then((ok) => {
+        if (!ok) {
+          setNoticeMessage(
+            'Web Audio is unavailable or blocked in this browser, so acoustic tones cannot play. Check browser audio permissions/output, or use Web Speech mode.'
+          );
+          handleStop();
+        }
+      });
 
       // Duration paced according to rate and text length
       const textLen = (line.text || '').length;
@@ -369,59 +444,69 @@ export function AcousticPlayer({
           : (line as { line_number?: number }).line_number || idx + 1;
       if (onActiveLineChange) onActiveLineChange(lineNum);
 
-      try {
-        // Ensure browser speech queue is unpaused
-        if (window.speechSynthesis.paused) {
-          window.speechSynthesis.resume();
-        }
-
-        const utterance = new SpeechSynthesisUtterance(cleanText);
-        utterance.rate = rateRef.current;
-        utterance.volume = isMutedRef.current ? 0 : volumeRef.current;
-        utterance.pitch = 1.0;
-
-        // Prevent V8 Garbage Collection from cutting speech short
-        activeUtteranceRef.current = utterance;
-        (window as unknown as { __winnegansSpeechUtterance: SpeechSynthesisUtterance }).__winnegansSpeechUtterance = utterance;
-
-        // Match selected voice
-        const currentVoices = window.speechSynthesis.getVoices();
-        const voice = currentVoices.find((v) => v.voiceURI === selectedVoiceURI) ||
-          currentVoices.find((v) => v.lang.startsWith('en')) ||
-          currentVoices[0];
-        if (voice) utterance.voice = voice;
-
-        utterance.onstart = () => {
-          setIsPlaying(true);
-          setIsPaused(false);
-          setNoticeMessage(null);
-        };
-
-        utterance.onend = () => {
-          activeUtteranceRef.current = null;
-          speakNextLine(idx + 1, lineList);
-        };
-
-        utterance.onerror = (e) => {
-          console.warn('[AcousticPlayer] Speech utterance error:', e.error);
-          activeUtteranceRef.current = null;
-          if (e.error === 'interrupted' || e.error === 'canceled') {
-            // User initiated cancel or skip, do nothing
-            return;
+      // Long lines are spoken as sequential <=180-char chunks: several
+      // speech engines stall/truncate single long utterances.
+      const chunks = chunkTextForSpeech(cleanText);
+      const speakChunk = (chunkIdx: number) => {
+        try {
+          // Ensure browser speech queue is unpaused
+          if (window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
           }
-          // If browser speech engine failed (common on Linux without speech-dispatcher), activate Acoustic mode
-          setMode('acoustic');
-          setNoticeMessage('Browser speech engine unavailable on this device. Switched to Acoustic Tone Synthesizer.');
-          playAcousticLine(idx, lineList);
-        };
 
-        window.speechSynthesis.speak(utterance);
-      } catch (err) {
-        console.error('[AcousticPlayer] Speech synthesis call error:', err);
-        setMode('acoustic');
-        setNoticeMessage('Speech synthesis call failed. Switched to Acoustic Tone Synthesizer.');
-        playAcousticLine(idx, lineList);
-      }
+          const utterance = new SpeechSynthesisUtterance(chunks[chunkIdx]);
+          utterance.rate = rateRef.current;
+          utterance.volume = isMutedRef.current ? 0 : volumeRef.current;
+          utterance.pitch = 1.0;
+
+          // Prevent V8 Garbage Collection from cutting speech short
+          activeUtteranceRef.current = utterance;
+          (window as unknown as { __winnegansSpeechUtterance: SpeechSynthesisUtterance }).__winnegansSpeechUtterance = utterance;
+
+          // Match selected voice
+          const currentVoices = window.speechSynthesis.getVoices();
+          const voice = currentVoices.find((v) => v.voiceURI === selectedVoiceURI) ||
+            currentVoices.find((v) => v.lang.startsWith('en')) ||
+            currentVoices[0];
+          if (voice) utterance.voice = voice;
+
+          utterance.onstart = () => {
+            setIsPlaying(true);
+            setIsPaused(false);
+            setNoticeMessage(null);
+          };
+
+          utterance.onend = () => {
+            activeUtteranceRef.current = null;
+            if (chunkIdx + 1 < chunks.length) {
+              speakChunk(chunkIdx + 1);
+            } else {
+              speakNextLine(idx + 1, lineList);
+            }
+          };
+
+          utterance.onerror = (e) => {
+            console.warn('[AcousticPlayer] Speech utterance error:', e.error);
+            activeUtteranceRef.current = null;
+            if (e.error === 'interrupted' || e.error === 'canceled') {
+              // User initiated cancel or skip, do nothing
+              return;
+            }
+            // If browser speech engine failed (common on Linux without speech-dispatcher), activate Acoustic mode
+            setMode('acoustic');
+            setNoticeMessage('Browser speech engine unavailable on this device. Switched to Acoustic Tone Synthesizer.');
+            playAcousticLine(idx, lineList);
+          };
+
+          window.speechSynthesis.speak(utterance);
+        } catch (err) {
+          console.error('[AcousticPlayer] Speech synthesis call error:', err);
+          setMode('acoustic');
+          setNoticeMessage('Speech synthesis call failed. Switched to Acoustic Tone Synthesizer.');
+          playAcousticLine(idx, lineList);
+        }
+      };
+      speakChunk(0);
   }
 
   // Play button handler
@@ -429,7 +514,13 @@ export function AcousticPlayer({
     if (testTonePlaying) setTestTonePlaying(false);
 
     // Play subtle pleasant start chime to unlock AudioContext
-    playWebAudioTone('start', undefined, isMuted ? 0 : volume);
+    void playWebAudioTone('start', undefined, isMuted ? 0 : volume).then((ok) => {
+      if (!ok && mode === 'acoustic') {
+        setNoticeMessage(
+          'Web Audio is unavailable or blocked in this browser, so acoustic tones cannot play. Check browser audio permissions/output, or use Web Speech mode.'
+        );
+      }
+    });
 
     if (isPaused) {
       if (mode === 'speech' && typeof window !== 'undefined' && 'speechSynthesis' in window) {
@@ -491,12 +582,20 @@ export function AcousticPlayer({
   // Dedicated Audio Test Chime
   const handleTestAudio = async () => {
     setTestTonePlaying(true);
-    await playWebAudioTone('test', undefined, isMuted ? 0.3 : volume);
+    const ok = await playWebAudioTone('test', undefined, isMuted ? 0.3 : volume);
     setTestTonePlaying(false);
+    if (!ok) {
+      setNoticeMessage(
+        'Web Audio test failed: the browser could not start an AudioContext. Check audio permissions/output device; speech synthesis may still work.'
+      );
+    } else {
+      setNoticeMessage(null);
+    }
   };
 
   // Keyboard shortcut: Press 'R' to toggle play/pause
   useEffect(() => {
+    if (!keyboardShortcutEnabled) return;
     const handleKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (

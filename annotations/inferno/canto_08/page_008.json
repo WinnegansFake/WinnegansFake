@@ -5,8 +5,8 @@
   "page_number": 8,
   "annotations": [
     {
-      "id": "008.18-dk01",
-      "line_number": 18,
+      "id": "008.19-dk01",
+      "line_number": 19,
       "target_phrase": "Phlegyas, Phlegyas, thou criest out in vain",
       "annotation_text": "Phlegyas ferries the wrathful across the Styx and resents carrying Dante merely as passenger. Virgil limits a demon's claim by stating the journey's terms.",
       "categories": [
@@ -29,9 +29,9 @@
       ]
     },
     {
-      "id": "008.31-dk02",
-      "line_number": 31,
-      "target_phrase": "one rose up in front of me, covered with mud",
+      "id": "008.32-dk02",
+      "line_number": 32,
+      "target_phrase": "Uprose in front of me one full of mire",
       "annotation_text": "Filippo Argenti rises from the mire and Dante answers with unusual harshness. Pity gives way to indignation, though its fierceness remains troubling.",
       "categories": [
         "sinners-and-encounters",
@@ -51,7 +51,7 @@
     {
       "id": "008.61-dk03",
       "line_number": 61,
-      "target_phrase": "At Filippo Argenti cried they all",
+      "target_phrase": "At Philippo Argenti",
       "annotation_text": "Only when other wrathful attack him is Filippo named. Dante says he still thanks God for the sight, a judgment readers are invited to weigh.",
       "categories": [
         "sinners-and-encounters",
@@ -66,9 +66,9 @@
       ]
     },
     {
-      "id": "008.67-dk04",
-      "line_number": 67,
-      "target_phrase": "Now draws near the city that of Dis is named",
+      "id": "008.68-dk04",
+      "line_number": 68,
+      "target_phrase": "city draweth near whose name is Dis",
       "annotation_text": "Dis is lower Hell's fortified city, its red towers signalling malice and heresy within walls. A new order of sin begins here.",
       "categories": [
         "infernal-topography",
@@ -88,7 +88,7 @@
     {
       "id": "008.82-dk05",
       "line_number": 82,
-      "target_phrase": "more than a thousand of those angels fallen",
+      "target_phrase": "More than a thousand at the gates",
       "annotation_text": "Fallen angels refuse Dante entry and propose separating him from Virgil. Virgil's negotiation fails, exposing reason's limit before obstinate evil.",
       "categories": [
         "virgil-and-guidance",
@@ -106,8 +106,8 @@
       ]
     },
     {
-      "id": "008.115-dk06",
-      "line_number": 115,
+      "id": "008.107-dk06",
+      "line_number": 107,
       "target_phrase": "comfort and nourish with a better hope",
       "annotation_text": "Virgil steadies Dante while awaiting help he cannot supply. Guidance includes admitting dependence on a higher power.",
       "categories": [
@@ -121,7 +121,7 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "009.103"
+        "009.89"
       ]
     }
   ]

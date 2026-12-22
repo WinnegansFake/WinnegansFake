@@ -7,7 +7,7 @@
     {
       "id": "027.01-flame",
       "line_number": 1,
-      "target_phrase": "flame departed",
+      "target_phrase": "Already was the flame erect and quiet",
       "annotation_text": "Guido's flame approaches after Ulysses', lowering epic grandeur into Italian factional politics. The same bolgia holds classical and contemporary fraudulent counsel side by side.",
       "categories": [
         "infernal-topography"
@@ -20,12 +20,12 @@
         "open-wake-editor"
       ],
       "cross_references": [
-        "026.52"
+        "026.56"
       ]
     },
     {
-      "id": "027.25-romagna",
-      "line_number": 25,
+      "id": "027.37-romagna",
+      "line_number": 37,
       "target_phrase": "Romagna",
       "annotation_text": "Guido asks for news of Romagna, and Dante surveys tyrannies city by city. Hell's residents remain fixed on earthly power even while damned for its misuse.",
       "categories": [
@@ -40,9 +40,9 @@
       ]
     },
     {
-      "id": "027.61-fox",
-      "line_number": 61,
-      "target_phrase": "deeds were not those of a lion, but of a fox",
+      "id": "027.75-fox",
+      "line_number": 75,
+      "target_phrase": "Were not those of a lion, but a fox",
       "annotation_text": "Guido admits his works were fox-like cunning before he took the Franciscan cord to make amends. Conversion is presented as real in intention yet vulnerable to old habits.",
       "categories": [
         "sinners-and-encounters",
@@ -59,7 +59,7 @@
     {
       "id": "027.85-boniface",
       "line_number": 85,
-      "target_phrase": "Boniface VIII",
+      "target_phrase": "The Leader of the modern Pharisees",
       "annotation_text": "Boniface solicits Guido's counsel against the Colonna at Palestrina, promising absolution in advance. A pope using spiritual pardon as political payment repeats simony in another key.",
       "categories": [
         "florentine-politics",
@@ -77,9 +77,9 @@
       ]
     },
     {
-      "id": "027.100-promise",
-      "line_number": 100,
-      "target_phrase": "long promise and short keeping",
+      "id": "027.110-promise",
+      "line_number": 110,
+      "target_phrase": "promise long with the fulfilment short",
       "annotation_text": "Guido's advice, long promise and short fulfilment, wins Palestrina by betrayed terms. The maxim is fraudulent counsel distilled into a proverb.",
       "categories": [
         "sinners-and-encounters"
@@ -93,9 +93,9 @@
       ]
     },
     {
-      "id": "027.112-cherub",
-      "line_number": 112,
-      "target_phrase": "black cherub",
+      "id": "027.113-cherub",
+      "line_number": 113,
+      "target_phrase": "the black Cherubim",
       "annotation_text": "A black cherub defeats Saint Francis' claim by logic: one cannot repent and will the sin at once. Scholastic contradiction exposes advance absolution as impossible.",
       "categories": [
         "theology-scholastic"
