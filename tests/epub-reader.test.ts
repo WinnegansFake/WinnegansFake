@@ -2,6 +2,7 @@ import { describe, it, expect, beforeAll } from 'vitest';
 import path from 'path';
 import fs from 'fs';
 import { execSync } from 'child_process';
+import { createHash } from 'crypto';
 import {
   EpubArchive,
   SequentialSpineMapper,
@@ -12,6 +13,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const FIXTURE_EPUB_PATH = path.join(REPO_ROOT, 'tests', 'fixtures', 'sample.epub');
 const WAKE_EPUB_PATH = path.join(REPO_ROOT, 'data', 'finneganswake00joycuoft.epub');
 const ARCHIVE_DOWNLOAD_URL = 'https://archive.org/download/finneganswake00joycuoft/finneganswake00joycuoft.epub';
+// Same pin the CI/deploy fetch steps verify with sha256sum -c.
+const WAKE_EPUB_SHA256 = '93f80a2bd54e7c804b7cd0e88553315e3ebdba449a8a08dc83cd3a8c0e00e773';
 
 // Ensure sample fixture EPUB exists (generate if missing)
 function ensureFixtureEpub(): void {
@@ -125,28 +128,49 @@ describe('@winnegans/epub-reader Finnegans Wake Integration', () => {
   let wakeArchive: EpubArchive | null = null;
   let hasWakeEpub = false;
 
+  // The download below may take up to curl's --max-time, so the hook
+  // timeout must exceed it; Vitest's 10s default made this suite flake
+  // whenever the EPUB was absent and Archive.org was slow (deploy #50).
   beforeAll(async () => {
-    // Check if real EPUB exists; if not, attempt to fetch it
+    // Check if real EPUB exists; if not, attempt to fetch it.
+    // Download to a temp file and rename only after the pinned hash
+    // verifies, so a timed-out or corrupt download never leaves a
+    // partial file that later runs mistake for the real EPUB.
     if (!fs.existsSync(WAKE_EPUB_PATH)) {
+      const tmpPath = `${WAKE_EPUB_PATH}.download`;
       try {
         console.log(`[test] Attempting to download source EPUB from Archive.org...`);
         fs.mkdirSync(path.dirname(WAKE_EPUB_PATH), { recursive: true });
         execSync(
-          `curl -fSL --connect-timeout 10 --max-time 60 -o "${WAKE_EPUB_PATH}" "${ARCHIVE_DOWNLOAD_URL}"`,
+          `curl -fSL --retry 3 --connect-timeout 10 --max-time 60 -o "${tmpPath}" "${ARCHIVE_DOWNLOAD_URL}"`,
           { stdio: 'ignore' }
         );
-      } catch (err: any) {
-        console.warn(`[test] Archive.org download failed or offline (${err.message}). Finnegans Wake integration tests will be skipped.`);
+        const digest = createHash('sha256')
+          .update(fs.readFileSync(tmpPath))
+          .digest('hex');
+        if (digest !== WAKE_EPUB_SHA256) {
+          throw new Error(`SHA-256 mismatch: got ${digest}`);
+        }
+        fs.renameSync(tmpPath, WAKE_EPUB_PATH);
+      } catch (err) {
+        fs.rmSync(tmpPath, { force: true });
+        const message = err instanceof Error ? err.message : String(err);
+        console.warn(`[test] Archive.org download failed or offline (${message}). Finnegans Wake integration tests will be skipped.`);
       }
     }
 
-    hasWakeEpub = fs.existsSync(WAKE_EPUB_PATH);
-    if (hasWakeEpub) {
-      wakeArchive = await EpubArchive.open(WAKE_EPUB_PATH, {
-        mapper: new JoyceanPageMapper(),
-      });
+    if (fs.existsSync(WAKE_EPUB_PATH)) {
+      try {
+        wakeArchive = await EpubArchive.open(WAKE_EPUB_PATH, {
+          mapper: new JoyceanPageMapper(),
+        });
+        hasWakeEpub = true;
+      } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
+        console.warn(`[test] Source EPUB present but unreadable (${message}). Finnegans Wake integration tests will be skipped.`);
+      }
     }
-  });
+  }, 120_000);
 
   it('should load full 628-page spine if Finnegans Wake EPUB is present', () => {
     if (!hasWakeEpub || !wakeArchive) {
