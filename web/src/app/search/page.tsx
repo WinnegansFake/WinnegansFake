@@ -24,6 +24,10 @@ import {
   ULYSSES_REGISTERS,
   NEUROMANCER_REGISTERS,
   INFERNO_REGISTERS,
+  COUNT_ZERO,
+  MONA_LISA_OVERDRIVE,
+  COUNT_ZERO_REGISTERS,
+  MONA_LISA_OVERDRIVE_REGISTERS,
 } from '@/lib/constants';
 
 const ULYSSES_EPISODES = [
@@ -73,6 +77,16 @@ const NEUROMANCER_CHAPTERS = [
   { num: 23, name: '23: Fusion & Transcendence' },
   { num: 24, name: '24: Departure and Arrival' },
 ];
+
+const COUNT_ZERO_CHAPTERS = COUNT_ZERO.divisions.map((d) => ({
+  num: Number(d.number),
+  name: `${d.number}: ${d.subtitle}`,
+}));
+
+const MONA_LISA_OVERDRIVE_CHAPTERS = MONA_LISA_OVERDRIVE.divisions.map((d) => ({
+  num: Number(d.number),
+  name: `${d.number}: ${d.subtitle}`,
+}));
 
 function SearchPageContent() {
   const router = useRouter();
@@ -217,6 +231,10 @@ function SearchPageContent() {
           // page = canto
           return it.page === epNum;
         }
+        if (normWork === 'countzero' || normWork === 'monalisaoverdrive') {
+          // page = chapter
+          return it.page === epNum;
+        }
         return false;
       });
     }
@@ -269,9 +287,11 @@ function SearchPageContent() {
     const w = norm(workFilter);
     if (w === 'neuromancer' || w === 'nm') return NEUROMANCER_REGISTERS;
     if (w === 'inferno' || w === 'inf') return INFERNO_REGISTERS;
+    if (w === 'countzero' || w === 'cz') return COUNT_ZERO_REGISTERS;
+    if (w === 'monalisaoverdrive' || w === 'mlo') return MONA_LISA_OVERDRIVE_REGISTERS;
     if (w === 'ulysses' || w === 'u') return ULYSSES_REGISTERS;
     if (w === 'finneganswake' || w === 'finnegans-wake' || w === 'fw') return ANALYTICAL_REGISTERS;
-    return [...ANALYTICAL_REGISTERS, ...ULYSSES_REGISTERS, ...NEUROMANCER_REGISTERS, ...INFERNO_REGISTERS];
+    return [...ANALYTICAL_REGISTERS, ...ULYSSES_REGISTERS, ...NEUROMANCER_REGISTERS, ...INFERNO_REGISTERS, ...COUNT_ZERO_REGISTERS, ...MONA_LISA_OVERDRIVE_REGISTERS];
   }, [workFilter]);
 
   const scopeTabs: { id: SearchScope; label: string }[] = [
@@ -298,6 +318,10 @@ function SearchPageContent() {
     { label: 'Shem & Shaun', query: 'shaun' },
     { label: 'Ono-Sendai', query: 'ono-sendai', work: 'neuromancer' },
     { label: 'Black Clinics', query: 'black clinics', work: 'neuromancer' },
+    { label: 'Legba', query: 'legba', work: 'count-zero' },
+    { label: 'The Boxmaker', query: 'boxmaker', work: 'count-zero' },
+    { label: 'The Aleph', query: 'aleph', work: 'mona-lisa-overdrive' },
+    { label: 'Simstim', query: 'simstim', work: 'mona-lisa-overdrive' },
   ];
 
   return (
@@ -312,7 +336,7 @@ function SearchPageContent() {
           Search Scholarly Annotations
         </h1>
         <p className="text-sm text-slate-400">
-          Query over 2,100 glosses, multilingual lemmata, Homeric parallels, and cyberpunk registers across Finnegans Wake, Ulysses, and Neuromancer.
+          Query glosses, multilingual lemmata, Homeric parallels, and cyberpunk registers across Finnegans Wake, Ulysses, Neuromancer, Count Zero, Mona Lisa Overdrive, and Dante&apos;s Inferno.
         </p>
       </div>
 
@@ -396,6 +420,26 @@ function SearchPageContent() {
               >
                 Inferno
               </button>
+              <button
+                onClick={() => handleWorkChange('count-zero')}
+                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
+                  workFilter === 'count-zero'
+                    ? 'bg-fuchsia-600 text-white font-semibold'
+                    : 'text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                Count Zero
+              </button>
+              <button
+                onClick={() => handleWorkChange('mona-lisa-overdrive')}
+                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
+                  workFilter === 'mona-lisa-overdrive'
+                    ? 'bg-violet-600 text-white font-semibold'
+                    : 'text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                Mona Lisa Overdrive
+              </button>
             </div>
           </div>
 
@@ -433,6 +477,27 @@ function SearchPageContent() {
                   {Array.from({ length: 34 }, (_, i) => i + 1).map((n) => (
                     <option key={n} value={String(n)}>
                       Canto {n}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            {(workFilter === 'count-zero' || workFilter === 'mona-lisa-overdrive') && (
+              <div className="flex items-center space-x-1.5">
+                <Layers className="w-4 h-4 text-slate-400" />
+                <span className="text-slate-400 font-medium">Chapter:</span>
+                <select
+                  value={episodeFilter}
+                  onChange={(e) => handleEpisodeChange(e.target.value)}
+                  className="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1 text-slate-300 text-xs focus:outline-none focus:ring-1 focus:ring-fuchsia-500 cursor-pointer"
+                >
+                  <option value="all">
+                    {workFilter === 'count-zero' ? 'All Chapters (1–36)' : 'All Chapters (1–45)'}
+                  </option>
+                  {(workFilter === 'count-zero' ? COUNT_ZERO_CHAPTERS : MONA_LISA_OVERDRIVE_CHAPTERS).map((ch) => (
+                    <option key={ch.num} value={String(ch.num)}>
+                      {ch.name}
                     </option>
                   ))}
                 </select>
@@ -592,6 +657,16 @@ function SearchPageContent() {
               workBadgeColor = 'bg-red-950/60 text-red-300 border-red-500/40';
               workLabel = "Dante's Inferno";
               coordPrefix = 'Inf.';
+            } else if (itWork === 'countzero') {
+              workSlug = 'count-zero';
+              workBadgeColor = 'bg-fuchsia-950/60 text-fuchsia-300 border-fuchsia-500/40';
+              workLabel = 'Count Zero';
+              coordPrefix = 'CZ';
+            } else if (itWork === 'monalisaoverdrive') {
+              workSlug = 'mona-lisa-overdrive';
+              workBadgeColor = 'bg-violet-950/60 text-violet-300 border-violet-500/40';
+              workLabel = 'Mona Lisa Overdrive';
+              coordPrefix = 'MLO';
             }
 
             const padP = String(item.page).padStart(3, '0');

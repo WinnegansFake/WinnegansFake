@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [3.0.0] - 2026-12-27
+
+### Added
+- **William Gibson's *Count Zero* (1986) and *Mona Lisa Overdrive* (1988) as the fifth and sixth works**, completing the Sprawl trilogy:
+  - Chapter-unit indexing mirroring Inferno's canto model: `page_number` is the titled chapter (Count Zero 1-36, Mona Lisa Overdrive 1-45), `line_number` a synthetic coordinate within the chapter (corpus spread 1-91; the reader segments chapter prose into a 100-line proportional grid). Citations read `CZ chapter.line` and `MLO chapter.line`.
+  - 36 + 45 chapter annotation files (10 annotations each, 810 total) across eight registers per work, reusing the shared Neuromancer register ids (`cyberspace-matrix`, `corporate-zaibatsu-power`, `body-modification-cybernetics`, `sprawl-cyberpunk-slang`) plus `hardboiled-noir-intertext`, `loa-and-vodou`, `art-and-boxes`, `extraction-and-mercenaries` (Count Zero) and `ai-consciousness-pantheon`, `loa-and-vodou`, `simstim-and-celebrity`, `aleph-and-transcendence` (Mona Lisa Overdrive).
+  - Registry, metadata (`metadata/count-zero.json`, `metadata/mona-lisa-overdrive.json` with verified chapter title lists), validators (chapter bounds 36/45), search indexes, coverage heatmap, library/home cards, schemas dossiers, and tests wired following the Inferno/Neuromancer patterns.
+  - **No canonical EPUB and no checksum pin** for either work: the reader supplies their own file and any edition loads without a hash refusal. The Inferno canto heading split is generalized into a sequence-aware `TitledChapterMapper` (`@winnegans/epub-reader`) that maps spine documents/segments to chapters by titled heading in reading order — repeated titles (Count Zero ch. 17/36 "The Squirrel Wood"; Mona Lisa Overdrive ch. 29/32 "Winter Journey", ch. 35/38 "The Factory War") land on successive chapters — with a sequential fallback for untitled chapter breaks. Web and React readers delegate to the shared mapper.
+
+### Changed
+- Version 3.0.0 in lockstep across root, web, and all packages.
+
+---
+
 ## [2.5.0] - 2026-12-22
 
 ### Added

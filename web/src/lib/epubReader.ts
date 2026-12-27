@@ -3,6 +3,9 @@
 import JSZip from 'jszip';
 import { PageLine } from '@/types/annotations';
 import { getBookAndChapterInfo, getWork } from './constants';
+// Subpath import: the package root pulls Node fs/zlib (zip archive),
+// which cannot bundle for the browser; mappers are pure.
+import { getMapperForWork } from '@winnegans/epub-reader/mappers';
 
 export interface ParsedEpubPage {
   pageNumber: number;
@@ -290,6 +293,11 @@ class BrowserEpubService {
       ulysses: ['ulysses', 'u'],
       neuromancer: ['neuromancer', 'nm'],
       inferno: ['inferno', 'inf', 'dante'],
+      // Count Zero / Mona Lisa Overdrive register no epubSha256 pin,
+      // so registryPin is undefined and any reader-supplied file loads
+      // without a hash refusal (expectedSha256 stays empty below).
+      'count-zero': ['countzero', 'cz'],
+      'mona-lisa-overdrive': ['monalisaoverdrive', 'mlo'],
     };
     const registryWork = getWork(workId);
     const registryPin =
@@ -440,6 +448,28 @@ class BrowserEpubService {
           continue;
         }
       }
+      this.loaded = true;
+      return this.pageMap.size;
+    }
+
+    if (normWork === 'countzero' || normWork === 'cz' || normWork === 'monalisaoverdrive' || normWork === 'mlo') {
+      // Count Zero (36 chapters) / Mona Lisa Overdrive (45 chapters):
+      // chapter = page unit. The shared TitledChapterMapper generalizes
+      // the Inferno canto heading split to titled chapters, matching
+      // spine documents/segments to chapters by heading in reading
+      // order (repeated titles land on successive chapters), with a
+      // sequential fallback. No checksum pin is registered for these
+      // works, so the reader's own EPUB is never hash-refused.
+      const mapper = getMapperForWork(workId);
+      const archive = {
+        getSpine: () => this.spine,
+        getText: async (href: string) => {
+          const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
+          const fileEntry = zip.file(fullPath);
+          return fileEntry ? fileEntry.async('text') : '';
+        },
+      };
+      this.pageMap = await mapper.mapPages(archive);
       this.loaded = true;
       return this.pageMap.size;
     }
@@ -658,6 +688,34 @@ class BrowserEpubService {
 
     const words = text.split(/\s+/).filter(Boolean);
     const lines: PageLine[] = [];
+
+    // Count Zero / Mona Lisa Overdrive: chapter = page unit and the
+    // annotation line coordinate is synthetic (corpus spreads lines
+    // 1-91 through each chapter). Segment the chapter prose into
+    // exactly 100 proportional lines so every annotation line anchors
+    // to a rendered line, whatever edition the reader supplied.
+    const chapterUnitWork = ['count-zero', 'cz', 'mona-lisa-overdrive', 'mlo']
+      .includes(this.loadedWorkId);
+    if (chapterUnitWork) {
+      const flatWords = rawText.split(/\s+/).filter(Boolean);
+      const gridLines = 100;
+      if (flatWords.length > gridLines) {
+        const totalChars = flatWords.reduce((n, w) => n + w.length + 1, 0);
+        let wi = 0;
+        let acc = 0;
+        for (let ln = 1; ln <= gridLines; ln++) {
+          const target = (totalChars * ln) / gridLines;
+          const start = wi;
+          while (wi < flatWords.length && (ln === gridLines || acc < target)) {
+            acc += flatWords[wi].length + 1;
+            wi++;
+          }
+          if (wi === start && wi < flatWords.length) wi++;
+          lines.push({ line: ln, text: flatWords.slice(start, wi).join(' ') });
+        }
+        return lines;
+      }
+    }
 
     // Inferno text is stored as verse lines joined by '\n' (see
     // extractVerseLines): rendered line N is verse line N exactly.

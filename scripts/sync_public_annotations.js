@@ -143,6 +143,8 @@ function syncAnnotations() {
     ulysses: 732,
     neuromancer: 290,
     inferno: 34, // canto = page unit
+    'count-zero': 36, // chapter = page unit
+    'mona-lisa-overdrive': 45, // chapter = page unit
   };
 
   for (const [wId, total] of Object.entries(canonicalTotals)) {
@@ -245,11 +247,15 @@ function syncAnnotations() {
   const ulyssesIndex = searchIndex.filter((item) => item.work === 'ulysses');
   const nmIndex = searchIndex.filter((item) => item.work === 'neuromancer');
   const infernoIndex = searchIndex.filter((item) => item.work === 'inferno');
+  const countZeroIndex = searchIndex.filter((item) => item.work === 'count-zero');
+  const monaLisaIndex = searchIndex.filter((item) => item.work === 'mona-lisa-overdrive');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_finneganswake.json'), JSON.stringify(fwIndex), 'utf8');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_ulysses.json'), JSON.stringify(ulyssesIndex), 'utf8');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_neuromancer.json'), JSON.stringify(nmIndex), 'utf8');
   fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_inferno.json'), JSON.stringify(infernoIndex), 'utf8');
-  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (FW: ${fwIndex.length}, Ulysses: ${ulyssesIndex.length}, Neuromancer: ${nmIndex.length}, Inferno: ${infernoIndex.length})`);
+  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_count-zero.json'), JSON.stringify(countZeroIndex), 'utf8');
+  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_mona-lisa-overdrive.json'), JSON.stringify(monaLisaIndex), 'utf8');
+  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (FW: ${fwIndex.length}, Ulysses: ${ulyssesIndex.length}, Neuromancer: ${nmIndex.length}, Inferno: ${infernoIndex.length}, Count Zero: ${countZeroIndex.length}, Mona Lisa Overdrive: ${monaLisaIndex.length})`);
 
   // Write works.json catalog
   let allWorks = [];
@@ -265,6 +271,8 @@ function syncAnnotations() {
       { id: 'ulysses', title: 'Ulysses', totalPages: 732 },
       { id: 'neuromancer', title: 'Neuromancer', totalPages: 290 },
       { id: 'inferno', title: "Dante's Inferno", totalPages: 34 },
+      { id: 'count-zero', title: 'Count Zero', totalPages: 36 },
+      { id: 'mona-lisa-overdrive', title: 'Mona Lisa Overdrive', totalPages: 45 },
     ];
   }
 

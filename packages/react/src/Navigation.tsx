@@ -114,9 +114,9 @@ export function Navigation({
         {
           href: '/library',
           label: 'Works Catalog',
-          description: 'Browse Finnegans Wake, Ulysses, Neuromancer & upcoming editions',
+          description: 'Browse Finnegans Wake, Ulysses, the Sprawl trilogy, Inferno & upcoming editions',
           icon: Library,
-          badge: '3 Editions',
+          badge: '6 Editions',
         },
         {
           href: '/library/coverage',
@@ -151,6 +151,20 @@ export function Navigation({
           description: 'Tessier-Ashpool dynasty, AI duality & Sprawl cyberpunk argot',
           icon: Terminal,
           badge: 'Gibson 1984',
+        },
+        {
+          href: '/schemas/count-zero',
+          label: 'Count Zero Dossier',
+          description: 'Loa in the matrix, the boxmaker & extraction runs',
+          icon: Terminal,
+          badge: 'Gibson 1986',
+        },
+        {
+          href: '/schemas/mona-lisa-overdrive',
+          label: 'Mona Lisa Overdrive Dossier',
+          description: 'The aleph, simstim celebrity & the AI pantheon',
+          icon: Terminal,
+          badge: 'Gibson 1988',
         },
         {
           href: '/sigla',

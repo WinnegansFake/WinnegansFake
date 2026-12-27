@@ -577,6 +577,23 @@ export function EpubSourceModal({
               </div>
             </div>
           )}
+          {/* User-supplied works: no canonical download, no checksum pin */}
+          {!activeWork.defaultEpubUrl && mirrorSources.length === 0 && (
+            <div className="p-4 rounded-xl border border-fuchsia-500/30 bg-fuchsia-950/20 space-y-2">
+              <label className="flex items-center space-x-2 text-xs font-mono uppercase tracking-wider text-fuchsia-400 font-semibold">
+                <FileUp className="w-4 h-4" />
+                <span>Bring Your Own EPUB</span>
+              </label>
+              <p className="text-xs opacity-80 leading-relaxed">
+                No canonical EPUB download is registered for <em>{activeWork.title}</em>, and
+                there is no checksum pin to match: use an EPUB you already own, from your
+                usual ebook store or library, and load it via{' '}
+                <strong>Option 2: Select Local File</strong> below. Any edition loads — its
+                titled chapters are mapped to {activeWork.citationFormat.replace(' {page}.{line}', ' chapter.line')} automatically.
+              </p>
+            </div>
+          )}
+
           {/* Method 1: Download Mirrors & Alternate Links (https only) */}
           {mirrorSources.length > 0 && (
             <div className="p-4 rounded-xl border border-cyan-500/30 bg-cyan-950/20 space-y-3">

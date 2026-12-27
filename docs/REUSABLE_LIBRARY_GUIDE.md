@@ -93,6 +93,8 @@ Reads and parses `.epub` archives directly in browser memory without sending fil
   - `RegexPaginationMapper`: Allows developers to extract pages using arbitrary regex patterns (e.g. `/<div class="page" id="p(\d+)">/` or `<span class="page-break" data-page="(\d+)">`).
   - `CustomOffsetMapper`: Maps spine items sequentially starting from a defined spine index and page number.
   - `SequentialSpineMapper`: Sequential 1..N spine item mapper.
+  - `InfernoCantoMapper`: Canto = page unit via canto headings (Inferno).
+  - `TitledChapterMapper` (+ `CountZeroChapterMapper` / `MonaLisaOverdriveChapterMapper`): Chapter = page unit via titled chapter headings, sequence-aware for repeated titles, sequential fallback. Import from `@winnegans/epub-reader/mappers` in browser bundles (the package root pulls Node fs/zlib).
   - `CalibratedNumberMapper`: Auto-detects trailing page numbers in HTML.
   - `registerMapper(workId: string, mapper: EpubPageMapper): void`: Binds custom mappers dynamically to any registered work.
   - `getMapperForWork(workId?: string): EpubPageMapper`: Resolves mapper for active work.

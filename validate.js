@@ -95,6 +95,15 @@ const INFERNO_CANTO_LINE_COUNTS = {
   33: 157, 34: 139,
 };
 
+// Count Zero / Mona Lisa Overdrive: chapter = page unit (page_number =
+// chapter, 1-36 / 1-45), line_number is a synthetic coordinate within
+// the chapter (corpus spreads lines 1-91; bound is generous).
+const CHAPTER_UNIT_WORKS = {
+  countzero: { title: 'Count Zero', chapters: 36 },
+  monalisaoverdrive: { title: 'Mona Lisa Overdrive', chapters: 45 },
+};
+const CHAPTER_UNIT_MAX_LINE = 200;
+
 const NEUROMANCER_CHAPTER_PAGE_RANGES = {
   1: [1, 29],
   2: [30, 45],
@@ -305,6 +314,13 @@ function validateFile(filePath, validator, schema) {
         `Boundary violation in '${relPath}': Inferno page_number (${data.page_number}) must equal canto (${data.canto}), 1-34.`
       );
     }
+  } else if (CHAPTER_UNIT_WORKS[workNormalized]) {
+    const spec = CHAPTER_UNIT_WORKS[workNormalized];
+    if (!data.chapter || data.page_number !== data.chapter || data.chapter < 1 || data.chapter > spec.chapters) {
+      errors.push(
+        `Boundary violation in '${relPath}': ${spec.title} page_number (${data.page_number}) must equal chapter (${data.chapter}), 1-${spec.chapters}.`
+      );
+    }
   } else if (workNormalized === 'neuromancer' && data.chapter) {
     const range = NEUROMANCER_CHAPTER_PAGE_RANGES[data.chapter];
     if (range && (data.page_number < range[0] || data.page_number > range[1])) {
@@ -354,6 +370,13 @@ function validateFile(filePath, validator, schema) {
           `Boundary violation in '${relPath}': line ${lineNum} is outside Inferno Canto ${data.canto} (1-${INFERNO_CANTO_LINE_COUNTS[data.canto]}).`
         );
       }
+    }
+
+    // Chapter-unit works: synthetic line coordinate bound (generous)
+    if (CHAPTER_UNIT_WORKS[workNormalized] && (lineNum < 1 || lineNum > CHAPTER_UNIT_MAX_LINE)) {
+      errors.push(
+        `Boundary violation in '${relPath}': line ${lineNum} is outside ${CHAPTER_UNIT_WORKS[workNormalized].title} chapter ${data.chapter} (1-${CHAPTER_UNIT_MAX_LINE}).`
+      );
     }
 
     // Strict target_phrase length safeguard to avoid pasting copyrighted chunks

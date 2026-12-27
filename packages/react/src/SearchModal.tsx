@@ -391,6 +391,50 @@ export function SearchModal({
             </button>
             <button
               type="button"
+              onClick={() => setWorkFilter('neuromancer')}
+              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+                workFilter === 'neuromancer'
+                  ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 font-semibold'
+                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+              }`}
+            >
+              Neuromancer
+            </button>
+            <button
+              type="button"
+              onClick={() => setWorkFilter('inferno')}
+              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+                workFilter === 'inferno'
+                  ? 'bg-red-500/20 text-red-300 border border-red-500/40 font-semibold'
+                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+              }`}
+            >
+              Inferno
+            </button>
+            <button
+              type="button"
+              onClick={() => setWorkFilter('count-zero')}
+              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+                workFilter === 'count-zero'
+                  ? 'bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/40 font-semibold'
+                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+              }`}
+            >
+              Count Zero
+            </button>
+            <button
+              type="button"
+              onClick={() => setWorkFilter('mona-lisa-overdrive')}
+              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
+                workFilter === 'mona-lisa-overdrive'
+                  ? 'bg-violet-500/20 text-violet-300 border border-violet-500/40 font-semibold'
+                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+              }`}
+            >
+              Mona Lisa Overdrive
+            </button>
+            <button
+              type="button"
               onClick={() => setWorkFilter('all')}
               className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
                 workFilter === 'all'
@@ -566,12 +610,30 @@ export function SearchModal({
                         {workFilter === 'all' && (
                           <span
                             className={`px-1.5 py-0.2 rounded text-[10px] font-bold tracking-wider ${
-                              workId === 'ulysses'
+                              workId === 'neuromancer' || workId === 'nm'
+                                ? 'bg-cyan-950 text-cyan-300 border border-cyan-500/40'
+                                : workId === 'ulysses'
                                 ? 'bg-indigo-950 text-indigo-300 border border-indigo-500/40'
+                                : workId === 'inferno'
+                                ? 'bg-red-950 text-red-300 border border-red-500/40'
+                                : workId === 'count-zero'
+                                ? 'bg-fuchsia-950 text-fuchsia-300 border border-fuchsia-500/40'
+                                : workId === 'mona-lisa-overdrive'
+                                ? 'bg-violet-950 text-violet-300 border border-violet-500/40'
                                 : 'bg-emerald-950 text-emerald-300 border border-emerald-500/40'
                             }`}
                           >
-                            {workId === 'ulysses' ? 'ULYSSES' : 'FINNEGANS WAKE'}
+                            {workId === 'neuromancer' || workId === 'nm'
+                              ? 'NEUROMANCER'
+                              : workId === 'ulysses'
+                              ? 'ULYSSES'
+                              : workId === 'inferno'
+                              ? 'INFERNO'
+                              : workId === 'count-zero'
+                              ? 'COUNT ZERO'
+                              : workId === 'mona-lisa-overdrive'
+                              ? 'MONA LISA OVERDRIVE'
+                              : 'FINNEGANS WAKE'}
                           </span>
                         )}
                         <span
