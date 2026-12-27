@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-cz161",
+      "line_number": 1,
+      "target_phrase": "The Squirrel Wood",
+      "annotation_text": "Turner wakes in the camouflaged jump jet in a wooded area, Angie unconscious beside him. The pastoral title, repeated for the novel's final chapter, frames a refuge that is also a trap of family history. Gibson slows the thriller into rural gothic: dogs, a farm, a brother, a girl speaking tongues.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.91"
+      ]
+    },
+    {
+      "id": "017.11-cz162",
+      "line_number": 11,
+      "target_phrase": "Angie Mitchell",
+      "annotation_text": "Angie wakes with bleeding nose and bruised eyes, explaining her father stayed to negotiate with Maas because they need him, and sent her out because they would harm her. She is victim, vessel, and the novel's hidden centre. Her biocircuitry lets loa manifest through her, especially under stress.",
+      "categories": [
+        "body-modification-cybernetics",
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.81"
+      ]
+    },
+    {
+      "id": "017.21-cz163",
+      "line_number": 21,
+      "target_phrase": "Bogotá flight plan",
+      "annotation_text": "Turner discovers the jet's flight plan was Bogotá, not Mexico City as Conroy claimed, and wipes its memory banks. The lie confirms the extraction was scripted for another buyer or another ending. Professional paranoia becomes method: trust the machine's itinerary over the handler's briefing, then erase both.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.61"
+      ]
+    },
+    {
+      "id": "017.31-cz164",
+      "line_number": 31,
+      "target_phrase": "Rudy",
+      "annotation_text": "Rudy, Turner's estranged brother, is a brilliant biotechnician with an alcohol addiction, living on a farm with vehicles and augmented guard dogs. He is Turner's mirror: gifted, stuck, and self-destroying at home while Turner destroys himself abroad. Gibson roots the mercenary in a family he failed to return to.",
+      "categories": [
+        "body-modification-cybernetics",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.51"
+      ]
+    },
+    {
+      "id": "017.41-cz165",
+      "line_number": 41,
+      "target_phrase": "sensor-hooded dog",
+      "annotation_text": "One of Rudy's augmented guard dogs, wearing a black sensor hood, intercepts Turner and Angie on the trail. Rural security is cybernetic too, animals fitted as surveillance platforms. The dog rhymes with slamhound and Webber's breeding: Gibson's animals are interfaces, weapons, and livelihoods in a modified ecology.",
+      "categories": [
+        "body-modification-cybernetics",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "017.51-cz166",
+      "line_number": 51,
+      "target_phrase": "biocircuitry in Angie's brain",
+      "annotation_text": "Rudy's scan discovers massive unknown biocircuitry grafted throughout Angie's brain, chains of something he has never seen. SuperSummary quotes his astonishment at its alien structure. Mitchell's breakthrough is literally in his daughter's head, a corporate asset grown into a child's neurology, making her body the contested patent.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.71"
+      ]
+    },
+    {
+      "id": "017.61-cz167",
+      "line_number": 61,
+      "target_phrase": "railgun from a cargo blimp",
+      "annotation_text": "News attributes the Arizona explosion to a railgun fired from a cargo blimp on Maas land, not a nuclear weapon. The official story is partly true and wholly managed. Gibson's media ecology lets corporations narrate their own violence as accident or defence while survivors walk to a brother's farm.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.71"
+      ]
+    },
+    {
+      "id": "017.71-cz168",
+      "line_number": 71,
+      "target_phrase": "speaking in tongues",
+      "annotation_text": "Sally reports Angie spoke in tongues while unconscious, in what sounded like French. Possession language arrives through biocircuitry, Creole phrases later linked to loa speech. Angie is a horse without ritual training, her father's technology opening a channel the oungans approach through discipline and community.",
+      "categories": [
+        "loa-and-vodou",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.21"
+      ]
+    },
+    {
+      "id": "017.81-cz169",
+      "line_number": 81,
+      "target_phrase": "mother's death",
+      "annotation_text": "Sally reveals Rudy wanted Turner present when their mother was dying, but Turner was in Berlin and insists he could not have visited. Money sent for treatment stands in for presence, the mercenary's substitution. Gibson gives Turner a debt no contract can settle, preparing his guardianship of Angie as repayment.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.51"
+      ]
+    },
+    {
+      "id": "017.91-cz170",
+      "line_number": 91,
+      "target_phrase": "Sally",
+      "annotation_text": "Sally, Rudy's girlfriend, feeds, shelters, and confides in Turner, saying life with the withdrawn Rudy is like being alone. She and Turner go upstairs together, intimacy again entangled with refuge and betrayal. Gibson's women are not rewards; Sally's loneliness judges both brothers, the one who stayed and the one who left.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.71"
+      ]
+    }
+  ]
+}

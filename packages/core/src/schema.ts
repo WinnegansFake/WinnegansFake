@@ -49,7 +49,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
       },
       chapter: {
         type: ["integer", "string"],
-        description: "Chapter, canto, or section identifier."
+        description: "Chapter, canto, or section identifier (Count Zero: chapter 1-36 = page_number; Mona Lisa Overdrive: chapter 1-45 = page_number)."
       },
       part: {
         type: ["integer", "string"],

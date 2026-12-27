@@ -97,6 +97,15 @@ export const INFERNO_CANTO_LINE_COUNTS: Record<number, number> = {
   33: 157, 34: 139,
 };
 
+// Count Zero / Mona Lisa Overdrive: chapter = page unit (page_number =
+// chapter, 1-36 / 1-45), line_number a synthetic coordinate within the
+// chapter (corpus spreads lines 1-91; bound is generous).
+export const CHAPTER_UNIT_WORKS: Record<string, { title: string; chapters: number }> = {
+  countzero: { title: 'Count Zero', chapters: 36 },
+  monalisaoverdrive: { title: 'Mona Lisa Overdrive', chapters: 45 },
+};
+export const CHAPTER_UNIT_MAX_LINE = 200;
+
 export function validatePageBoundaries(data: any): string[] {
   const errors: string[] = [];
   const norm = (w: string | undefined) => (w || '').replace(/[-_]/g, '').toLowerCase();
@@ -124,6 +133,18 @@ export function validatePageBoundaries(data: any): string[] {
         if (typeof ann?.line_number === 'number' &&
             (ann.line_number < 1 || ann.line_number > INFERNO_CANTO_LINE_COUNTS[data.canto])) {
           errors.push(`Line ${ann.line_number} is outside Inferno Canto ${data.canto} (1-${INFERNO_CANTO_LINE_COUNTS[data.canto]}).`);
+        }
+      }
+    }
+  } else if (CHAPTER_UNIT_WORKS[work]) {
+    const spec = CHAPTER_UNIT_WORKS[work];
+    if (!data.chapter || pageNum !== data.chapter || data.chapter < 1 || data.chapter > spec.chapters) {
+      errors.push(`${spec.title} page_number (${pageNum}) must equal chapter (${data.chapter}), 1-${spec.chapters}.`);
+    } else if (Array.isArray(data.annotations)) {
+      for (const ann of data.annotations) {
+        if (typeof ann?.line_number === 'number' &&
+            (ann.line_number < 1 || ann.line_number > CHAPTER_UNIT_MAX_LINE)) {
+          errors.push(`Line ${ann.line_number} is outside ${spec.title} Chapter ${data.chapter} (1-${CHAPTER_UNIT_MAX_LINE}).`);
         }
       }
     }

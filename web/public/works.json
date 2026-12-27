@@ -1788,5 +1788,1084 @@
         "icon": "Users"
       }
     ]
+  },
+  {
+    "id": "count-zero",
+    "title": "Count Zero",
+    "shortTitle": "CZ",
+    "author": "William Gibson",
+    "year": 1986,
+    "language": "en",
+    "description": "William Gibson's second Sprawl novel: seven years after Neuromancer, the matrix has gods — loa in the machine — and three lives (a failed decker, an art dealer, an extraction man) converge on the mystery of the boxes.",
+    "isPublicDomain": false,
+    "copyrightNotice": "Copyright © 1986 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered.",
+    "totalPages": 36,
+    "startPage": 1,
+    "divisionType": "chapter",
+    "citationFormat": "CZ {page}.{line}",
+    "epubFilename": "count-zero.epub",
+    "annotationsPath": "annotations/count-zero",
+    "coverColor": "fuchsia",
+    "divisions": [
+      {
+        "id": "1",
+        "number": 1,
+        "title": "Chapter 1: Smooth-Running Gun",
+        "subtitle": "Smooth-Running Gun",
+        "startPage": 1,
+        "endPage": 1,
+        "schemaDetails": {
+          "scene": "Smooth-Running Gun"
+        }
+      },
+      {
+        "id": "2",
+        "number": 2,
+        "title": "Chapter 2: Marly",
+        "subtitle": "Marly",
+        "startPage": 2,
+        "endPage": 2,
+        "schemaDetails": {
+          "scene": "Marly"
+        }
+      },
+      {
+        "id": "3",
+        "number": 3,
+        "title": "Chapter 3: Bobby Pulls a Wilson",
+        "subtitle": "Bobby Pulls a Wilson",
+        "startPage": 3,
+        "endPage": 3,
+        "schemaDetails": {
+          "scene": "Bobby Pulls a Wilson"
+        }
+      },
+      {
+        "id": "4",
+        "number": 4,
+        "title": "Chapter 4: Clocking In",
+        "subtitle": "Clocking In",
+        "startPage": 4,
+        "endPage": 4,
+        "schemaDetails": {
+          "scene": "Clocking In"
+        }
+      },
+      {
+        "id": "5",
+        "number": 5,
+        "title": "Chapter 5: The Job",
+        "subtitle": "The Job",
+        "startPage": 5,
+        "endPage": 5,
+        "schemaDetails": {
+          "scene": "The Job"
+        }
+      },
+      {
+        "id": "6",
+        "number": 6,
+        "title": "Chapter 6: Barrytown",
+        "subtitle": "Barrytown",
+        "startPage": 6,
+        "endPage": 6,
+        "schemaDetails": {
+          "scene": "Barrytown"
+        }
+      },
+      {
+        "id": "7",
+        "number": 7,
+        "title": "Chapter 7: The Mall",
+        "subtitle": "The Mall",
+        "startPage": 7,
+        "endPage": 7,
+        "schemaDetails": {
+          "scene": "The Mall"
+        }
+      },
+      {
+        "id": "8",
+        "number": 8,
+        "title": "Chapter 8: Paris",
+        "subtitle": "Paris",
+        "startPage": 8,
+        "endPage": 8,
+        "schemaDetails": {
+          "scene": "Paris"
+        }
+      },
+      {
+        "id": "9",
+        "number": 9,
+        "title": "Chapter 9: Up the Projects",
+        "subtitle": "Up the Projects",
+        "startPage": 9,
+        "endPage": 9,
+        "schemaDetails": {
+          "scene": "Up the Projects"
+        }
+      },
+      {
+        "id": "10",
+        "number": 10,
+        "title": "Chapter 10: Alain",
+        "subtitle": "Alain",
+        "startPage": 10,
+        "endPage": 10,
+        "schemaDetails": {
+          "scene": "Alain"
+        }
+      },
+      {
+        "id": "11",
+        "number": 11,
+        "title": "Chapter 11: On Site",
+        "subtitle": "On Site",
+        "startPage": 11,
+        "endPage": 11,
+        "schemaDetails": {
+          "scene": "On Site"
+        }
+      },
+      {
+        "id": "12",
+        "number": 12,
+        "title": "Chapter 12: Café Blanc",
+        "subtitle": "Café Blanc",
+        "startPage": 12,
+        "endPage": 12,
+        "schemaDetails": {
+          "scene": "Café Blanc"
+        }
+      },
+      {
+        "id": "13",
+        "number": 13,
+        "title": "Chapter 13: With Both Hands",
+        "subtitle": "With Both Hands",
+        "startPage": 13,
+        "endPage": 13,
+        "schemaDetails": {
+          "scene": "With Both Hands"
+        }
+      },
+      {
+        "id": "14",
+        "number": 14,
+        "title": "Chapter 14: Night Flight",
+        "subtitle": "Night Flight",
+        "startPage": 14,
+        "endPage": 14,
+        "schemaDetails": {
+          "scene": "Night Flight"
+        }
+      },
+      {
+        "id": "15",
+        "number": 15,
+        "title": "Chapter 15: Box",
+        "subtitle": "Box",
+        "startPage": 15,
+        "endPage": 15,
+        "schemaDetails": {
+          "scene": "Box"
+        }
+      },
+      {
+        "id": "16",
+        "number": 16,
+        "title": "Chapter 16: Legba",
+        "subtitle": "Legba",
+        "startPage": 16,
+        "endPage": 16,
+        "schemaDetails": {
+          "scene": "Legba"
+        }
+      },
+      {
+        "id": "17",
+        "number": 17,
+        "title": "Chapter 17: The Squirrel Wood",
+        "subtitle": "The Squirrel Wood",
+        "startPage": 17,
+        "endPage": 17,
+        "schemaDetails": {
+          "scene": "The Squirrel Wood"
+        }
+      },
+      {
+        "id": "18",
+        "number": 18,
+        "title": "Chapter 18: Names of the Dead",
+        "subtitle": "Names of the Dead",
+        "startPage": 18,
+        "endPage": 18,
+        "schemaDetails": {
+          "scene": "Names of the Dead"
+        }
+      },
+      {
+        "id": "19",
+        "number": 19,
+        "title": "Chapter 19: Hypermart",
+        "subtitle": "Hypermart",
+        "startPage": 19,
+        "endPage": 19,
+        "schemaDetails": {
+          "scene": "Hypermart"
+        }
+      },
+      {
+        "id": "20",
+        "number": 20,
+        "title": "Chapter 20: Orly Flight",
+        "subtitle": "Orly Flight",
+        "startPage": 20,
+        "endPage": 20,
+        "schemaDetails": {
+          "scene": "Orly Flight"
+        }
+      },
+      {
+        "id": "21",
+        "number": 21,
+        "title": "Chapter 21: Highway Time",
+        "subtitle": "Highway Time",
+        "startPage": 21,
+        "endPage": 21,
+        "schemaDetails": {
+          "scene": "Highway Time"
+        }
+      },
+      {
+        "id": "22",
+        "number": 22,
+        "title": "Chapter 22: Jammer's",
+        "subtitle": "Jammer's",
+        "startPage": 22,
+        "endPage": 22,
+        "schemaDetails": {
+          "scene": "Jammer's"
+        }
+      },
+      {
+        "id": "23",
+        "number": 23,
+        "title": "Chapter 23: Closer",
+        "subtitle": "Closer",
+        "startPage": 23,
+        "endPage": 23,
+        "schemaDetails": {
+          "scene": "Closer"
+        }
+      },
+      {
+        "id": "24",
+        "number": 24,
+        "title": "Chapter 24: Run Straight Down",
+        "subtitle": "Run Straight Down",
+        "startPage": 24,
+        "endPage": 24,
+        "schemaDetails": {
+          "scene": "Run Straight Down"
+        }
+      },
+      {
+        "id": "25",
+        "number": 25,
+        "title": "Chapter 25: Kasual/Gothick",
+        "subtitle": "Kasual/Gothick",
+        "startPage": 25,
+        "endPage": 25,
+        "schemaDetails": {
+          "scene": "Kasual/Gothick"
+        }
+      },
+      {
+        "id": "26",
+        "number": 26,
+        "title": "Chapter 26: The Wig",
+        "subtitle": "The Wig",
+        "startPage": 26,
+        "endPage": 26,
+        "schemaDetails": {
+          "scene": "The Wig"
+        }
+      },
+      {
+        "id": "27",
+        "number": 27,
+        "title": "Chapter 27: Stations of the Breath",
+        "subtitle": "Stations of the Breath",
+        "startPage": 27,
+        "endPage": 27,
+        "schemaDetails": {
+          "scene": "Stations of the Breath"
+        }
+      },
+      {
+        "id": "28",
+        "number": 28,
+        "title": "Chapter 28: Jaylene Slide",
+        "subtitle": "Jaylene Slide",
+        "startPage": 28,
+        "endPage": 28,
+        "schemaDetails": {
+          "scene": "Jaylene Slide"
+        }
+      },
+      {
+        "id": "29",
+        "number": 29,
+        "title": "Chapter 29: Boxmaker",
+        "subtitle": "Boxmaker",
+        "startPage": 29,
+        "endPage": 29,
+        "schemaDetails": {
+          "scene": "Boxmaker"
+        }
+      },
+      {
+        "id": "30",
+        "number": 30,
+        "title": "Chapter 30: Hired Man",
+        "subtitle": "Hired Man",
+        "startPage": 30,
+        "endPage": 30,
+        "schemaDetails": {
+          "scene": "Hired Man"
+        }
+      },
+      {
+        "id": "31",
+        "number": 31,
+        "title": "Chapter 31: Voices",
+        "subtitle": "Voices",
+        "startPage": 31,
+        "endPage": 31,
+        "schemaDetails": {
+          "scene": "Voices"
+        }
+      },
+      {
+        "id": "32",
+        "number": 32,
+        "title": "Chapter 32: Count Zero",
+        "subtitle": "Count Zero",
+        "startPage": 32,
+        "endPage": 32,
+        "schemaDetails": {
+          "scene": "Count Zero"
+        }
+      },
+      {
+        "id": "33",
+        "number": 33,
+        "title": "Chapter 33: Wrack and Whirl",
+        "subtitle": "Wrack and Whirl",
+        "startPage": 33,
+        "endPage": 33,
+        "schemaDetails": {
+          "scene": "Wrack and Whirl"
+        }
+      },
+      {
+        "id": "34",
+        "number": 34,
+        "title": "Chapter 34: A Chain 'Bout Nine Miles Long",
+        "subtitle": "A Chain 'Bout Nine Miles Long",
+        "startPage": 34,
+        "endPage": 34,
+        "schemaDetails": {
+          "scene": "A Chain 'Bout Nine Miles Long"
+        }
+      },
+      {
+        "id": "35",
+        "number": 35,
+        "title": "Chapter 35: Tally Isham",
+        "subtitle": "Tally Isham",
+        "startPage": 35,
+        "endPage": 35,
+        "schemaDetails": {
+          "scene": "Tally Isham"
+        }
+      },
+      {
+        "id": "36",
+        "number": 36,
+        "title": "Chapter 36: The Squirrel Wood",
+        "subtitle": "The Squirrel Wood",
+        "startPage": 36,
+        "endPage": 36,
+        "schemaDetails": {
+          "scene": "The Squirrel Wood"
+        }
+      }
+    ],
+    "registers": [
+      {
+        "id": "cyberspace-matrix",
+        "name": "Cyberspace, Matrix & Virtual Architecture",
+        "category": "Technological & Ontological",
+        "description": "Consensual hallucination, decker hardware, ICE (Intrusion Countermeasure Electronics), construct ROMs, and cybernetic topology.",
+        "color": "cyan",
+        "badgeClass": "bg-cyan-950/60 text-cyan-300 border-cyan-500/40",
+        "icon": "Cpu"
+      },
+      {
+        "id": "corporate-zaibatsu-power",
+        "name": "Megacorporations & Orbital Aristocracy",
+        "category": "Political & Economic",
+        "description": "Tessier-Ashpool S.A., Sense/Net, Hosaka, multinational surveillance capitalism, orbital dynasties, and cloning clans.",
+        "color": "amber",
+        "badgeClass": "bg-amber-950/60 text-amber-300 border-amber-500/40",
+        "icon": "Building2"
+      },
+      {
+        "id": "body-modification-cybernetics",
+        "name": "Body Modification, Prosthetics & Flesh",
+        "category": "Somatic & Transhumanist",
+        "description": "Cybernetic implants, mirrored lenses, carbon-fiber blades, artificial pancreas/liver, neural sockets, and black-clinic biotech.",
+        "color": "purple",
+        "badgeClass": "bg-purple-950/60 text-purple-300 border-purple-500/40",
+        "icon": "Activity"
+      },
+      {
+        "id": "sprawl-cyberpunk-slang",
+        "name": "Sprawl Slang, Argot & Jargon",
+        "category": "Linguistic & Stylistic",
+        "description": "Gibson's invented idioms: derms, flatline, deck, zaibatsu, simstim, icebreaker, joeboy, screaming fist, and Ono-Sendai.",
+        "color": "emerald",
+        "badgeClass": "bg-emerald-950/60 text-emerald-300 border-emerald-500/40",
+        "icon": "Terminal"
+      },
+      {
+        "id": "hardboiled-noir-intertext",
+        "name": "Hardboiled Noir & Dystopian Existentialism",
+        "category": "Literary & Genre",
+        "description": "Chandler/Hammett detective tropes transposed to dystopian futures: neon rain, desperation, doomed romances, and moral ambiguity.",
+        "color": "rose",
+        "badgeClass": "bg-rose-950/60 text-rose-300 border-rose-500/40",
+        "icon": "Flame"
+      },
+      {
+        "id": "loa-and-vodou",
+        "name": "Loa, Vodou & the New Pantheon",
+        "category": "Religious & Mythological",
+        "description": "Haitian Vodou as the matrix's new religion: Legba, Erzulie, Samedi and the other loa who ride deckers and speak through the construct-gods.",
+        "color": "violet",
+        "badgeClass": "bg-violet-950/60 text-violet-300 border-violet-500/40",
+        "icon": "Sparkles"
+      },
+      {
+        "id": "art-and-boxes",
+        "name": "Art, Boxes & the Boxmaker",
+        "category": "Aesthetic & Thematic",
+        "description": "Marly Krushkhova, the Cornell-like boxes, the mysterious boxmaker, and art as the one un-commodified mystery the zaibatsus cannot price.",
+        "color": "fuchsia",
+        "badgeClass": "bg-fuchsia-950/60 text-fuchsia-300 border-fuchsia-500/40",
+        "icon": "Package"
+      },
+      {
+        "id": "extraction-and-mercenaries",
+        "name": "Extraction, Mercenaries & the Run",
+        "category": "Narrative & Political",
+        "description": "Turner the extraction specialist, corporate defection as kidnapping, Hosaka and Maas Biolabs, and the mercenary economy of the Sprawl.",
+        "color": "orange",
+        "badgeClass": "bg-orange-950/60 text-orange-300 border-orange-500/40",
+        "icon": "Crosshair"
+      }
+    ]
+  },
+  {
+    "id": "mona-lisa-overdrive",
+    "title": "Mona Lisa Overdrive",
+    "shortTitle": "MLO",
+    "author": "William Gibson",
+    "year": 1988,
+    "language": "en",
+    "description": "The closing volume of Gibson's Sprawl trilogy: a simstim star, her surgically made double, a yakuza daughter in London, and the aleph — where the loa, the AI pantheon, and 3Jane's legacy converge.",
+    "isPublicDomain": false,
+    "copyrightNotice": "Copyright © 1988 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered.",
+    "totalPages": 45,
+    "startPage": 1,
+    "divisionType": "chapter",
+    "citationFormat": "MLO {page}.{line}",
+    "epubFilename": "mona-lisa-overdrive.epub",
+    "annotationsPath": "annotations/mona-lisa-overdrive",
+    "coverColor": "violet",
+    "divisions": [
+      {
+        "id": "1",
+        "number": 1,
+        "title": "Chapter 1: The Smoke",
+        "subtitle": "The Smoke",
+        "startPage": 1,
+        "endPage": 1,
+        "schemaDetails": {
+          "scene": "The Smoke"
+        }
+      },
+      {
+        "id": "2",
+        "number": 2,
+        "title": "Chapter 2: Kid Afrika",
+        "subtitle": "Kid Afrika",
+        "startPage": 2,
+        "endPage": 2,
+        "schemaDetails": {
+          "scene": "Kid Afrika"
+        }
+      },
+      {
+        "id": "3",
+        "number": 3,
+        "title": "Chapter 3: Malibu",
+        "subtitle": "Malibu",
+        "startPage": 3,
+        "endPage": 3,
+        "schemaDetails": {
+          "scene": "Malibu"
+        }
+      },
+      {
+        "id": "4",
+        "number": 4,
+        "title": "Chapter 4: Squat",
+        "subtitle": "Squat",
+        "startPage": 4,
+        "endPage": 4,
+        "schemaDetails": {
+          "scene": "Squat"
+        }
+      },
+      {
+        "id": "5",
+        "number": 5,
+        "title": "Chapter 5: Portobello",
+        "subtitle": "Portobello",
+        "startPage": 5,
+        "endPage": 5,
+        "schemaDetails": {
+          "scene": "Portobello"
+        }
+      },
+      {
+        "id": "6",
+        "number": 6,
+        "title": "Chapter 6: Morning Light",
+        "subtitle": "Morning Light",
+        "startPage": 6,
+        "endPage": 6,
+        "schemaDetails": {
+          "scene": "Morning Light"
+        }
+      },
+      {
+        "id": "7",
+        "number": 7,
+        "title": "Chapter 7: No There, There",
+        "subtitle": "No There, There",
+        "startPage": 7,
+        "endPage": 7,
+        "schemaDetails": {
+          "scene": "No There, There"
+        }
+      },
+      {
+        "id": "8",
+        "number": 8,
+        "title": "Chapter 8: Texas Radio",
+        "subtitle": "Texas Radio",
+        "startPage": 8,
+        "endPage": 8,
+        "schemaDetails": {
+          "scene": "Texas Radio"
+        }
+      },
+      {
+        "id": "9",
+        "number": 9,
+        "title": "Chapter 9: Underground",
+        "subtitle": "Underground",
+        "startPage": 9,
+        "endPage": 9,
+        "schemaDetails": {
+          "scene": "Underground"
+        }
+      },
+      {
+        "id": "10",
+        "number": 10,
+        "title": "Chapter 10: The Shape",
+        "subtitle": "The Shape",
+        "startPage": 10,
+        "endPage": 10,
+        "schemaDetails": {
+          "scene": "The Shape"
+        }
+      },
+      {
+        "id": "11",
+        "number": 11,
+        "title": "Chapter 11: Down on the Drag",
+        "subtitle": "Down on the Drag",
+        "startPage": 11,
+        "endPage": 11,
+        "schemaDetails": {
+          "scene": "Down on the Drag"
+        }
+      },
+      {
+        "id": "12",
+        "number": 12,
+        "title": "Chapter 12: Antarctica Starts Here",
+        "subtitle": "Antarctica Starts Here",
+        "startPage": 12,
+        "endPage": 12,
+        "schemaDetails": {
+          "scene": "Antarctica Starts Here"
+        }
+      },
+      {
+        "id": "13",
+        "number": 13,
+        "title": "Chapter 13: Catwalk",
+        "subtitle": "Catwalk",
+        "startPage": 13,
+        "endPage": 13,
+        "schemaDetails": {
+          "scene": "Catwalk"
+        }
+      },
+      {
+        "id": "14",
+        "number": 14,
+        "title": "Chapter 14: Toys",
+        "subtitle": "Toys",
+        "startPage": 14,
+        "endPage": 14,
+        "schemaDetails": {
+          "scene": "Toys"
+        }
+      },
+      {
+        "id": "15",
+        "number": 15,
+        "title": "Chapter 15: The Silver Walks",
+        "subtitle": "The Silver Walks",
+        "startPage": 15,
+        "endPage": 15,
+        "schemaDetails": {
+          "scene": "The Silver Walks"
+        }
+      },
+      {
+        "id": "16",
+        "number": 16,
+        "title": "Chapter 16: Filament in Strata",
+        "subtitle": "Filament in Strata",
+        "startPage": 16,
+        "endPage": 16,
+        "schemaDetails": {
+          "scene": "Filament in Strata"
+        }
+      },
+      {
+        "id": "17",
+        "number": 17,
+        "title": "Chapter 17: Jump City",
+        "subtitle": "Jump City",
+        "startPage": 17,
+        "endPage": 17,
+        "schemaDetails": {
+          "scene": "Jump City"
+        }
+      },
+      {
+        "id": "18",
+        "number": 18,
+        "title": "Chapter 18: Jail-Time",
+        "subtitle": "Jail-Time",
+        "startPage": 18,
+        "endPage": 18,
+        "schemaDetails": {
+          "scene": "Jail-Time"
+        }
+      },
+      {
+        "id": "19",
+        "number": 19,
+        "title": "Chapter 19: Under the Knife",
+        "subtitle": "Under the Knife",
+        "startPage": 19,
+        "endPage": 19,
+        "schemaDetails": {
+          "scene": "Under the Knife"
+        }
+      },
+      {
+        "id": "20",
+        "number": 20,
+        "title": "Chapter 20: Hilton Swift",
+        "subtitle": "Hilton Swift",
+        "startPage": 20,
+        "endPage": 20,
+        "schemaDetails": {
+          "scene": "Hilton Swift"
+        }
+      },
+      {
+        "id": "21",
+        "number": 21,
+        "title": "Chapter 21: The Aleph",
+        "subtitle": "The Aleph",
+        "startPage": 21,
+        "endPage": 21,
+        "schemaDetails": {
+          "scene": "The Aleph"
+        }
+      },
+      {
+        "id": "22",
+        "number": 22,
+        "title": "Chapter 22: Ghosts and Empties",
+        "subtitle": "Ghosts and Empties",
+        "startPage": 22,
+        "endPage": 22,
+        "schemaDetails": {
+          "scene": "Ghosts and Empties"
+        }
+      },
+      {
+        "id": "23",
+        "number": 23,
+        "title": "Chapter 23: Mirror Mirror",
+        "subtitle": "Mirror Mirror",
+        "startPage": 23,
+        "endPage": 23,
+        "schemaDetails": {
+          "scene": "Mirror Mirror"
+        }
+      },
+      {
+        "id": "24",
+        "number": 24,
+        "title": "Chapter 24: In a Lonely Place",
+        "subtitle": "In a Lonely Place",
+        "startPage": 24,
+        "endPage": 24,
+        "schemaDetails": {
+          "scene": "In a Lonely Place"
+        }
+      },
+      {
+        "id": "25",
+        "number": 25,
+        "title": "Chapter 25: Back East",
+        "subtitle": "Back East",
+        "startPage": 25,
+        "endPage": 25,
+        "schemaDetails": {
+          "scene": "Back East"
+        }
+      },
+      {
+        "id": "26",
+        "number": 26,
+        "title": "Chapter 26: Kuromaku",
+        "subtitle": "Kuromaku",
+        "startPage": 26,
+        "endPage": 26,
+        "schemaDetails": {
+          "scene": "Kuromaku"
+        }
+      },
+      {
+        "id": "27",
+        "number": 27,
+        "title": "Chapter 27: Bad Lady",
+        "subtitle": "Bad Lady",
+        "startPage": 27,
+        "endPage": 27,
+        "schemaDetails": {
+          "scene": "Bad Lady"
+        }
+      },
+      {
+        "id": "28",
+        "number": 28,
+        "title": "Chapter 28: Company",
+        "subtitle": "Company",
+        "startPage": 28,
+        "endPage": 28,
+        "schemaDetails": {
+          "scene": "Company"
+        }
+      },
+      {
+        "id": "29",
+        "number": 29,
+        "title": "Chapter 29: Winter Journey",
+        "subtitle": "Winter Journey",
+        "startPage": 29,
+        "endPage": 29,
+        "schemaDetails": {
+          "scene": "Winter Journey"
+        }
+      },
+      {
+        "id": "30",
+        "number": 30,
+        "title": "Chapter 30: The Rip",
+        "subtitle": "The Rip",
+        "startPage": 30,
+        "endPage": 30,
+        "schemaDetails": {
+          "scene": "The Rip"
+        }
+      },
+      {
+        "id": "31",
+        "number": 31,
+        "title": "Chapter 31: 3Jane",
+        "subtitle": "3Jane",
+        "startPage": 31,
+        "endPage": 31,
+        "schemaDetails": {
+          "scene": "3Jane"
+        }
+      },
+      {
+        "id": "32",
+        "number": 32,
+        "title": "Chapter 32: Winter Journey",
+        "subtitle": "Winter Journey",
+        "startPage": 32,
+        "endPage": 32,
+        "schemaDetails": {
+          "scene": "Winter Journey"
+        }
+      },
+      {
+        "id": "33",
+        "number": 33,
+        "title": "Chapter 33: Star",
+        "subtitle": "Star",
+        "startPage": 33,
+        "endPage": 33,
+        "schemaDetails": {
+          "scene": "Star"
+        }
+      },
+      {
+        "id": "34",
+        "number": 34,
+        "title": "Chapter 34: Margate Road",
+        "subtitle": "Margate Road",
+        "startPage": 34,
+        "endPage": 34,
+        "schemaDetails": {
+          "scene": "Margate Road"
+        }
+      },
+      {
+        "id": "35",
+        "number": 35,
+        "title": "Chapter 35: The Factory War",
+        "subtitle": "The Factory War",
+        "startPage": 35,
+        "endPage": 35,
+        "schemaDetails": {
+          "scene": "The Factory War"
+        }
+      },
+      {
+        "id": "36",
+        "number": 36,
+        "title": "Chapter 36: Soul-Catcher",
+        "subtitle": "Soul-Catcher",
+        "startPage": 36,
+        "endPage": 36,
+        "schemaDetails": {
+          "scene": "Soul-Catcher"
+        }
+      },
+      {
+        "id": "37",
+        "number": 37,
+        "title": "Chapter 37: Cranes",
+        "subtitle": "Cranes",
+        "startPage": 37,
+        "endPage": 37,
+        "schemaDetails": {
+          "scene": "Cranes"
+        }
+      },
+      {
+        "id": "38",
+        "number": 38,
+        "title": "Chapter 38: The Factory War",
+        "subtitle": "The Factory War",
+        "startPage": 38,
+        "endPage": 38,
+        "schemaDetails": {
+          "scene": "The Factory War"
+        }
+      },
+      {
+        "id": "39",
+        "number": 39,
+        "title": "Chapter 39: Too Much",
+        "subtitle": "Too Much",
+        "startPage": 39,
+        "endPage": 39,
+        "schemaDetails": {
+          "scene": "Too Much"
+        }
+      },
+      {
+        "id": "40",
+        "number": 40,
+        "title": "Chapter 40: Pink Satin",
+        "subtitle": "Pink Satin",
+        "startPage": 40,
+        "endPage": 40,
+        "schemaDetails": {
+          "scene": "Pink Satin"
+        }
+      },
+      {
+        "id": "41",
+        "number": 41,
+        "title": "Chapter 41: Mr. Yanaka",
+        "subtitle": "Mr. Yanaka",
+        "startPage": 41,
+        "endPage": 41,
+        "schemaDetails": {
+          "scene": "Mr. Yanaka"
+        }
+      },
+      {
+        "id": "42",
+        "number": 42,
+        "title": "Chapter 42: Factory Floor",
+        "subtitle": "Factory Floor",
+        "startPage": 42,
+        "endPage": 42,
+        "schemaDetails": {
+          "scene": "Factory Floor"
+        }
+      },
+      {
+        "id": "43",
+        "number": 43,
+        "title": "Chapter 43: Judge",
+        "subtitle": "Judge",
+        "startPage": 43,
+        "endPage": 43,
+        "schemaDetails": {
+          "scene": "Judge"
+        }
+      },
+      {
+        "id": "44",
+        "number": 44,
+        "title": "Chapter 44: Red Leather",
+        "subtitle": "Red Leather",
+        "startPage": 44,
+        "endPage": 44,
+        "schemaDetails": {
+          "scene": "Red Leather"
+        }
+      },
+      {
+        "id": "45",
+        "number": 45,
+        "title": "Chapter 45: Smooth Stone Beyond",
+        "subtitle": "Smooth Stone Beyond",
+        "startPage": 45,
+        "endPage": 45,
+        "schemaDetails": {
+          "scene": "Smooth Stone Beyond"
+        }
+      }
+    ],
+    "registers": [
+      {
+        "id": "cyberspace-matrix",
+        "name": "Cyberspace, Matrix & Virtual Architecture",
+        "category": "Technological & Ontological",
+        "description": "Consensual hallucination, decker hardware, ICE (Intrusion Countermeasure Electronics), construct ROMs, and cybernetic topology.",
+        "color": "cyan",
+        "badgeClass": "bg-cyan-950/60 text-cyan-300 border-cyan-500/40",
+        "icon": "Cpu"
+      },
+      {
+        "id": "corporate-zaibatsu-power",
+        "name": "Megacorporations & Orbital Aristocracy",
+        "category": "Political & Economic",
+        "description": "Tessier-Ashpool S.A., Sense/Net, Hosaka, multinational surveillance capitalism, orbital dynasties, and cloning clans.",
+        "color": "amber",
+        "badgeClass": "bg-amber-950/60 text-amber-300 border-amber-500/40",
+        "icon": "Building2"
+      },
+      {
+        "id": "body-modification-cybernetics",
+        "name": "Body Modification, Prosthetics & Flesh",
+        "category": "Somatic & Transhumanist",
+        "description": "Cybernetic implants, mirrored lenses, carbon-fiber blades, artificial pancreas/liver, neural sockets, and black-clinic biotech.",
+        "color": "purple",
+        "badgeClass": "bg-purple-950/60 text-purple-300 border-purple-500/40",
+        "icon": "Activity"
+      },
+      {
+        "id": "sprawl-cyberpunk-slang",
+        "name": "Sprawl Slang, Argot & Jargon",
+        "category": "Linguistic & Stylistic",
+        "description": "Gibson's invented idioms: derms, flatline, deck, zaibatsu, simstim, icebreaker, joeboy, screaming fist, and Ono-Sendai.",
+        "color": "emerald",
+        "badgeClass": "bg-emerald-950/60 text-emerald-300 border-emerald-500/40",
+        "icon": "Terminal"
+      },
+      {
+        "id": "ai-consciousness-pantheon",
+        "name": "Artificial Intelligence & Digital Apotheosis",
+        "category": "Philosophical & Mythological",
+        "description": "Wintermute, Neuromancer, the Turing Registry/Police, Rio hiveminds, and AI emergence fusing into a pervasive cosmic consciousness.",
+        "color": "indigo",
+        "badgeClass": "bg-indigo-950/60 text-indigo-300 border-indigo-500/40",
+        "icon": "Sparkles"
+      },
+      {
+        "id": "loa-and-vodou",
+        "name": "Loa, Vodou & the New Pantheon",
+        "category": "Religious & Mythological",
+        "description": "Haitian Vodou as the matrix's new religion: Legba, Erzulie, Samedi and the other loa who ride deckers and speak through the construct-gods.",
+        "color": "violet",
+        "badgeClass": "bg-violet-950/60 text-violet-300 border-violet-500/40",
+        "icon": "Sparkles"
+      },
+      {
+        "id": "simstim-and-celebrity",
+        "name": "Simstim, Celebrity & the Sense/Net Dream",
+        "category": "Media & Cultural",
+        "description": "Angie Mitchell the simstim star, Mona the surgically remade double, Sense/Net fame machinery, and identity consumed as broadcast sensation.",
+        "color": "pink",
+        "badgeClass": "bg-pink-950/60 text-pink-300 border-pink-500/40",
+        "icon": "Tv"
+      },
+      {
+        "id": "aleph-and-transcendence",
+        "name": "The Aleph & Transcendence",
+        "category": "Philosophical & Cosmological",
+        "description": "The aleph biosoft construct, 3Jane's Straylight legacy, Bobby Newmark's passage, and the trilogy's closing translation out of the meat.",
+        "color": "sky",
+        "badgeClass": "bg-sky-950/60 text-sky-300 border-sky-500/40",
+        "icon": "Orbit"
+      }
+    ]
   }
 ]

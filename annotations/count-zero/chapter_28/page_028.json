@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-cz01",
+      "line_number": 1,
+      "target_phrase": "Jaylene Slide",
+      "annotation_text": "Naming the chapter for Jaylene Slide shifts focus from the besieged club to the woman monitoring cyberspace for her partner Ramirez's killer. Slide is neither corporate executive nor gang muscle but a professional whose loyalty will decide Conroy's fate. Attribution, once established, becomes the most effective weapon in the room.",
+      "categories": [
+        "cyberspace-matrix",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.11-cz02",
+      "line_number": 11,
+      "target_phrase": "Jackie treats Jammer's hand",
+      "annotation_text": "Jackie treating Jammer's laser-burned hand while Beauvoir rigs doors with explosives shows the club's division of labour under siege: care, demolition and deck work at once. Gibson keeps bodies present even when the decisive action moves into the matrix. Attribution, once established, becomes the most effective weapon in the room.",
+      "categories": [
+        "body-modification-cybernetics",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.21-cz03",
+      "line_number": 21,
+      "target_phrase": "Yakuza favour and back-door code",
+      "annotation_text": "Jammer calling in an old Yakuza favour and giving Bobby a back-door access code invokes Neuromancer's underworld debts. The plan depends on reputation among criminals because lawful or corporate channels are the threat; Bobby must run a message through hostile ice.",
+      "categories": [
+        "cyberspace-matrix",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.31-cz04",
+      "line_number": 31,
+      "target_phrase": "defense construct separates Bobby",
+      "annotation_text": "An unseen defense construct hitting Bobby and Jackie, separating and paralysing him, repeats his first run's helplessness at a higher level. This time the trap has a human operator with questions, and Bobby's survival depends on telling his story convincingly.",
+      "categories": [
+        "cyberspace-matrix",
+        "hardboiled-noir-intertext"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.41-cz05",
+      "line_number": 41,
+      "target_phrase": "Slide's Los Angeles construct",
+      "annotation_text": "Slide pulling Bobby into a stylised Los Angeles apartment makes cyberspace interior design a signature. Like Virek's Guell Park, her construct is a controlled self-presentation; unlike Virek, she uses it to interrogate rather than to seduce or overwhelm. Attribution, once established, becomes the most effective weapon in the room.",
+      "categories": [
+        "cyberspace-matrix",
+        "hardboiled-noir-intertext"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The Virtual Realities of Technology and Fiction: Reading William Gibson's Cyberspace,' in Virtual Geographies (Routledge, 1999): 205-221"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.51-cz06",
+      "line_number": 51,
+      "target_phrase": "Maas destroyed Bobby's condo",
+      "annotation_text": "Slide revealing she watched Maas agents destroy Bobby's mother's condo with the rocket launcher that killed Lucas connects his personal losses to corporate action. Bobby was not collateral in a street war; Maas and its rivals have been hunting the icebreaker's trail.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, 'Count Zero' (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.61-cz07",
+      "line_number": 61,
+      "target_phrase": "besiegers are not Maas",
+      "annotation_text": "Slide's correction that the besiegers are a European corporate team on Park Avenue, protected by heavy ice, reassigns the siege to Virek's operation. Gibson's plot turns on attribution: knowing which zaibatsu is shooting changes whom Turner can threaten and bargain with.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.71-cz08",
+      "line_number": 71,
+      "target_phrase": "Turner and Angie in the room",
+      "annotation_text": "Bobby waking to a gaunt man with a massive revolver and a hollow-eyed girl stages convergence as shock. He recognises Angie as the figure who saved him in the matrix, so the physical meeting confirms a rescue that happened in cyberspace.",
+      "categories": [
+        "cyberspace-matrix",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.81-cz09",
+      "line_number": 81,
+      "target_phrase": "Virgin of Miracles",
+      "annotation_text": "Jackie identifying Angie as the Virgin of Miracles translates implanted biocircuitry into sacred office. The title honours Angie and burdens her; Beauvoir's community sees a vessel to protect and teach, while corporations see proprietary technology to extract and own. Attribution, once established, becomes the most effective weapon in the room.",
+      "categories": [
+        "loa-and-vodou",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.91-cz10",
+      "line_number": 91,
+      "target_phrase": "Conroy on the screen",
+      "annotation_text": "Conroy appearing on the phone screen, bleached hair and cruel mouth, brings the extraction's betrayer into Jammer's. His demand to talk sets up the hired-man negotiation, where Turner will learn how completely Hosaka, Maas and Virek scripts overlapped. Attribution, once established, becomes the most effective weapon in the room.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 23-29' (supersummary.com/count-zero/chapters-23-29-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Bookey, 'Count Zero Chapter Summary' (bookey.app/book/count-zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

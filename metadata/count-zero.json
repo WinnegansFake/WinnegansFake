@@ -1,0 +1,170 @@
+{
+  "id": "count-zero",
+  "title": "Count Zero",
+  "author": "William Gibson",
+  "year": 1986,
+  "edition": "First edition (New York: Arbor House, 1986); Ace paperback thereafter",
+  "publisher": "Ace Books",
+  "pagination": {
+    "totalPages": 36,
+    "startPage": 1,
+    "endPage": 36,
+    "citationFormat": "CZ {page}.{line}",
+    "note": "Chapter = page unit: page_number is the chapter (1-36), line_number is a synthetic line coordinate within the chapter (annotations spread lines 1-91). Not a print pagination."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1986 by William Gibson. All rights reserved. No copyrighted text is stored in this repository.",
+    "isPublicDomain": false
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Smooth-Running Gun"
+    },
+    {
+      "chapter": 2,
+      "title": "Marly"
+    },
+    {
+      "chapter": 3,
+      "title": "Bobby Pulls a Wilson"
+    },
+    {
+      "chapter": 4,
+      "title": "Clocking In"
+    },
+    {
+      "chapter": 5,
+      "title": "The Job"
+    },
+    {
+      "chapter": 6,
+      "title": "Barrytown"
+    },
+    {
+      "chapter": 7,
+      "title": "The Mall"
+    },
+    {
+      "chapter": 8,
+      "title": "Paris"
+    },
+    {
+      "chapter": 9,
+      "title": "Up the Projects"
+    },
+    {
+      "chapter": 10,
+      "title": "Alain"
+    },
+    {
+      "chapter": 11,
+      "title": "On Site"
+    },
+    {
+      "chapter": 12,
+      "title": "Café Blanc"
+    },
+    {
+      "chapter": 13,
+      "title": "With Both Hands"
+    },
+    {
+      "chapter": 14,
+      "title": "Night Flight"
+    },
+    {
+      "chapter": 15,
+      "title": "Box"
+    },
+    {
+      "chapter": 16,
+      "title": "Legba"
+    },
+    {
+      "chapter": 17,
+      "title": "The Squirrel Wood"
+    },
+    {
+      "chapter": 18,
+      "title": "Names of the Dead"
+    },
+    {
+      "chapter": 19,
+      "title": "Hypermart"
+    },
+    {
+      "chapter": 20,
+      "title": "Orly Flight"
+    },
+    {
+      "chapter": 21,
+      "title": "Highway Time"
+    },
+    {
+      "chapter": 22,
+      "title": "Jammer's"
+    },
+    {
+      "chapter": 23,
+      "title": "Closer"
+    },
+    {
+      "chapter": 24,
+      "title": "Run Straight Down"
+    },
+    {
+      "chapter": 25,
+      "title": "Kasual/Gothick"
+    },
+    {
+      "chapter": 26,
+      "title": "The Wig"
+    },
+    {
+      "chapter": 27,
+      "title": "Stations of the Breath"
+    },
+    {
+      "chapter": 28,
+      "title": "Jaylene Slide"
+    },
+    {
+      "chapter": 29,
+      "title": "Boxmaker"
+    },
+    {
+      "chapter": 30,
+      "title": "Hired Man"
+    },
+    {
+      "chapter": 31,
+      "title": "Voices"
+    },
+    {
+      "chapter": 32,
+      "title": "Count Zero"
+    },
+    {
+      "chapter": 33,
+      "title": "Wrack and Whirl"
+    },
+    {
+      "chapter": 34,
+      "title": "A Chain 'Bout Nine Miles Long"
+    },
+    {
+      "chapter": 35,
+      "title": "Tally Isham"
+    },
+    {
+      "chapter": 36,
+      "title": "The Squirrel Wood"
+    }
+  ],
+  "epub": {
+    "filename": "count-zero.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal; chapters are mapped by their titled headings."
+  }
+}

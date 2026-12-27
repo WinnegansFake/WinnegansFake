@@ -141,7 +141,7 @@ export function UniversalReader({
     return initialWorkId;
   });
 
-  const defaultPage = initialPage || (initialWorkId === 'ulysses' ? 1 : 3);
+  const defaultPage = initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(initialWorkId) ? 1 : 3);
   const [currentPage, setCurrentPage] = useState<number>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
@@ -152,7 +152,7 @@ export function UniversalReader({
       if (!isNaN(p) && p >= 1 && p <= maxP) {
         return p;
       }
-      return initialPage || (workParam === 'ulysses' ? 1 : 3);
+      return initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(workParam) ? 1 : 3);
     }
     return defaultPage;
   });
@@ -374,7 +374,7 @@ export function UniversalReader({
 
       let p = parseInt(params.get('page') || '', 10);
       if (isNaN(p) || p < 1 || p > maxP) {
-        p = workParam === 'ulysses' ? 1 : 3;
+        p = ['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(workParam) ? 1 : 3;
       }
       setCurrentPage(p);
       setPageInput(String(p));
@@ -418,7 +418,7 @@ export function UniversalReader({
     if (newWorkId === currentWorkId) return;
     setCurrentWorkId(newWorkId);
     const targetWork = getWork(newWorkId);
-    const startP = newWorkId === 'ulysses' ? 1 : 3;
+    const startP = ['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(newWorkId) ? 1 : 3;
     setCurrentPage(startP);
     setPageInput(String(startP));
     setAnnotationsData(null); // Clear previous annotations immediately
@@ -1727,9 +1727,15 @@ export function UniversalReader({
                   <div className={`p-3 rounded-lg border space-y-2 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'bg-slate-900/90 border-cyan-500/40' : 'bg-slate-900 border-slate-800'}`}>
                     <div className="font-semibold text-white text-xs flex items-center space-x-1.5">
                       <ExternalLink className={`w-3.5 h-3.5 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'text-cyan-400' : 'text-indigo-400'}`} />
-                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : '3: Download Scan'}</span>
+                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? '3: Bring Your Own EPUB' : '3: Download Scan'}</span>
                     </div>
-                    {currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? (
+                    {currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? (
+                      <div className="space-y-2">
+                        <p className="text-[11px] text-slate-300 leading-normal">
+                          No download is offered here: use an EPUB of <em>{activeWork?.title}</em> that you already own, from your usual ebook store or library, then click <strong className="text-slate-200">&ldquo;1: Load Local File&rdquo;</strong>. Titled chapters map to {activeWork?.shortTitle} chapter.line automatically — no checksum pin, any edition loads.
+                        </p>
+                      </div>
+                    ) : currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? (
                       <div className="space-y-2">
                         <p className="text-[11px] text-slate-300 leading-normal">
                           Download the EPUB version from bdebooks.com:

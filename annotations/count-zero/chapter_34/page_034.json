@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 34,
+  "page_number": 34,
+  "annotations": [
+    {
+      "id": "034.01-cz01",
+      "line_number": 1,
+      "target_phrase": "A Chain 'Bout Nine Miles Long",
+      "annotation_text": "The title's folk-blues phrasing, preserved in the Open Library contents, brings song back after Samedi's graveyard voice. A chain nine miles long suggests bondage, labour and connection at once: the linked debts, horses, employers and loa that have dragged everyone to Jammer's.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.11-cz02",
+      "line_number": 11,
+      "target_phrase": "Jackie's body on stage",
+      "annotation_text": "Turner and Beauvoir carrying Jackie's body to the stage and covering it with an old topcoat turns the nightclub into a funeral parlour. The stage where entertainment happened now holds the sacrifice; Gibson insists the matrix war leaves a corpse requiring hands and cloth.",
+      "categories": [
+        "loa-and-vodou",
+        "hardboiled-noir-intertext"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.21-cz03",
+      "line_number": 21,
+      "target_phrase": "Beauvoir's Creole phrase",
+      "annotation_text": "Beauvoir speaking a Creole phrase over Jackie and translating it as self-sacrifice gives her death a Vodou interpretation Bobby can carry. Translation is Beauvoir's gift throughout: street tech and metaphor, corpse and offering, held together without reducing either language to the other.",
+      "categories": [
+        "loa-and-vodou",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The Virtual Realities of Technology and Fiction: Reading William Gibson's Cyberspace,' in Virtual Geographies (Routledge, 1999): 205-221"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.31-cz04",
+      "line_number": 31,
+      "target_phrase": "gangs leaving",
+      "annotation_text": "Bobby reporting the besieging gangs are leaving confirms Slide's strike and Virek's death have cut the siege's paymaster. Kasual and Gothick unity dissolves when money stops; the street returns to its own rivalries, and Jammer's door can open again. Purchased violence ends when its purchaser can no longer pay anyone.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.41-cz05",
+      "line_number": 41,
+      "target_phrase": "earned his handle",
+      "annotation_text": "Beauvoir telling Bobby he earned his handle, Count Zero, completes the naming arc begun with mirrored sunglasses. The name is conferred by community after a run that killed Jackie and carried Samedi; identity in Gibson is recognised by others, not merely claimed.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Bookey, 'Count Zero Chapter Summary' (bookey.app/book/count-zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.51-cz06",
+      "line_number": 51,
+      "target_phrase": "news of Park Avenue and Stockholm",
+      "annotation_text": "Turner watching news of the recoilless-rifle attack on Park Avenue and Virek's death in Stockholm, attributed to life-support failure, shows public media converting loa action into accident. The official story is plausible, incomplete and safe; only the club knows the graveyard spoke.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, 'Count Zero' (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.61-cz07",
+      "line_number": 61,
+      "target_phrase": "Angie did not dream",
+      "annotation_text": "Angie waking and telling Turner she did not dream is a quiet measure of change. The girl whose circuitry made her dream while awake has slept without traffic; with Virek dead, the bright ones may be leaving her, or teaching her rest.",
+      "categories": [
+        "body-modification-cybernetics",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.71-cz08",
+      "line_number": 71,
+      "target_phrase": "Projects invitation for Angie",
+      "annotation_text": "Beauvoir inviting Angie to the Projects, where his people can teach her about her abilities, offers the only school suited to a horse of the loa. Against Maas laboratories and Hosaka extraction, the arcology community proposes care, interpretation and protection without ownership.",
+      "categories": [
+        "loa-and-vodou",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.81-cz09",
+      "line_number": 81,
+      "target_phrase": "Turner's lie about Mitchell",
+      "annotation_text": "Turner telling Angie her father died protecting her escape, when Conroy reported suicide after her departure, is a humane fabrication. The hired man becomes a storyteller, giving her a founding myth and hanging Conroy's wallet with the biosoft dossier around her neck for later truth.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Csicsery-Ronay, Istvan Jr., 'Antimancer: Cybernetics and Art in Gibson's Count Zero,' Science-Fiction Studies 22.1 (1995): 63-86"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.91-cz10",
+      "line_number": 91,
+      "target_phrase": "empty pistol and kerosene",
+      "annotation_text": "Turner unloading his pistol, placing it beside Jackie, praising Bobby and leaving to buy eighty litres of kerosene joins disarmament to a final errand. Bobby seeing his mother Marsha alive on news and accepting the Projects home closes his thread in chosen family.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 30-36' (supersummary.com/count-zero/chapters-30-36-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

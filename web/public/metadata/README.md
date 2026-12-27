@@ -49,6 +49,18 @@ Under the WinnegansFake zero-copyright architecture:
 - **MD5:** `0a2f2e83f0e725467f6fca70da7bae1a`
 - **Pagination:** Canto = page unit (34 cantos, verse line = line number).
 
+### 4. *Count Zero* (1986) and *Mona Lisa Overdrive* (1988) by William Gibson
+- **Status:** In copyright worldwide.
+- **No canonical EPUB, no checksum pin:** unlike the works above, these two
+  register no pinned edition. The reader supplies their own EPUB file
+  (`count-zero.epub` / `mona-lisa-overdrive.epub` by convention), and any
+  file loads without a hash refusal.
+- **Pagination:** Chapter = page unit (Count Zero: 36 titled chapters,
+  citation `CZ chapter.line`; Mona Lisa Overdrive: 45 titled chapters,
+  citation `MLO chapter.line`). Chapters are mapped in a supplied EPUB by
+  their titled headings. See `count-zero.json` / `mona-lisa-overdrive.json`
+  for the chapter title lists.
+
 ---
 
 ## 🛠️ Verification Command

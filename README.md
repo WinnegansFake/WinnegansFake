@@ -9,9 +9,11 @@ Inspired by this [tiktok video](https://www.tiktok.com/@lily76412/video/76619245
 ### 🌐 Live Static Website: [winnegansfake.com](https://winnegansfake.com)
 
 Visit the complete interactive static site deployed on GitHub Pages:
-- **[Interactive Scholarly Reader](https://winnegansfake.com/reader/)**: Browse all 630 pages of *Finnegans Wake*, 18 episodes of *Ulysses*, 24 chapters of *Neuromancer*, and 34 cantos of Dante's *Inferno* (Longfellow translation, indexed by canto and line, Inf. canto.line) with specialized analytical registers.
-- **[Universal Works Library](https://winnegansfake.com/library/)**: Explore the catalog spanning Joyce's modernist epics and Gibson's cyberpunk milestone.
+- **[Interactive Scholarly Reader](https://winnegansfake.com/reader/)**: Browse all 630 pages of *Finnegans Wake*, 18 episodes of *Ulysses*, 24 chapters of *Neuromancer*, 36 titled chapters of *Count Zero* (CZ chapter.line), 45 titled chapters of *Mona Lisa Overdrive* (MLO chapter.line) — completing Gibson's Sprawl trilogy — and 34 cantos of Dante's *Inferno* (Longfellow translation, indexed by canto and line, Inf. canto.line) with specialized analytical registers.
+- **[Universal Works Library](https://winnegansfake.com/library/)**: Explore the catalog spanning Joyce's modernist epics, Gibson's complete Sprawl trilogy, and Dante's *Inferno*.
 - **[Neuromancer Matrix Dossier](https://winnegansfake.com/schemas/neuromancer/)**: Interactive schemata for William Gibson's *Neuromancer* (1984), exploring the Tessier-Ashpool dynasty in Villa Straylight, the Wintermute/Neuromancer AI duality, and Sprawl cyberpunk argot.
+- **[Count Zero Dossier](https://winnegansfake.com/schemas/count-zero/)**: The loa in the matrix, Marly and the boxmaker, and Turner’s extraction run — 36 titled chapters indexed CZ chapter.line (chapter = page unit), 360 annotations across eight registers.
+- **[Mona Lisa Overdrive Dossier](https://winnegansfake.com/schemas/mona-lisa-overdrive/)**: Simstim celebrity and its double, Kumiko in the London Smoke, and the aleph — 45 titled chapters indexed MLO chapter.line, 450 annotations across eight registers.
 - **[Ulysses Schemata Explorer](https://winnegansfake.com/schemas/ulysses/)**: Complete Linati and Gilbert schema matrices mapping all 18 episodes with Homeric correspondences and somatic techniques.
 - **[Doctoral Dissertation](https://winnegansfake.com/dissertation/)**: Read the complete scholarly monograph on cosmology, philology, and legal architecture.
 - **[Local Setup & EPUB Guide](https://winnegansfake.com/guide/)**: Complete guide to downloading EPUBs and running the application locally.
@@ -108,7 +110,7 @@ Because copyrighted text cannot be hosted directly in this repository, the web a
 
 ### Why Texts are Protected
 - **James Joyce's *Finnegans Wake* (1939):** Under United States copyright law (specifically the 1998 Sonny Bono Copyright Term Extension Act), works published with notice between 1929 and 1977 remain protected for 95 years from the publication date. Consequently, *Finnegans Wake* remains under U.S. copyright protection **through December 31, 2035**, entering the public domain on January 1, 2036.
-- **William Gibson's *Neuromancer* (1984):** Protected under international copyright law (© 1984 by William Gibson). No novel text or source EPUB binaries are stored in git.
+- **William Gibson's *Neuromancer* (1984), *Count Zero* (1986), and *Mona Lisa Overdrive* (1988):** Protected under international copyright law (© William Gibson). No novel text or source EPUB binaries are stored in git. *Count Zero* and *Mona Lisa Overdrive* register no canonical EPUB and no checksum pin: annotations are indexed by titled chapter and synthetic line (`CZ chapter.line` / `MLO chapter.line`, stored as `page_number` = chapter), and the reader supplies their own EPUB, whose titled chapters are mapped by heading.
 - **James Joyce's *Ulysses* (1922):** In the **Public Domain** worldwide.
 - **Dante Alighieri's *Inferno* (c. 1314), Longfellow translation (1867):** In the **Public Domain**; annotations are indexed by canto and verse line (`Inf. canto.line`, stored as `page_number` = canto, `line_number` = line).
 

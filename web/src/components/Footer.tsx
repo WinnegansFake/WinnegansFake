@@ -63,6 +63,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/schemas/count-zero" className="hover:text-fuchsia-300 transition-colors">
+                  Count Zero Loa &amp; Boxes Dossier
+                </Link>
+              </li>
+              <li>
+                <Link href="/schemas/mona-lisa-overdrive" className="hover:text-violet-300 transition-colors">
+                  Mona Lisa Overdrive Aleph Dossier
+                </Link>
+              </li>
+              <li>
                 <Link href="/library/coverage" className="hover:text-emerald-300 transition-colors">
                   Annotation Coverage Heatmap
                 </Link>

@@ -86,9 +86,9 @@ export function Navigation() {
         {
           href: '/library',
           label: 'Works Catalog',
-          description: 'Browse Finnegans Wake, Ulysses, Neuromancer & upcoming editions',
+          description: 'Browse Finnegans Wake, Ulysses, the Sprawl trilogy, Inferno & upcoming editions',
           icon: Library,
-          badge: '3 Editions',
+          badge: '6 Editions',
         },
         {
           href: '/library/coverage',
@@ -123,6 +123,20 @@ export function Navigation() {
           description: 'Tessier-Ashpool dynasty, AI duality & Sprawl cyberpunk argot',
           icon: Terminal,
           badge: 'Gibson 1984',
+        },
+        {
+          href: '/schemas/count-zero',
+          label: 'Count Zero Dossier',
+          description: 'Loa in the matrix, the boxmaker & extraction runs',
+          icon: Terminal,
+          badge: 'Gibson 1986',
+        },
+        {
+          href: '/schemas/mona-lisa-overdrive',
+          label: 'Mona Lisa Overdrive Dossier',
+          description: 'The aleph, simstim celebrity & the AI pantheon',
+          icon: Terminal,
+          badge: 'Gibson 1988',
         },
         {
           href: '/sigla',
@@ -526,6 +540,22 @@ export function Navigation() {
             >
               <Terminal className="w-4 h-4 text-cyan-400" />
               <span>Neuromancer Matrix Dossier</span>
+            </Link>
+            <Link
+              href="/schemas/count-zero"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center space-x-2.5 px-3 py-2 rounded-lg text-sm text-slate-200 hover:bg-slate-900"
+            >
+              <Terminal className="w-4 h-4 text-fuchsia-400" />
+              <span>Count Zero Dossier</span>
+            </Link>
+            <Link
+              href="/schemas/mona-lisa-overdrive"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center space-x-2.5 px-3 py-2 rounded-lg text-sm text-slate-200 hover:bg-slate-900"
+            >
+              <Terminal className="w-4 h-4 text-violet-400" />
+              <span>Mona Lisa Overdrive Dossier</span>
             </Link>
             <Link
               href="/sigla"

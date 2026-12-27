@@ -52,7 +52,7 @@ export function CoverageHeatmap() {
   const [data, setData] = useState<CoverageMatrixData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [selectedWork, setSelectedWork] = useState<'finneganswake' | 'ulysses' | 'neuromancer' | 'inferno'>('finneganswake');
+  const [selectedWork, setSelectedWork] = useState<'finneganswake' | 'ulysses' | 'neuromancer' | 'inferno' | 'count-zero' | 'mona-lisa-overdrive'>('finneganswake');
   const [densityFilter, setDensityFilter] = useState<'all' | 'rich' | 'standard' | 'sparse' | 'empty'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedPage, setSelectedPage] = useState<PageCoverage | null>(null);
@@ -264,6 +264,32 @@ export function CoverageHeatmap() {
           >
             Inferno (34 cantos)
           </button>
+          <button
+            onClick={() => {
+              setSelectedWork('count-zero');
+              setSelectedPage(null);
+            }}
+            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+              selectedWork === 'count-zero'
+                ? 'bg-fuchsia-600 text-white shadow-lg shadow-fuchsia-600/20'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            Count Zero (36 chapters)
+          </button>
+          <button
+            onClick={() => {
+              setSelectedWork('mona-lisa-overdrive');
+              setSelectedPage(null);
+            }}
+            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+              selectedWork === 'mona-lisa-overdrive'
+                ? 'bg-violet-600 text-white shadow-lg shadow-violet-600/20'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            Mona Lisa Overdrive (45 chapters)
+          </button>
         </div>
       </div>
 
@@ -273,7 +299,7 @@ export function CoverageHeatmap() {
           <span className="text-xs text-slate-400 uppercase tracking-wider font-semibold">Total Pages</span>
           <div className="text-2xl font-mono font-bold text-white mt-1">{stats.totalPages}</div>
           <div className="text-xs text-slate-500 mt-1">
-            {selectedWork === 'finneganswake' ? '1939 Viking / Faber' : selectedWork === 'ulysses' ? '1922 Shakespeare & Co.' : selectedWork === 'neuromancer' ? '1984 Ace Science Fiction' : 'Longfellow 1867, canto.line'}
+            {selectedWork === 'finneganswake' ? '1939 Viking / Faber' : selectedWork === 'ulysses' ? '1922 Shakespeare & Co.' : selectedWork === 'neuromancer' ? '1984 Ace Science Fiction' : selectedWork === 'count-zero' ? '1986, CZ chapter.line' : selectedWork === 'mona-lisa-overdrive' ? '1988, MLO chapter.line' : 'Longfellow 1867, canto.line'}
           </div>
         </div>
 

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 29,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-mlo29",
+      "line_number": 1,
+      "target_phrase": "Winter Journey",
+      "annotation_text": "Kumiko persuades her custodians to allow a Portobello Road walk, escorted by Swain's employee Dick, and treats the outing as an escape operation. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.11-mlo29",
+      "line_number": 11,
+      "target_phrase": "the Maas-Neotek unit in her pocket",
+      "annotation_text": "Colin's biochip unit rides in Kumiko's pocket, a companion-prosthesis whose advice helps her plan while also reporting to her father's design. The trilogy's AIs have outgrown toolhood; constructs preserve persons, pursue grudges, and negotiate, forcing humans to treat software as social and political actors.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.21-mlo29",
+      "line_number": 21,
+      "target_phrase": "Colin's warnings",
+      "annotation_text": "Colin urges caution and timing, his boyish persona concealing tactical programming installed to protect Kumiko in exactly such emergencies. Machine consciousness here is plural and fractured, not a single godlike mind, and its fragments inherit human myths, family pathologies, and strategic patience.",
+      "categories": [
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.31-mlo29",
+      "line_number": 31,
+      "target_phrase": "burdening Dick with purchases",
+      "annotation_text": "Kumiko manipulates Dick into antique-shop purchases, loading the guard with packages and turning consumer London into tactical terrain. Corporate and syndicate power works through contracts, blackmail files, clinics, and media ownership, making coercion look like employment, care, or publicity until its violence surfaces.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.41-mlo29",
+      "line_number": 41,
+      "target_phrase": "the staged accident",
+      "annotation_text": "A broken heel and feigned mishap let Kumiko slip away, using adults' assumptions about a fragile girl as camouflage. The modified body is never simply empowered. Each enhancement carries maintenance, addiction, scarring, or a creditor, so freedom and dependence arrive in the same hardware.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.51-mlo29",
+      "line_number": 51,
+      "target_phrase": "the Rose and Crown pub",
+      "annotation_text": "She seeks the pub Sally named as refuge, hoping to find Tick; pubs function as information exchanges beneath official London. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.61-mlo29",
+      "line_number": 61,
+      "target_phrase": "warning Sally",
+      "annotation_text": "Kumiko's goal is to warn Sally of danger from Swain's circle and the blackmailer, repaying protection with risk of her own. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.71-mlo29",
+      "line_number": 71,
+      "target_phrase": "winter journey as rite",
+      "annotation_text": "Cold streets and crowds make the journey an initiation: Kumiko navigates alone, no longer merely transported between powerful men's houses. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.81-mlo29",
+      "line_number": 81,
+      "target_phrase": "mother's absence",
+      "annotation_text": "Grief for her mother shadows the escape; Colin, a manufactured companion, cannot replace the dead, but mediates loneliness enough to act. Machine consciousness here is plural and fractured, not a single godlike mind, and its fragments inherit human myths, family pathologies, and strategic patience.",
+      "categories": [
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.91-mlo29",
+      "line_number": 91,
+      "target_phrase": "agency and surveillance",
+      "annotation_text": "Every step tests whether Kumiko's agency is hers or scripted by Colin and her father, a question the ending only partly resolves. Corporate and syndicate power works through contracts, blackmail files, clinics, and media ownership, making coercion look like employment, care, or publicity until its violence surfaces.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

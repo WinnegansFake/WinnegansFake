@@ -17,6 +17,8 @@ const WORKS = [
   { dir: 'neuromancer', index: 'search_index_neuromancer.json' },
   { dir: 'ulysses', index: 'search_index_ulysses.json' },
   { dir: 'inferno', index: 'search_index_inferno.json' },
+  { dir: 'count-zero', index: 'search_index_count-zero.json' },
+  { dir: 'mona-lisa-overdrive', index: 'search_index_mona-lisa-overdrive.json' },
 ];
 
 function corpusStats(dir: string) {

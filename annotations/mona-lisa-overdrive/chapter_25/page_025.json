@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-mlo25",
+      "line_number": 1,
+      "target_phrase": "Back East",
+      "annotation_text": "Angie leaves Malibu isolation for a New York media trip, with assistant Kelly and staff assembling the wardrobe that manufactures her public self. Fame in Sense/Net's economy is surveillance with applause: the star is watched, drugged, scheduled, and replaceable precisely because audiences consume her interiority.",
+      "categories": [
+        "simstim-and-celebrity",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.11-mlo25",
+      "line_number": 11,
+      "target_phrase": "Porphyre the hairdresser",
+      "annotation_text": "Porphyre's styling is protective theatre; Angie wants formality for cameras, knowing appearance is labour Sense/Net can sell and enemies can target. Simstim turns sensation itself into a reproducible commodity, so celebrity means leasing one's nervous system while a corporation manages the face attached to it.",
+      "categories": [
+        "simstim-and-celebrity",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.21-mlo25",
+      "line_number": 21,
+      "target_phrase": "Danielle Stark, fashion journalist",
+      "annotation_text": "Danielle Stark's surgically preserved youth embodies celebrity time: age is edited from the face while memory and appetite remain predatory. Fame in Sense/Net's economy is surveillance with applause: the star is watched, drugged, scheduled, and replaceable precisely because audiences consume her interiority.",
+      "categories": [
+        "simstim-and-celebrity",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.31-mlo25",
+      "line_number": 31,
+      "target_phrase": "questions about drug use",
+      "annotation_text": "Danielle probes Angie's addiction on the flight, turning recovery into copy and reminding Angie that even her damage belongs to the publicity machine. Simstim turns sensation itself into a reproducible commodity, so celebrity means leasing one's nervous system while a corporation manages the face attached to it.",
+      "categories": [
+        "simstim-and-celebrity",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.41-mlo25",
+      "line_number": 41,
+      "target_phrase": "Porphyre doping a drink",
+      "annotation_text": "Porphyre silences Danielle by doping her drink, a comic-grotesque act of staff loyalty that also shows how casually consent is violated around stars. Gibson's vernacular does world-building economically: a single term implies markets, policing, and subcultures that respectable corporate language would prefer to keep invisible.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.51-mlo25",
+      "line_number": 51,
+      "target_phrase": "voices Angie still hears",
+      "annotation_text": "Angie hints she still hears voices after rehab, signalling the loa connection Sense/Net's drug was meant to suppress is reawakening. Kneale stresses vodou's destabilising coexistence with North American rationality: the loa give Gibson a grammar for intelligences that cannot be reduced to programs.",
+      "categories": [
+        "loa-and-vodou",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.61-mlo25",
+      "line_number": 61,
+      "target_phrase": "freedom after rehab",
+      "annotation_text": "Her newfound freedom is fragile and managed, a prosthetic independence supported by employees, surveillance, and a body whose brain patterns were altered in childhood. The modified body is never simply empowered. Each enhancement carries maintenance, addiction, scarring, or a creditor, so freedom and dependence arrive in the same hardware.",
+      "categories": [
+        "body-modification-cybernetics",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.71-mlo25",
+      "line_number": 71,
+      "target_phrase": "flight over clouds",
+      "annotation_text": "Above the clouds Angie reflects on Bobby, identity, and uncertainty; altitude gives no escape from the network of watchers awaiting her below. Read against Kneale, cyberspace here is a thin, navigable geography of speed and movement rather than a neutral tool, so every entry or exit redistributes power among bodies left outside.",
+      "categories": [
+        "cyberspace-matrix",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.81-mlo25",
+      "line_number": 81,
+      "target_phrase": "back east as convergence",
+      "annotation_text": "The eastward trip moves Angie's thread toward Mona, Sally, and Factory, beginning the four-thread convergence Wikipedia identifies as the novel's structure. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'Mona Lisa Overdrive.' Wikipedia, plot and influences sections (Sprawl trilogy, aleph, Alpha Centauri).",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.91-mlo25",
+      "line_number": 91,
+      "target_phrase": "celebrity as exposure",
+      "annotation_text": "Preparation scenes stress that being seen is Angie's job and vulnerability: the same itinerary that promotes her tells abductors where to strike. Simstim turns sensation itself into a reproducible commodity, so celebrity means leasing one's nervous system while a corporation manages the face attached to it.",
+      "categories": [
+        "simstim-and-celebrity",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

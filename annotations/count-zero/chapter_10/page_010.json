@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 10,
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.01-cz091",
+      "line_number": 1,
+      "target_phrase": "Alain",
+      "annotation_text": "Marly meets Alain in a brasserie beneath the Louvre, art's temple above and betrayal at table level. Alain arrives early, belongings scattered, performing the familiar intimacy he already sold. Gibson stages the confrontation as a negotiation between ex-lovers where every object on the table is a tell.",
+      "categories": [
+        "art-and-boxes",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.81"
+      ]
+    },
+    {
+      "id": "010.11-cz092",
+      "line_number": 11,
+      "target_phrase": "brasserie beneath the Louvre",
+      "annotation_text": "The Louvre setting ironizes Marly's quest: canonical art overhead, a hologram of an unknown box changing hands below. Museums preserve provenance; Alain traffics in its absence. Gibson asks whether the boxmaker's work belongs in the Louvre's lineage or in the orbital debris from which it will prove to come.",
+      "categories": [
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Csicsery-Ronay, Istvan Jr., 'Antimancer: Cybernetics and Art in Gibson's Count Zero,' Science Fiction Studies 22.1 (1995), summary via Clockworks2"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "010.21-cz093",
+      "line_number": 21,
+      "target_phrase": "Gnass and the police",
+      "annotation_text": "When Marly mentions Gnass, the forgery's buyer, and the police, Alain rationalizes that he acted in their shared financial interest. Virek has already bought off both, so Alain's excuses arrive obsolete. Money rewrites legal and moral ledgers alike, leaving Marly to judge the man without institutional help.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.41"
+      ]
+    },
+    {
+      "id": "010.31-cz094",
+      "line_number": 31,
+      "target_phrase": "hologram with signet ring",
+      "annotation_text": "Alain produces a hologram of a box held by a hand with a dark signet ring, proof he has a source and a price. The ring is a provenance clue and a noir flourish, identity reduced to jewellery in an image. Marly must buy back the trail Alain stole from her.",
+      "categories": [
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.71"
+      ]
+    },
+    {
+      "id": "010.41-cz095",
+      "line_number": 41,
+      "target_phrase": "cost someone dearly",
+      "annotation_text": "Alain warns that learning his source will cost someone dearly, a phrase truer than he knows. In Virek's economy, money is the least dear currency; Alain will pay with his life. Gibson lets mercenary dialogue foreshadow structure, the art mystery acquiring a body count.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.61"
+      ]
+    },
+    {
+      "id": "010.51-cz096",
+      "line_number": 51,
+      "target_phrase": "empty attaché",
+      "annotation_text": "While Alain is away, Marly checks his attaché and finds it empty, a small detective gesture that confirms performance over substance. She is learning to investigate the man who ruined her. Gibson gives Marly noir competence through attention to objects, the same eye Virek hired for the boxes.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "010.61-cz097",
+      "line_number": 61,
+      "target_phrase": "waiter as Virek's agent",
+      "annotation_text": "A waiter Marly recognizes from Virek's operation warns her Alain is armed and wearing a broadcast unit. Service staff become surveillance infrastructure, Paris itself staffed by her employer. The warning also manipulates her: comply, because Virek's money means nothing and will likely destroy Alain.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.51"
+      ]
+    },
+    {
+      "id": "010.71-cz098",
+      "line_number": 71,
+      "target_phrase": "broadcast unit",
+      "annotation_text": "Alain's broadcast unit means an unknown listener receives his negotiation, later traced as a bead microphone whose recipient Virek's people cannot identify. Everyone in Count Zero is transmitting to someone. Gibson's paranoia is technical and specific: microphones, parabolic ears, rerouted calls, each channel a possible master.",
+      "categories": [
+        "cyberspace-matrix",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.61"
+      ]
+    },
+    {
+      "id": "010.81-cz099",
+      "line_number": 81,
+      "target_phrase": "armed Alain",
+      "annotation_text": "Alain armed is, as Andrea later laughs, out of character, which is precisely the danger: amateurs with weapons and debts improvise badly. Marly remains controlled while sickened, her composure a professional skill. The scene reverses their old dynamic; she now has the patron, the money, and the watchers.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.31"
+      ]
+    },
+    {
+      "id": "010.91-cz100",
+      "line_number": 91,
+      "target_phrase": "agreeing to the price",
+      "annotation_text": "Marly agrees to Alain's price on Virek's instruction, spending money that is not hers to buy information that may kill him. Patronage compromises her even as it empowers her. Gibson refuses clean agency: Marly's investigation advances by participating in the mechanism that will consume her betrayer.",
+      "categories": [
+        "art-and-boxes",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ]
+}

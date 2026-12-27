@@ -28,6 +28,8 @@ describe("Dante's Inferno work definition", () => {
       'ulysses',
       'neuromancer',
       'inferno',
+      'count-zero',
+      'mona-lisa-overdrive',
     ]);
     expect(getWork('inferno').id).toBe('inferno');
     // No inf/dante aliases: reader annotation loading keys on the canonical id.

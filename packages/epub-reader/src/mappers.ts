@@ -566,6 +566,184 @@ export class InfernoCantoMapper implements EpubPageMapper {
   }
 }
 
+/**
+ * Titled chapter lists for the chapter-unit Sprawl works. These mirror
+ * the divisions in @winnegans/core's works registry (this package is
+ * zero-dependency, so the titles are duplicated here; a test asserts
+ * the two lists agree). Note the repeated titles (Count Zero ch. 17/36
+ * "The Squirrel Wood"; Mona Lisa Overdrive ch. 29/32 "Winter Journey",
+ * ch. 35/38 "The Factory War") — heading matching is therefore
+ * sequence-aware, never title-only.
+ */
+export const COUNT_ZERO_CHAPTER_TITLES: string[] = [
+  "Smooth-Running Gun", "Marly", "Bobby Pulls a Wilson", "Clocking In",
+  "The Job", "Barrytown", "The Mall", "Paris",
+  "Up the Projects", "Alain", "On Site", "Café Blanc",
+  "With Both Hands", "Night Flight", "Box", "Legba",
+  "The Squirrel Wood", "Names of the Dead", "Hypermart", "Orly Flight",
+  "Highway Time", "Jammer's", "Closer", "Run Straight Down",
+  "Kasual/Gothick", "The Wig", "Stations of the Breath", "Jaylene Slide",
+  "Boxmaker", "Hired Man", "Voices", "Count Zero",
+  "Wrack and Whirl", "A Chain 'Bout Nine Miles Long", "Tally Isham", "The Squirrel Wood",
+];
+
+export const MONA_LISA_OVERDRIVE_CHAPTER_TITLES: string[] = [
+  "The Smoke", "Kid Afrika", "Malibu", "Squat",
+  "Portobello", "Morning Light", "No There, There", "Texas Radio",
+  "Underground", "The Shape", "Down on the Drag", "Antarctica Starts Here",
+  "Catwalk", "Toys", "The Silver Walks", "Filament in Strata",
+  "Jump City", "Jail-Time", "Under the Knife", "Hilton Swift",
+  "The Aleph", "Ghosts and Empties", "Mirror Mirror", "In a Lonely Place",
+  "Back East", "Kuromaku", "Bad Lady", "Company",
+  "Winter Journey", "The Rip", "3Jane", "Winter Journey",
+  "Star", "Margate Road", "The Factory War", "Soul-Catcher",
+  "Cranes", "The Factory War", "Too Much", "Pink Satin",
+  "Mr. Yanaka", "Factory Floor", "Judge", "Red Leather",
+  "Smooth Stone Beyond",
+];
+
+/** Normalize a heading/title for comparison: case, accents, punctuation
+ * and a leading chapter number ("1", "Chapter 1:", "1.") are ignored. */
+export function normalizeChapterHeading(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/&amp;/g, '&')
+    .replace(/^(?:chapter\s+)?\d{1,2}\s*[.:\-\u2013\u2014]?\s+/, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function headingTexts(html: string): string[] {
+  const headings = html.match(/<(?:title|h1|h2|h3)\b[^>]*>[\s\S]*?<\/(?:title|h1|h2|h3)>/gi) || [];
+  return headings.map((h) =>
+    h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+  ).filter(Boolean);
+}
+
+/** Paragraph text of a chapter segment, one paragraph per line. */
+function extractParagraphLines(html: string): string[] {
+  const lines: string[] = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(html)) !== null) {
+    const text = m[1]
+      .replace(/<br\s*\/?>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/&quot;/g, '"')
+      .replace(/&#0?39;|&apos;/g, "'")
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&amp;/g, '&')  // &amp; last: avoid double-decode
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (text) lines.push(text);
+  }
+  return lines;
+}
+
+/**
+ * Page mapper for chapter-unit works with titled chapters (Count Zero,
+ * Mona Lisa Overdrive): chapter = page unit. Generalizes the Inferno
+ * canto heading split: spine documents (or heading-delimited segments
+ * within one large document) are matched to chapters by their titled
+ * headings, in reading order, so repeated titles land on successive
+ * chapters. Front/back matter with no chapter heading is skipped.
+ * Falls back to sequential substantial spine items when headings do
+ * not identify most chapters (e.g. untitled chapter breaks).
+ */
+export class TitledChapterMapper implements EpubPageMapper {
+  public readonly name: string;
+  private readonly titles: string[];
+  private readonly normalizedTitles: string[];
+
+  constructor(titles: string[], name = 'titled-chapter') {
+    this.titles = titles;
+    this.normalizedTitles = titles.map(normalizeChapterHeading);
+    this.name = name;
+  }
+
+  /**
+   * Earliest unassigned chapter whose title matches a heading, or 0.
+   * Sequence guard: a match far ahead of the next unassigned chapter
+   * is rejected — a title page headed "Count Zero" must not steal
+   * chapter 32 ("Count Zero") before chapter 1 is seen. A small slack
+   * tolerates a few unheaded chapters in a row.
+   */
+  private matchChapter(headings: string[], assigned: Set<number>): number {
+    let nextUnassigned = 1;
+    while (assigned.has(nextUnassigned)) nextUnassigned++;
+    const normalized = headings.map(normalizeChapterHeading).filter(Boolean);
+    for (const heading of normalized) {
+      for (let i = 0; i < this.normalizedTitles.length; i++) {
+        if (assigned.has(i + 1)) continue;
+        const title = this.normalizedTitles[i];
+        if (heading === title || heading.endsWith(' ' + title)) {
+          if (i + 1 <= nextUnassigned + 3) return i + 1;
+          break;
+        }
+      }
+    }
+    return 0;
+  }
+
+  public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
+    const pageMap = new Map<number, { href: string; text: string }>();
+    const spine = archive.getSpine();
+    const items: Array<{ href: string; text: string }> = [];
+    const assigned = new Set<number>();
+
+    for (const href of spine) {
+      if (/toc|colophon|cover|nav|titlepage|title-page|frontmatter|front-matter/i.test(href)) continue;
+      let rawHtml: string;
+      try {
+        rawHtml = await archive.getText(href);
+      } catch { continue; }
+      if (!rawHtml) continue;
+      const docText = extractPageText(rawHtml);
+      if (docText.length > 200) items.push({ href, text: docText });
+
+      // Split the document on h1-h3 headings: one segment per chapter
+      // when several chapters share a spine document, one segment for
+      // the usual one-chapter-per-document layout. A bare chapter
+      // number heading ("1") followed by the title heading ("THE
+      // SMOKE") yields an empty first segment, which is skipped, and
+      // the title segment carries the chapter.
+      const segments = rawHtml.split(/(?=<h[1-3]\b)/i);
+      for (const segment of segments) {
+        const chapter = this.matchChapter(headingTexts(segment), assigned);
+        if (!chapter) continue;
+        const lines = extractParagraphLines(segment);
+        const text = lines.length > 0 ? lines.join('\n') : extractPageText(segment);
+        if (text.length < 50) continue;
+        assigned.add(chapter);
+        pageMap.set(chapter, { href, text });
+      }
+    }
+
+    if (pageMap.size >= Math.ceil(this.titles.length * 0.6)) return pageMap;
+    pageMap.clear();
+    items.slice(0, this.titles.length).forEach((item, idx) => {
+      pageMap.set(idx + 1, { href: item.href, text: item.text });
+    });
+    return pageMap;
+  }
+}
+
+export class CountZeroChapterMapper extends TitledChapterMapper {
+  constructor() {
+    super(COUNT_ZERO_CHAPTER_TITLES, 'count-zero-chapter');
+  }
+}
+
+export class MonaLisaOverdriveChapterMapper extends TitledChapterMapper {
+  constructor() {
+    super(MONA_LISA_OVERDRIVE_CHAPTER_TITLES, 'mona-lisa-overdrive-chapter');
+  }
+}
+
 /** Runtime registry for work-specific page mappers */
 const WORK_MAPPERS = new Map<string, EpubPageMapper>();
 
@@ -587,6 +765,12 @@ export function getMapperForWork(workId?: string): EpubPageMapper {
   }
   if (normalized === 'inferno' || normalized === 'inf' || normalized === 'dante') {
     return new InfernoCantoMapper();
+  }
+  if (normalized === 'count-zero' || normalized === 'countzero' || normalized === 'cz') {
+    return new CountZeroChapterMapper();
+  }
+  if (normalized === 'mona-lisa-overdrive' || normalized === 'monalisaoverdrive' || normalized === 'mlo') {
+    return new MonaLisaOverdriveChapterMapper();
   }
   if (normalized === 'neuromancer' || normalized === 'nm') {
     return new NeuromancerPageMapper();

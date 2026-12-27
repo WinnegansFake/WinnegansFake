@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-cz061",
+      "line_number": 1,
+      "target_phrase": "abandoned shopping mall",
+      "annotation_text": "Turner and Conroy reach an abandoned Arizona shopping mall, a dead temple of consumption converted into an extraction site. Gibson's ruins are functional: parking lots become runways, retail shells become bunkers. The mall mirrors the Projects and the Tessier-Ashpool cores, large systems abandoned by capital and reinhabited by its agents.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.61"
+      ]
+    },
+    {
+      "id": "007.11-cz062",
+      "line_number": 11,
+      "target_phrase": "hovercraft",
+      "annotation_text": "Arrival by hovercraft stresses the desert operation's improvised logistics, vehicles chosen for terrain and deniability. Turner later escapes in Rudy's armoured hovercraft, rhyming corporate and familial machinery. Gibson's transport details always encode allegiance: who supplied the ride, who can track it, and who will be left walking.",
+      "categories": [
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.51"
+      ]
+    },
+    {
+      "id": "007.21-cz063",
+      "line_number": 21,
+      "target_phrase": "nine-person team",
+      "annotation_text": "The nine-person extraction team plus Hosaka medics were smuggled in inside a tanker that faked a breakdown. Extraction is theatre and logistics before it is gunfire: cover stories, staged accidents, hidden surgical capacity. Turner's job is to make a corporate kidnapping look like Mitchell's own escape.",
+      "categories": [
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "007.31-cz064",
+      "line_number": 31,
+      "target_phrase": "neurosurgery pod",
+      "annotation_text": "The portable neurosurgery pod waits to scan and treat Mitchell, presumably removing implants or enzyme dependencies that bind him to Maas. Defection is a medical procedure because employment is written into the body. The pod's later destruction by Webber signals that the operation's real object was never simply Mitchell.",
+      "categories": [
+        "body-modification-cybernetics",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.61"
+      ]
+    },
+    {
+      "id": "007.41-cz065",
+      "line_number": 41,
+      "target_phrase": "satellite-surveillance footprint",
+      "annotation_text": "Turner questions siting the team inside Maas Biolabs' satellite-surveillance footprint, a professional objection Conroy overrides by design. Being watched may be part of someone else's plan. Gibson builds paranoia from architecture: orbit, desert, and mesa all belong to corporations, so invisibility is a negotiated fiction.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "007.51-cz066",
+      "line_number": 51,
+      "target_phrase": "jump-jet",
+      "annotation_text": "Turner insists on a jump-jet he will pilot by jacking directly into its controls, merging nervous system and aircraft. The demand is competence and control: he trusts interfaces he inhabits more than Conroy's arrangements. The jet later saves Angie, its Bogotá flight plan exposing Conroy's deeper deception.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "007.61-cz067",
+      "line_number": 61,
+      "target_phrase": "Mexican hotel memory",
+      "annotation_text": "Walking the ruins, Turner remembers the desolate Mexican hotel and feels emptiness and terminated time. Place triggers the trauma surgery could not edit. Gibson's noir interiority arrives through landscape: abandoned leisure architecture mirrors a man whose intimacies keep turning out to have been assignments.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.71"
+      ]
+    },
+    {
+      "id": "007.71-cz068",
+      "line_number": 71,
+      "target_phrase": "Sutcliffe, Lynch, and Webber",
+      "annotation_text": "The point team includes Sutcliffe, once on the opposing side in Marrakech, plus Lynch and Webber. Yesterday's enemy is today's colleague in the mercenary market, loyalty rented by the operation. Turner must command people whose true employers he cannot verify, the extraction's central epistemological problem.",
+      "categories": [
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.71"
+      ]
+    },
+    {
+      "id": "007.81-cz069",
+      "line_number": 81,
+      "target_phrase": "secure landline",
+      "annotation_text": "The team's secure landline is a deliberately low, wired channel in a satellite-watched desert. Gibson mixes archaic and advanced tech according to threat model, not novelty. A landline cannot be easily intercepted from orbit, but it ties the team to the mall, a fixed point waiting to be struck.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.21"
+      ]
+    },
+    {
+      "id": "007.91-cz070",
+      "line_number": 91,
+      "target_phrase": "Lynch as suspected plant",
+      "annotation_text": "Turner interrogates Lynch, suspects he is Conroy's secret observer, and concludes he is lying. The suspicion will prove fatally misdirected, since Webber is the plant. Gibson turns professional intuition into a liability: Turner reads the performance he expects, while Conroy scripts the team around his habits.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.71"
+      ]
+    }
+  ]
+}

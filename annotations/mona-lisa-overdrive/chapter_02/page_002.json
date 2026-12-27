@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-mlo02",
+      "line_number": 1,
+      "target_phrase": "Kid Afrika",
+      "annotation_text": "Chapter title naming the visitor who brings the comatose Count to Factory. Kid Afrika's arrival converts Slick Henry's marginal refuge into a hiding place, importing obligations and dangers from the Sprawl's criminal networks. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Open Library, Mona Lisa Overdrive edition record and table of contents (chapter titles), consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.11-mlo02",
+      "line_number": 11,
+      "target_phrase": "Dog Solitude",
+      "annotation_text": "Dog Solitude is a poisoned expanse of deserted factories and dumps, probably in southern New Jersey. Its name joins animal abandonment to industrial abandonment, making landscape itself evidence of corporate and municipal desertion. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.21-mlo02",
+      "line_number": 21,
+      "target_phrase": "Factory",
+      "annotation_text": "Factory, the abandoned building where Slick lives and works, is capitalised like a place or institution. It shelters artists and fugitives alike, but its power, heat, and security remain precarious and improvised. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.31-mlo02",
+      "line_number": 31,
+      "target_phrase": "Slick Henry and Little Bird at work",
+      "annotation_text": "Slick Henry and Little Bird are working on a mechanical hand for the Judge when Afrika arrives. Their collaboration shows art as manual maintenance, not inspiration: scavenged parts must be fitted, powered, and kept moving. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "body-modification-cybernetics",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.41-mlo02",
+      "line_number": 41,
+      "target_phrase": "the Judge's mechanical hand",
+      "annotation_text": "The Judge is one of Slick's large robotic sculptures, and its hand literalises prosthesis at monumental scale. Palmer reads such constructions as autonomous rather than merely compensatory, objects that act back upon their maker. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "body-modification-cybernetics",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.51-mlo02",
+      "line_number": 51,
+      "target_phrase": "Cherry Chesterfield drives the Dodge",
+      "annotation_text": "Cherry Chesterfield arrives driving Kid Afrika's vintage Dodge and later becomes the sleeper's med-tech caretaker. The old car and her practical competence contrast with the advanced, opaque machinery sustaining the unconscious man. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.61-mlo02",
+      "line_number": 61,
+      "target_phrase": "Little Bird's hostility",
+      "annotation_text": "Little Bird's suspicion and racial bias toward Afrika expose fractures inside Factory's supposed refuge. Gibson does not romanticise marginal community; scarcity and prejudice persist among people abandoned by the same economic order. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.71-mlo02",
+      "line_number": 71,
+      "target_phrase": "the comatose Count",
+      "annotation_text": "The unconscious man is Bobby Newmark, once the console cowboy Count Zero. His body arrives on a stretcher while his consciousness is elsewhere, reversing the cowboy fantasy of leaving the meat behind voluntarily. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "cyberspace-matrix",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.81-mlo02",
+      "line_number": 81,
+      "target_phrase": "not dead, on a long trip",
+      "annotation_text": "Afrika insists the Count is not dead but travelling, a lay description of Bobby's immersion in the aleph. The phrase keeps open whether prolonged digital residence is survival, coma, addiction, or a new mode of life. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Kneale, James. 'The virtual realities of technology and fiction: reading William Gibson's cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.91-mlo02",
+      "line_number": 91,
+      "target_phrase": "Slick agrees to hide the Count",
+      "annotation_text": "Slick accepts custody through loyalty and obligation rather than informed consent. The decision binds an ex-prisoner artist to a secret valuable enough to attract violence, setting the Factory thread's siege in motion. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

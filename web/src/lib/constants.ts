@@ -1,4 +1,4 @@
-import { INFERNO } from '@winnegans/core';
+import { INFERNO, COUNT_ZERO, MONA_LISA_OVERDRIVE } from '@winnegans/core';
 
 export interface AnalyticalRegister {
   id: string;
@@ -199,6 +199,8 @@ export {
   ULYSSES,
   NEUROMANCER,
   INFERNO,
+  COUNT_ZERO,
+  MONA_LISA_OVERDRIVE,
   ARCHIVE_EPUB_URL,
   FW_FALLBACK_EPUB_URL,
   ULYSSES_EPUB_URL,
@@ -209,6 +211,8 @@ export {
   ULYSSES_REGISTERS,
   NEUROMANCER_REGISTERS,
   INFERNO_REGISTERS,
+  COUNT_ZERO_REGISTERS,
+  MONA_LISA_OVERDRIVE_REGISTERS,
   type WorkDefinition,
   type AlternateEpubSource,
   type DivisionInfo,
@@ -236,6 +240,20 @@ export function getBookAndChapterInfo(page: number, workId: string = 'finnegans-
   if (normWork === 'inferno' || normWork === 'inf' || normWork === 'dante') {
     // page = canto number; division data lives in the core registry
     const div = INFERNO.divisions.find((d) => page >= d.startPage && page <= d.endPage) || INFERNO.divisions[0];
+    return {
+      book: 1,
+      chapter: typeof div.number === 'number' ? div.number : page,
+      bookRoman: 'I',
+      chapterTitle: div.title,
+      subtitle: div.subtitle,
+      schemaDetails: div.schemaDetails,
+    };
+  }
+
+  if (normWork === 'countzero' || normWork === 'cz' || normWork === 'monalisaoverdrive' || normWork === 'mlo') {
+    // page = chapter number; division data lives in the core registry
+    const work = normWork === 'countzero' || normWork === 'cz' ? COUNT_ZERO : MONA_LISA_OVERDRIVE;
+    const div = work.divisions.find((d) => page >= d.startPage && page <= d.endPage) || work.divisions[0];
     return {
       book: 1,
       chapter: typeof div.number === 'number' ? div.number : page,

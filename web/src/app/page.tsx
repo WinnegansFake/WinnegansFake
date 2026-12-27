@@ -323,6 +323,98 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
+
+            {/* Count Zero */}
+            <div className="rounded-2xl bg-slate-950 border border-fuchsia-500/40 overflow-hidden shadow-xl group hover:border-fuchsia-500/70 transition-all flex flex-col justify-between">
+              <div>
+                <div className="h-48 overflow-hidden relative">
+                  <img
+                    src="/images/count-zero-hero.jpg"
+                    alt="Count Zero - loa-haunted cyberspace and the boxmaker"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent" />
+                  <div className="absolute top-3 left-3 bg-fuchsia-950/80 border border-fuchsia-500/40 text-fuchsia-300 font-mono text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                    Sprawl II (1986)
+                  </div>
+                  <div className="absolute bottom-2.5 right-3 bg-slate-950/80 text-slate-300 font-mono text-[11px] px-2 py-0.5 rounded border border-slate-700 backdrop-blur-sm">
+                    CZ 1.1–36.91
+                  </div>
+                </div>
+                <div className="p-6 space-y-3">
+                  <div>
+                    <h3 className="text-xl font-serif font-black text-white group-hover:text-fuchsia-300 transition-colors">
+                      Count Zero
+                    </h3>
+                    <p className="text-xs text-slate-400">William Gibson (1986)</p>
+                  </div>
+                  <p className="text-xs text-slate-300 leading-relaxed">
+                    The loa have colonized the matrix: a resurrected decker, an art dealer hunting the boxmaker, and an extraction run gone wrong. 36 titled chapters, indexed CZ chapter.line.
+                  </p>
+                </div>
+              </div>
+              <div className="p-6 pt-0 flex items-center justify-between border-t border-slate-900 mt-2">
+                <Link
+                  href="/schemas/count-zero"
+                  className="text-[11px] font-mono text-fuchsia-400 hover:underline"
+                >
+                  Loa & Boxes Dossier &rarr;
+                </Link>
+                <Link
+                  href="/reader?work=count-zero&page=1"
+                  className="inline-flex items-center space-x-1.5 text-xs font-semibold text-fuchsia-400 hover:text-fuchsia-300"
+                >
+                  <span>Open Reader</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Mona Lisa Overdrive */}
+            <div className="rounded-2xl bg-slate-950 border border-violet-500/40 overflow-hidden shadow-xl group hover:border-violet-500/70 transition-all flex flex-col justify-between">
+              <div>
+                <div className="h-48 overflow-hidden relative">
+                  <img
+                    src="/images/mona-lisa-overdrive-hero.jpg"
+                    alt="Mona Lisa Overdrive - simstim celebrity and the aleph"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent" />
+                  <div className="absolute top-3 left-3 bg-violet-950/80 border border-violet-500/40 text-violet-300 font-mono text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                    Sprawl III (1988)
+                  </div>
+                  <div className="absolute bottom-2.5 right-3 bg-slate-950/80 text-slate-300 font-mono text-[11px] px-2 py-0.5 rounded border border-slate-700 backdrop-blur-sm">
+                    MLO 1.1–45.91
+                  </div>
+                </div>
+                <div className="p-6 space-y-3">
+                  <div>
+                    <h3 className="text-xl font-serif font-black text-white group-hover:text-violet-300 transition-colors">
+                      Mona Lisa Overdrive
+                    </h3>
+                    <p className="text-xs text-slate-400">William Gibson (1988)</p>
+                  </div>
+                  <p className="text-xs text-slate-300 leading-relaxed">
+                    Simstim star, surgical double, yakuza daughter in the London Smoke, and the aleph where the pantheon converges. 45 titled chapters, indexed MLO chapter.line.
+                  </p>
+                </div>
+              </div>
+              <div className="p-6 pt-0 flex items-center justify-between border-t border-slate-900 mt-2">
+                <Link
+                  href="/schemas/mona-lisa-overdrive"
+                  className="text-[11px] font-mono text-violet-400 hover:underline"
+                >
+                  Aleph Dossier &rarr;
+                </Link>
+                <Link
+                  href="/reader?work=mona-lisa-overdrive&page=1"
+                  className="inline-flex items-center space-x-1.5 text-xs font-semibold text-violet-400 hover:text-violet-300"
+                >
+                  <span>Open Reader</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

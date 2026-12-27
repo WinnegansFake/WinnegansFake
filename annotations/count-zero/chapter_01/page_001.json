@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-cz001",
+      "line_number": 1,
+      "target_phrase": "slamhound",
+      "annotation_text": "Turner is hunted in New Delhi by a mobile bomb tuned to its target, an assassination tool that turns the street itself into a weapon. The opening establishes Gibson's corporate violence as intimate and automated: no gunman needs to be present, only a contract, a scent profile, and machinery patient enough to follow a man through a crowd.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero overview and plot summary (supersummary.com/count-zero/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.71"
+      ]
+    },
+    {
+      "id": "001.11-cz002",
+      "line_number": 11,
+      "target_phrase": "Turner",
+      "annotation_text": "Turner, a specialist in extracting corporate researchers from one zaibatsu to another, is introduced through damage rather than biography. Like a hardboiled operative rebuilt by his employers, he is valuable precisely because he can be repaired, reinserted, and spent again. His professionalism and detachment mask a life wholly administered by contracts.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "001.21-cz003",
+      "line_number": 21,
+      "target_phrase": "Singapore reconstruction",
+      "annotation_text": "A good contract buys Turner three months of rebuilding in Singapore, with cloned skin and purchased replacement organs and eyes. Medicine here is not care but asset maintenance: the corporation restores its instrument. Gibson makes the body a leased platform, its wholeness contingent on insurance, employment, and the price of parts.",
+      "categories": [
+        "body-modification-cybernetics",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.41"
+      ]
+    },
+    {
+      "id": "001.31-cz004",
+      "line_number": 31,
+      "target_phrase": "simstim",
+      "annotation_text": "Simstim, simulated stimulation, lets a user inhabit recorded or transmitted sensory experience. Turner's idealized New England boyhood construct is therapy and anaesthetic at once, a prefabricated childhood laid over trauma. The device, familiar from Neuromancer, shows experience itself become a consumable medium, editable and purchasable like any other software.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.31"
+      ]
+    },
+    {
+      "id": "001.41-cz005",
+      "line_number": 41,
+      "target_phrase": "Dutch surgeon",
+      "annotation_text": "The surgeon's periodic interruptions inside the simstim remind Turner that even his inner life is monitored during reconstruction. Questions probe cognition while the body is remade, blurring treatment, interrogation, and quality control. Gibson repeatedly pairs intimate sensation with institutional oversight, so recovery never quite returns Turner to private ownership of himself.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.51-cz006",
+      "line_number": 51,
+      "target_phrase": "Heathrow drift",
+      "annotation_text": "Released, Turner drifts through airport hotels, the non-places of a man between contracts. A traumatic memory at Heathrow reroutes him to Mexico, suggesting that his rebuilt body carries older wounds no surgery addressed. The noir pattern is clear: the operative who thinks he has retired is only waiting to be recalled.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.51"
+      ]
+    },
+    {
+      "id": "001.61-cz007",
+      "line_number": 61,
+      "target_phrase": "Allison",
+      "annotation_text": "Allison appears to teach Turner a gentler intimacy in Mexico, and the idyll briefly reads as healing outside the corporate world. Its later exposure as a Hosaka fitness assessment retroactively poisons every tenderness. Gibson's point is structural, not merely cynical: even love can be procured as personnel evaluation.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.41"
+      ]
+    },
+    {
+      "id": "001.71-cz008",
+      "line_number": 71,
+      "target_phrase": "Tsushima",
+      "annotation_text": "The approaching yacht Tsushima ends Turner's beach idyll and announces Conroy's return. A pleasure craft becomes a corporate summons, luxury hardware delivering an order. Turner recognizes the vessel before he sees its owner, a professional's reflex: in his world, silhouettes on the horizon usually mean somebody has bought his future.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.81-cz009",
+      "line_number": 81,
+      "target_phrase": "Conroy",
+      "annotation_text": "Conroy, Turner's former partner and Hosaka operative, recruits him to extract Christopher Mitchell from Maas Biolabs. Conroy's genial menace is classic handler behaviour: he knows Turner's price, his wounds, and his pride. Their relationship frames extraction as both craft and betrayal, a business where friendship is another exploitable channel.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.71"
+      ]
+    },
+    {
+      "id": "001.91-cz010",
+      "line_number": 91,
+      "target_phrase": "Christopher Mitchell",
+      "annotation_text": "Mitchell, Maas Biolabs' biochip researcher, is the object of the extraction before he is a person in the narrative. Rival zaibatsus treat genius as transferable property, to be stolen like a patent. That Mitchell may have his own plans, and a daughter, is the complication the corporate brief cannot contain.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.81"
+      ]
+    }
+  ]
+}

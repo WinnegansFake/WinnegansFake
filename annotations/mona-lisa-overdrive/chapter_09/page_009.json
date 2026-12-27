@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.01-mlo09",
+      "line_number": 1,
+      "target_phrase": "Underground",
+      "annotation_text": "Chapter title for Kumiko and Sally in London's Tube, and for the criminal networks beneath respectable surfaces. Underground systems, literal and figurative, move people who cannot travel openly through the city above. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Open Library, Mona Lisa Overdrive edition record and table of contents (chapter titles), consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.11-mlo09",
+      "line_number": 11,
+      "target_phrase": "the London Tube",
+      "annotation_text": "Kumiko experiences the Tube's antiquated charm and layered infrastructure. Gibson's London preserves old tiles, lines, and rituals inside a high-technology future, making history a material sediment rather than a clean replacement. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.21-mlo09",
+      "line_number": 21,
+      "target_phrase": "Sally on crumbling infrastructure",
+      "annotation_text": "Sally muses about crumbling infrastructure while guiding Kumiko. Her practical knowledge of decay is a mercenary's geography: exits, crowds, and neglected systems matter more than official maps when pursuers may be listening. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.31-mlo09",
+      "line_number": 31,
+      "target_phrase": "the Jack Draculas",
+      "annotation_text": "Sally warns about the Jack Draculas, a gang hostile to foreigners. Street subcultures police belonging violently, reminding Kumiko that her father's global power does not make every London space safe. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.41-mlo09",
+      "line_number": 41,
+      "target_phrase": "Kumiko cannot call her father",
+      "annotation_text": "Kumiko yearns for her father but cannot access a device to connect with him. Colin mediates companionship, yet the one relationship that exiled her remains unreachable except through retainers and coded messages. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Kneale, James. 'The virtual realities of technology and fiction: reading William Gibson's cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.51-mlo09",
+      "line_number": 51,
+      "target_phrase": "Sally as businesswoman",
+      "annotation_text": "Sally presents herself as a businesswoman involved in investments, a cover that partially explains money and mobility. Molly Millions has survived by renaming herself, but the alias also shows identity as a managed asset. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.61-mlo09",
+      "line_number": 61,
+      "target_phrase": "Nicole and Swain's grip",
+      "annotation_text": "Nicole's warnings hint at Swain's grip over the household and its guests. Kumiko begins to see that hospitality, debt, and blackmail can bind people more effectively than locked doors. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.71-mlo09",
+      "line_number": 71,
+      "target_phrase": "shops, cafes, and a robata bar",
+      "annotation_text": "Sally leads Kumiko through shops, cafes, and a robata bar, sampling London textures and foods. Ordinary consumption becomes education in exile, though every pleasure is shadowed by surveillance and impending flight. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.81-mlo09",
+      "line_number": 81,
+      "target_phrase": "memories of her mother in London",
+      "annotation_text": "In the robata bar Kumiko contrasts memories of her mother with her cold present. Food and warmth trigger grief because care once had a human source, not a biochip projection. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.91-mlo09",
+      "line_number": 91,
+      "target_phrase": "Swain's dubious connections",
+      "annotation_text": "Kumiko learns more about Swain's ties to her father and London's dark business scene. Loyalty in this world is an obligation that can be leveraged, and children inherit debts they never agreed to. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

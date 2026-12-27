@@ -1,0 +1,206 @@
+{
+  "id": "mona-lisa-overdrive",
+  "title": "Mona Lisa Overdrive",
+  "author": "William Gibson",
+  "year": 1988,
+  "edition": "First edition (New York: Bantam Books, 1988)",
+  "publisher": "Bantam Books",
+  "pagination": {
+    "totalPages": 45,
+    "startPage": 1,
+    "endPage": 45,
+    "citationFormat": "MLO {page}.{line}",
+    "note": "Chapter = page unit: page_number is the chapter (1-45), line_number is a synthetic line coordinate within the chapter (annotations spread lines 1-91). Not a print pagination."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1988 by William Gibson. All rights reserved. No copyrighted text is stored in this repository.",
+    "isPublicDomain": false
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The Smoke"
+    },
+    {
+      "chapter": 2,
+      "title": "Kid Afrika"
+    },
+    {
+      "chapter": 3,
+      "title": "Malibu"
+    },
+    {
+      "chapter": 4,
+      "title": "Squat"
+    },
+    {
+      "chapter": 5,
+      "title": "Portobello"
+    },
+    {
+      "chapter": 6,
+      "title": "Morning Light"
+    },
+    {
+      "chapter": 7,
+      "title": "No There, There"
+    },
+    {
+      "chapter": 8,
+      "title": "Texas Radio"
+    },
+    {
+      "chapter": 9,
+      "title": "Underground"
+    },
+    {
+      "chapter": 10,
+      "title": "The Shape"
+    },
+    {
+      "chapter": 11,
+      "title": "Down on the Drag"
+    },
+    {
+      "chapter": 12,
+      "title": "Antarctica Starts Here"
+    },
+    {
+      "chapter": 13,
+      "title": "Catwalk"
+    },
+    {
+      "chapter": 14,
+      "title": "Toys"
+    },
+    {
+      "chapter": 15,
+      "title": "The Silver Walks"
+    },
+    {
+      "chapter": 16,
+      "title": "Filament in Strata"
+    },
+    {
+      "chapter": 17,
+      "title": "Jump City"
+    },
+    {
+      "chapter": 18,
+      "title": "Jail-Time"
+    },
+    {
+      "chapter": 19,
+      "title": "Under the Knife"
+    },
+    {
+      "chapter": 20,
+      "title": "Hilton Swift"
+    },
+    {
+      "chapter": 21,
+      "title": "The Aleph"
+    },
+    {
+      "chapter": 22,
+      "title": "Ghosts and Empties"
+    },
+    {
+      "chapter": 23,
+      "title": "Mirror Mirror"
+    },
+    {
+      "chapter": 24,
+      "title": "In a Lonely Place"
+    },
+    {
+      "chapter": 25,
+      "title": "Back East"
+    },
+    {
+      "chapter": 26,
+      "title": "Kuromaku"
+    },
+    {
+      "chapter": 27,
+      "title": "Bad Lady"
+    },
+    {
+      "chapter": 28,
+      "title": "Company"
+    },
+    {
+      "chapter": 29,
+      "title": "Winter Journey"
+    },
+    {
+      "chapter": 30,
+      "title": "The Rip"
+    },
+    {
+      "chapter": 31,
+      "title": "3Jane"
+    },
+    {
+      "chapter": 32,
+      "title": "Winter Journey"
+    },
+    {
+      "chapter": 33,
+      "title": "Star"
+    },
+    {
+      "chapter": 34,
+      "title": "Margate Road"
+    },
+    {
+      "chapter": 35,
+      "title": "The Factory War"
+    },
+    {
+      "chapter": 36,
+      "title": "Soul-Catcher"
+    },
+    {
+      "chapter": 37,
+      "title": "Cranes"
+    },
+    {
+      "chapter": 38,
+      "title": "The Factory War"
+    },
+    {
+      "chapter": 39,
+      "title": "Too Much"
+    },
+    {
+      "chapter": 40,
+      "title": "Pink Satin"
+    },
+    {
+      "chapter": 41,
+      "title": "Mr. Yanaka"
+    },
+    {
+      "chapter": 42,
+      "title": "Factory Floor"
+    },
+    {
+      "chapter": 43,
+      "title": "Judge"
+    },
+    {
+      "chapter": 44,
+      "title": "Red Leather"
+    },
+    {
+      "chapter": 45,
+      "title": "Smooth Stone Beyond"
+    }
+  ],
+  "epub": {
+    "filename": "mona-lisa-overdrive.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal; chapters are mapped by their titled headings."
+  }
+}

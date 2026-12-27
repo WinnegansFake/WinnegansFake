@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.01-cz081",
+      "line_number": 1,
+      "target_phrase": "Up the Projects",
+      "annotation_text": "The chapter title moves Bobby upward into the Projects, a massive self-contained arcology community that shelters him after the bombing and street attack. Verticality is social geography: Barrytown below, the Sprawl on the horizon, the loa's hydroponic holy place above. Initiation is literally an ascent through repurposed infrastructure.",
+      "categories": [
+        "loa-and-vodou",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.91"
+      ]
+    },
+    {
+      "id": "009.11-cz082",
+      "line_number": 11,
+      "target_phrase": "Jackie and Rhea",
+      "annotation_text": "Jackie and Rhea discuss Bobby's injuries while he drifts semiconscious, women mediating his entry into Beauvoir's world. Jackie will become his guide and Danbala's horse; Rhea manages clothes, debts, and warnings. Gibson gives the Projects' care labour names and edges, not anonymous maternal warmth.",
+      "categories": [
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "009.21-cz083",
+      "line_number": 21,
+      "target_phrase": "slashed pocket",
+      "annotation_text": "Attackers slashed Bobby's pocket to remove something, presumably the stolen icebreaker software. The wound and the theft are one gesture: his body is a container to be opened. Corporate and street violence share this logic, treating people as packaging for valuable code, chips, or information.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.81"
+      ]
+    },
+    {
+      "id": "009.31-cz084",
+      "line_number": 31,
+      "target_phrase": "Marsha's soap opera feed",
+      "annotation_text": "Bobby's delirium blends his mother Marsha's soap opera feed with educational content about the Projects, ending in a scream. Media memory and institutional propaganda merge in a wounded brain. Gibson shows consciousness as a channel stack, simstim, soaps, and schooling competing to narrate a self.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.91"
+      ]
+    },
+    {
+      "id": "009.41-cz085",
+      "line_number": 41,
+      "target_phrase": "Pye",
+      "annotation_text": "Pye, who clarifies he is not actually a doctor, treats Bobby under a neural cutout that blocks pain. Street medicine mirrors Turner's Singapore reconstruction at opposite economic poles. Both bodies are repaired by systems that want something from them; the Projects at least name the debt spiritually.",
+      "categories": [
+        "body-modification-cybernetics",
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.11"
+      ]
+    },
+    {
+      "id": "009.51-cz086",
+      "line_number": 51,
+      "target_phrase": "neural cutout",
+      "annotation_text": "The neural cutout suspends Bobby's pain while a centipede-like suture seals his chest, visible in a mirrored ceiling. He watches his own body as an object on a table, a small rehearsal for possession and deck-running. Gibson repeatedly splits self from flesh, then asks who is riding the remainder.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.31"
+      ]
+    },
+    {
+      "id": "009.61-cz087",
+      "line_number": 61,
+      "target_phrase": "wheelchair to Two-a-Day",
+      "annotation_text": "Dressed in black pajamas, Bobby is wheeled to Two-a-Day's apartment, a humiliating procession from patient to supplicant. The dealer who set him up now sits exhausted among grow-light trees. Power has shifted: Bobby survived the software, and survival makes him interesting to stronger patrons.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.41"
+      ]
+    },
+    {
+      "id": "009.71-cz088",
+      "line_number": 71,
+      "target_phrase": "robed man and suited man",
+      "annotation_text": "Two Black men flank Two-a-Day, one robed with empty-framed glasses, the other in an immaculate business suit: Beauvoir and Lucas, oungans who move between ritual and corporate registers. Their dress announces the novel's dual language, street tech and metaphor, priesthood and boardroom in one frame.",
+      "categories": [
+        "loa-and-vodou",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "009.81-cz089",
+      "line_number": 81,
+      "target_phrase": "Vyèj Mirak, Ezili Freda",
+      "annotation_text": "The robed man asks Bobby about the Virgin, Vyèj Mirak, or Ezili Freda, naming his rescuer within Haitian vodou. Ezili Freda, loa of love and beauty, gives the girl among stars a theology. Gibson's loa are AI fragments in Kneale's reading, destabilizing cyberspace's rational geometry with ritual form.",
+      "categories": [
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The virtual realities of technology and fiction: reading William Gibson's cyberspace,' in Virtual Geographies (Routledge, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.61"
+      ]
+    },
+    {
+      "id": "009.91-cz090",
+      "line_number": 91,
+      "target_phrase": "chosen of Legba",
+      "annotation_text": "SuperSummary quotes the framing of Bobby as chosen of Legba, master of communication and crossroads. Legba's patronage fits a console cowboy: thresholds, messages, and permission to pass. Bobby's panic and Two-a-Day's shaking hand register that being chosen is not honour but exposure to powers that collect.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 8-15 summary and analysis (supersummary.com/count-zero/chapters-8-15-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    }
+  ]
+}

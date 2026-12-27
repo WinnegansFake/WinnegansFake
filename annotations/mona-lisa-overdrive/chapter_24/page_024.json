@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-mlo24",
+      "line_number": 1,
+      "target_phrase": "In a Lonely Place",
+      "annotation_text": "Gentry pressures Slick to connect to the device linked to the comatose Count, hoping it reveals the Shape he obsessively seeks in cyberspace. Read against Kneale, cyberspace here is a thin, navigable geography of speed and movement rather than a neutral tool, so every entry or exit redistributes power among bodies left outside.",
+      "categories": [
+        "cyberspace-matrix",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.11-mlo24",
+      "line_number": 11,
+      "target_phrase": "the Shape",
+      "annotation_text": "Gentry's Shape names his conviction that cyberspace has a total form; the aleph's sealed universe seems to offer empirical proof of that metaphysical hunch. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.21-mlo24",
+      "line_number": 21,
+      "target_phrase": "Dog Solitude remembered",
+      "annotation_text": "Slick's memories of trash-strewn Dog Solitude ground the virtual excursion in a poisoned industrial margin where discarded people and machines accumulate together. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.31-mlo24",
+      "line_number": 31,
+      "target_phrase": "an idyllic virtual interior",
+      "annotation_text": "Inside the slab Slick finds greenery and statues rather than raw data, showing the aleph renders a habitable world, not merely storage. Uploading is framed as transcendence and bereavement together: consciousness persists, but only by surrendering the body and entering someone else's architecture.",
+      "categories": [
+        "aleph-and-transcendence",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.41-mlo24",
+      "line_number": 41,
+      "target_phrase": "Slick's scars in cyberspace",
+      "annotation_text": "Slick's scarred identity persists inside the simulation, refusing the fantasy that entering data leaves the damaged, memory-punished body behind. Palmer's prosthetic reading is apt: implants, surgery, and devices mediate loss and control at once, extending a vulnerable subject while opening that subject to invasion.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.51-mlo24",
+      "line_number": 51,
+      "target_phrase": "Bobby the Count revealed",
+      "annotation_text": "The man on the stretcher is Bobby Newmark, Count Zero, living jacked into the aleph while his body lies comatose at Factory. Uploading is framed as transcendence and bereavement together: consciousness persists, but only by surrendering the body and entering someone else's architecture.",
+      "categories": [
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'Mona Lisa Overdrive.' Wikipedia, plot and influences sections (Sprawl trilogy, aleph, Alpha Centauri).",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.61-mlo24",
+      "line_number": 61,
+      "target_phrase": "Bobby's warning of pursuers",
+      "annotation_text": "Bobby warns that anyone coming for him endangers Factory, converting Slick's reluctant hospitality into participation in a corporate-criminal manhunt. Corporate and syndicate power works through contracts, blackmail files, clinics, and media ownership, making coercion look like employment, care, or publicity until its violence surfaces.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.71-mlo24",
+      "line_number": 71,
+      "target_phrase": "connect me to the matrix",
+      "annotation_text": "Bobby instructs Slick to jack him into the wider matrix if danger comes, a contingency that later turns the aleph from hiding place to doorway. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.81-mlo24",
+      "line_number": 81,
+      "target_phrase": "Gentry's urgency",
+      "annotation_text": "Gentry's desperation contrasts with Slick's hesitation: theory wants contact at any cost, while the artist who shelters bodies counts the risk. The trilogy's AIs have outgrown toolhood; constructs preserve persons, pursue grudges, and negotiate, forcing humans to treat software as social and political actors.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "024.91-mlo24",
+      "line_number": 91,
+      "target_phrase": "loneliness as title",
+      "annotation_text": "The lonely place is double, Bobby's sealed estate and Slick's isolation, linking two damaged men through a machine neither fully controls. Uploading is framed as transcendence and bereavement together: consciousness persists, but only by surrendering the body and entering someone else's architecture.",
+      "categories": [
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

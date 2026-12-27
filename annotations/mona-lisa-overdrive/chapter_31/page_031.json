@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.01-mlo31",
+      "line_number": 1,
+      "target_phrase": "3Jane",
+      "annotation_text": "Slick and Gentry enter the aleph's disorienting tunnel with mosaic of shattered ceramics, a virtual architecture built from Tessier-Ashpool memory. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.11-mlo31",
+      "line_number": 11,
+      "target_phrase": "a girl seeking Bobby's body",
+      "annotation_text": "A mysterious girl with an accent seeks Bobby's body, revealing 3Jane's construct hunts the physical anchor of the aleph she inhabits. The trilogy's AIs have outgrown toolhood; constructs preserve persons, pursue grudges, and negotiate, forcing humans to treat software as social and political actors.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.21-mlo31",
+      "line_number": 21,
+      "target_phrase": "3Jane Tessier-Ashpool",
+      "annotation_text": "Lady 3Jane, last Tessier-Ashpool heir, survives as a construct in the aleph after her body's death, still pursuing family power. Machine consciousness here is plural and fractured, not a single godlike mind, and its fragments inherit human myths, family pathologies, and strategic patience.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'Mona Lisa Overdrive.' Wikipedia, plot and influences sections (Sprawl trilogy, aleph, Alpha Centauri).",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.31-mlo31",
+      "line_number": 31,
+      "target_phrase": "Bobby among bright colours",
+      "annotation_text": "Bobby's aleph realm offers exotic drinks and colour, a curated estate that makes exile look like luxury and imprisonment like taste. The aleph, echoing Borges's point containing all points, promises a self-enclosed universe; Gibson asks whether such totality is refuge, prison, or womb.",
+      "categories": [
+        "aleph-and-transcendence",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.41-mlo31",
+      "line_number": 41,
+      "target_phrase": "the Shape discussed",
+      "annotation_text": "Bobby and Gentry debate cyberspace and the Shape, Bobby mapping When It Changed from inside a model of the whole matrix. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.51-mlo31",
+      "line_number": 51,
+      "target_phrase": "Tessier-Ashpool AIs",
+      "annotation_text": "Bobby recounts the family's paired AIs, Wintermute and Neuromancer, whose merger dissolved into the matrix and fragmented on encountering something else. The trilogy's AIs have outgrown toolhood; constructs preserve persons, pursue grudges, and negotiate, forcing humans to treat software as social and political actors.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.61-mlo31",
+      "line_number": 61,
+      "target_phrase": "When It Changed",
+      "annotation_text": "Operators' phrase for the matrix's transformation after Neuromancer; Bobby's research seeks its cause, later tied to contact near Alpha Centauri. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'Mona Lisa Overdrive.' Wikipedia, plot and influences sections (Sprawl trilogy, aleph, Alpha Centauri).",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.71-mlo31",
+      "line_number": 71,
+      "target_phrase": "isolation and companionship",
+      "annotation_text": "Tunnel and estate contrast two solitudes: Gentry's theory, Slick's damage, Bobby's waiting, and 3Jane's undead proprietorship of a world. The aleph, echoing Borges's point containing all points, promises a self-enclosed universe; Gibson asks whether such totality is refuge, prison, or womb. Gibson leaves that consequence deliberately unresolved.",
+      "categories": [
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.81-mlo31",
+      "line_number": 81,
+      "target_phrase": "3Jane's jealousy of Angie",
+      "annotation_text": "3Jane envies Angie's innate matrix access through vévés, wanting the living girl delivered to her as Sally is also to be delivered. Machine consciousness here is plural and fractured, not a single godlike mind, and its fragments inherit human myths, family pathologies, and strategic patience.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.91-mlo31",
+      "line_number": 91,
+      "target_phrase": "blackmail from the aleph",
+      "annotation_text": "3Jane's vast files supply blackmail against Sally and Swain, proving a dead heir's construct can still run criminal operations. Corporate and syndicate power works through contracts, blackmail files, clinics, and media ownership, making coercion look like employment, care, or publicity until its violence surfaces.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}
