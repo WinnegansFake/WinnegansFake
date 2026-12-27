@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.01-cz031",
+      "line_number": 1,
+      "target_phrase": "derelict oil rig",
+      "annotation_text": "Conroy stages the Mitchell extraction from a derelict oil rig off Mexico, dead industrial infrastructure repurposed for corporate espionage. Gibson loves such ruins: capital's abandoned shells become staging grounds for its next theft. The rig also isolates Turner, removing him from any jurisdiction except Hosaka's operational chain.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.21"
+      ]
+    },
+    {
+      "id": "004.11-cz032",
+      "line_number": 11,
+      "target_phrase": "Oakey",
+      "annotation_text": "Oakey, who worked with Turner in Marrakech, gives the team a shared operational past. Mercenary competence is social memory: who panicked, who improvised, who can be trusted near explosives. Gibson sketches such figures economically, letting a prior job imply a whole shadow labour market behind the present contract.",
+      "categories": [
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.61"
+      ]
+    },
+    {
+      "id": "004.21-cz033",
+      "line_number": 21,
+      "target_phrase": "Maas-Neotek decks",
+      "annotation_text": "The two Maas-Neotek cyberspace decks are so advanced Hosaka cannot reverse-engineer their chips. Even the thieves must use the rival's technology, a neat emblem of zaibatsu interdependence. Biochip superiority is the war's real object; Mitchell matters because he embodies knowledge that hardware alone cannot yet surrender.",
+      "categories": [
+        "cyberspace-matrix",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.31"
+      ]
+    },
+    {
+      "id": "004.31-cz034",
+      "line_number": 31,
+      "target_phrase": "Jaylene Slide and Ramirez",
+      "annotation_text": "Console operators Jaylene Slide and Ramirez, procured through Turner's own agent, extend the extraction into cyberspace. Their presence signals that a physical defection needs digital cover. Names planted here will matter later, Gibson's braided plotting seeding apparently minor specialists whose loyalties and deaths redirect the main threads.",
+      "categories": [
+        "cyberspace-matrix",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.11"
+      ]
+    },
+    {
+      "id": "004.41-cz035",
+      "line_number": 41,
+      "target_phrase": "Smith & Wesson revolver",
+      "annotation_text": "Turner's custom revolver is an anachronistic, tactile weapon amid decks and surgical pods. It suits his self-image: a professional who trusts mechanical reliability and personal aim. When he points it at Conroy, the gesture tests hierarchy in noir fashion, violence as a question about who really owns the job.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.91"
+      ]
+    },
+    {
+      "id": "004.51-cz036",
+      "line_number": 51,
+      "target_phrase": "empty chamber",
+      "annotation_text": "Turner pulls the trigger on Conroy and hears a click on an empty chamber, a staged bluff that Conroy absorbs. The scene establishes their ritual of dominance and restraint. It also foreshadows Turner's later misjudgement with Lynch: reading people correctly is his craft, and Conroy knows how to be unreadable.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.71"
+      ]
+    },
+    {
+      "id": "004.61-cz037",
+      "line_number": 61,
+      "target_phrase": "Maas Biolabs arcology",
+      "annotation_text": "Mitchell works inside a Maas arcology in the Arizona desert, a self-sustaining corporate fortress under satellite surveillance. The arcology literalizes zaibatsu sovereignty: housing, research, security, and life support inside one owned envelope. Defection therefore requires more than resigning; it requires escaping a total environment.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "004.71-cz038",
+      "line_number": 71,
+      "target_phrase": "Microsoft dossier",
+      "annotation_text": "Conroy gives Turner a grey Microsoft, a slotted chip containing an AI-compiled dossier on Mitchell. Gibson's microsofts are skill and data modules jacked into neural sockets, turning knowledge into a consumable. Here the dossier is intimate biography, reducing a man to a flood Turner must inhabit to hunt him.",
+      "categories": [
+        "cyberspace-matrix",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.51"
+      ]
+    },
+    {
+      "id": "004.81-cz039",
+      "line_number": 81,
+      "target_phrase": "nonlinear flood of fact and sensory data",
+      "annotation_text": "SuperSummary quotes this phrase for the Mitchell biosoft's effect: a nauseating, obsessive intimacy with the target's whole life. Turner does not read Mitchell, he undergoes him. The corporate commodification of identity reaches into empathy itself, manufacturing connection as an operational tool and blurring hunter and quarry.",
+      "categories": [
+        "cyberspace-matrix",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.41"
+      ]
+    },
+    {
+      "id": "004.91-cz040",
+      "line_number": 91,
+      "target_phrase": "neural socket",
+      "annotation_text": "Turner's neural socket lets chips write directly into perception and memory, a standard Sprawl modification with profound costs. Skill becomes swappable, but so does selfhood. Gibson contrasts socketed professionals with Bobby's electrodes and Angie's grown biocircuitry: three generations of interface, each deeper and less voluntary than the last.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.41"
+      ]
+    }
+  ]
+}

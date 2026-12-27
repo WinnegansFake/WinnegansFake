@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.01-mlo27",
+      "line_number": 1,
+      "target_phrase": "Bad Lady",
+      "annotation_text": "Mona recovers in Gerald's rooms after surgery and Prior's handling, her altered face already making her Angie's double before she understands the plan. Fame in Sense/Net's economy is surveillance with applause: the star is watched, drugged, scheduled, and replaceable precisely because audiences consume her interiority.",
+      "categories": [
+        "simstim-and-celebrity",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.11-mlo27",
+      "line_number": 11,
+      "target_phrase": "memories of Eddy",
+      "annotation_text": "Memories of Eddy, her pimp, complicate Mona's fear; exploitation had also been familiarity, and his disappearance leaves her without even that structure. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.21-mlo27",
+      "line_number": 21,
+      "target_phrase": "the shockrod",
+      "annotation_text": "Mona's concealed shockrod is a street girl's minimal prosthesis, a weapon whose presence Sally immediately detects and turns into a test. The modified body is never simply empowered. Each enhancement carries maintenance, addiction, scarring, or a creditor, so freedom and dependence arrive in the same hardware.",
+      "categories": [
+        "body-modification-cybernetics",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.31-mlo27",
+      "line_number": 31,
+      "target_phrase": "Molly breaks in",
+      "annotation_text": "The intruder is Molly Millions operating as Sally Shears, the razor-fingered mercenary from Neuromancer now intervening in the Angie abduction plot. Palmer's prosthetic reading is apt: implants, surgery, and devices mediate loss and control at once, extending a vulnerable subject while opening that subject to invasion.",
+      "categories": [
+        "body-modification-cybernetics",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'Mona Lisa Overdrive.' Wikipedia, plot and influences sections (Sprawl trilogy, aleph, Alpha Centauri).",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.41-mlo27",
+      "line_number": 41,
+      "target_phrase": "Prior incapacitated",
+      "annotation_text": "Sally kicks and incapacitates Prior, the London operative who recruited Mona, reversing the handler's power over his surgically prepared asset. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.51-mlo27",
+      "line_number": 51,
+      "target_phrase": "Mona's fear and admiration",
+      "annotation_text": "Mona watches Sally with horror and fascination, recognising a woman who commands rooms rather than being displayed in them like a simstim star. Simstim turns sensation itself into a reproducible commodity, so celebrity means leasing one's nervous system while a corporation manages the face attached to it.",
+      "categories": [
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.61-mlo27",
+      "line_number": 61,
+      "target_phrase": "torturing Prior for answers",
+      "annotation_text": "Dousing and shocking Prior extracts information through pain, Gibson's hardboiled method showing Sally's rescue is not clean or gentle. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.71-mlo27",
+      "line_number": 71,
+      "target_phrase": "Gerald the surgeon",
+      "annotation_text": "Gerald's clinic has rewritten Mona's nose, teeth, eyes, and figure; medicine here serves identity theft commissioned by unseen corporate-criminal clients. Palmer's prosthetic reading is apt: implants, surgery, and devices mediate loss and control at once, extending a vulnerable subject while opening that subject to invasion.",
+      "categories": [
+        "body-modification-cybernetics",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.81-mlo27",
+      "line_number": 81,
+      "target_phrase": "bad lady as mirror",
+      "annotation_text": "The title's bad lady is both Sally and the manufactured Angie-Mona, women judged for surviving systems that first made them into instruments. Fame in Sense/Net's economy is surveillance with applause: the star is watched, drugged, scheduled, and replaceable precisely because audiences consume her interiority.",
+      "categories": [
+        "simstim-and-celebrity",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "027.91-mlo27",
+      "line_number": 91,
+      "target_phrase": "Mona taken along",
+      "annotation_text": "Sally departs with Mona instead of delivering her, foiling the substitution scheme's first stage and forcing the double and original toward meeting. Corporate and syndicate power works through contracts, blackmail files, clinics, and media ownership, making coercion look like employment, care, or publicity until its violence surfaces.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

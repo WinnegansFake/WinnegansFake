@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 34,
+  "page_number": 34,
+  "annotations": [
+    {
+      "id": "034.01-mlo34",
+      "line_number": 1,
+      "target_phrase": "Margate Road",
+      "annotation_text": "A noodle seller directs Kumiko toward Margate Road in Brixton, informal street knowledge guiding her where official guardians would not. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.11-mlo34",
+      "line_number": 11,
+      "target_phrase": "Brixton's diversity",
+      "annotation_text": "Brixton's vibrant, diverse atmosphere contrasts Swain's house, offering Kumiko a London of migrants and markets rather than syndicate drawing rooms. Gibson's vernacular does world-building economically: a single term implies markets, policing, and subcultures that respectable corporate language would prefer to keep invisible.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.21-mlo34",
+      "line_number": 21,
+      "target_phrase": "mother's mental illness",
+      "annotation_text": "Memories of her mother's illness and death haunt Kumiko, family tragedy later weaponised by 3Jane's impersonation in cyberspace. Palmer's prosthetic reading is apt: implants, surgery, and devices mediate loss and control at once, extending a vulnerable subject while opening that subject to invasion.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.31-mlo34",
+      "line_number": 31,
+      "target_phrase": "father's complicity questioned",
+      "annotation_text": "Kumiko weighs her father's role in her mother's fate, a doubt Mr Yanaka later answers by denying he ordered her departure. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.41-mlo34",
+      "line_number": 41,
+      "target_phrase": "Tick found",
+      "annotation_text": "Tick already knows her plight and reports Sally causing upheaval in the Sprawl, confirming the rescue-abduction is underway. Read against Kneale, cyberspace here is a thin, navigable geography of speed and movement rather than a neutral tool, so every entry or exit redistributes power among bodies left outside.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.51-mlo34",
+      "line_number": 51,
+      "target_phrase": "the macroform",
+      "annotation_text": "Tick introduces the macroform, a vast cyberspace change representing hidden power structures, possibly the aleph's connection or 3Jane's movements. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.61-mlo34",
+      "line_number": 61,
+      "target_phrase": "matrix and reality",
+      "annotation_text": "Their talk maps how matrix events interact with streets and bodies, Kneale's thin space where speed and access reorder geography. Read against Kneale, cyberspace here is a thin, navigable geography of speed and movement rather than a neutral tool, so every entry or exit redistributes power among bodies left outside.",
+      "categories": [
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Kneale, James. 'The Virtual Realities of Technology and Fiction: Reading William Gibson's Cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.71-mlo34",
+      "line_number": 71,
+      "target_phrase": "the Finn's shadow",
+      "annotation_text": "Kumiko connects Tick's information to the Finn's revelations, assembling the conspiracy from constructs, thieves, and a dead broker's files. Machine consciousness here is plural and fractured, not a single godlike mind, and its fragments inherit human myths, family pathologies, and strategic patience.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.81-mlo34",
+      "line_number": 81,
+      "target_phrase": "grief and belonging",
+      "annotation_text": "Grief seeks a prosthetic home: Tick's flat, Colin's voice, and Sally's promise each offer partial belonging Kumiko must test. Kneale stresses vodou's destabilising coexistence with North American rationality: the loa give Gibson a grammar for intelligences that cannot be reduced to programs.",
+      "categories": [
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.91-mlo34",
+      "line_number": 91,
+      "target_phrase": "stage for Cranes",
+      "annotation_text": "The chapter sets up Tick and Kumiko's matrix entry, where finding Sally will instead deliver them to 3Jane's trap. The matrix is not backdrop but contested territory: access, mapping, and timing decide who can act, while those offline remain exposed to corporate and criminal force.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

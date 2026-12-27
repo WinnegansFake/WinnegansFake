@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-mlo28",
+      "line_number": 1,
+      "target_phrase": "Company",
+      "annotation_text": "Slick confides in Cherry beside Factory's rusting remnants, their alliance forming around Bobby's body and the memories Slick cannot reliably keep. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.11-mlo28",
+      "line_number": 11,
+      "target_phrase": "fragmented memory",
+      "annotation_text": "Slick's punishment-erased short-term memory makes companions into external prostheses; Cherry and Little Bird hold continuity he periodically loses. The modified body is never simply empowered. Each enhancement carries maintenance, addiction, scarring, or a creditor, so freedom and dependence arrive in the same hardware.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242.",
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.21-mlo28",
+      "line_number": 21,
+      "target_phrase": "Bobby claiming Angie",
+      "annotation_text": "Cherry hears that Bobby, inside the aleph, speaks of Angie Mitchell, linking the comatose decker to the simstim star other threads pursue. The aleph, echoing Borges's point containing all points, promises a self-enclosed universe; Gibson asks whether such totality is refuge, prison, or womb.",
+      "categories": [
+        "aleph-and-transcendence",
+        "simstim-and-celebrity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.31-mlo28",
+      "line_number": 31,
+      "target_phrase": "Little Bird's warning",
+      "annotation_text": "Little Bird reports militarised figures gathering nearby, confirming Bobby's warning and ending Factory's pretence of being beneath notice. Gibson's vernacular does world-building economically: a single term implies markets, policing, and subcultures that respectable corporate language would prefer to keep invisible. Gibson leaves that consequence deliberately unresolved.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.41-mlo28",
+      "line_number": 41,
+      "target_phrase": "the crashed bike",
+      "annotation_text": "Little Bird crashes Gentry's bike and may be internally injured, small mechanical failure foreshadowing the larger machines soon used as weapons. Sprawl slang compresses a whole street economy into nicknames and job titles, signalling who belongs, who is expendable, and which dangers need no explanation among insiders.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.51-mlo28",
+      "line_number": 51,
+      "target_phrase": "Cherry's med-tech skill",
+      "annotation_text": "Cherry's medical competence, hired to nurse Bobby, becomes battlefield triage, valuing care labour the conspiracy treats as disposable support. The modified body is never simply empowered. Each enhancement carries maintenance, addiction, scarring, or a creditor, so freedom and dependence arrive in the same hardware.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.61-mlo28",
+      "line_number": 61,
+      "target_phrase": "Gentry among data traces",
+      "annotation_text": "Gentry studies holographic constructs and cyberspace traces while danger approaches, his theoretical obsession both warning system and distraction. Read against Kneale, cyberspace here is a thin, navigable geography of speed and movement rather than a neutral tool, so every entry or exit redistributes power among bodies left outside.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.71-mlo28",
+      "line_number": 71,
+      "target_phrase": "company as in visitors",
+      "annotation_text": "The title puns on companionship and the armed company arriving; Factory's chosen family must become a defensive unit or scatter. Gibson keeps zaibatsu and mob structures formally distinct yet functionally entangled; both treat persons as assets whose records, faces, and movements can be traded.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.81-mlo28",
+      "line_number": 81,
+      "target_phrase": "protecting Bobby's body",
+      "annotation_text": "Debate over Bobby's safety centres a body that is absent yet vulnerable, sustained by tubes while its consciousness negotiates elsewhere. The aleph, echoing Borges's point containing all points, promises a self-enclosed universe; Gibson asks whether such totality is refuge, prison, or womb.",
+      "categories": [
+        "aleph-and-transcendence",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "028.91-mlo28",
+      "line_number": 91,
+      "target_phrase": "loyalty under threat",
+      "annotation_text": "Desperate loyalty binds Slick, Cherry, Gentry, and Little Bird, none of whom were hired for heroism and all of whom Bobby's presence endangers. Gibson's vernacular does world-building economically: a single term implies markets, policing, and subcultures that respectable corporate language would prefer to keep invisible.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey. 'Mona Lisa Overdrive Summary' (chapter summaries, chs. 24-45). bookey.app."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

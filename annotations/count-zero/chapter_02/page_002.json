@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-cz011",
+      "line_number": 1,
+      "target_phrase": "Marly Krushkhova",
+      "annotation_text": "Marly, a disgraced Paris art dealer, begins destitute and self-conscious after a forgery scandal she did not engineer. Her thread gives the novel its art-mystery register, contrasting Turner's mercenary thriller. Gibson makes her eye for objects both her ruin and her qualification: she can see what collectors merely acquire.",
+      "categories": [
+        "art-and-boxes",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "002.11-cz012",
+      "line_number": 11,
+      "target_phrase": "Joseph Cornell box",
+      "annotation_text": "The forged Cornell box that destroyed Marly invokes the American assemblage artist whose shadow boxes arranged found objects into dreamlike, nostalgic constructions. Gibson borrows Cornell's poetics of fragments and longing for a cybernetic age. Authenticity, provenance, and aura become unstable when boxes can be fabricated and makers unknown.",
+      "categories": [
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Csicsery-Ronay, Istvan Jr., 'Antimancer: Cybernetics and Art in Gibson's Count Zero,' Science Fiction Studies 22.1 (1995), summary via Clockworks2"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.51"
+      ]
+    },
+    {
+      "id": "002.21-cz013",
+      "line_number": 21,
+      "target_phrase": "Alain",
+      "annotation_text": "Alain, Marly's lover and gallery partner, used her reputation to sell the forgery and left her to absorb the disgrace. He is the intimate betrayer of noir, translating affection into financial instrument. Marly's later dealings with him test whether knowledge of his treachery can become leverage rather than wound.",
+      "categories": [
+        "art-and-boxes",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "002.31-cz014",
+      "line_number": 31,
+      "target_phrase": "Galerie Duperey",
+      "annotation_text": "The Brussels gallery where Marly interviews is a front for Virek's power: the receptionist, the designated doorknob, and the sensory link all stage-manage her approach. High art's polished surfaces conceal surveillance and control. Gibson consistently shows cultural institutions as interfaces through which money touches people without appearing.",
+      "categories": [
+        "art-and-boxes",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.81"
+      ]
+    },
+    {
+      "id": "002.41-cz015",
+      "line_number": 41,
+      "target_phrase": "Park Güell construct",
+      "annotation_text": "Marly's interview occurs in a photorealistic simulation of Gaudí's Park Güell in Barcelona, powered by new Maas biochips. Virek meets her inside a reproduced masterpiece of organic architecture, art as meeting room and demonstration. Kneale's account of Gibsonian cyberspace as thin, speed-driven space helps explain its uncanny solidity.",
+      "categories": [
+        "cyberspace-matrix",
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The virtual realities of technology and fiction: reading William Gibson's cyberspace,' in Virtual Geographies (Routledge, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.21"
+      ]
+    },
+    {
+      "id": "002.51-cz016",
+      "line_number": 51,
+      "target_phrase": "Josef Virek",
+      "annotation_text": "Virek, an astronomically wealthy collector confined for over a decade to a life-support vat, appears only as a simulation. His body is failing while his reach is planetary, an inversion of Turner's rebuilt flesh. He wants the boxmaker not for beauty alone but as a possible route beyond mortality.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.51"
+      ]
+    },
+    {
+      "id": "002.61-cz017",
+      "line_number": 61,
+      "target_phrase": "been confined for over a decade to a vat",
+      "annotation_text": "Virek's admission, quoted in SuperSummary's character analysis, frames his wealth as imprisonment. The vat sustains a consciousness that can inhabit constructs and command agents, yet cannot simply live. Gibson contrasts corporate transcendence with embodiment: Virek has escaped ordinary limits only to become dependent on machinery, money, and other people's hands.",
+      "categories": [
+        "body-modification-cybernetics",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.21"
+      ]
+    },
+    {
+      "id": "002.71-cz018",
+      "line_number": 71,
+      "target_phrase": "Paco",
+      "annotation_text": "Paco, the child in Virek's park construct, is explained as a subprogram, yet he later operates in the physical world as Virek's agent. The ambiguity is deliberate: interfaces acquire faces, and faces acquire agendas. Paco's youthfulness softens surveillance, making coercion look like assistance while he watches Marly for his employer.",
+      "categories": [
+        "cyberspace-matrix",
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.41"
+      ]
+    },
+    {
+      "id": "002.81-cz019",
+      "line_number": 81,
+      "target_phrase": "bird bone and circuit boards",
+      "annotation_text": "The box Paco presents combines bird bone, circuit boards, baked clay, lace, and a human wrist bone with a burnt biomonitor. Organic relics and dead technology share one reliquary. Csicsery-Ronay reads such boxes as fragmented memory-objects restoring contemplation and distance in a world that otherwise implodes experience into data.",
+      "categories": [
+        "art-and-boxes",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Csicsery-Ronay, Istvan Jr., 'Antimancer: Cybernetics and Art in Gibson's Count Zero,' Science Fiction Studies 22.1 (1995), summary via Clockworks2"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.61"
+      ]
+    },
+    {
+      "id": "002.91-cz020",
+      "line_number": 91,
+      "target_phrase": "loss and yearning",
+      "annotation_text": "SuperSummary quotes the boxes' evocation of impossible distances, of loss and yearning, catching their Cornell-like emotional geometry. The objects do not illustrate a story so much as stage an absence. For Marly, recognizing that affect is professional skill; for Virek, it is evidence of a maker whose intelligence might be harvested.",
+      "categories": [
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.61"
+      ]
+    }
+  ]
+}

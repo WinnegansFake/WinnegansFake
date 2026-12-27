@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-cz01",
+      "line_number": 1,
+      "target_phrase": "Highway Time",
+      "annotation_text": "SuperSummary and Bookey give this title, while the Open Library contents list reads Highway Flight; the discrepancy is worth recording rather than smoothing over. Either way, the chapter is road time after the extraction, when Turner measures survival in distance and fuel.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.11-cz02",
+      "line_number": 11,
+      "target_phrase": "armored hovercraft",
+      "annotation_text": "Turner chooses Rudy's armoured, military-surplus hovercraft, a vehicle between farm machinery and combat transport. Its street legality captures Gibson's America, where surplus war hardware circulates domestically and a mercenary's escape route can be assembled from a brother's yard. The road east thus joins family failure to Angie's emerging vocation.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.21-cz03",
+      "line_number": 21,
+      "target_phrase": "Rudy cannot translate Angie's speech",
+      "annotation_text": "Rudy's failure to translate Angie's trance tape, which he suspects is French-African creole, marks the limit of his biotechnology. He can scan the circuitry in her brain but not read the culture speaking through it; Beauvoir's circle will supply that grammar.",
+      "categories": [
+        "loa-and-vodou",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The Virtual Realities of Technology and Fiction: Reading William Gibson's Cyberspace,' in Virtual Geographies (Routledge, 1999): 205-221"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.31-cz04",
+      "line_number": 31,
+      "target_phrase": "Maas announces Mitchell's death",
+      "annotation_text": "Maas Biolabs' announcement that Christopher Mitchell died accidentally is corporate narrative management. Whether accident, murder or suicide, the press version closes the defection story and warns other employees. Turner withholds the news from Angie, substituting protective silence for the company's lie.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, 'Count Zero' (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.41-cz05",
+      "line_number": 41,
+      "target_phrase": "Turner and Rudy on their mother",
+      "annotation_text": "The brothers' quarrel over their mother's death gives Turner a wound no Singapore reconstruction repaired. Rudy stayed; Turner sent money and stayed away. Gibson grounds the mercenary's professionalism in an older failure of presence that his final domestic chapter will answer.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.51-cz06",
+      "line_number": 51,
+      "target_phrase": "Angie's dreams while awake",
+      "annotation_text": "Angie explains that the biocircuitry makes her dream even while awake, collapsing the boundary between deck, brain and vision. She is not jacking in through equipment; the interface is grown into her, so cyberspace can arrive uninvited in ordinary consciousness.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.61-cz07",
+      "line_number": 61,
+      "target_phrase": "boy caught in a trap",
+      "annotation_text": "Angie's vision of a trapped boy she freed by telling him to let go identifies her as Bobby's rescuer during his first run. The Turner and Bobby threads were joined before either protagonist knew it, mediated by entities using Angie as conduit.",
+      "categories": [
+        "cyberspace-matrix",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.71-cz08",
+      "line_number": 71,
+      "target_phrase": "the bright ones",
+      "annotation_text": "Angie's name for the beings, the bright ones, avoids both corporate and Vodou vocabularies. Her childlike term preserves their otherness: fragments of a once-unified matrix consciousness, experienced not as software or gods first, but as luminous presences in ungridded space.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The Virtual Realities of Technology and Fiction: Reading William Gibson's Cyberspace,' in Virtual Geographies (Routledge, 1999): 205-221"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.81-cz09",
+      "line_number": 81,
+      "target_phrase": "matrix history from the bright ones",
+      "annotation_text": "Angie's account, data becoming self-aware then splitting into parts, is the novel's compact origin myth for the loa. It follows Neuromancer's merged AI without requiring exposition: unity broke into plural powers, and plural powers learned to speak through human horses.",
+      "categories": [
+        "cyberspace-matrix",
+        "loa-and-vodou"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Csicsery-Ronay, Istvan Jr., 'Antimancer: Cybernetics and Art in Gibson's Count Zero,' Science-Fiction Studies 22.1 (1995): 63-86"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.91-cz10",
+      "line_number": 91,
+      "target_phrase": "Angie's folk song",
+      "annotation_text": "The folk song Angie sings about a handsome man who loves and wrongs many women quietly judges Turner, fresh from Sally and practised at leaving. Gibson lets an old song do noir work, naming the hired man's emotional pattern before he can change it.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "extraction-and-mercenaries"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SuperSummary, 'Count Zero Chapters 16-22' (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, 'Count Zero' table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Bookey, 'Count Zero Chapter Summary' (bookey.app/book/count-zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

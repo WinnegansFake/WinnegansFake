@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-mlo06",
+      "line_number": 1,
+      "target_phrase": "Morning Light",
+      "annotation_text": "Chapter title for Slick waking in Factory as winter approaches. Morning light reveals rather than redeems the cold, smells, and improvised bedding of a life lived among industrial ruins and unfinished machines. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Open Library, Mona Lisa Overdrive edition record and table of contents (chapter titles), consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.11-mlo06",
+      "line_number": 11,
+      "target_phrase": "Slick wakes on foam and bubble packing",
+      "annotation_text": "Slick sleeps on foam wrapped in bubble packing, materials meant to protect objects in transit. The detail quietly aligns his damaged body with salvage: both are cushioned, stored, and expected to endure neglect. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "body-modification-cybernetics",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.21-mlo06",
+      "line_number": 21,
+      "target_phrase": "dreams of Kid Afrika and the Count",
+      "annotation_text": "Slick dreams of Afrika and the mysterious Count before waking to responsibility for the sleeper. The unconscious Bobby exerts pressure on other people's sleep, a presence defined by absence from his body. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "cyberspace-matrix",
+        "aleph-and-transcendence"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.31-mlo06",
+      "line_number": 31,
+      "target_phrase": "the mechanical hand revisited",
+      "annotation_text": "Slick contemplates modifying the Judge's mechanical hand in the cold. Making is his way of thinking through damage, because articulated metal can be adjusted in ways his own erased memory cannot. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.41-mlo06",
+      "line_number": 41,
+      "target_phrase": "Cherry downstairs, the Count upstairs",
+      "annotation_text": "Cherry is downstairs while the Count lies upstairs with his machinery. Factory's vertical arrangement separates caretaking labour from the secret it sustains, and Cherry's competence keeps that secret biologically alive. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.51-mlo06",
+      "line_number": 51,
+      "target_phrase": "Cherry's work for Kid Afrika",
+      "annotation_text": "Cherry's recent history with Afrika explains her presence without making her merely his messenger. Med-tech skill is portable labour in the Sprawl, hired into criminal errands because formal care is unavailable or unsafe. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.61-mlo06",
+      "line_number": 61,
+      "target_phrase": "Little Bird checks the water",
+      "annotation_text": "Little Bird checks water supplies, a reminder that Factory survival depends on unglamorous infrastructure. Gibson grounds cyberpunk wonder in plumbing, power, food, and cold, especially for people living off-grid by necessity. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.71-mlo06",
+      "line_number": 71,
+      "target_phrase": "Gentry controls the electricity",
+      "annotation_text": "Gentry, another Factory resident, maintains control of their electricity and pursues theories of cyberspace. Whoever controls power controls access to machines, heat, and the Count's life-support, however informal the commune appears. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "cyberspace-matrix",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.81-mlo06",
+      "line_number": 81,
+      "target_phrase": "Gentry's obsession with cyberspace",
+      "annotation_text": "Gentry is described as obsessive about art and cyberspace theory rather than human interaction. His later fixation on the Shape will prove perceptive, but perception does not make him safe or kind. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "cyberspace-matrix",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Kneale, James. 'The virtual realities of technology and fiction: reading William Gibson's cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.91-mlo06",
+      "line_number": 91,
+      "target_phrase": "tension over the sleeper",
+      "annotation_text": "Slick must manage Cherry, Gentry, Little Bird, and an unconscious stranger whose needs exceed their resources. Care becomes a security problem because keeping Bobby alive also keeps Factory exposed. In Slick's thread, salvage, damaged memory, and improvised care turn Factory into both refuge and trap, where machines externalise what people cannot safely remember.",
+      "categories": [
+        "aleph-and-transcendence",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

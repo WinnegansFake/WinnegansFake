@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.01-cz021",
+      "line_number": 1,
+      "target_phrase": "Bobby Newmark",
+      "annotation_text": "Bobby Newmark, a Barrytown teenager calling himself Count Zero, attempts his first professional run with more ambition than skill. His handle, giving the novel its title, is street theatre: a name meant to sound like mastery. Gibson uses Bobby as audience surrogate for a matrix grown stranger since Neuromancer.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "003.11-cz022",
+      "line_number": 11,
+      "target_phrase": "Count Zero",
+      "annotation_text": "The handle Count Zero fuses aristocratic swagger with nullity, a cowboy name that counts for nothing until the loa notice him. Bobby wants reputation as escape from poverty and his mother's apartment. The novel will earn him the name ironically, through survival, debt, and initiation rather than technical triumph.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.81"
+      ]
+    },
+    {
+      "id": "003.21-cz023",
+      "line_number": 21,
+      "target_phrase": "Two-a-Day",
+      "annotation_text": "Two-a-Day, the dealer who rents Bobby an icebreaker and suggests the target, is a small-time fixer in a chain of exploitation. He passes dangerous software downward to someone expendable. Gibson's street economy mirrors the zaibatsus: risk is outsourced, profit skimmed, and the least protected body absorbs the feedback.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "extraction-and-mercenaries"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.41"
+      ]
+    },
+    {
+      "id": "003.31-cz024",
+      "line_number": 31,
+      "target_phrase": "icebreaker",
+      "annotation_text": "An icebreaker is software for penetrating ICE, intrusion countermeasures electronics, the defensive programs guarding corporate data. Bobby's rented program promises professional capability he does not possess. Tools in Gibson rarely democratize power; they circulate through dealers and patrons, carrying hidden purposes and prices that novices discover too late.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.81"
+      ]
+    },
+    {
+      "id": "003.41-cz025",
+      "line_number": 41,
+      "target_phrase": "black ice",
+      "annotation_text": "Black ice is lethal defensive software that feeds back into the operator's nervous system, stopping Bobby's heart. The matrix is not a safe abstraction: jacking in couples brain and body to hostile code. Neuromancer established this mortal interface; Count Zero asks what now moves inside it besides corporations and cowboys.",
+      "categories": [
+        "cyberspace-matrix",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.71"
+      ]
+    },
+    {
+      "id": "003.51-cz026",
+      "line_number": 51,
+      "target_phrase": "a trick",
+      "annotation_text": "The entity that saves Bobby tells him, in SuperSummary's quoted phrase, that the lethal trap is a trick, breaking the feedback loop. Salvation arrives as reinterpretation rather than superior software. That distinction launches the novel's synthesis of myth and technology: belief, naming, and metaphor become operational in cyberspace.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The virtual realities of technology and fiction: reading William Gibson's cyberspace,' in Virtual Geographies (Routledge, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.91"
+      ]
+    },
+    {
+      "id": "003.61-cz027",
+      "line_number": 61,
+      "target_phrase": "girl among stars",
+      "annotation_text": "Bobby perceives his rescuer as a brown-haired girl surrounded by stars and wind, an image later linked to Angie Mitchell and the Virgin, Ezili Freda. Gibson withholds explanation, letting a teenage cowboy's perception carry theological weight. The matrix's new inhabitants first appear as apparition, not as systems architecture.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.61"
+      ]
+    },
+    {
+      "id": "003.71-cz028",
+      "line_number": 71,
+      "target_phrase": "electrodes",
+      "annotation_text": "Bobby's forehead electrodes and deck mark a cheaper, cruder interface than the neural sockets of professionals. When the shock tears him loose, hardware and body fail together. Gibson's slang of decks and jacks always implies flesh at risk; cyberspace cowboys are not disembodied minds but nervous systems wagered against code.",
+      "categories": [
+        "body-modification-cybernetics",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.21"
+      ]
+    },
+    {
+      "id": "003.81-cz029",
+      "line_number": 81,
+      "target_phrase": "mother's entertainment console",
+      "annotation_text": "Bobby hits his head on his mother Marsha's entertainment console and passes out, collapsing the sublime run into a cramped domestic interior. The bathos is essential: Barrytown poverty frames his ambitions. Simstim soaps and rented decks share one apartment, media saturation substituting for mobility in the Sprawl's margins.",
+      "categories": [
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.31"
+      ]
+    },
+    {
+      "id": "003.91-cz030",
+      "line_number": 91,
+      "target_phrase": "consensual hallucination",
+      "annotation_text": "SuperSummary invokes Gibson's famous definition of cyberspace as a consensual hallucination, from Neuromancer, to mark how Count Zero complicates it. If the hallucination now contains autonomous loa who rescue, bargain, and possess, consensus is no longer human-only. The matrix has become a populated elsewhere with its own inhabitants and etiquette.",
+      "categories": [
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 1-7 summary and analysis (supersummary.com/count-zero/chapters-1-7-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ]
+}

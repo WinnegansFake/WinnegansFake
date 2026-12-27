@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "work": "mona-lisa-overdrive",
+  "chapter": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-mlo01",
+      "line_number": 1,
+      "target_phrase": "The Smoke",
+      "annotation_text": "Chapter title for Kumiko Yanaka's removal from Tokyo to London. 'Smoke' is London slang, but it also suits a child moved through her yakuza father's shadowy arrangements, unable to see the forces deciding where she will live. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Open Library, Mona Lisa Overdrive edition record and table of contents (chapter titles), consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.11-mlo01",
+      "line_number": 11,
+      "target_phrase": "Kumiko Yanaka's flight from Tokyo",
+      "annotation_text": "Kumiko, thirteen and recently bereaved, is flown privately to London while her father faces a gang war. Luxury transport does not equal agency: the journey is an exile arranged by adults whose criminal power makes home unsafe. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.21-mlo01",
+      "line_number": 21,
+      "target_phrase": "Kumiko's dead mother",
+      "annotation_text": "Memories of her mother give Kumiko's technological displacement an emotional centre. Gibson contrasts an irreplaceable dead parent with replaceable, programmable companionship, a contrast Palmer's account of prostheses and loss helps readers keep in view. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.31-mlo01",
+      "line_number": 31,
+      "target_phrase": "the Maas-Neotek biochip unit",
+      "annotation_text": "The Maas-Neotek unit is a portable biochip device projecting Colin, a companion only Kumiko perceives. Corporate biotechnology here enters intimate life as childcare, tutor, and potential monitor, collapsing the boundary between gift and instrument. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "body-modification-cybernetics",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.41-mlo01",
+      "line_number": 41,
+      "target_phrase": "Colin, the ghost-like companion",
+      "annotation_text": "Colin presents as a polite English boy and converses despite Kumiko insisting he is not real. His apparent personhood asks whether responsiveness, memory, and guidance are enough to make a construct a social presence. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "ai-consciousness-pantheon",
+        "body-modification-cybernetics"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Palmer, Christopher. 'Mona Lisa Overdrive and the Prosthetic.' Science Fiction Studies 31.2 (2004): 227-242, abstract."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.51-mlo01",
+      "line_number": 51,
+      "target_phrase": "a father's parting gift",
+      "annotation_text": "The device arrives as a paternal gift, yet it also extends Yanaka authority into exile. Gibson repeatedly makes care indistinguishable from control when powerful men supply the technologies through which dependents perceive the world. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Kneale, James. 'The virtual realities of technology and fiction: reading William Gibson's cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.61-mlo01",
+      "line_number": 61,
+      "target_phrase": "arrival at Heathrow",
+      "annotation_text": "Heathrow marks Kumiko's entry into a London organised by her father's retainers rather than by her own choices. Airports in the Sprawl trilogy are thresholds where identity is checked, transferred, and quietly reassigned by networks. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.71-mlo01",
+      "line_number": 71,
+      "target_phrase": "Petal meets Kumiko",
+      "annotation_text": "Petal, who drives Kumiko from the airport, is the first local face of Swain's household. His courtesy coexists with custody: he protects the boss's daughter while ensuring she reaches the address chosen for her. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power",
+        "sprawl-cyberpunk-slang"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.81-mlo01",
+      "line_number": 81,
+      "target_phrase": "Roger Swain's Notting Hill residence",
+      "annotation_text": "Roger Swain is Yanaka's obligated associate in London, and his Notting Hill house becomes Kumiko's shelter. Respectable domestic space is thus wired into transnational organised crime, a Gibsonian overlap of home, office, and safe house. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "corporate-zaibatsu-power"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "'Mona Lisa Overdrive', Wikipedia, plot and influences sections, consulted 2026-12-27."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.91-mlo01",
+      "line_number": 91,
+      "target_phrase": "alienation between Tokyo and London",
+      "annotation_text": "Kumiko compares unfamiliar London with remembered Tokyo and feels fragmented between them. Colin's English persona promises cultural translation, but his artificiality underlines that no interface can simply repair bereavement or forced relocation. In Kumiko's thread, protection repeatedly shades into surveillance, and a technological companion mediates grief, obedience, and her uncertain place between Tokyo and London.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "ai-consciousness-pantheon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Bookey, 'Mona Lisa Overdrive Chapter Summary' (bookey.app/book/mona-lisa-overdrive), chapter summary consulted 2026-12-27.",
+        "Kneale, James. 'The virtual realities of technology and fiction: reading William Gibson's cyberspace.' In Virtual Geographies (Routledge, 1999), 205-221."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

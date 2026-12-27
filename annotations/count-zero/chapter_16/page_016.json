@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "work": "count-zero",
+  "chapter": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-cz151",
+      "line_number": 1,
+      "target_phrase": "Legba",
+      "annotation_text": "The chapter is titled for Legba, though its action is Bobby's journey to the Finn: thresholds, permissions, and messages are its real subject. Lucas explains, protects, and withholds, a human gatekeeper rhyming with the loa. Bobby passes from Projects to Sprawl under escort, a crossing that is also initiation.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The virtual realities of technology and fiction: reading William Gibson's cyberspace,' in Virtual Geographies (Routledge, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.31"
+      ]
+    },
+    {
+      "id": "016.11-cz152",
+      "line_number": 11,
+      "target_phrase": "Rhea's warning about the horse",
+      "annotation_text": "Rhea wakes Bobby, his wound healed to a pink scar, and warns him never to speak of Jackie being a horse. In vodou, the possessed person is the loa's horse, ridden by the spirit. The warning marks sacred knowledge as dangerous information, to be handled like software with lethal feedback.",
+      "categories": [
+        "loa-and-vodou"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero character analysis (supersummary.com/count-zero/major-character-analysis/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "016.21-cz153",
+      "line_number": 21,
+      "target_phrase": "Lucas in the elevator",
+      "annotation_text": "Lucas meets Bobby in an enormous graffiti-covered elevator descending through the arcology, well-dressed and carrying a heavy cane with a brass knob. Priest and lawyer, mourner and handler, he tells Bobby they do not know who killed his mother. Protective custody is the phrase; captivity is the fact.",
+      "categories": [
+        "loa-and-vodou",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.81"
+      ]
+    },
+    {
+      "id": "016.31-cz154",
+      "line_number": 31,
+      "target_phrase": "Ahmed the AI driver",
+      "annotation_text": "Lucas's extravagant black Rolls-Royce is driven by an AI named Ahmed, with countersurveillance ensuring privacy. Luxury, automation, and secrecy travel together into the Sprawl. Gibson's vehicles are social statements: Turner's hovercraft, Conroy's yacht, Lucas's limo each announce a patron's style of power.",
+      "categories": [
+        "cyberspace-matrix",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.21"
+      ]
+    },
+    {
+      "id": "016.41-cz155",
+      "line_number": 41,
+      "target_phrase": "language of street tech",
+      "annotation_text": "Lucas explains their belief uses two languages, quoted by SuperSummary as the language of street tech and metaphor. Jackie is like a deck, Danbala an icebreaker slotting into her, the matrix the world. This bilingual epistemology is Gibson's method: neither description cancels the other, both get things done.",
+      "categories": [
+        "loa-and-vodou",
+        "sprawl-cyberpunk-slang"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.21"
+      ]
+    },
+    {
+      "id": "016.51-cz156",
+      "line_number": 51,
+      "target_phrase": "Danbala",
+      "annotation_text": "Danbala, the serpent loa, rides Jackie as his horse, an instrument the god uses to act in the world. SuperSummary's analysis quotes Danbala slotting into the Jackie deck, fusing possession and interface. Jackie and Angie become parallel conduits, one ritual, one biocircuitry, both women carrying nonhuman intelligence.",
+      "categories": [
+        "loa-and-vodou",
+        "body-modification-cybernetics"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.21"
+      ]
+    },
+    {
+      "id": "016.61-cz157",
+      "line_number": 61,
+      "target_phrase": "the Finn",
+      "annotation_text": "The Finn, a notorious information broker from Neuromancer, receives Lucas and Bobby in a sealed brownstone. His bloodshot, yellowed eyes mark a survivor of the old matrix. Gibson uses returning characters as continuity with a cost: the Finn remembers Case's world and can measure how strange it has become.",
+      "categories": [
+        "sprawl-cyberpunk-slang",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Wikipedia, Count Zero and Sprawl trilogy overview (en.wikipedia.org/wiki/Count_Zero)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.41"
+      ]
+    },
+    {
+      "id": "016.71-cz158",
+      "line_number": 71,
+      "target_phrase": "three dead hitmen",
+      "annotation_text": "The Finn shows them three dead members of a hit team that attacked him that morning, Maas assassins in SuperSummary's overview. Information brokerage is a lethal trade when the information is an icebreaker's origin. The clean white room behind the shop becomes an interrogation space over fresh corpses.",
+      "categories": [
+        "extraction-and-mercenaries",
+        "corporate-zaibatsu-power"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero overview and plot summary (supersummary.com/count-zero/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.71"
+      ]
+    },
+    {
+      "id": "016.81-cz159",
+      "line_number": 81,
+      "target_phrase": "ghosts, voices",
+      "annotation_text": "The Finn says the matrix has grown strange over seven or eight years, cowboys making deals with entities he calls, in quoted words, ghosts and voices. A secular old guard corroborates the oungans: whatever the loa are, they are objective features of the new dataspace, not merely cultural projection.",
+      "categories": [
+        "loa-and-vodou",
+        "cyberspace-matrix"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "Kneale, James, 'The virtual realities of technology and fiction: reading William Gibson's cyberspace,' in Virtual Geographies (Routledge, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.71"
+      ]
+    },
+    {
+      "id": "016.91-cz160",
+      "line_number": 91,
+      "target_phrase": "Wigan Ludgate",
+      "annotation_text": "The Finn bought the icebreaker from Wigan Ludgate, a legendary hacker who believed God lived in cyberspace, lost his fortune on a mystical quest, and went into orbit. Couriers bring software and strange box sculptures down from Ludgate to sell. Bobby's run, Marly's boxes, and the Finn's shop share one orbital source.",
+      "categories": [
+        "cyberspace-matrix",
+        "art-and-boxes"
+      ],
+      "sources": [
+        "SuperSummary, Count Zero Chapters 16-22 summary and analysis (supersummary.com/count-zero/chapters-16-22-summary/)",
+        "Open Library, Count Zero table of contents (openlibrary.org/books/OL13520440M/Count_Zero)",
+        "SuperSummary, Count Zero overview and plot summary (supersummary.com/count-zero/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.21"
+      ]
+    }
+  ]
+}
