@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "work": "moby-dick",
+  "chapter": 37,
+  "page_number": 37,
+  "annotations": [
+    {
+      "id": "037.03-md01",
+      "line_number": 3,
+      "target_phrase": "soul mounts up!",
+      "annotation_text": "Melville's “soul mounts up!” (“Sunset”) concentrates the chapter's pressure: the Pequod's voyage proceeds through “Sunset”. The whale is never only zoology here: soul, yonder, ever-brimming moves between anatomy, commerce and symbol, which is why the cetological chapters deepen rather than delay the hunt. Such moments keep the Pequod credible as a ship even as she becomes an emblem.",
+      "categories": [
+        "the-whale",
+        "scripture-sermon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SparkNotes, 'Moby-Dick' study guide (sparknotes.com/lit/mobydick/)",
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "037.05-md02",
+      "line_number": 5,
+      "target_phrase": "purpose is laid",
+      "annotation_text": "At “purpose is laid” in “Sunset”, the prose tightens around its subject, for here the Pequod's voyage proceeds through “Sunset”. Jonah shadows the whole voyage: flight, storm, the great fish and a preacher's obedience, against which Starbuck, Ahab, thought measures Ahab's defiance. Placed in sequence, it helps explain why the voyage feels at once documentary and apocalyptic.",
+      "categories": [
+        "scripture-sermon",
+        "ahab-quarter-deck"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Penguin Classics, 'Moby-Dick' ed. Delbanco, notes Quirk (penguinrandomhouse.com/books/323502/moby-dick-by-herman-melville/)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}
