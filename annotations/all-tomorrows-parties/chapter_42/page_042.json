@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 42,
+  "page_number": 42,
+  "annotations": [
+    {
+      "id": "042.01-atp247",
+      "line_number": 1,
+      "target_phrase": "Red Ghosts Of European Time",
+      "annotation_text": "Chapter title as anchor: Red Ghosts Of European Time names the pressure under which this section operates. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. Read through Konrad's past, the title stops being decoration and becomes Gibson's compressed thesis for the scene. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.37"
+      ]
+    },
+    {
+      "id": "042.19-atp248",
+      "line_number": 19,
+      "target_phrase": "European ghosts",
+      "annotation_text": "Power in this novel rarely announces itself, and European ghosts shows its preferred disguise: franchise, contract, public relations, procedure. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. The Konrad's past thread measures what such quiet power does to people with no leverage. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "corporate-state-power",
+        "street-tech-slang"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.55"
+      ]
+    },
+    {
+      "id": "042.37-atp249",
+      "line_number": 37,
+      "target_phrase": "Konrad's past",
+      "annotation_text": "Place does explanatory work around Konrad's past: Tokyo and California are not settings swapped for colour but two ends of one Pacific system. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. Tracking Konrad's past maps that system at street level, station, store, and span. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.73"
+      ]
+    },
+    {
+      "id": "042.55-atp250",
+      "line_number": 55,
+      "target_phrase": "century of violence",
+      "annotation_text": "As pattern, century of violence is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. The Konrad's past thread lets readers feel nodal pressure building before anyone can name it. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.91"
+      ]
+    },
+    {
+      "id": "042.73-atp251",
+      "line_number": 73,
+      "target_phrase": "trained body",
+      "annotation_text": "Street level, trained body is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. With Konrad's past, Gibson honours that competence without romanticising the poverty that produced it. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "042.91-atp252",
+      "line_number": 91,
+      "target_phrase": "history carried",
+      "annotation_text": "Bodily, history carried asks who counts as a person and what a person is made of, flesh, code, story, or all three. Konrad's European past and its red ghosts suggest a century of violence behind his calm, history carried in one man's trained body. The Konrad's past thread keeps identity practical: who can be hurt, who can be owned, who can refuse. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.19"
+      ]
+    }
+  ]
+}

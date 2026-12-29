@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 60,
+  "page_number": 60,
+  "annotations": [
+    {
+      "id": "060.01-atp355",
+      "line_number": 1,
+      "target_phrase": "Rats Know",
+      "annotation_text": "Chapter title as anchor: Rats Know names the pressure under which this section operates. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. Read through Fontaine and the fire, the title stops being decoration and becomes Gibson's compressed thesis for the scene. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.37"
+      ]
+    },
+    {
+      "id": "060.19-atp356",
+      "line_number": 19,
+      "target_phrase": "rats know",
+      "annotation_text": "As pattern, rats know is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. The Fontaine and the fire thread lets readers feel nodal pressure building before anyone can name it. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.55"
+      ]
+    },
+    {
+      "id": "060.37-atp357",
+      "line_number": 37,
+      "target_phrase": "rat toward Oakland",
+      "annotation_text": "Street level, rat toward Oakland is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. With Fontaine and the fire, Gibson honours that competence without romanticising the poverty that produced it. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.73"
+      ]
+    },
+    {
+      "id": "060.55-atp358",
+      "line_number": 55,
+      "target_phrase": "animal knowledge",
+      "annotation_text": "Bodily, animal knowledge asks who counts as a person and what a person is made of, flesh, code, story, or all three. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. The Fontaine and the fire thread keeps identity practical: who can be hurt, who can be owned, who can refuse. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.91"
+      ]
+    },
+    {
+      "id": "060.73-atp359",
+      "line_number": 73,
+      "target_phrase": "official sensors",
+      "annotation_text": "The anchor official sensors belongs to the novel's interstitial geography, the spaces between corporate and state control where Gibson's people actually live. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. In the thread of Fontaine and the fire, such in-between places are not backdrop but method: survival by occupying the gaps. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "060.91-atp360",
+      "line_number": 91,
+      "target_phrase": "Fontaine reads signs",
+      "annotation_text": "Fontaine reads signs is a media problem before it is anything else, a question of who is seen, who is simulated, and who profits from the seeing. Fontaine knows the Bridge is burning when a rat streaks past toward Oakland, animal knowledge outpacing every official sensor. Following Fontaine and the fire keeps the celebrity machinery and its human costs in the same frame. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "media-celebrity-simulation",
+        "tokyo-california-place"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.19"
+      ]
+    }
+  ]
+}

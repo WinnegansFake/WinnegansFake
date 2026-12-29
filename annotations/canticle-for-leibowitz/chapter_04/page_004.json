@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 4,
+  "part": "Fiat Homo",
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.01-cfl019",
+      "line_number": 1,
+      "target_phrase": "Abbot Arkos",
+      "annotation_text": "Arkos, whose name suggests both ark and bear, is the first abbot we meet and the type of the guardian: fierce, suspicious, and determined that the abbey outlast the present crisis. Set against Zerchi at the alphabet's other end, he begins a line of abbots who each mistake, in different ways, what preservation requires of them.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "004.16-cfl020",
+      "line_number": 16,
+      "target_phrase": "Benedicamus Domino",
+      "annotation_text": "'Let us bless the Lord,' answered by 'Deo gratias,' is the monks' ordinary greeting, and Francis's hesitant delivery betrays his fear before Arkos. Liturgy here is social code as much as worship, marking who belongs and who trembles. Miller's Latin is never decoration; it is the audible texture of a surviving institution.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.61"
+      ]
+    },
+    {
+      "id": "004.31-cfl021",
+      "line_number": 31,
+      "target_phrase": "Arkos interrogates Francis",
+      "annotation_text": "Arkos presses Francis on whether the pilgrim was Leibowitz himself, a question Francis honestly cannot settle. The abbot fears a cult founded on a boy's hallucination, while Francis fears lying about what he saw. Their clash establishes the novel's standard of truth: exact, limited, and unsatisfying to everyone who needs certainty.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.16"
+      ]
+    },
+    {
+      "id": "004.46-cfl022",
+      "line_number": 46,
+      "target_phrase": "baronial stock",
+      "annotation_text": "That a priest can come of baronial stock signals a new feudalism of local lords, clan chiefs, and fortified houses. America has not reverted to a generic past; it has rebuilt hierarchy from its own ruins, with Spanish, Native, and Anglo fragments fused. Miller's future history is plausible because power, not technology, is what returns first.",
+      "categories": [
+        "cycles-of-history",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.46"
+      ]
+    },
+    {
+      "id": "004.61-cfl023",
+      "line_number": 61,
+      "target_phrase": "sealing the shelter",
+      "annotation_text": "Arkos has the shelter closed and the matter suppressed pending Rome's judgement, an act of custody that looks like burial. The abbey preserves by hiding, as bookleggers once hid texts from mobs. But concealment also breeds legend, and the sealed tomb will generate more devotion than an open archive might have done.",
+      "categories": [
+        "memorabilia-and-texts",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.31"
+      ]
+    },
+    {
+      "id": "004.76-cfl024",
+      "line_number": 76,
+      "target_phrase": "seven years a novice",
+      "annotation_text": "Francis is kept a novice for seven years, an unusually long probation that punishes him for the discovery. Time in Fiat Homo is measured in such delays: decades for canonization, centuries between parts. Miller makes institutional slowness both the Church's strength, outlasting empires, and its cruelty to the individuals caught inside it.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ]
+}

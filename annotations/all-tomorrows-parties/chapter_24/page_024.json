@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-atp139",
+      "line_number": 1,
+      "target_phrase": "Two Lights On Behind",
+      "annotation_text": "Chapter title as anchor: Two Lights On Behind names the pressure under which this section operates. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. Read through pursuit and surveillance, the title stops being decoration and becomes Gibson's compressed thesis for the scene. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.37"
+      ]
+    },
+    {
+      "id": "024.19-atp140",
+      "line_number": 19,
+      "target_phrase": "being followed",
+      "annotation_text": "being followed is a media problem before it is anything else, a question of who is seen, who is simulated, and who profits from the seeing. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. Following pursuit and surveillance keeps the celebrity machinery and its human costs in the same frame. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "media-celebrity-simulation",
+        "tokyo-california-place"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.55"
+      ]
+    },
+    {
+      "id": "024.37-atp141",
+      "line_number": 37,
+      "target_phrase": "surveillance field",
+      "annotation_text": "Materially, surveillance field points toward the nanotech horizon of the trilogy, matter becoming programmable and therefore contestable. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. Through pursuit and surveillance, Gibson keeps that abstraction attached to objects, hands, and hunger. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.73"
+      ]
+    },
+    {
+      "id": "024.55-atp142",
+      "line_number": 55,
+      "target_phrase": "lights behind",
+      "annotation_text": "Power in this novel rarely announces itself, and lights behind shows its preferred disguise: franchise, contract, public relations, procedure. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. The pursuit and surveillance thread measures what such quiet power does to people with no leverage. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "corporate-state-power",
+        "street-tech-slang"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.91"
+      ]
+    },
+    {
+      "id": "024.73-atp143",
+      "line_number": 73,
+      "target_phrase": "operatives",
+      "annotation_text": "Place does explanatory work around operatives: Tokyo and California are not settings swapped for colour but two ends of one Pacific system. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. Tracking pursuit and surveillance maps that system at street level, station, store, and span. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "024.91-atp144",
+      "line_number": 91,
+      "target_phrase": "visibility and danger",
+      "annotation_text": "As pattern, visibility and danger is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. Being followed, watched, and lit from behind turns the city into a surveillance field where Laney's pattern and Harwood's operatives overlap. The pursuit and surveillance thread lets readers feel nodal pressure building before anyone can name it. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.19"
+      ]
+    }
+  ]
+}

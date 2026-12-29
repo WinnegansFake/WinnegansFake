@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.01-atp025",
+      "line_number": 1,
+      "target_phrase": "Mariachi Static",
+      "annotation_text": "The title Mariachi Static is the chapter's own gloss, an ALL-CAPS signpost in a novel built from short, titled movements. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. Following Chevette and Tessa shows how that signpost points both backward and forward. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.37"
+      ]
+    },
+    {
+      "id": "005.19-atp026",
+      "line_number": 19,
+      "target_phrase": "Chevette Washington",
+      "annotation_text": "Street level, Chevette Washington is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. With Chevette and Tessa, Gibson honours that competence without romanticising the poverty that produced it. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.55"
+      ]
+    },
+    {
+      "id": "005.37-atp027",
+      "line_number": 37,
+      "target_phrase": "Tessa's documentary",
+      "annotation_text": "Bodily, Tessa's documentary asks who counts as a person and what a person is made of, flesh, code, story, or all three. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. The Chevette and Tessa thread keeps identity practical: who can be hurt, who can be owned, who can refuse. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.73"
+      ]
+    },
+    {
+      "id": "005.55-atp028",
+      "line_number": 55,
+      "target_phrase": "flight from Carson",
+      "annotation_text": "The anchor flight from Carson belongs to the novel's interstitial geography, the spaces between corporate and state control where Gibson's people actually live. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. In the thread of Chevette and Tessa, such in-between places are not backdrop but method: survival by occupying the gaps. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.91"
+      ]
+    },
+    {
+      "id": "005.73-atp029",
+      "line_number": 73,
+      "target_phrase": "return to the Bridge",
+      "annotation_text": "return to the Bridge is a media problem before it is anything else, a question of who is seen, who is simulated, and who profits from the seeing. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. Following Chevette and Tessa keeps the celebrity machinery and its human costs in the same frame. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "media-celebrity-simulation",
+        "tokyo-california-place"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "005.91-atp030",
+      "line_number": 91,
+      "target_phrase": "media-student gaze",
+      "annotation_text": "Materially, media-student gaze points toward the nanotech horizon of the trilogy, matter becoming programmable and therefore contestable. Chevette Washington, fleeing Carson, travels with documentary maker Tessa toward the Bridge she once called home in Virtual Light. Through Chevette and Tessa, Gibson keeps that abstraction attached to objects, hands, and hunger. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.19"
+      ]
+    }
+  ]
+}

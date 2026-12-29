@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.01-atp013",
+      "line_number": 1,
+      "target_phrase": "Deep In",
+      "annotation_text": "The title Deep In is the chapter's own gloss, an ALL-CAPS signpost in a novel built from short, titled movements. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. Following Laney's pattern sense shows how that signpost points both backward and forward. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "corporate-state-power",
+        "street-tech-slang"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.37"
+      ]
+    },
+    {
+      "id": "003.19-atp014",
+      "line_number": 19,
+      "target_phrase": "pattern recognition",
+      "annotation_text": "Place does explanatory work around pattern recognition: Tokyo and California are not settings swapped for colour but two ends of one Pacific system. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. Tracking Laney's pattern sense maps that system at street level, station, store, and span. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.55"
+      ]
+    },
+    {
+      "id": "003.37-atp015",
+      "line_number": 37,
+      "target_phrase": "data flow",
+      "annotation_text": "As pattern, data flow is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. The Laney's pattern sense thread lets readers feel nodal pressure building before anyone can name it. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.73"
+      ]
+    },
+    {
+      "id": "003.55-atp016",
+      "line_number": 55,
+      "target_phrase": "compulsion and attachment",
+      "annotation_text": "Street level, compulsion and attachment is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. With Laney's pattern sense, Gibson honours that competence without romanticising the poverty that produced it. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.91"
+      ]
+    },
+    {
+      "id": "003.73-atp017",
+      "line_number": 73,
+      "target_phrase": "San Francisco convergence",
+      "annotation_text": "Bodily, San Francisco convergence asks who counts as a person and what a person is made of, flesh, code, story, or all three. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. The Laney's pattern sense thread keeps identity practical: who can be hurt, who can be owned, who can refuse. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "003.91-atp018",
+      "line_number": 91,
+      "target_phrase": "information overload",
+      "annotation_text": "The anchor information overload belongs to the novel's interstitial geography, the spaces between corporate and state control where Gibson's people actually live. The narrative sinks into Laney's data-soaked perception, where pattern recognition shades into compulsion and the coming change acquires a location. In the thread of Laney's pattern sense, such in-between places are not backdrop but method: survival by occupying the gaps. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.19"
+      ]
+    }
+  ]
+}

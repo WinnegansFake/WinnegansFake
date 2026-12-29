@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 6,
+  "part": "Fiat Homo",
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-cfl031",
+      "line_number": 1,
+      "target_phrase": "the Flame Deluge",
+      "annotation_text": "The monks' name for nuclear war borrows the biblical Deluge, turning weapons into a second flood that unmakes creation. The term also sanitizes: deluges happen to people, whereas bombs are built, aimed, and launched. Miller keeps both truths in view, since his survivors need a theodicy for an event that was also a crime.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "006.16-cfl032",
+      "line_number": 16,
+      "target_phrase": "the Great Simplification",
+      "annotation_text": "After the war, mobs blamed learning itself and destroyed books, teachers, and machines in the Simplification. The movement is credible because Miller roots it in grief: knowledge had visibly produced the fire. Its lesson cuts both ways, warning against anti-intellectual rage and against scientists who claim their work carries no moral weight.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.61"
+      ]
+    },
+    {
+      "id": "006.31-cfl033",
+      "line_number": 31,
+      "target_phrase": "rationale for the arsenals",
+      "annotation_text": "Legend says the weapons were built to keep peace by terror, each side arming so the other would not dare. The deterrence rationale survives into Zerchi's century almost unchanged, which is Miller's bleakest joke. A doctrine meant to prevent war becomes the permanent machinery by which war remains one error away.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.61"
+      ]
+    },
+    {
+      "id": "006.46-cfl034",
+      "line_number": 46,
+      "target_phrase": "cobalt, strontium, caesium",
+      "annotation_text": "Named fallout isotopes anchor the legend in 1950s testing anxieties, when strontium-90 in milk made radiation a household fear. Miller's first readers knew these words from newspapers, not textbooks. The specificity keeps the myth from floating into allegory: this deluge had a chemistry, a half-life, and children who drank it.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "mutation-and-pope-children"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.46"
+      ]
+    },
+    {
+      "id": "006.61-cfl035",
+      "line_number": 61,
+      "target_phrase": "salamanders in the ashes",
+      "annotation_text": "Medieval lore held that salamanders lived in fire, and the monks' bestiary absorbs radiation survivors into that old category. New phenomena are always first understood through inherited symbols, whether demons, salamanders, or saints. Miller's erudition is functional: it shows cognition rebuilding itself from whatever fragments, true or false, remain at hand.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.76"
+      ]
+    },
+    {
+      "id": "006.76-cfl036",
+      "line_number": 76,
+      "target_phrase": "how long ago the war",
+      "annotation_text": "Six centuries separate Francis from the Deluge, roughly the distance from Miller's readers to the late Middle Ages. The symmetry is deliberate: a new dark age mirrors the old, complete with monasteries, feudal lords, and Latin. But the mirror is imperfect, since these monks guard circuit diagrams, and the past they preserve is ours.",
+      "categories": [
+        "cycles-of-history",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ]
+}
