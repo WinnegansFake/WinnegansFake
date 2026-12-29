@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "work": "infinite-jest",
+  "chapter": 27,
+  "page_number": 164,
+  "annotations": [
+    {
+      "id": "164.01-ij01",
+      "line_number": 1,
+      "target_phrase": "Hal at the Inner Infant meeting",
+      "annotation_text": "Section 164, around page 795 in American editions, turns on this movement: Hal mistakes the meeting's purpose and hears a familiar name confess in an alien idiom. Wallace withholds explanatory framing, so the reader must infer motive from procedure, dialogue and accumulated context rather than from a narrator's summary.",
+      "categories": [
+        "sincerity-vs-irony"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "Carlisle, Greg, Elegant Complexity: A Study of David Foster Wallace's Infinite Jest (Sideshow Media Group, 2007), section numbering and commentary",
+        "Lisson, Constantin, 'Infinite Jest: A Reading Companion' (lisson.co/jest/), section, strand and endnote orientation"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "164.19-ij02",
+      "line_number": 19,
+      "target_phrase": "named figures: Hal at the Inner Infant meeting",
+      "annotation_text": "Attention to Hal Incandenza and Kevin Bain prevents a purely thematic reading. Their choices are constrained by bodies, histories and institutions, yet Wallace insists that constraint does not abolish responsibility; it defines the narrow ground on which responsibility can act. Wallace makes the reader feel that deferral as suspense, then as moral recognition.",
+      "categories": [
+        "sincerity-vs-irony",
+        "aa-and-surrender"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "Lisson, Constantin, 'Infinite Jest: A Reading Companion' (lisson.co/jest/), section, strand and endnote orientation",
+        "SuperSummary, 'Infinite Jest Pages 729-851 Summary & Analysis' (supersummary.com/infinite-jest/pages-729-851-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "164.37-ij03",
+      "line_number": 37,
+      "target_phrase": "register in play: Hal at the Inner Infant meeting",
+      "annotation_text": "In Sincerity vs Irony terms, choice is never abstract. Appetite has a schedule, a supplier, a ritual and a cost, and Wallace tracks those logistics so that freedom can be measured in hours survived rather than slogans affirmed. Wallace makes the reader feel that deferral as suspense, then as moral recognition.",
+      "categories": [
+        "sincerity-vs-irony"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "SuperSummary, 'Infinite Jest Pages 729-851 Summary & Analysis' (supersummary.com/infinite-jest/pages-729-851-summary/)",
+        "Jackson, Edward and Nicholson-Roberts, Joel, 'White Guys: Questioning Infinite Jest's New Sincerity,' Orbit 5.1 (2017), doi:10.16995/orbit.182"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "164.55-ij04",
+      "line_number": 55,
+      "target_phrase": "form and chronology: Hal at the Inner Infant meeting",
+      "annotation_text": "Carlisle's numbering helps here precisely because the novel prints no section numbers. Treating this as section 164 of 192 lets readers cross-check guides while remembering that the scheme is a scholarly map, not Wallace's typography. Wallace makes the reader feel that deferral as suspense, then as moral recognition.",
+      "categories": [
+        "sincerity-vs-irony",
+        "addiction-and-recovery"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "Jackson, Edward and Nicholson-Roberts, Joel, 'White Guys: Questioning Infinite Jest's New Sincerity,' Orbit 5.1 (2017), doi:10.16995/orbit.182",
+        "Carlisle, Greg, Elegant Complexity: A Study of David Foster Wallace's Infinite Jest (Sideshow Media Group, 2007), section numbering and commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "164.73-ij05",
+      "line_number": 73,
+      "target_phrase": "counter-strand: Hal at the Inner Infant meeting",
+      "annotation_text": "Against the academy's ranked bodies, Ennet House's unranked suffering, and the AFR's political certainty, this scene occupies a middle register. Wallace keeps those worlds geographically close and morally entangled, refusing to let any one explain the others away. Wallace makes the reader feel that deferral as suspense, then as moral recognition.",
+      "categories": [
+        "sincerity-vs-irony"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "Carlisle, Greg, Elegant Complexity: A Study of David Foster Wallace's Infinite Jest (Sideshow Media Group, 2007), section numbering and commentary",
+        "Lisson, Constantin, 'Infinite Jest: A Reading Companion' (lisson.co/jest/), section, strand and endnote orientation"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "164.91-ij06",
+      "line_number": 91,
+      "target_phrase": "forward echo: Hal at the Inner Infant meeting",
+      "annotation_text": "What remains after the section is a changed set of obligations. Someone now knows, owes, fears or desires something they did not before, and the novel's final movement will collect on that difference without announcing the collection. Wallace makes the reader feel that deferral as suspense, then as moral recognition.",
+      "categories": [
+        "sincerity-vs-irony",
+        "entertainment-and-the-samzidat"
+      ],
+      "cross_references": [
+        "167.01"
+      ],
+      "sources": [
+        "Lisson, Constantin, 'Infinite Jest: A Reading Companion' (lisson.co/jest/), section, strand and endnote orientation",
+        "SuperSummary, 'Infinite Jest Pages 729-851 Summary & Analysis' (supersummary.com/infinite-jest/pages-729-851-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}
