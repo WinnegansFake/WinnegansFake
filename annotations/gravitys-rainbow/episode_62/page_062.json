@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 62,
+  "part": 4,
+  "page_number": 62,
+  "annotations": [
+    {
+      "id": "062.01-gr367",
+      "line_number": 1,
+      "target_phrase": "mountains and harmonica",
+      "annotation_text": "Mountains and harmonica: Slothrop recovers the harmonica lost down a toilet in memory. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of harmonica recovered, Prentice hijacks a plane, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    },
+    {
+      "id": "062.19-gr368",
+      "line_number": 19,
+      "target_phrase": "Prentice hijacks a plane",
+      "annotation_text": "Prentice hijacks a plane: Pirate commandeers aircraft for the Counterforce's work. The scene asks whether connection is discovery or manufacture, since every agency in the novel profits from believing its own pattern. Against the backdrop of harmonica recovered, Prentice hijacks a plane, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    },
+    {
+      "id": "062.37-gr369",
+      "line_number": 37,
+      "target_phrase": "Saure and Gustav argue music",
+      "annotation_text": "Saure and Gustav argue music: a running debate on composers stands in for aesthetics and politics. Pynchon's vaudeville register lets horror and farce share a stage, so neither cancels the other out. Set against harmonica recovered, Prentice hijacks a plane, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    },
+    {
+      "id": "062.55-gr370",
+      "line_number": 55,
+      "target_phrase": "signs of the Zone",
+      "annotation_text": "Signs of the Zone: the landscape is read like a text of the war's aftermath. Signs proliferate faster than interpretations, which is the novel's epistemology in miniature. Within harmonica recovered, Prentice hijacks a plane, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    },
+    {
+      "id": "062.73-gr371",
+      "line_number": 73,
+      "target_phrase": "end of the rainbow",
+      "annotation_text": "End of the rainbow: the rocket's arc and the covenant sign are set against each other. Read technically, the V-2 is a ballistic missile whose supersonic descent inverted warning and impact; read symbolically, it becomes the novel's rainbow, an arc joining engineering to sacrifice. In the movement of harmonica recovered, Prentice hijacks a plane, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    },
+    {
+      "id": "062.91-gr372",
+      "line_number": 91,
+      "target_phrase": "Slothrop letting go",
+      "annotation_text": "Slothrop letting go: he abandons the Jamf quest and reads of Hiroshima. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Against the backdrop of harmonica recovered, Prentice hijacks a plane, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "063.01"
+      ]
+    }
+  ]
+}

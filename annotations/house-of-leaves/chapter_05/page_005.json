@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Chapter III — Outpost",
+  "annotations": [
+    {
+      "id": "005.01-hol025",
+      "line_number": 1,
+      "target_phrase": "photojournalist's past",
+      "annotation_text": "Will's career in war zones explains both his competence under pressure and his damage: he has made a profession of entering dangerous rooms and leaving with images instead of answers. The camera's presence never settles the question it was installed to answer.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-hol026",
+      "line_number": 19,
+      "target_phrase": "absence as parenting",
+      "annotation_text": "Zampano's account of Will and Tom's neglectful parents parallels Johnny's own abandonment, quietly aligning the film's family with the frame narrator who claims only to transcribe it. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-hol027",
+      "line_number": 37,
+      "target_phrase": "new closet door",
+      "annotation_text": "A door appears where no door was, opening on a small black space that old photographs show cannot fit; the house announces itself through carpentry, not apparition. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-hol028",
+      "line_number": 55,
+      "target_phrase": "Karen's claustrophobia",
+      "annotation_text": "Karen's fear of enclosed spaces, long managed and hidden, gives the hallway a precise psychological target: the house seems to know which member of the family it can most completely paralyse. Dread here works by postponement: the corridor withholds its creature and supplies the fear.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-hol029",
+      "line_number": 73,
+      "target_phrase": "Tom arrives",
+      "annotation_text": "Twin brother Tom, a builder, brings practical skill and comic warmth, but also the novel's central doubling: two brothers, one who films danger and one who jokes inside it. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-hol030",
+      "line_number": 91,
+      "target_phrase": "measuring the impossible",
+      "annotation_text": "Tape measures and calculations become typographic drama as figures refuse to agree; the page's numbers perform rationality failing in real time rather than merely reporting it. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ]
+}

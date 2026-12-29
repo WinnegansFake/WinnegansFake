@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Chapter II — 1/4\"",
+  "annotations": [
+    {
+      "id": "004.01-hol019",
+      "line_number": 1,
+      "target_phrase": "Ash Tree Lane",
+      "annotation_text": "The Virginia house is introduced as an ordinary rural home, its menace depending on that ordinariness: the impossible needs a believable floor plan before it can violate one. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-hol020",
+      "line_number": 19,
+      "target_phrase": "cameras everywhere",
+      "annotation_text": "Will installs motion-triggered cameras to document family life, turning repair of his marriage into a film project and ensuring the anomaly will be recorded by machines rather than merely remembered. The camera's presence never settles the question it was installed to answer.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-hol021",
+      "line_number": 37,
+      "target_phrase": "Karen and Will",
+      "annotation_text": "Karen's unease with being filmed and Will's retreat behind the lens define their marriage before the house acts: he approaches experience by framing it, she by enduring it unframed. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-hol022",
+      "line_number": 55,
+      "target_phrase": "Chad and Daisy",
+      "annotation_text": "The children register the house first through play and sound, a pattern the novel repeats: those with least investment in rational floor plans perceive the change earliest. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-hol023",
+      "line_number": 73,
+      "target_phrase": "domestic opening",
+      "annotation_text": "Zampano analyses the film's opening minutes as both the movie Will meant to make and the one events forced on him, a gap between intention and record that widens all book. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-hol024",
+      "line_number": 91,
+      "target_phrase": "quarter inch",
+      "annotation_text": "The chapter title names the tiny discrepancy to come, and typographically the fraction matters: horror here begins as a measurement too small to fear and too exact to dismiss. Colour, font, and placement carry meaning that reflow silently drops. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Chapter IV — Navidson",
+  "annotations": [
+    {
+      "id": "006.01-hol031",
+      "line_number": 1,
+      "target_phrase": "interior larger than exterior",
+      "annotation_text": "Careful measurement confirms the inside exceeds the outside by a fraction of an inch, a violation small enough to argue with and large enough to end the world the family thought they lived in. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-hol032",
+      "line_number": 19,
+      "target_phrase": "Billy Reston",
+      "annotation_text": "Engineer Billy Reston, Will's friend, supplies instruments and scepticism; his wheelchair and competence together resist any reading of the house as merely a metaphor for disability or damage. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-hol033",
+      "line_number": 37,
+      "target_phrase": "hallway in the living room",
+      "annotation_text": "A dark corridor opens in the living room wall, extending where the yard should be, converting the family's shared space into the mouth of the labyrinth. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-hol034",
+      "line_number": 55,
+      "target_phrase": "steel door",
+      "annotation_text": "Locking the passage behind a heavy steel door is the family's most rational act and its most futile: the house grows around barriers the way water finds the edge of a dam. Echo is the house's native speech, every voice returned altered.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-hol035",
+      "line_number": 73,
+      "target_phrase": "Will enters alone",
+      "annotation_text": "Will's first solo entry, filmed, establishes the explorer's bargain that governs the book: every answer the corridor gives is paid for with a deeper question and a longer absence. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-hol036",
+      "line_number": 91,
+      "target_phrase": "black walls, no dust",
+      "annotation_text": "The hallway's smooth black surfaces hold no dust, fixtures, or marks of construction, denying investigators the usual evidence of age, maker, or purpose that architecture normally confesses. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ]
+}

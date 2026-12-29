@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Chapter XII — The Rescue (Part Two)",
+  "annotations": [
+    {
+      "id": "014.01-hol079",
+      "line_number": 1,
+      "target_phrase": "pulley rescue",
+      "annotation_text": "Hauling Wax up the staircase by pulley converts architecture into a machine the family operates together, briefly reversing the house's usual direction of control. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-hol080",
+      "line_number": 19,
+      "target_phrase": "the Atrocity",
+      "annotation_text": "As the family escapes, the house shifts violently, rooms shearing and darkness advancing; Zampano's capitalised name for the event admits language failing at the moment of maximum danger. Echo is the house's native speech, every voice returned altered. Dread here works by postponement: the corridor withholds its creature and supplies the fear.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-hol081",
+      "line_number": 37,
+      "target_phrase": "Tom's sacrifice",
+      "annotation_text": "Tom dies saving the children as the house closes, the joking twin becoming the novel's clearest hero and its heaviest debt, the loss Will's later return tries to repay. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-hol082",
+      "line_number": 55,
+      "target_phrase": "falling quarter",
+      "annotation_text": "A coin falling past the fleeing family measures impossible depth in a single image, and the print layout stretches the moment down the page so the eye falls with it. Colour, font, and placement carry meaning that reflow silently drops.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-hol083",
+      "line_number": 73,
+      "target_phrase": "white screen",
+      "annotation_text": "The film whites out as the family escapes, an overexposure that reads as mercy: the record itself cannot show the worst frame and survive as evidence. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-hol084",
+      "line_number": 91,
+      "target_phrase": "Holloway's tape recovered",
+      "annotation_text": "Holloway's final recording, recovered later, shows his suicide in the darkness, closing the expedition's account without explaining what he believed was hunting him. The camera's presence never settles the question it was installed to answer. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ]
+}

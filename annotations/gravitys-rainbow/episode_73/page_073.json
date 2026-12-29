@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 73,
+  "part": 4,
+  "page_number": 73,
+  "annotations": [
+    {
+      "id": "073.01-gr433",
+      "line_number": 1,
+      "target_phrase": "future chroniclers",
+      "annotation_text": "Future chroniclers: Slothrop's fragmenting is already becoming other people's stories. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Within tarot, countdown, Gottfried, the cinema, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "073.19-gr434",
+      "line_number": 19,
+      "target_phrase": "occupation of Mingeborough",
+      "annotation_text": "Occupation of Mingeborough: a fantasy of Slothrop unable to get home to Massachusetts. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of tarot, countdown, Gottfried, the cinema, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "073.37-gr435",
+      "line_number": 37,
+      "target_phrase": "Weissmann's Tarot",
+      "annotation_text": "Weissmann's Tarot: Blicero's cards are read as a final system of signs. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Against the backdrop of tarot, countdown, Gottfried, the cinema, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "073.55-gr436",
+      "line_number": 55,
+      "target_phrase": "Pre-Launch and Hardware",
+      "annotation_text": "Pre-Launch and Hardware: Gottfried is sealed in the Imipolex shroud of the 00000. The rocket here is never only hardware: guidance, propellant and airframe carry the period's faith that systems can outrun the people who built them. Set against tarot, countdown, Gottfried, the cinema, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "073.73-gr437",
+      "line_number": 73,
+      "target_phrase": "Countdown and Ascent",
+      "annotation_text": "Countdown and Ascent: the launch is narrated toward a frozen final second. Pynchon keeps returning to the A4's material facts because the metaphysics grows out of them, not instead of them. Within tarot, countdown, Gottfried, the cinema, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "073.91-gr438",
+      "line_number": 91,
+      "target_phrase": "Descent and the hymn",
+      "annotation_text": "Descent and the hymn: a Los Angeles cinema, William Slothrop's hymn and the falling rocket close the book. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. In the movement of tarot, countdown, Gottfried, the cinema, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    }
+  ]
+}

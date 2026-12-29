@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Chapter XVII — Reasons",
+  "annotations": [
+    {
+      "id": "019.01-hol109",
+      "line_number": 1,
+      "target_phrase": "God's a house",
+      "annotation_text": "Will's letter to Karen, quoted in study guides, calls God a house, collapsing theology into architecture: the ultimate dwelling that contains everyone and answers no one. The camera's presence never settles the question it was installed to answer. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.19-hol110",
+      "line_number": 19,
+      "target_phrase": "Delial named",
+      "annotation_text": "Will finally explains Delial, the name he mutters in sleep: the starving Sudanese girl in his Pulitzer photograph, the child he framed and left, his original unpaid debt. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.37-hol111",
+      "line_number": 37,
+      "target_phrase": "reasons catalogued",
+      "annotation_text": "Critics' competing theories of Will's return, possession, obliteration, discomfort, show scholarship doing to a man what the house does to rooms: multiplying interiors. Citation, real or invented, is how this book builds walls it then walks through. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.55-hol112",
+      "line_number": 55,
+      "target_phrase": "three dreams",
+      "annotation_text": "Will's dreams before returning are read as the house calling in the only language left, sleep, where Johnny also receives his nightmares; both men are summoned the same way. Dread here works by postponement: the corridor withholds its creature and supplies the fear.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.73-hol113",
+      "line_number": 73,
+      "target_phrase": "promise to Reston",
+      "annotation_text": "Will promises Billy he will stop, gets drunk with him, and leaves that night, betrayal staged as farewell; the letter he leaves is both apology and itinerary. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.91-hol114",
+      "line_number": 91,
+      "target_phrase": "Johnny's vessel dream",
+      "annotation_text": "Johnny dreams of an enormous vessel's hull and pursuers who change faces, his unconscious borrowing the house's architecture to stage his own unprocessed history. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity. The frame narrator is never outside the house he describes.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ]
+}

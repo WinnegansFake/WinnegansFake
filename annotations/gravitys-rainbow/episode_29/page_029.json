@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 29,
+  "part": 2,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-gr169",
+      "line_number": 1,
+      "target_phrase": "Pointsman at the seaside",
+      "annotation_text": "Pointsman at the seaside: the controller watches the war end without controlling its meaning. Paranoia in this episode is less a symptom than a method, and the question is whose method it serves. Within war's end and the Schwarzkommando real, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.19-gr170",
+      "line_number": 19,
+      "target_phrase": "end of the war in Europe",
+      "annotation_text": "End of the war in Europe: victory dissolves the structures that justified the experiment. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. In the movement of war's end and the Schwarzkommando real, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.37-gr171",
+      "line_number": 37,
+      "target_phrase": "Schwarzkommando real",
+      "annotation_text": "Schwarzkommando real: Herero rocketeers once thought fictional turn out to exist. Empire's returns structure the episode: techniques tested on colonised peoples come home to Europe. Against the backdrop of war's end and the Schwarzkommando real, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.55-gr172",
+      "line_number": 55,
+      "target_phrase": "Katje unmasked",
+      "annotation_text": "Katje unmasked: Katje is revealed as the Mistress of the Night. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Set against war's end and the Schwarzkommando real, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.73-gr173",
+      "line_number": 73,
+      "target_phrase": "Pointsman pathological",
+      "annotation_text": "Pointsman pathological: his need to possess Slothrop becomes openly deranged. The scene asks whether connection is discovery or manufacture, since every agency in the novel profits from believing its own pattern. Within war's end and the Schwarzkommando real, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.91-gr174",
+      "line_number": 91,
+      "target_phrase": "Part 2 close",
+      "annotation_text": "Part 2 close: the Casino leave ends with Slothrop fleeing into the Zone. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. In the movement of war's end and the Schwarzkommando real, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

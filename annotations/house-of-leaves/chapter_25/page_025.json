@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 25,
+  "page_number": 25,
+  "unit_title": "Chapter XXIII — Passion",
+  "annotations": [
+    {
+      "id": "025.01-hol145",
+      "line_number": 1,
+      "target_phrase": "the dying baby story",
+      "annotation_text": "Johnny closes with a story of a mother, a dying infant, and a hospital vigil, passion in both senses, suffering and love, offered as the book's final, unverifiable testimony. The frame narrator is never outside the house he describes. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.19-hol146",
+      "line_number": 19,
+      "target_phrase": "story as offering",
+      "annotation_text": "Whether the tale happened matters less than why Johnny tells it: an attempt to convert his mother's madness and his own damage into a narrative someone else can hold. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.37-hol147",
+      "line_number": 37,
+      "target_phrase": "check mark returned",
+      "annotation_text": "The check mark associated with the book's end mirrors the front matter, a tiny typographic tick that readers have decoded as approval, completion, or Pelafina's signal; conjecture, marked as such. Colour, font, and placement carry meaning that reflow silently drops.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.55-hol148",
+      "line_number": 55,
+      "target_phrase": "passion and the house",
+      "annotation_text": "The title gathers the novel's sufferings, Tom's death, Delial, Pelafina, the baby, into one word that refuses to separate sacred story from domestic catastrophe. Dread here works by postponement: the corridor withholds its creature and supplies the fear. Echo is the house's native speech, every voice returned altered.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.73-hol149",
+      "line_number": 73,
+      "target_phrase": "no final explanation",
+      "annotation_text": "Zampano's study ends without explaining the house, and the Editors do not supply one; the apparatus's silence is its most honest footnote. Citation, real or invented, is how this book builds walls it then walks through. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.91-hol150",
+      "line_number": 91,
+      "target_phrase": "reader left inside",
+      "annotation_text": "The book closes by handing its labyrinth to the reader, whose annotations, theories, and rereadings continue the structure; typography's last trick is making that feel inevitable. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 36,
+  "part": 3,
+  "page_number": 36,
+  "annotations": [
+    {
+      "id": "036.01-gr211",
+      "line_number": 1,
+      "target_phrase": "morning Berlin",
+      "annotation_text": "Morning Berlin: Slothrop crosses the ruined city on an errand for dope. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. Set against Potsdam, film identity and invisibility, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.19-gr212",
+      "line_number": 19,
+      "target_phrase": "Neubabelsberg and Potsdam",
+      "annotation_text": "Neubabelsberg and Potsdam: film-studio suburbs and conference city frame the errand. Pynchon's vaudeville register lets horror and farce share a stage, so neither cancels the other out. Within Potsdam, film identity and invisibility, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.37-gr213",
+      "line_number": 37,
+      "target_phrase": "Max Schlepzig",
+      "annotation_text": "Max Schlepzig: Slothrop's false identity belonged to a German film actor. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of Potsdam, film identity and invisibility, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.55-gr214",
+      "line_number": 55,
+      "target_phrase": "Greta's boyfriend",
+      "annotation_text": "Greta's boyfriend: the identity links Slothrop to Margherita Erdmann before they meet. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. Against the backdrop of Potsdam, film identity and invisibility, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.73-gr215",
+      "line_number": 73,
+      "target_phrase": "invisibility of fiction",
+      "annotation_text": "Invisibility of fiction: stories hide people better than uniforms do. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Set against Potsdam, film identity and invisibility, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.91-gr216",
+      "line_number": 91,
+      "target_phrase": "cinematic themes",
+      "annotation_text": "Cinematic themes: Berlin is read as a set left standing after production ended. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. Within Potsdam, film identity and invisibility, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ]
+}

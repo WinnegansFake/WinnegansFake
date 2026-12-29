@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 63,
+  "part": 4,
+  "page_number": 63,
+  "annotations": [
+    {
+      "id": "063.01-gr373",
+      "line_number": 1,
+      "target_phrase": "Roger in the Zone",
+      "annotation_text": "Roger in the Zone: Mexico searches for Slothrop after Jessica leaves him. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. Against the backdrop of Jessica gone, Pointsman's office raided, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    },
+    {
+      "id": "063.19-gr374",
+      "line_number": 19,
+      "target_phrase": "Jessica reassigned",
+      "annotation_text": "Jessica reassigned: her posting to Cuxhaven may be Pointsman's revenge. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Set against Jessica gone, Pointsman's office raided, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    },
+    {
+      "id": "063.37-gr375",
+      "line_number": 37,
+      "target_phrase": "rocket plot discovered",
+      "annotation_text": "Rocket plot discovered: Roger pieces together the conspiracy against Slothrop. Pynchon keeps returning to the A4's material facts because the metaphysics grows out of them, not instead of them. Within Jessica gone, Pointsman's office raided, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    },
+    {
+      "id": "063.55-gr376",
+      "line_number": 55,
+      "target_phrase": "Pointsman's office raided",
+      "annotation_text": "Pointsman's office raided: Roger strikes at the controller's files and dignity. The scene asks whether connection is discovery or manufacture, since every agency in the novel profits from believing its own pattern. In the movement of Jessica gone, Pointsman's office raided, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    },
+    {
+      "id": "063.73-gr377",
+      "line_number": 73,
+      "target_phrase": "idea of the Counterforce",
+      "annotation_text": "Idea of the Counterforce: a loose alliance against the Firm is first named. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Against the backdrop of Jessica gone, Pointsman's office raided, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    },
+    {
+      "id": "063.91-gr378",
+      "line_number": 91,
+      "target_phrase": "quotation marks",
+      "annotation_text": "Quotation marks: the narration questions the words it is forced to use. The episode measures how much order a system can keep before its own processes dissolve it. Set against Jessica gone, Pointsman's office raided, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01"
+      ]
+    }
+  ]
+}
