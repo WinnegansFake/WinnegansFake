@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 12,
+  "page_number": 12,
+  "annotations": [
+    {
+      "id": "012.01-sotl067",
+      "line_number": 1,
+      "target_phrase": "Following the Flood",
+      "annotation_text": "Water again governs Severian's route, flood and river dictating where a man on foot may go. On a dying Urth, landscape is not backdrop but antagonist and guide, older than any institution and indifferent to all of them. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "012.16-sotl068",
+      "line_number": 16,
+      "target_phrase": "the dying sun",
+      "annotation_text": "Urth's sun is failing, its light reddened and its climate cooling toward ice. Every journey north is also a journey into colder futures, and the New Sun of the title is a promised reversal no living person expects to see. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "012.31-sotl069",
+      "line_number": 31,
+      "target_phrase": "Severian as pilgrim",
+      "annotation_text": "Severian would deny being a pilgrim, yet he carries a relic to its shrine-keepers through mountains and monsters. Wolfe's Catholic imagination works through such denials: the sacred operates in characters who describe themselves in purely professional terms. Religion on Urth is lived as custom, relic, and hope rather than system, and Severian's uncertainty is the reader's appointed position.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "012.46-sotl070",
+      "line_number": 46,
+      "target_phrase": "hunger and shelter",
+      "annotation_text": "The memoir's attention to food, cold, and lodging grounds its metaphysics. Severian's stoicism is practical before it is philosophical, and Wolfe earns his wonders by first establishing the price of a night's shelter in the mountains. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "012.61-sotl071",
+      "line_number": 61,
+      "target_phrase": "signs misread",
+      "annotation_text": "Severian repeatedly records phenomena, lights, voices, coincidences, and assigns them mundane causes. The reader learns to invert his explanations, a training in suspicion that the final volume will reward and complicate in equal measure. Rereading revises the scene entirely, since Wolfe plants his revelations in details the narrator records without weighing at the time.",
+      "categories": [
+        "unreliable-narration",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "012.76-sotl072",
+      "line_number": 76,
+      "target_phrase": "the mountains as wall",
+      "annotation_text": "The range between Thrax and the war is a second Citadel wall, crossed only by paths others control. Severian's exile from Nessus began at a gate; each subsequent barrier asks whether he is escaping confinement or entering a larger one. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

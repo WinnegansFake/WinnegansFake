@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-vl091",
+      "line_number": 1,
+      "target_phrase": "Sunflower",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The Sunflower towers and the two-kinds-of-people speech: the novel's class thesis stated plainly. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, hardboiled noir intertext, colours everything that follows in the chapter.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "016.19-vl092",
+      "line_number": 19,
+      "target_phrase": "Sunflower towers",
+      "annotation_text": "The Sunflower development, from Gibson's Visionary San Francisco collaboration, is corporate futurism built as housing for the rich. Architecture here is ideology with a lobby. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "016.37-vl093",
+      "line_number": 37,
+      "target_phrase": "two kinds of people",
+      "annotation_text": "The speech that there are only people who can afford such hotels and the other kind, middle class extinct, is the trilogy's sociology in one breath. Idoru's Tokyo will restate it in fan and corporate terms. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "016.55-vl094",
+      "line_number": 55,
+      "target_phrase": "hotels as fortresses",
+      "annotation_text": "Luxury hotels function as enclaves, serviced and defended, their guests sealed from the city. Chevette's party crash and Rydell's briefings both happen inside this architecture. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "016.73-vl095",
+      "line_number": 73,
+      "target_phrase": "built futures",
+      "annotation_text": "The towers show redevelopment already accomplished in miniature, a preview of the glasses' citywide plan. The future is unevenly distributed, and address-coded. Redevelopment is the polite name for erasure here, a future rendered first as data so that insiders can buy it before it exists.",
+      "categories": [
+        "nanotech-and-redevelopment",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "016.91-vl096",
+      "line_number": 91,
+      "target_phrase": "class in noir",
+      "annotation_text": "Classic noir hid class in manners; Gibson states it as a housing market. Rydell's sympathy across the line is what makes him defect. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "neuromancer:001.01"
+      ]
+    }
+  ]
+}

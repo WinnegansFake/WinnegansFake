@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 77,
+  "page_number": 77,
+  "title": "Line 596 — Puddle in the basement: Tanagra dust",
+  "canto": 3,
+  "poem_line": "596",
+  "annotations": [
+    {
+      "id": "077.596-pf01",
+      "line_number": 596,
+      "target_phrase": "basement puddle",
+      "annotation_text": "A humble puddle triggers the note, Shade's metaphysics always starting from household detail. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 596 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "077.596-pf02",
+      "line_number": 596,
+      "target_phrase": "rejected variant",
+      "annotation_text": "Draft lines about a dead murderer meeting his victim were cut, yet Kinbote treats them as prophecy. Placed against line 596, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "077.596-pf03",
+      "line_number": 596,
+      "target_phrase": "Tanagra dust",
+      "annotation_text": "The phrase nearly spells Gradus across word boundaries, coincidence Kinbote reads as Shade's subliminal knowledge. For readers tracking line 596, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "chess-and-games"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "077.596-pf04",
+      "line_number": 596,
+      "target_phrase": "objects have souls",
+      "annotation_text": "The variant asks whether things survive, extending Shade's afterlife question to temples and dust. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 596.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "077.596-pf05",
+      "line_number": 596,
+      "target_phrase": "editorial temptation",
+      "annotation_text": "Kinbote nearly inserted the variant and deleted real lines, confessing how close forgery came. The cross-references around line 596 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "077.596-pf06",
+      "line_number": 596,
+      "target_phrase": "coincidence theme",
+      "annotation_text": "This is the novel's central game: pattern discovered or pattern imposed, with no referee to decide. What looks like a digression from line 596 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "chess-and-games",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

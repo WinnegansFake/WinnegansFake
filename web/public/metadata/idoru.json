@@ -1,0 +1,226 @@
+{
+  "id": "idoru",
+  "title": "Idoru",
+  "author": "William Gibson",
+  "year": 1996,
+  "pagination": {
+    "totalPages": 46,
+    "startPage": 1,
+    "endPage": 46,
+    "citationFormat": "IDO {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-46), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1996 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 276,
+    "verbatim": 46,
+    "anchors": 230,
+    "units": 46,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "bridge-and-sprawl-geography",
+    "media-and-celebrity",
+    "idoru-and-virtual-idols",
+    "nanotech",
+    "corporate-and-state-power",
+    "pattern-and-data",
+    "fandom-and-otaku",
+    "bodies-and-identity"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Death Cube K"
+    },
+    {
+      "unit": 2,
+      "title": "Lo Rez Skyline"
+    },
+    {
+      "unit": 3,
+      "title": "Almost a civilian"
+    },
+    {
+      "unit": 4,
+      "title": "Venice Decompressed"
+    },
+    {
+      "unit": 5,
+      "title": "Nodal Points"
+    },
+    {
+      "unit": 6,
+      "title": "DESH"
+    },
+    {
+      "unit": 7,
+      "title": "The Wet, Warm Life in Alison Shires"
+    },
+    {
+      "unit": 8,
+      "title": "Narita"
+    },
+    {
+      "unit": 9,
+      "title": "Out of Control"
+    },
+    {
+      "unit": 10,
+      "title": "Whiskey Clone"
+    },
+    {
+      "unit": 11,
+      "title": "Collapse of New Buildings"
+    },
+    {
+      "unit": 12,
+      "title": "Mitsuko"
+    },
+    {
+      "unit": 13,
+      "title": "Character Recognition"
+    },
+    {
+      "unit": 14,
+      "title": "Tokyo Chapter"
+    },
+    {
+      "unit": 15,
+      "title": "Akihabara"
+    },
+    {
+      "unit": 16,
+      "title": "Zona"
+    },
+    {
+      "unit": 17,
+      "title": "The Walls of Fame"
+    },
+    {
+      "unit": 18,
+      "title": "The Otaku"
+    },
+    {
+      "unit": 19,
+      "title": "Arleigh"
+    },
+    {
+      "unit": 20,
+      "title": "Monkey Boxing"
+    },
+    {
+      "unit": 21,
+      "title": "Standover Man"
+    },
+    {
+      "unit": 22,
+      "title": "Gomi Boy"
+    },
+    {
+      "unit": 23,
+      "title": "Here at the Western World"
+    },
+    {
+      "unit": 24,
+      "title": "Hotel Di"
+    },
+    {
+      "unit": 25,
+      "title": "The Idoru"
+    },
+    {
+      "unit": 26,
+      "title": "Hak Nam"
+    },
+    {
+      "unit": 27,
+      "title": "That Physical Thing"
+    },
+    {
+      "unit": 28,
+      "title": "A Matter of Credit"
+    },
+    {
+      "unit": 29,
+      "title": "Her Bad Side"
+    },
+    {
+      "unit": 30,
+      "title": "The Etruscan"
+    },
+    {
+      "unit": 31,
+      "title": "The Way Things Work"
+    },
+    {
+      "unit": 32,
+      "title": "The Uninvited"
+    },
+    {
+      "unit": 33,
+      "title": "Topology"
+    },
+    {
+      "unit": 34,
+      "title": "Casino"
+    },
+    {
+      "unit": 35,
+      "title": "The Testbed of Futurity"
+    },
+    {
+      "unit": 36,
+      "title": "Maryalice"
+    },
+    {
+      "unit": 37,
+      "title": "Work Experience"
+    },
+    {
+      "unit": 38,
+      "title": "Star"
+    },
+    {
+      "unit": 39,
+      "title": "Trans"
+    },
+    {
+      "unit": 40,
+      "title": "The Business"
+    },
+    {
+      "unit": 41,
+      "title": "Candlelight and Tears"
+    },
+    {
+      "unit": 42,
+      "title": "Checking Out"
+    },
+    {
+      "unit": 43,
+      "title": "Toecutter's Breakfast"
+    },
+    {
+      "unit": 44,
+      "title": "La Purissima"
+    },
+    {
+      "unit": 45,
+      "title": "Lucky"
+    },
+    {
+      "unit": 46,
+      "title": "Fables of the Reconstruction"
+    }
+  ],
+  "notes": "Bridge trilogy 2. In copyright; original glosses from summaries/scholarship/wikis, no novel text reproduced. Verbatim = chapter-title target phrases only (one per chapter; ch.1-44 from Bookey chapter index, ch.45-46 from slice research incl. MDPI citation of ch.46); all other target phrases are topic anchors. Bookey index drops ch.45 'Lucky' (45 entries); correct count 46. chapter.line: page_number=chapter 1-46, line_number spread 1-91. Cross-references to Virtual Light and Sprawl trilogy. No epub pin. Unverified titles: ch.45 'Lucky' and ch.46 'Fables of the Reconstruction' not in Bookey index (46 corroborated by scholarship cited in research; 45 from research only); Wikiquote swaps ch.32/33 titles vs Bookey ('The Uninvited'/'Topology') - Bookey order used; verify all against user EPUB TOC.",
+  "epub": {
+    "filename": "idoru.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

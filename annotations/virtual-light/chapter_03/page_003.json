@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.01-vl013",
+      "line_number": 1,
+      "target_phrase": "Not a nice party",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chevette Washington crashes a hotel party in San Francisco and impulsively steals a pair of dark glasses. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech and redevelopment, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "003.19-vl014",
+      "line_number": 19,
+      "target_phrase": "Chevette Washington",
+      "annotation_text": "Chevette, a bicycle messenger living on the Bridge, is the trilogy's street-level protagonist, fast, poor and observant. Her competence is physical and local, the opposite of the Sprawl console cowboy. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "003.37-vl015",
+      "line_number": 37,
+      "target_phrase": "rich foreigners",
+      "annotation_text": "At the party Chevette reads wealth as foreignness, clothes and ease marking a class that might as well be another nationality. Gibson's class geography is worn on the body before it is mapped. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "003.55-vl016",
+      "line_number": 55,
+      "target_phrase": "the theft",
+      "annotation_text": "The theft is impulse, not plan, which makes Chevette a noir innocent: she steals the one object in the room that powerful people will kill to recover. Chance, not conspiracy, recruits her. Gibson keeps the hardboiled operative's code, competence and loyalty, and tests it against employers who deserve neither.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "003.73-vl017",
+      "line_number": 73,
+      "target_phrase": "Hans Rutger Blix",
+      "annotation_text": "Blix, the glasses' owner, is a courier for interests he barely understands, and his murder converts a petty theft into a manhunt. The dead man's employers matter more than the man. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "003.91-vl018",
+      "line_number": 91,
+      "target_phrase": "hotel party",
+      "annotation_text": "The hotel is official San Francisco at play, serviced, surveilled and sealed, everything the Bridge is not. Chevette's intrusion crosses the novel's central border in miniature. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01",
+        "count-zero:001.01"
+      ]
+    }
+  ]
+}

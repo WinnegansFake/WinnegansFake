@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Chapter XIV — Infidelity",
+  "annotations": [
+    {
+      "id": "016.01-hol091",
+      "line_number": 1,
+      "target_phrase": "Karen's affair",
+      "annotation_text": "Karen's infidelity, and Will's knowledge of it, reframe the house as a marriage's architecture: rooms neither partner enters, doors appearing where trust used to be. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-hol092",
+      "line_number": 19,
+      "target_phrase": "separation",
+      "annotation_text": "The couple's separation after the escape tests whether survival created a family or only witnesses, each carrying a version of events the other cannot inhabit. The camera's presence never settles the question it was installed to answer. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-hol093",
+      "line_number": 37,
+      "target_phrase": "therapy and feng shui",
+      "annotation_text": "Karen's therapeutic and spatial remedies, rearranging rooms and confronting claustrophobia, are practical counter-spells: if the house rearranged her, she will rearrange something back. Space in this novel is a relationship, not a container, and it changes with whoever enters. Architecture here keeps no promises a floor plan would recognise.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-hol094",
+      "line_number": 55,
+      "target_phrase": "Will in Virginia again",
+      "annotation_text": "Will returns to Virginia with Reston to research the house from outside, proximity without entry, the addict's compromise that fools nobody who loves him. Architecture here keeps no promises a floor plan would recognise. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-hol095",
+      "line_number": 73,
+      "target_phrase": "Johnny and women",
+      "annotation_text": "Johnny's serial idealisations and failures with women mirror the Navidsons' marriage at lower wattage, desire as another corridor he enters without a map. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity. The frame narrator is never outside the house he describes.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-hol096",
+      "line_number": 91,
+      "target_phrase": "unfaithful texts",
+      "annotation_text": "Infidelity names the book's method too: Johnny alters Zampano, Zampano invents sources, the film may not exist, and every layer betrays the one beneath it. Citation, real or invented, is how this book builds walls it then walks through. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ]
+}

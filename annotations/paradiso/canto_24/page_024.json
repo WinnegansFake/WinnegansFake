@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.28-pa01",
+      "line_number": 28,
+      "target_phrase": "O holy sister mine, who us implorest",
+      "annotation_text": "Beatrice presents Dante to Peter as one who has seen the whole journey and needs the examination. Her advocacy, begun in Inferno II, continues; she is still the mediator of his salvation. Guidance in Dante is always personal: truth arrives through a face, a voice and a hand held out at the right moment.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.133"
+      ]
+    },
+    {
+      "id": "024.52-pa02",
+      "line_number": 52,
+      "target_phrase": "Say, thou good Christian; manifest thyself",
+      "annotation_text": "Saint Peter examines Dante on faith, as a bachelor is examined for his degree, and Dante answers with Hebrews' definition. The pilgrim must profess what he believes before entering the Empyrean; heaven has examinations. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.20"
+      ]
+    },
+    {
+      "id": "024.64-pa03",
+      "line_number": 64,
+      "target_phrase": "Faith is the substance of the things we hope for",
+      "annotation_text": "Faith is the substance of things hoped for and evidence of things unseen, Dante recites, then explains the terms. Scholastic precision is honoured in heaven; definitions, rightly held, are a form of devotion. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.52"
+      ]
+    },
+    {
+      "id": "024.83-pa04",
+      "line_number": 83,
+      "target_phrase": "Then added: “Very well has been gone over",
+      "annotation_text": "Peter asks if Dante has faith's coin in his purse, and Dante answers he has it bright and round. The metaphor of assaying currency makes belief tangible; heaven tests the metal of conviction. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.43"
+      ]
+    },
+    {
+      "id": "024.106-pa05",
+      "line_number": 106,
+      "target_phrase": "Were the world to Christianity converted",
+      "annotation_text": "Asked for proof, Dante cites the world's conversion without miracles as the greatest miracle. Peter approves the argument; apologetics has its place even at heaven's gate, and Dante passes with honours. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.24"
+      ]
+    },
+    {
+      "id": "024.151-pa06",
+      "line_number": 151,
+      "target_phrase": "So, giving me its benediction, singing",
+      "annotation_text": "Peter circles Dante three times, singing, and blesses him, as a lord embraces a servant with good news. The examination ends in embrace; doctrine professed becomes communion enjoyed. What shines here does so by participation; every lesser light confesses a greater source beyond itself.",
+      "categories": [
+        "light-and-glory",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.82"
+      ]
+    }
+  ]
+}

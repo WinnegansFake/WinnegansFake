@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-vl115",
+      "line_number": 1,
+      "target_phrase": "The big empty",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Emptiness, of landscape, of the official city's promises, as the plot crosses the spaces between enclaves. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "020.19-vl116",
+      "line_number": 19,
+      "target_phrase": "the big empty",
+      "annotation_text": "Between enclaves and Bridge lies underused, unpoliced space, the interstitial at metropolitan scale. Gibson's California is mostly gap, with wealth and poverty as islands. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "020.37-vl117",
+      "line_number": 37,
+      "target_phrase": "abandoned development",
+      "annotation_text": "Empty lots and dead projects record capital's changes of mind. The redevelopment plan promises to fill emptiness profitably, at the Bridge's expense. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "020.55-vl118",
+      "line_number": 55,
+      "target_phrase": "loneliness",
+      "annotation_text": "Rydell's and Chevette's isolation is structural, two people without institutions. Their alliance begins as shared emptiness recognised. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "020.73-vl119",
+      "line_number": 73,
+      "target_phrase": "empty screens",
+      "annotation_text": "Media fills emptiness with imagery, the luminous flesh of giants over vacant streets. Gibson's spectacle is always compensating for an absence. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "020.91-vl120",
+      "line_number": 91,
+      "target_phrase": "the road",
+      "annotation_text": "Noir's road chapters strip characters of context and test what remains. Gibson's highways between Los Angeles and San Francisco do the same work. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "idoru:026.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "all-tomorrows-parties",
+  "title": "All Tomorrow's Parties",
+  "author": "William Gibson",
+  "year": 1999,
+  "pagination": {
+    "totalPages": 73,
+    "startPage": 1,
+    "endPage": 73,
+    "citationFormat": "ATP {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-73), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1999 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 438,
+    "verbatim": 94,
+    "anchors": 344,
+    "units": 73,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "bridge-interstitial",
+    "media-celebrity-simulation",
+    "nanotech-materials",
+    "corporate-state-power",
+    "tokyo-california-place",
+    "pattern-nodal-data",
+    "street-tech-slang",
+    "bodies-identity"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "CARDBOARD CITY"
+    },
+    {
+      "unit": 2,
+      "title": "LUCKY DRAGON"
+    },
+    {
+      "unit": 3,
+      "title": "DEEP IN"
+    },
+    {
+      "unit": 4,
+      "title": "FORMAL ABSENCES OF PRECIOUS THINGS"
+    },
+    {
+      "unit": 5,
+      "title": "MARIACHI STATIC"
+    },
+    {
+      "unit": 6,
+      "title": "SILENCIO"
+    },
+    {
+      "unit": 7,
+      "title": "SHAREHOUSE"
+    },
+    {
+      "unit": 8,
+      "title": "THE HOLE"
+    },
+    {
+      "unit": 9,
+      "title": "SWEEP SECOND"
+    },
+    {
+      "unit": 10,
+      "title": "AMERICAN ACROPOLIS"
+    },
+    {
+      "unit": 11,
+      "title": "OTHER GUY"
+    },
+    {
+      "unit": 12,
+      "title": "EL PRIMERO"
+    },
+    {
+      "unit": 13,
+      "title": "SECONDHAND DAYLIGHT"
+    },
+    {
+      "unit": 14,
+      "title": "BREAKFAST, COOKING"
+    },
+    {
+      "unit": 15,
+      "title": "BACK UP HERE"
+    },
+    {
+      "unit": 16,
+      "title": "SUB-ROUTINES"
+    },
+    {
+      "unit": 17,
+      "title": "ZODIAC"
+    },
+    {
+      "unit": 18,
+      "title": "SELWYN TONG"
+    },
+    {
+      "unit": 19,
+      "title": "INTERSTITIAL"
+    },
+    {
+      "unit": 20,
+      "title": "BOOMZILLA"
+    },
+    {
+      "unit": 21,
+      "title": "PARAGON ASIA"
+    },
+    {
+      "unit": 22,
+      "title": "VEXED"
+    },
+    {
+      "unit": 23,
+      "title": "RUSSIAN HILL"
+    },
+    {
+      "unit": 24,
+      "title": "TWO LIGHTS ON BEHIND"
+    },
+    {
+      "unit": 25,
+      "title": "SUIT"
+    },
+    {
+      "unit": 26,
+      "title": "BAD SECTOR"
+    },
+    {
+      "unit": 27,
+      "title": "BED-AND-BREAKFAST"
+    },
+    {
+      "unit": 28,
+      "title": "FOLSOM STREET"
+    },
+    {
+      "unit": 29,
+      "title": "VICIOUS CYCLE"
+    },
+    {
+      "unit": 30,
+      "title": "ANOTHER ONE"
+    },
+    {
+      "unit": 31,
+      "title": "VIEW FROM A HELLWARD STANCHION"
+    },
+    {
+      "unit": 32,
+      "title": "LOWER COMPANIONS"
+    },
+    {
+      "unit": 33,
+      "title": "DURIUS"
+    },
+    {
+      "unit": 34,
+      "title": "MARKET DISCONTINUITIES"
+    },
+    {
+      "unit": 35,
+      "title": "ON AUTOMATIC"
+    },
+    {
+      "unit": 36,
+      "title": "FAMOUS ASPECT"
+    },
+    {
+      "unit": 37,
+      "title": "A LITTLE SHIT MONEY"
+    },
+    {
+      "unit": 38,
+      "title": "VINCENT BLACK LIGHTNING"
+    },
+    {
+      "unit": 39,
+      "title": "PANOPTICON"
+    },
+    {
+      "unit": 40,
+      "title": "YELLOW RIBBON"
+    },
+    {
+      "unit": 41,
+      "title": "TRANSAM"
+    },
+    {
+      "unit": 42,
+      "title": "RED GHOSTS OF EUROPEAN TIME"
+    },
+    {
+      "unit": 43,
+      "title": "LIBIA & PACO"
+    },
+    {
+      "unit": 44,
+      "title": "JUST WHEN YOU THINK"
+    },
+    {
+      "unit": 45,
+      "title": "JACK MOVE"
+    },
+    {
+      "unit": 46,
+      "title": "PINE BOX"
+    },
+    {
+      "unit": 47,
+      "title": "SAI SHING ROAD"
+    },
+    {
+      "unit": 48,
+      "title": "IN THE MOMENT"
+    },
+    {
+      "unit": 49,
+      "title": "RADON SHADOW"
+    },
+    {
+      "unit": 50,
+      "title": "'MORE TROUBLE'"
+    },
+    {
+      "unit": 51,
+      "title": "THE REASON OF LIFE"
+    },
+    {
+      "unit": 52,
+      "title": "MY BOYFRIEND'S BACK"
+    },
+    {
+      "unit": 53,
+      "title": "(YOU KNOW I CAN'T LET YOU) SLIDE THROUGH MY HANDS"
+    },
+    {
+      "unit": 54,
+      "title": "SOME THINGS NEVER HAPPEN"
+    },
+    {
+      "unit": 55,
+      "title": "BRIGHT YOUNG THINGS"
+    },
+    {
+      "unit": 56,
+      "title": "KOMBINAT PIECE"
+    },
+    {
+      "unit": 57,
+      "title": "EYE"
+    },
+    {
+      "unit": 58,
+      "title": "SMALL BLUE ABSENCE"
+    },
+    {
+      "unit": 59,
+      "title": "THE BIRDS ARE ON FIRE"
+    },
+    {
+      "unit": 60,
+      "title": "RATS KNOW"
+    },
+    {
+      "unit": 61,
+      "title": "FUTUREMATIC"
+    },
+    {
+      "unit": 62,
+      "title": "LOS PROJECTOS"
+    },
+    {
+      "unit": 63,
+      "title": "FUNICULAR"
+    },
+    {
+      "unit": 64,
+      "title": "TAG"
+    },
+    {
+      "unit": 65,
+      "title": "OPEN AIR"
+    },
+    {
+      "unit": 66,
+      "title": "BULKLIFT"
+    },
+    {
+      "unit": 67,
+      "title": "SILVER CASTLE"
+    },
+    {
+      "unit": 68,
+      "title": "THE ABSOLUTE AT LARGE"
+    },
+    {
+      "unit": 69,
+      "title": "EVERYTHING TAKES FOREVER"
+    },
+    {
+      "unit": 70,
+      "title": "COURTESY CALL"
+    },
+    {
+      "unit": 71,
+      "title": "YAMAZAKI"
+    },
+    {
+      "unit": 72,
+      "title": "FONTAINE"
+    },
+    {
+      "unit": 73,
+      "title": "SILENCIO"
+    }
+  ],
+  "notes": "In copyright (Gibson, living); original glosses only, no novel text reproduced. chapter.line indexing: page_number=chapter 1-73, line_number spread 1/19/37/55/73/91, 6 annotations per chapter (short chapters, ~4.4pp each). Verbatim target phrases are chapter titles (73) plus short phrases attested on the Wikiquote Bridge trilogy page read for this slice; all other target phrases are topic anchors. CHAPTER TITLES UNVERIFIED against a publisher/library TOC or user EPUB: full 1-73 title list rests on unofficial digital-copy TOC snippets in search indexes (per slice-b-sf.md flag), partially corroborated by Wikiquote chapter tags (chs 1,4,7,9,11,15,18,21,29,30,31,37,38,39,41,44,45,47,48,51,60,62,68,70), audiobook chapter listing (chs 1-8), and research file (chs 1,2,6,70-73). Duplicate title SILENCIO at chs 6 and 73; mapper must key on chapter number. Verify all titles against user EPUB TOC before staging. Cross-references within work use PPP.LL; annotation text cross-refers Virtual Light, Idoru, and Sprawl trilogy (Neuromancer/Count Zero/Mona Lisa Overdrive). epub:null - no user EPUB supplied/inspected.",
+  "epub": {
+    "filename": "all-tomorrows-parties.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

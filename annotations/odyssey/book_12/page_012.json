@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 12,
+  "page_number": 12,
+  "annotations": [
+    {
+      "id": "012.05-od067",
+      "line_number": 5,
+      "target_phrase": "the Sirens",
+      "annotation_text": "The Sirens sing of Troy and promise knowledge of all that happens on earth; Ulysses, bound to the mast, hears them and lives. It is the poem's image of art itself — a song so true and beautiful it kills, survivable only by restraint arranged in advance.",
+      "categories": [
+        "monsters-and-others",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 11 (Sirens)"
+      ]
+    },
+    {
+      "id": "012.05-od068",
+      "line_number": 5,
+      "target_phrase": "wax",
+      "annotation_text": "He stops his crew's ears with wax and orders them to bind him tighter if he begs. The captain's self-knowledge — he does not trust his future self — is polytropos turned inward, a contract against his own desire. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "man-of-many-turns",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 11 (Sirens)"
+      ]
+    },
+    {
+      "id": "012.07-od069",
+      "line_number": 7,
+      "target_phrase": "Scylla",
+      "annotation_text": "Scylla, six-headed, snatches six men from the deck while Charybdis threatens the whole ship; Ulysses chooses the smaller loss and tells no one. Leadership here is arithmetic performed in silence, and the men's screams haunt the narration. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "monsters-and-others",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    },
+    {
+      "id": "012.08-od070",
+      "line_number": 8,
+      "target_phrase": "Charybdis",
+      "annotation_text": "Charybdis swallows and spews the sea three times a day, a whirlpool with a monster's appetite. Between her and Scylla there is no safe course, only a choice of evils — the strait is the voyage's bleakest lesson in command. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "monsters-and-others",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    },
+    {
+      "id": "012.11-od071",
+      "line_number": 11,
+      "target_phrase": "cattle and flocks of sheep belonging to the sun-god",
+      "annotation_text": "Stranded on Thrinacia, the starving crew slaughters Helios's sacred cattle while Ulysses sleeps. Every warning has been given; hunger and Eurylochus's rhetoric prevail. The sacrilege seals their deaths and leaves Ulysses, at last, entirely alone. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 14 (Oxen of the Sun)"
+      ]
+    },
+    {
+      "id": "012.38-od072",
+      "line_number": 38,
+      "target_phrase": "the fig tree",
+      "annotation_text": "Clinging to a fig tree above Charybdis, Ulysses waits for the wreckage to be spewed back, then rides it to Calypso. The image — a man hanging between sea and sky, patient as a bat — is endurance distilled: he survives by timing, not strength.",
+      "categories": [
+        "man-of-many-turns",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.13-pa01",
+      "line_number": 13,
+      "target_phrase": "Thus much upon that point can I repeat",
+      "annotation_text": "Dante turns from Cacciaguida to Beatrice's eyes, where he reads his desire and finds rest. Between encounters, her gaze is his compass; heaven's itinerary is navigated by looking at the guide. Each guide prepares the handover to the next, so that dependence itself is gradually educated into freedom.",
+      "categories": [
+        "virgil-and-guidance",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.118"
+      ]
+    },
+    {
+      "id": "018.67-pa02",
+      "line_number": 67,
+      "target_phrase": "Such was it in mine eyes, when I had turned",
+      "annotation_text": "The ruddy glow of Mars whitens into Jupiter's silver as they ascend, colour marking altitude. Dante's heavens have a palette; the eye learns height by hue before doctrine explains it. Dante's astronomy is exact by his century's lights, and he expects the reader to follow the spheres as real places.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.73"
+      ]
+    },
+    {
+      "id": "018.70-pa03",
+      "line_number": 70,
+      "target_phrase": "Within that Jovial torch did I behold",
+      "annotation_text": "In Jupiter, sixth heaven, just rulers form letters spelling 'Love justice, you who judge the earth', then reshape into an eagle. Scripture becomes choreography; the heaven of kings writes its own motto in souls. Each heaven signifies a mode of blessedness, so cosmology and moral psychology describe the same ascent twice.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.66"
+      ]
+    },
+    {
+      "id": "018.91-pa04",
+      "line_number": 91,
+      "target_phrase": "‘Diligite justitiam,’ these were",
+      "annotation_text": "The letters' message from Wisdom, 'Diligite iustitiam qui iudicatis terram', addresses earthly judges directly. Dante's heaven is not escapist; it issues commands to the world below in letters of light. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.97"
+      ]
+    },
+    {
+      "id": "018.107-pa05",
+      "line_number": 107,
+      "target_phrase": "The head and neck beheld I of an eagle",
+      "annotation_text": "The souls compose a great eagle, emblem of empire and of divine justice, speaking with one voice. Dante's imperial ideal is visualised: many just rulers, one body, as the Church is many members in Christ. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.49"
+      ]
+    },
+    {
+      "id": "018.130-pa06",
+      "line_number": 130,
+      "target_phrase": "Yet thou, who writest but to cancel, think",
+      "annotation_text": "Dante denounces popes who excommunicate for gain, selling what Peter and Paul died to give freely. Jupiter's justice turns on the Church's own corruption; the eagle's heaven judges the shepherds. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.76"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 32,
+  "page_number": 32,
+  "annotations": [
+    {
+      "id": "032.37-pu01",
+      "line_number": 37,
+      "target_phrase": "I heard them murmur altogether, “Adam",
+      "annotation_text": "The procession halts at a bare tree, the Tree of Knowledge, and the griffin ties the chariot to it, whereupon it blooms. Christ's cross, prefigured by the tree, renews what Adam's sin withered; Eden flowers again. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "032.64-pu02",
+      "line_number": 64,
+      "target_phrase": "Had I the power to paint how fell asleep",
+      "annotation_text": "Dante falls asleep during the hymn and wakes to find the procession gone and Beatrice seated by the tree. Sleep again marks a threshold he cannot cross awake; history's pageant will now unfold before him. Dante's literary judgements are moral judgements too: style reveals what a soul loved and how it loved.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.40"
+      ]
+    },
+    {
+      "id": "032.112-pu03",
+      "line_number": 112,
+      "target_phrase": "As I beheld the bird of Jove descend",
+      "annotation_text": "An eagle, the Roman Empire, swoops and strikes the chariot, then a fox, heresy, leaps in and is driven off. The allegory reviews Church history: persecution, heresy, and worse to come from within. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.64"
+      ]
+    },
+    {
+      "id": "032.124-pu04",
+      "line_number": 124,
+      "target_phrase": "Then by the way that it before had come",
+      "annotation_text": "The eagle sheds feathers over the chariot, Constantine's supposed donation of temporal power to the Church. Dante's verdict is famous: the gift corrupted both giver's intent and receiver, wedding altar to throne. Dante's politics are inseparable from his theology: a disordered city is a soul writ large, and its cure resembles purgation.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.88"
+      ]
+    },
+    {
+      "id": "032.130-pu05",
+      "line_number": 130,
+      "target_phrase": "Methought, then, that the earth did yawn between",
+      "annotation_text": "A dragon rises and tears the chariot's floor with its tail, schism splitting the Church, and the chariot sprouts seven heads. The pageant darkens into prophecy of a corrupt, monstrous ecclesiastical present. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.147"
+      ]
+    },
+    {
+      "id": "032.149-pu06",
+      "line_number": 149,
+      "target_phrase": "Seated upon it, there appeared to me",
+      "annotation_text": "A harlot, the corrupt papacy, sits on the chariot with a giant, France, who beats her and drags the chariot into the forest. Dante's allegory of the Avignon captivity ends the canto in political despair. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.85"
+      ]
+    }
+  ]
+}

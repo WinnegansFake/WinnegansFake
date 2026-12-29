@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 123,
+  "page_number": 123,
+  "title": "Line 962 — Help me, Will: the title",
+  "canto": 4,
+  "poem_line": "962",
+  "annotations": [
+    {
+      "id": "123.962-pf01",
+      "line_number": 962,
+      "target_phrase": "Shakespeare invoked",
+      "annotation_text": "Shade asks Will for a title and finds pale fire, the moon's stolen light in Timon of Athens. The cross-references around line 962 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "123.962-pf02",
+      "line_number": 962,
+      "target_phrase": "Timon source",
+      "annotation_text": "Kinbote owns only Conmal's Zemblan Timon, where the phrase vanished in translation. What looks like a digression from line 962 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "nabokovian-wordplay",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "123.962-pf03",
+      "line_number": 962,
+      "target_phrase": "Conmal's sonnet",
+      "annotation_text": "The uncle's defiant sonnet to a critic mirrors Kinbote's war with Shade's other readers. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 962 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "123.962-pf04",
+      "line_number": 962,
+      "target_phrase": "stolen light",
+      "annotation_text": "Pale fire is reflected fire, commentary shining by the poem, moon to Shade's sun. Placed against line 962, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "123.962-pf05",
+      "line_number": 962,
+      "target_phrase": "title irony",
+      "annotation_text": "Shade titles his poem about borrowed light, Kinbote embodies it without knowing. For readers tracking line 962, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "123.962-pf06",
+      "line_number": 962,
+      "target_phrase": "translation loss",
+      "annotation_text": "What translation loses is the novel's theme, Zemblan Timon missing its own key phrase. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 962.",
+      "categories": [
+        "nabokovian-wordplay",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

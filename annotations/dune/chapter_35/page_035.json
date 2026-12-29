@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 35,
+  "page_number": 35,
+  "unit_title": "Book II · Chapter 13 — Feyd's hundredth gladiator",
+  "annotations": [
+    {
+      "id": "035.01-dune205",
+      "line_number": 1,
+      "target_phrase": "hundredth gladiator",
+      "annotation_text": "Feyd celebrates his seventeenth birthday fighting his hundredth gladiator, succession theatre staged as sport for Giedi Prime's court. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.19-dune206",
+      "line_number": 19,
+      "target_phrase": "poison and paralysis word",
+      "annotation_text": "Feyd arranges poison and a secret paralysis word from Bene Gesserit conditioning, cheating as courtcraft; the captive's resistance nearly exposes the performance. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.37-dune207",
+      "line_number": 37,
+      "target_phrase": "undrugged Atreides captive",
+      "annotation_text": "The Atreides prisoner, undrugged through Hawat's quiet sabotage, nearly kills Feyd; the old Mentat's loyalty works even in enemy service. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.55-dune208",
+      "line_number": 55,
+      "target_phrase": "Fenrings watch",
+      "annotation_text": "Count and Lady Fenring observe for the Emperor, Imperial attention measuring the Harkonnen heir against a throne's anxieties. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.73-dune209",
+      "line_number": 73,
+      "target_phrase": "Margot to seduce Feyd",
+      "annotation_text": "Lady Margot prepares to seduce Feyd to preserve his genetic line for the Bene Gesserit, breeding programme maintenance conducted as adultery. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.91-dune210",
+      "line_number": 91,
+      "target_phrase": "arena as politics",
+      "annotation_text": "The arena manufactures Feyd's legend as surely as Missionaria manufactured Paul's; Herbert parallels the two heirs' myth-making machinery. Manufactured prophecy works because genuine need receives it. Legend is a technology, and Herbert shows both its makers and its costs. The detail rewards rereading once later chapters reveal its full weight in the design.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

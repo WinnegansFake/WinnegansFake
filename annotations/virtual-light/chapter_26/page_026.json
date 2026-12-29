@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 26,
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.01-vl151",
+      "line_number": 1,
+      "target_phrase": "Colored people",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Race, looking and being looked at, in a California sorted by enclave and Bridge. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, media and celebrity, colours everything that follows in the chapter.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "026.19-vl152",
+      "line_number": 19,
+      "target_phrase": "colored people",
+      "annotation_text": "The title, period language quoted from the street, forces race into a novel sometimes misread as post-racial. Gibson's California sorts by colour as efficiently as by income. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "026.37-vl153",
+      "line_number": 37,
+      "target_phrase": "sorted city",
+      "annotation_text": "Enclaves, Bridge and dead malls map race and class onto geography. The redevelopment plan would redraw that map for profit. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "026.55-vl154",
+      "line_number": 55,
+      "target_phrase": "eyes and insult",
+      "annotation_text": "The chapter's quoted insult about eyes turns looking into aggression. Who may look, and who is looked at, is the novel's surveillance theme at human scale. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "026.73-vl155",
+      "line_number": 73,
+      "target_phrase": "street vernacular",
+      "annotation_text": "Vernacular carries history, including its ugliness; Gibson does not sanitise the street he celebrates. The slang register includes the words that wound. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "street-tech-and-slang",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "026.91-vl156",
+      "line_number": 91,
+      "target_phrase": "policing race",
+      "annotation_text": "Private security polices the colour line as a property line. Rydell's former profession is implicated even as he defects from it. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "idoru:026.01"
+      ]
+    }
+  ]
+}

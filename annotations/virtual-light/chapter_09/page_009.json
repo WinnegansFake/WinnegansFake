@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.01-vl049",
+      "line_number": 1,
+      "target_phrase": "When diplomacy fails",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Negotiation gives way to coercion as the interested parties close on Chevette and the glasses. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "009.19-vl050",
+      "line_number": 19,
+      "target_phrase": "coercion as policy",
+      "annotation_text": "When buying or bargaining fails, the scheme's owners escalate to enforcers and corrupt police. The chapter title is the novel's political science in four words. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "009.37-vl051",
+      "line_number": 37,
+      "target_phrase": "Loveless at work",
+      "annotation_text": "Loveless's violence is procedural, a professional applying pressure until the object surfaces. Gibson refuses him glamour; he is what corporate power looks like without intermediaries. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "009.55-vl052",
+      "line_number": 55,
+      "target_phrase": "Bridge networks",
+      "annotation_text": "Chevette's defence is social, friends, hiding places and local knowledge no outsider can map. The Bridge's informality is a security system in itself. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "009.73-vl053",
+      "line_number": 73,
+      "target_phrase": "being findable",
+      "annotation_text": "To be pursued in Gibson is to be legible, in records, images and other people's data. Chevette's safety lies in the Bridge's undocumented interstices. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "009.91-vl054",
+      "line_number": 91,
+      "target_phrase": "threatened body",
+      "annotation_text": "Threats make the body the final collateral in every data dispute. The trilogy repeatedly returns abstract information politics to flesh that can be hurt. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01",
+        "count-zero:001.01"
+      ]
+    }
+  ]
+}

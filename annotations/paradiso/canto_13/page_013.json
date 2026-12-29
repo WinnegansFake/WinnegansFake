@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.01-pa01",
+      "line_number": 1,
+      "target_phrase": "Let him imagine, who would well conceive",
+      "annotation_text": "Dante asks the reader to imagine fifteen bright stars forming two crowns like Ariadne's, to picture the Sun's choir. The invitation confesses inadequacy while recruiting the reader's imagination as co-author of heaven. Dante's astronomy is exact by his century's lights, and he expects the reader to follow the spheres as real places.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.70"
+      ]
+    },
+    {
+      "id": "013.26-pa02",
+      "line_number": 26,
+      "target_phrase": "But in the divine nature Persons three",
+      "annotation_text": "The crowns sing not of Bacchus or Apollo but of the three Persons in one divine nature, and of the divine and human in one person. Heaven's music is doctrine itself; the theologians' choir performs the Trinity it spent earthly lives defining.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.130",
+        "013.86"
+      ]
+    },
+    {
+      "id": "013.37-pa03",
+      "line_number": 37,
+      "target_phrase": "Into that bosom, thou believest, whence",
+      "annotation_text": "Adam and Christ, directly created by God, received the fullest imprint of human nature; Solomon's wisdom is of another order. Dante's Christology and anthropology are woven into the crown's apparent contradiction. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.28"
+      ]
+    },
+    {
+      "id": "013.52-pa04",
+      "line_number": 52,
+      "target_phrase": "That which can die, and that which dieth not",
+      "annotation_text": "All created things bear the imprint of the Trinity's ideas, shining more or less as wax takes a seal. Thomas's metaphysics grounds the cantica's light imagery: beings are luminous in proportion to their form. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.50"
+      ]
+    },
+    {
+      "id": "013.94-pa05",
+      "line_number": 94,
+      "target_phrase": "I’ve not so spoken that thou canst not see",
+      "annotation_text": "Thomas clarifies Solomon asked for wisdom to rule, kingly prudence, not omniscience; no one surpasses him in that gift. Dante learns to distinguish kinds of excellence, a lesson against hasty judgement of persons. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.67"
+      ]
+    },
+    {
+      "id": "013.112-pa06",
+      "line_number": 112,
+      "target_phrase": "And lead shall this be always to thy feet",
+      "annotation_text": "Thomas warns Dante not to judge like one counting ears in a field before harvest, since opinion often errs. The Sun's heaven teaches intellectual humility: even theologians must qualify their superlatives. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.109"
+      ]
+    }
+  ]
+}

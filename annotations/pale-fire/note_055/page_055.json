@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 55,
+  "title": "Lines 376-377 — English Lit",
+  "canto": 2,
+  "page_number": 55,
+  "annotations": [
+    {
+      "id": "055.376-pf01",
+      "line_number": 376,
+      "target_phrase": "English Lit",
+      "annotation_text": "Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. Shade satirises academic judgement that canonises one poet and patronises another. The governing motif is faculty against editor. Wordplay is Nabokov's signature and trap, delighting in names and reversals while asking whether verbal coincidence can bear metaphysical weight.",
+      "categories": [
+        "doubles-and-mirrors",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Chupin, 'The Poetics of re-reading in Nabokov's Pale Fire and Barthes' S/Z', Postgraduate English 8 (2003)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "055.376-pf02",
+      "line_number": 376,
+      "target_phrase": "department head",
+      "annotation_text": "Shade satirises academic judgement that canonises one poet and patronises another. Kinbote's handling is revealing: Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. Read as commentary, it shows Kinbote converting a local detail into the Zemblan romance he needed Shade to write, whether or not the poem cooperates.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "055.376-pf03",
+      "line_number": 376,
+      "target_phrase": "Paul H.",
+      "annotation_text": "The motif of faculty against editor organises this note. Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. That expansion should not eclipse Shade's line, where Shade satirises academic judgement that canonises one poet and patronises another. Read against the poem, the note clarifies by contrast: Shade's concern stays human and particular, while the gloss keeps escaping toward exile, kingship and pursuit.",
+      "categories": [
+        "botany-and-nature",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "055.376-pf04",
+      "line_number": 376,
+      "target_phrase": "migraine concert",
+      "annotation_text": "A reader coming from the poem meets a swerve: Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. Yet the swerve is the novel's method, and faculty against editor links the two texts. The mirror structure matters here, because doubles, reflections and impersonators let Nabokov test which self is original and which is only a surface that answers back.",
+      "categories": [
+        "chess-and-games",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "055.376-pf05",
+      "line_number": 376,
+      "target_phrase": "faculty letter",
+      "annotation_text": "Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. Set beside it, Shade's purpose looks plainer and sadder: Shade satirises academic judgement that canonises one poet and patronises another. Nabokov lets both accounts stand, neither quite cancelling the other. Death is the pressure under the detail, since Shade writes after Hazel's loss and before his own murder, while Kinbote keeps translating mortality into plot.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "055.376-pf06",
+      "line_number": 376,
+      "target_phrase": "academic judgement",
+      "annotation_text": "For orientation: Shade satirises academic judgement that canonises one poet and patronises another. Kinbote answers with a story of his own, since Kinbote prefers a draft naming the department head, identifies Paul H., recalls leaving a concert with migraine, and quotes the faculty letter calling him deranged. The friction around faculty against editor is where Pale Fire lives. Nature is never mere backdrop in Shade; birds, trees, insects and weather carry memory, whereas Kinbote treats them as coded messages addressed to himself.",
+      "categories": [
+        "botany-and-nature",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

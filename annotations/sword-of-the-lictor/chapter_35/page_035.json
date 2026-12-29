@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 35,
+  "page_number": 35,
+  "annotations": [
+    {
+      "id": "035.01-sotl205",
+      "line_number": 1,
+      "target_phrase": "The Signal",
+      "annotation_text": "The signal for the islanders' assault coordinates boats, castle, and Severian's position inside the tower. Wolfe's climaxes are engineered like sieges, signals and timings, even when their meanings are metaphysical. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "035.16-sotl206",
+      "line_number": 16,
+      "target_phrase": "the assault begins",
+      "annotation_text": "The lake people storm the castle while Severian hunts Baldanders through the tower. Private duel and public rising interlock, Wolfe's characteristic scale-shift: a people's liberation decided by two men on a wall. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "035.31-sotl207",
+      "line_number": 31,
+      "target_phrase": "Severian in the tower",
+      "annotation_text": "Moving through the pele tower, Severian passes the evidence of Baldanders's science and appetites. The torturer recognizes a fellow professional of pain and is revolted, a judgment his own history complicates past his ability to state. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "035.46-sotl208",
+      "line_number": 46,
+      "target_phrase": "the child in the chamber",
+      "annotation_text": "A child kept in Baldanders's bedchamber recalls little Severian and the castle's taken islanders at once. Wolfe plants the detail without emphasis, trusting the reader to feel the giant's monstrosity more than any denunciation. Identity in Wolfe is transferable, edible, and survivable, and this episode is one station in that unsettling argument about the self.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "035.61-sotl209",
+      "line_number": 61,
+      "target_phrase": "Talos in the fight",
+      "annotation_text": "Talos, the created man, fights for his maker with a loyalty Severian cannot match to any master. The homunculus's devotion asks what Severian owes the guild, the Pelerines, or the powers kneeling to him. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "035.76-sotl210",
+      "line_number": 76,
+      "target_phrase": "signals and meanings",
+      "annotation_text": "A signal is a sign agreed in advance, unlike omens, which Severian reads after the fact. Wolfe contrasts human coordination with cosmic indication, and Severian stands between the two systems, fluent in neither. Wolfe's unreliable narration is not lying but framing, selection, and emphasis, which makes it harder, not easier, to correct for.",
+      "categories": [
+        "unreliable-narration",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ]
+}

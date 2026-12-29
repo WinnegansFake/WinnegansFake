@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 39,
+  "page_number": 39,
+  "annotations": [
+    {
+      "id": "039.01-vl229",
+      "line_number": 1,
+      "target_phrase": "Celebration on a gray day",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Coda: Yamazaki attached to the Bridge, Sammy alive, and a gray-day celebration rather than a triumph. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, pattern and data, colours everything that follows in the chapter.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "039.19-vl230",
+      "line_number": 19,
+      "target_phrase": "gray day",
+      "annotation_text": "The muted coda refuses utopia; the Bridge endures, unredeemed and uncleared. Gibson's victories are survivals, not transformations. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "039.37-vl231",
+      "line_number": 37,
+      "target_phrase": "Sammy alive",
+      "annotation_text": "Sammy's survival returns the presumed-dead body to the community, Gibson's mercy after the fall. The carnival of souls loses a member. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "039.55-vl232",
+      "line_number": 55,
+      "target_phrase": "after the spectacle",
+      "annotation_text": "When cameras leave, life resumes at Bridge scale, cooking, mending, celebrating. The novel ends by valuing the unrecorded. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "039.73-vl233",
+      "line_number": 73,
+      "target_phrase": "scheme exposed",
+      "annotation_text": "Exposure, not destruction, defeats the redevelopment scheme; its principals retreat from visibility. Power's fear of light is the fugitives' only reliable weapon. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "039.91-vl234",
+      "line_number": 91,
+      "target_phrase": "pattern completed",
+      "annotation_text": "Rydell and Chevette's pooled knowledge, the Republic's hack and the lawyer's forum complete the pattern. Idoru will ask what such completion costs the pattern-reader. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01",
+        "count-zero:001.01"
+      ]
+    }
+  ]
+}

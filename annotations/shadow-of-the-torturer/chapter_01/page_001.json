@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-sott001",
+      "line_number": 1,
+      "target_phrase": "Resurrection and Death",
+      "annotation_text": "The opening title yokes rising and dying before Severian understands either; necropolis, river and rebel fight all foreshadow returns from death that will define his journey north. Religion on Urth survives as orders, relics and awaited renewal; the New Sun is doctrine, astronomy and hope in one phrase.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.16-sott002",
+      "line_number": 16,
+      "target_phrase": "the necropolis shortcut",
+      "annotation_text": "Apprentices cut through Nessus's city of the dead, where monumental tombs dwarf the living Commonwealth and show a civilisation curating ancestors it can no longer equal. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.31-sott003",
+      "line_number": 31,
+      "target_phrase": "Vodalus in the necropolis",
+      "annotation_text": "Severian instinctively aids the rebel Vodalus against volunteer guards, a loyalty chosen before ideology; the guild boy discovers another allegiance competing with his masters. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.46-sott004",
+      "line_number": 46,
+      "target_phrase": "Thea with Vodalus",
+      "annotation_text": "The heart-shaped-faced woman beside Vodalus is Thea, later revealed as Thecla's half-sister, linking erotic fascination, rebellion and the prisoner who will undo Severian. Thecla, Dorcas, Agia and Jolenta each expose a different failure in Severian's seeing, and a different form of agency under constraint.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.61-sott005",
+      "line_number": 61,
+      "target_phrase": "the gold chrisos",
+      "annotation_text": "A chrisos is a gold coin; Vodalus's payment becomes a talisman Severian hides and rereads, its value less monetary than initiatory, marking a secret second life. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "001.76-sott006",
+      "line_number": 76,
+      "target_phrase": "apprentice torturers returning late",
+      "annotation_text": "Drotte, Roche, Eata and Severian are boys raised inside an institution of pain, yet their curfew-breaking swim and panic feel like schoolboy adventure darkened by setting. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

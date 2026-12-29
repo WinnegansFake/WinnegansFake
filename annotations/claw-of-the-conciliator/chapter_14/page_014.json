@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.01-cotc079",
+      "line_number": 1,
+      "target_phrase": "The Antechamber",
+      "annotation_text": "An antechamber is a waiting room; this one holds prisoners for generations, bureaucracy's waiting perfected into a life sentence without trial. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.16-cotc080",
+      "line_number": 16,
+      "target_phrase": "prisoners kept indefinitely",
+      "annotation_text": "People forgotten by the court live and age in the antechamber; Commonwealth power's cruellest form is not torture but administrative oblivion. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.31-cotc081",
+      "line_number": 31,
+      "target_phrase": "Jonas weakened in the night",
+      "annotation_text": "Jonas declines in confinement, his hidden mechanisms failing; Severian's care for him reverses their road partnership. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.46-cotc082",
+      "line_number": 46,
+      "target_phrase": "Claw heals Jonas",
+      "annotation_text": "The relic heals Jonas's wound in the cell; miracle among forgotten prisoners, unnoticed by the court that imprisoned them, is Wolfe's ecclesiology. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.61-cotc083",
+      "line_number": 61,
+      "target_phrase": "unknown horror in the dark",
+      "annotation_text": "Something stalks the antechamber by night, feeding or whipping; palace architecture shelters predators, engineered or alien, beneath court ceremony. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.76-cotc084",
+      "line_number": 76,
+      "target_phrase": "pass phrase remembered",
+      "annotation_text": "Thecla's memory supplies a phrase opening a secret door; alzabo knowledge proves practical, the dead woman guiding escape from her own court's prison. Memory here is not storage but authorship: what Severian retains, repeats or withholds shapes the man he presents to posterity. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-sott031",
+      "line_number": 1,
+      "target_phrase": "The Master of the Curators",
+      "annotation_text": "Master Ultan heads another guild of keepers, mirroring Palaemon and Gurloes; Severian's education widens from inflicting pain to handling books he is not trained to judge. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.16-sott032",
+      "line_number": 16,
+      "target_phrase": "blind Master Ultan",
+      "annotation_text": "Ultan cannot read the message brought to him, yet rules a library; Wolfe pairs blindness with authority, as with prophets and rulers whose sight works otherwise. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.31-sott033",
+      "line_number": 31,
+      "target_phrase": "the Book of Gold",
+      "annotation_text": "Ultan's tale of a child inducted by finding and reading a golden book is a vocation myth, echoing Severian's own accidental election by coin, sword and Claw. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.46-sott034",
+      "line_number": 46,
+      "target_phrase": "Cyby the apprentice",
+      "annotation_text": "Cyby reads for his master and fetches volumes, a small mirror of Severian's service; apprentices everywhere mediate between old masters and dangerous knowledge. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.61-sott035",
+      "line_number": 61,
+      "target_phrase": "Wonders of Urth and Sky",
+      "annotation_text": "One borrowed volume will feed Severian's cosmology for years; its title promises a universe still legible, even as Urth's sun dims and starflight recedes into legend. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.76-sott036",
+      "line_number": 76,
+      "target_phrase": "four books for a prisoner",
+      "annotation_text": "Books requested for Thecla enter as courtesy to a high-born client; reading will become the medium of intimacy, philosophy and betrayal between prisoner and torturer. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

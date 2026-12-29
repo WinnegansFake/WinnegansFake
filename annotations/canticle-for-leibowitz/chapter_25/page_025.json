@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 25,
+  "part": "Fiat Voluntas Tua",
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-cfl145",
+      "line_number": 1,
+      "target_phrase": "press conference denials",
+      "annotation_text": "Officials deny the destruction of a city and the approach of war in language Zerchi recognizes as liturgy of another kind, formulaic and unbelieved. Miller's media satire is brief and exact: the state that cannot prevent catastrophe can still manage its announcement. Deterrence has become public relations with arsenals.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.61"
+      ]
+    },
+    {
+      "id": "025.16-cfl146",
+      "line_number": 16,
+      "target_phrase": "Brother Joshua chosen",
+      "annotation_text": "Zerchi selects the novice Joshua to lead the off-world mission, a new Joshua to lead a new exodus, though this promised land is another star. Joshua's reluctance and obedience echo Francis's, completing the novel's pattern of unlikely custodians. The archive will travel as it began, in the hands of a junior monk.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.76"
+      ]
+    },
+    {
+      "id": "025.31-cfl147",
+      "line_number": 31,
+      "target_phrase": "quo peregrinatur grex",
+      "annotation_text": "'Where the flock wanders, the shepherd goes with it' is the principle behind sending bishops and monks with the colonists. The Church refuses to save only its books; it sends its people, children included, into exile. Preservation finally becomes pastoral rather than archival, the lesson twelve centuries were needed to teach.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.31"
+      ]
+    },
+    {
+      "id": "025.46-cfl148",
+      "line_number": 46,
+      "target_phrase": "Grales at the Maundy laving",
+      "annotation_text": "Mrs Grales presents Rachel at the foot-washing rite, where clergy wash the poor in memory of Christ washing the disciples' feet. The Mandatum of Francis's century returns as Zerchi's test: charity toward the least presentable person in the room. Miller's sacraments keep arriving attached to inconvenient bodies.",
+      "categories": [
+        "mutation-and-pope-children",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "025.61-cfl149",
+      "line_number": 61,
+      "target_phrase": "Latzar shemi",
+      "annotation_text": "'My name is Lazarus,' in Hebrew, identifies the ancient wanderer still haunting the abbey's edge in the space age. Benjamin has outlived the renaissance he warned against and the empire that ignored him. His persistence is the novel's longest thread, a single witness stitching eighteen centuries of repeated choice.",
+      "categories": [
+        "wandering-jew-figure",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "025.76-cfl150",
+      "line_number": 76,
+      "target_phrase": "Alpha Centauri plan",
+      "annotation_text": "The colonies around other stars offer the Church a refuge no earthly desert can now provide. Miller's exodus is technological, dependent on the very science that built the bombs. He refuses the purity of rejecting the machine; the starship and the missile are cousins, and only the cargo distinguishes them.",
+      "categories": [
+        "science-and-faith",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

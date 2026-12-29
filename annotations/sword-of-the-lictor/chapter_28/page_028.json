@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-sotl163",
+      "line_number": 1,
+      "target_phrase": "hetman",
+      "annotation_text": "Hetman, a Cossack leader's title borrowed into Urth's lexicon, names the lake village chief who receives Severian. Wolfe's word-hoard again supplies a whole political order in one archaism: armed villagers, a strongman, and obligations of hospitality. The term rewards dictionary work, as Wolfe intended, since his archaisms are precise rather than merely atmospheric in their application.",
+      "categories": [
+        "archaic-lexicon",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.16-sotl164",
+      "line_number": 16,
+      "target_phrase": "Lake Diuturna",
+      "annotation_text": "Lake Diuturna, vast as a sea, is the volume's final landscape, its islanders enslaved by the castle on its shore. Water that raised Dorcas and drowned cities here conceals Baldanders, and Severian's journey ends, for now, at its edge. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.31-sotl165",
+      "line_number": 31,
+      "target_phrase": "the hetman's hospitality",
+      "annotation_text": "The chief's dinner is a trap: Severian is drugged and imprisoned, and the Claw sent to the castle. Wolfe's hospitality motif turns predatory, as the widow's house did, teaching that every table on Urth may be an altar or a snare. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.46-sotl166",
+      "line_number": 46,
+      "target_phrase": "the castle across the water",
+      "annotation_text": "The castle dominating the lake is a new Vincula, a fortress extracting obedience from islanders. Severian, who ran a prison, now faces one from outside, and his sympathies complete their migration from keeper to kept. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.61-sotl167",
+      "line_number": 61,
+      "target_phrase": "Severian drugged",
+      "annotation_text": "Drugged and bound, Severian narrates from helplessness, and the memoir's control frays. Wolfe periodically disables his narrator to show the man beneath the telling: frightened, fallible, and dependent on rescuers he would not have chosen. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.76-sotl168",
+      "line_number": 76,
+      "target_phrase": "the Claw taken",
+      "annotation_text": "Losing the Claw to the castle separates Severian from his errand and his supposed power at once. What he does without the relic, in the bailey and on the wall, tests whether the marvels were the stone's or his own. The Conciliator's faith, and the Pelerines who guard its relics, supply the sacred frame Severian inhabits without ever fully professing it.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    }
+  ]
+}

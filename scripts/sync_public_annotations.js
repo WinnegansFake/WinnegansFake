@@ -102,6 +102,10 @@ function syncAnnotations() {
                 chapter: content.chapter !== undefined ? content.chapter : undefined,
                 canto: content.canto !== undefined ? content.canto : undefined,
                 book: content.book !== undefined ? content.book : undefined,
+                section: content.section !== undefined ? content.section : undefined,
+                note: content.note !== undefined ? content.note : undefined,
+                title: content.title || content.unit_title || undefined,
+                poemLine: content.poem_line !== undefined ? content.poem_line : undefined,
                 lemma,
                 quote: ann.quote || lemma,
                 gloss,
@@ -145,6 +149,24 @@ function syncAnnotations() {
     inferno: 34, // canto = page unit
     'count-zero': 36, // chapter = page unit
     'mona-lisa-overdrive': 45, // chapter = page unit
+    'purgatorio': 33, // canto = page unit
+    'paradiso': 33, // canto = page unit
+    'virtual-light': 39, // chapter = page unit
+    'idoru': 46, // chapter = page unit
+    'all-tomorrows-parties': 73, // chapter = page unit
+    'odyssey': 24, // book = page unit
+    'moby-dick': 137, // chapter = page unit
+    'waste-land': 5, // section = page unit
+    'gravitys-rainbow': 73, // episode = page unit
+    'infinite-jest': 192, // section = page unit
+    'pale-fire': 129, // note = page unit
+    'house-of-leaves': 39, // chapter = page unit
+    'dune': 48, // chapter = page unit
+    'shadow-of-the-torturer': 35, // chapter = page unit
+    'claw-of-the-conciliator': 31, // chapter = page unit
+    'sword-of-the-lictor': 38, // chapter = page unit
+    'citadel-of-the-autarch': 38, // chapter = page unit
+    'canticle-for-leibowitz': 30, // chapter = page unit
   };
 
   for (const [wId, total] of Object.entries(canonicalTotals)) {
@@ -202,7 +224,7 @@ function syncAnnotations() {
             coverageMatrix.pages[workId].push({
               page: pageNum,
               book: content.book || content.part,
-              chapter: content.chapter || content.episode || content.canto,
+              chapter: content.chapter ?? content.episode ?? content.canto ?? content.section ?? content.note ?? content.book,
               count,
               density,
               annotatedLines: Array.from(lines).sort((a,b) => a-b),
@@ -243,19 +265,13 @@ function syncAnnotations() {
   const indexDest = path.join(REPO_ROOT, 'web', 'public', 'search_index.json');
   fs.writeFileSync(indexDest, JSON.stringify(searchIndex), 'utf8');
 
-  const fwIndex = searchIndex.filter((item) => item.work === 'finneganswake');
-  const ulyssesIndex = searchIndex.filter((item) => item.work === 'ulysses');
-  const nmIndex = searchIndex.filter((item) => item.work === 'neuromancer');
-  const infernoIndex = searchIndex.filter((item) => item.work === 'inferno');
-  const countZeroIndex = searchIndex.filter((item) => item.work === 'count-zero');
-  const monaLisaIndex = searchIndex.filter((item) => item.work === 'mona-lisa-overdrive');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_finneganswake.json'), JSON.stringify(fwIndex), 'utf8');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_ulysses.json'), JSON.stringify(ulyssesIndex), 'utf8');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_neuromancer.json'), JSON.stringify(nmIndex), 'utf8');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_inferno.json'), JSON.stringify(infernoIndex), 'utf8');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_count-zero.json'), JSON.stringify(countZeroIndex), 'utf8');
-  fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', 'search_index_mona-lisa-overdrive.json'), JSON.stringify(monaLisaIndex), 'utf8');
-  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (FW: ${fwIndex.length}, Ulysses: ${ulyssesIndex.length}, Neuromancer: ${nmIndex.length}, Inferno: ${infernoIndex.length}, Count Zero: ${countZeroIndex.length}, Mona Lisa Overdrive: ${monaLisaIndex.length})`);
+  const perWorkCounts = {};
+  for (const wId of Object.keys(canonicalTotals)) {
+    const items = searchIndex.filter((item) => item.work === wId);
+    perWorkCounts[wId] = items.length;
+    fs.writeFileSync(path.join(REPO_ROOT, 'web', 'public', `search_index_${wId}.json`), JSON.stringify(items), 'utf8');
+  }
+  console.log(`✅ Built search index with ${searchIndex.length} annotations at web/public/search_index.json (${Object.entries(perWorkCounts).map(([k, v]) => `${k}: ${v}`).join(', ')})`);
 
   // Write works.json catalog
   let allWorks = [];
@@ -273,6 +289,24 @@ function syncAnnotations() {
       { id: 'inferno', title: "Dante's Inferno", totalPages: 34 },
       { id: 'count-zero', title: 'Count Zero', totalPages: 36 },
       { id: 'mona-lisa-overdrive', title: 'Mona Lisa Overdrive', totalPages: 45 },
+      { id: 'purgatorio', title: "Dante's Purgatorio", totalPages: 33 },
+      { id: 'paradiso', title: "Dante's Paradiso", totalPages: 33 },
+      { id: 'virtual-light', title: "Virtual Light", totalPages: 39 },
+      { id: 'idoru', title: "Idoru", totalPages: 46 },
+      { id: 'all-tomorrows-parties', title: "All Tomorrow's Parties", totalPages: 73 },
+      { id: 'odyssey', title: "The Odyssey", totalPages: 24 },
+      { id: 'moby-dick', title: "Moby-Dick; or, The Whale", totalPages: 136 },
+      { id: 'waste-land', title: "The Waste Land", totalPages: 5 },
+      { id: 'gravitys-rainbow', title: "Gravity's Rainbow", totalPages: 73 },
+      { id: 'infinite-jest', title: "Infinite Jest", totalPages: 192 },
+      { id: 'pale-fire', title: "Pale Fire", totalPages: 129 },
+      { id: 'house-of-leaves', title: "House of Leaves", totalPages: 39 },
+      { id: 'dune', title: "Dune", totalPages: 48 },
+      { id: 'shadow-of-the-torturer', title: "The Shadow of the Torturer", totalPages: 35 },
+      { id: 'claw-of-the-conciliator', title: "The Claw of the Conciliator", totalPages: 31 },
+      { id: 'sword-of-the-lictor', title: "The Sword of the Lictor", totalPages: 38 },
+      { id: 'citadel-of-the-autarch', title: "The Citadel of the Autarch", totalPages: 38 },
+      { id: 'canticle-for-leibowitz', title: "A Canticle for Leibowitz", totalPages: 30 },
     ];
   }
 

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.01-sott073",
+      "line_number": 1,
+      "target_phrase": "The Lictor of Thrax",
+      "annotation_text": "A lictor was a Roman magistrate's attendant bearing rods and axe; the title translates Severian's exile post into classical office, executioner as civic functionary. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.16-sott074",
+      "line_number": 16,
+      "target_phrase": "ten days imprisoned",
+      "annotation_text": "Severian expects death for aiding Thecla, but the guild cannot kill him without judicial order; law restrains even torturers, and reputation restrains them more. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.31-sott075",
+      "line_number": 31,
+      "target_phrase": "exile to Thrax",
+      "annotation_text": "Thrax, City of Windowless Rooms, lies north toward war; banishment becomes pilgrimage, mapping the tetralogy's journey from Nessus through House Absolute to the front. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.46-sott076",
+      "line_number": 46,
+      "target_phrase": "carnifex requested",
+      "annotation_text": "Carnifex, Latin for executioner or butcher, is the word Wolfe's translation conceit prefers; real archaic terms make the far future feel excavated, not coined. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.61-sott077",
+      "line_number": 61,
+      "target_phrase": "Archon Abdiesus",
+      "annotation_text": "Thrax's archon has requested someone universally hated and feared; cities outsource moral pollution to a guildsman whose cloak absorbs public disgust. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "013.76-sott078",
+      "line_number": 76,
+      "target_phrase": "the coin bought his life",
+      "annotation_text": "Severian retrospectively credits Vodalus's coin with causing Thecla's death and his survival; such causal chains are the narrator's theology of contingency, not proven fact. Severian protests his memory and honesty too often for comfort; Wolfe's unreliable narration works by omission, emphasis and retrospective pattern-making.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

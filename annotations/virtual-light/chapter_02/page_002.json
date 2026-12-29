@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-vl007",
+      "line_number": 1,
+      "target_phrase": "Cruising with gunhead",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Berry Rydell in Los Angeles: ex-police, IntenSecure guard, and reluctant television celebrity from Cops in Trouble. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, media and celebrity, colours everything that follows in the chapter.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "002.19-vl008",
+      "line_number": 19,
+      "target_phrase": "Berry Rydell",
+      "annotation_text": "Rydell is Gibson's most sympathetic operative, a Tennessee policeman ruined by a televised shooting and remade as private security. His decency, not his competence, is what the plot will test. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "002.37-vl009",
+      "line_number": 37,
+      "target_phrase": "Cops in Trouble",
+      "annotation_text": "The reality show that made Rydell famous turns policing into entertainment and his worst moment into a rerun. It anticipates Idoru's Slitscan, where celebrity scandal is an industry with researchers. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "002.55-vl010",
+      "line_number": 55,
+      "target_phrase": "IntenSecure",
+      "annotation_text": "Private security has absorbed the functions of police, guarding enclaves for subscribers. Rydell's employer embodies the privatised order the Bridge community exists outside of. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "002.73-vl011",
+      "line_number": 73,
+      "target_phrase": "Sublett",
+      "annotation_text": "Sublett, Rydell's partner, is a refugee from a video-religion trailer sect, television absorbed as theology. Gibson's comic grotesques carry the novel's media critique in miniature. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it.",
+      "categories": [
+        "street-tech-and-slang",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "002.91-vl012",
+      "line_number": 91,
+      "target_phrase": "Los Angeles enclaves",
+      "annotation_text": "Guarded residential enclaves sort Los Angeles by subscription, walls replacing municipal geography. The city anticipates the Bridge's inverse: enclosure by wealth rather than by abandonment. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01",
+        "idoru:026.01"
+      ]
+    }
+  ]
+}

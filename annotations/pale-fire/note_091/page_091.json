@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 91,
+  "page_number": 91,
+  "title": "Line 682 — Sybil's portrait",
+  "canto": 3,
+  "poem_line": "682",
+  "annotations": [
+    {
+      "id": "091.682-pf01",
+      "line_number": 682,
+      "target_phrase": "missing portrait",
+      "annotation_text": "Kinbote never saw Sybil's portrait in the house, a small absence he inflates into significance. For readers tracking line 682, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "091.682-pf02",
+      "line_number": 682,
+      "target_phrase": "Sybil's presence",
+      "annotation_text": "Sybil needs no portrait; she is the poem's addressee and the household's ruling intelligence. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 682.",
+      "categories": [
+        "shade-and-poem",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "091.682-pf03",
+      "line_number": 682,
+      "target_phrase": "Kinbote excluded",
+      "annotation_text": "Rooms he was not invited into fuel his speculation, the neighbour pressing against glass. The cross-references around line 682 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "091.682-pf04",
+      "line_number": 682,
+      "target_phrase": "images and doubles",
+      "annotation_text": "Portraits, reflections and waxwings form the novel's image-system of selves and substitutes. What looks like a digression from line 682 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "doubles-and-mirrors",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "091.682-pf05",
+      "line_number": 682,
+      "target_phrase": "domestic detail",
+      "annotation_text": "A missing picture is the kind of fact commentary should note, before Kinbote wanders off. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 682 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "091.682-pf06",
+      "line_number": 682,
+      "target_phrase": "jealousy of Sybil",
+      "annotation_text": "His scrutiny of Sybil's place in the house measures his wish to occupy it. Placed against line 682, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

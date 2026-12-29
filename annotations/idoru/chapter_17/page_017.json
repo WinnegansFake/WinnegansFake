@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-ido097",
+      "line_number": 1,
+      "target_phrase": "The Walls of Fame",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Fame's architecture: posters, archives and the fan's wall as shrine and database. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "017.19-ido098",
+      "line_number": 19,
+      "target_phrase": "walls of fame",
+      "annotation_text": "Chia's bedroom wall, a laser blowup of Lo Rez Skyline's cover, is shrine and archive together. Fame lives on walls before it lives in data. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "017.37-ido099",
+      "line_number": 37,
+      "target_phrase": "archival material",
+      "annotation_text": "Chia's collection, lunch boxes, lithographs, first pressings, is fan scholarship in objects. Gibson respects collecting as knowledge practice. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "017.55-ido100",
+      "line_number": 55,
+      "target_phrase": "the wall and the bed",
+      "annotation_text": "The poster's placement over the bed makes celebrity intimate, watched while sleeping. Idoru desire is domestic before it is public. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "017.73-ido101",
+      "line_number": 73,
+      "target_phrase": "cover as data",
+      "annotation_text": "Album covers, track listings and release dates are the fan's dataset, pattern material. Chia reads Lo/Rez as Laney reads Rez, with love instead of a drug. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "017.91-ido102",
+      "line_number": 91,
+      "target_phrase": "images of Rei",
+      "annotation_text": "Rei Toei exists as image before anything else, walls and screens her native habitat. The idoru is what walls of fame finally produce when they learn to answer back. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

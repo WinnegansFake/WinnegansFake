@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 47,
+  "page_number": 47,
+  "unit_title": "Book III · Chapter 10 — Alia kills the Baron",
+  "annotations": [
+    {
+      "id": "047.01-dune277",
+      "line_number": 1,
+      "target_phrase": "Shaddam berates the Baron",
+      "annotation_text": "Emperor Shaddam IV berates the Baron for losing Arrakis, Imperial dignity performing blame while Fremen assault dismantles its foundations. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.19-dune278",
+      "line_number": 19,
+      "target_phrase": "Alia terrifies Mohiam",
+      "annotation_text": "Alia, who allowed her capture, terrifies Mohiam with ancestral awareness; the Bene Gesserit meet their abomination and recognise their own work. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.37-dune279",
+      "line_number": 37,
+      "target_phrase": "Baron seizes Alia",
+      "annotation_text": "As the stronghold collapses the Baron grabs the child, hostage logic in a falling palace; he has seized the one prisoner armed against him. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.55-dune280",
+      "line_number": 55,
+      "target_phrase": "Atreides gom jabbar",
+      "annotation_text": "Alia kills her grandfather with a poisoned needle she calls the Atreides gom jabbar, the test instrument become execution weapon across three generations. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.73-dune281",
+      "line_number": 73,
+      "target_phrase": "Emperor retreats",
+      "annotation_text": "Shaddam retreats with Irulan, Mohiam, and Guild representatives, sovereignty reduced to a party of hostages awaiting Paul's terms. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.91-dune282",
+      "line_number": 91,
+      "target_phrase": "Irulan watches",
+      "annotation_text": "Princess Irulan witnesses the fall she will later write as history; the epigraphs' author is inside the events, marrying the man she chronicles. Irulan writes after the fact, so each epigraph legitimises what the chapter has not yet done. The frame historian marries her subject; her histories are a settlement, not a record.",
+      "categories": [
+        "epigraphs-irulan-histories"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    }
+  ],
+  "book": "Book III · The Prophet"
+}

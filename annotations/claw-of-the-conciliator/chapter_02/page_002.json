@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-cotc007",
+      "line_number": 1,
+      "target_phrase": "The Man in the Dark",
+      "annotation_text": "The title points to hidden men: green prisoner, Jonas, Severian himself; darkness in Claw is where true natures wait to be recognised. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.16-cotc008",
+      "line_number": 16,
+      "target_phrase": "Morwenna's face in memory",
+      "annotation_text": "Morwenna, bleeding and silenced, haunts Severian's dreams before her execution is fully told; memory arranges guilt out of chronological order. Severian's claimed perfect recall makes every such moment evidence, yet the older narrator's selection of it is itself an interpretation readers must test. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.31-cotc009",
+      "line_number": 31,
+      "target_phrase": "waking at the inn",
+      "annotation_text": "Severian wakes clutching the Claw in a room that feels disarranged; disorientation may be dream, time-slip or narrator's admission that waking itself is unstable. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.46-cotc010",
+      "line_number": 46,
+      "target_phrase": "Stachys and the child",
+      "annotation_text": "Morwenna's husband and child make the condemned a family, not a case; Wolfe forces the carnifex, and reader, to see execution's domestic wreckage. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.61-cotc011",
+      "line_number": 61,
+      "target_phrase": "searching the fair for Agia",
+      "annotation_text": "Severian hunts Agia through fair crowds and finds a sideshow instead; desire's quest keeps delivering substitutes, as with false Thecla and Jolenta. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.76-cotc012",
+      "line_number": 76,
+      "target_phrase": "saltus as leap",
+      "annotation_text": "Saltus is Latin for a leap or wooded pass; Wolfe's place-names carry classical echoes, a village named for jumping between Nessus and the wild north. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

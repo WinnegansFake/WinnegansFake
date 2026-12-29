@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 30,
+  "page_number": 30,
+  "unit_title": "Appendix I-D — Letter to the Editor",
+  "annotations": [
+    {
+      "id": "030.01-hol175",
+      "line_number": 1,
+      "target_phrase": "letter to the editor",
+      "annotation_text": "Zampano's letter to an editor shows the scholar seeking a publisher and a reader, the monograph's lonely origin before Johnny's trunk-side rescue. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses. What the Editors keep, and what they refuse to explain, is itself interpretation.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.19-hol176",
+      "line_number": 19,
+      "target_phrase": "blind scholar's pitch",
+      "annotation_text": "Pitching a study of a film he could not see, Zampano performs confidence his circumstances contradict; the letter is the book's first unreliable narration in miniature. Citation, real or invented, is how this book builds walls it then walks through.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.37-hol177",
+      "line_number": 37,
+      "target_phrase": "rejection and persistence",
+      "annotation_text": "The letter's context of refusal explains the manuscript's fate in a trunk: scholarship without an institution becomes furniture in a dead man's rooms. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting. Citation, real or invented, is how this book builds walls it then walks through.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.55-hol178",
+      "line_number": 55,
+      "target_phrase": "Editors answer by publishing",
+      "annotation_text": "The Editors who finally print the work answer the letter decades late, an irony the apparatus leaves readers to notice without underlining. What the Editors keep, and what they refuse to explain, is itself interpretation. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.73-hol179",
+      "line_number": 73,
+      "target_phrase": "Johnny as executor",
+      "annotation_text": "Johnny becomes the executor Zampano never appointed, and the letter retroactively appoints him: someone had to carry this to an editor, and he did. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity. The frame narrator is never outside the house he describes.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.91-hol180",
+      "line_number": 91,
+      "target_phrase": "letter typography",
+      "annotation_text": "The letter's conventional format, salutation and signature, is the most ordinary typography in the book, which makes its extraordinary claims stand out like furniture in the hallway. Colour, font, and placement carry meaning that reflow silently drops. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ]
+}

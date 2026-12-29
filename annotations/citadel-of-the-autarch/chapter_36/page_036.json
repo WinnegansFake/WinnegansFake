@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 36,
+  "page_number": 36,
+  "annotations": [
+    {
+      "id": "036.01-cota211",
+      "line_number": 1,
+      "target_phrase": "Of Bad Gold and Burning",
+      "annotation_text": "Bad gold, counterfeit coin, and burning title a chapter of reckoning with Vodalus's gift. Severian finds the gold coin carried since the necropolis is false, and the discovery reprices his oldest allegiance. The Seekers for Truth and Penitence cast their shadow here, as they do over every act of mercy Severian performs against orders.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "036.16-cota212",
+      "line_number": 16,
+      "target_phrase": "the counterfeit coin",
+      "annotation_text": "Vodalus's coin, token of the rebellion and Severian's secret loyalty, is counterfeit. Wolfe's symbol is exact: the cause that formed him paid in false money, and his service to it was real nonetheless. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "036.31-cota213",
+      "line_number": 31,
+      "target_phrase": "burning",
+      "annotation_text": "Burning, of coin, papers, or the past itself, is Severian's attempt to close accounts by fire. Wolfe pairs it with the salamander's fire and the sun's failure: destruction as purification, or as merely another loss. Religion on Urth is lived as custom, relic, and hope rather than system, and Severian's uncertainty is the reader's appointed position.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "036.46-cota214",
+      "line_number": 46,
+      "target_phrase": "debts repriced",
+      "annotation_text": "With the coin false, Severian revalues his debts to Vodalus, the guild, the Pelerines, and the dead. The memoir itself is such a revaluation, an Autarch auditing the apprentice's ledger before witnesses. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "036.61-cota215",
+      "line_number": 61,
+      "target_phrase": "gold and the throne",
+      "annotation_text": "True gold, the Commonwealth's treasury and the Autarch's resources, now answers to Severian. Wolfe contrasts the counterfeit token of rebellion with the real wealth of rule, and asks which corrupted more. The Seekers for Truth and Penitence cast their shadow here, as they do over every act of mercy Severian performs against orders.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "036.76-cota216",
+      "line_number": 76,
+      "target_phrase": "what Severian keeps",
+      "annotation_text": "Severian keeps the thorn Claw and discards the false coin, choosing the relic over the token. The tetralogy's objects sort themselves at the close into what was real, thorn, stories, minds, and what was casing, sapphire, coin, office. Severian's perfect memory preserves the scene entire, which is precisely why his arrangement of it must be questioned by the reader.",
+      "categories": [
+        "severian-and-memory",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ]
+}

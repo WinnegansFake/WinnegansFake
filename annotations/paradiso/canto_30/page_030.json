@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.58-pa01",
+      "line_number": 58,
+      "target_phrase": "And I with vision new rekindled me",
+      "annotation_text": "Beatrice bids Dante drink from the river with his eyes, and his vision strengthens as an infant's at the breast. Seeing heaven requires a kind of feeding; perception itself is nourished by what it perceives. To see more is to love more in this cantica, since vision and charity grow together or not at all.",
+      "categories": [
+        "light-and-glory",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.82"
+      ]
+    },
+    {
+      "id": "030.61-pa02",
+      "line_number": 61,
+      "target_phrase": "And light I saw in fashion of a river",
+      "annotation_text": "In the Empyrean Dante sees a river of light between banks of flowers, sparks flying into blossoms like bees. The vision is a preliminary form; his sight must strengthen before the White Rose can be shown. Heaven's happiness is not static rest but intensifying vision, each degree opening on a greater.",
+      "categories": [
+        "beatific-vision",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.31"
+      ]
+    },
+    {
+      "id": "030.66-pa03",
+      "line_number": 66,
+      "target_phrase": "Like unto rubies that are set in gold",
+      "annotation_text": "The river's sparks set in flowers like rubies in gold, and Dante's similes pile up, confessing excess. Paradiso's final cantos are a controlled surrender of metaphor before a reality that outruns it. Light in Dante is never mere scenery; it is knowledge, joy and being itself made visible to the eye.",
+      "categories": [
+        "light-and-glory",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.70"
+      ]
+    },
+    {
+      "id": "030.112-pa04",
+      "line_number": 112,
+      "target_phrase": "So, ranged aloft all round about the light",
+      "annotation_text": "Beatrice shows the two courts of heaven, angels and saints, arranged in the rose's petals. Dante sees the whole company of the saved as one ordered multitude, each in an appointed place. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.55"
+      ]
+    },
+    {
+      "id": "030.117-pa05",
+      "line_number": 117,
+      "target_phrase": "Is of this Rose in its extremest leaves",
+      "annotation_text": "The river becomes a vast amphitheatre, the White Rose of the blessed, tier upon tier of seats in a flower of light. Heaven's final image is civic and floral at once: a city that is a rose. Dante insists the blessed see God directly, yet through capacities that differ; equality of object, diversity of reception.",
+      "categories": [
+        "beatific-vision",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.49"
+      ]
+    },
+    {
+      "id": "030.133-pa06",
+      "line_number": 133,
+      "target_phrase": "On that great throne whereon thine eyes are fixed",
+      "annotation_text": "A great throne awaits Henry VII, the emperor Dante hoped would restore Italy, who died too soon. Heaven reserves a seat for Dante's political saviour; his imperial dream is canonised in the rose. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.103"
+      ]
+    }
+  ]
+}

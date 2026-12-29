@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.01-od103",
+      "line_number": 1,
+      "target_phrase": "Irus",
+      "annotation_text": "The beggar Irus challenges Ulysses for the begging pitch; Ulysses, revealing a thigh like a hero's, knocks him out with one blow. The suitors roar with laughter, feeding the winner — entertainment in a hall that does not know it is watching its executioner warm up.",
+      "categories": [
+        "man-of-many-turns",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "018.13-od104",
+      "line_number": 13,
+      "target_phrase": "Amphinomus",
+      "annotation_text": "Ulysses warns Amphinomus, the least vicious suitor, to leave before the reckoning; Athena binds him to stay and die. The warning is genuine and futile — the poem's mercy operates inside a fate it cannot bend. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "018.21-od105",
+      "line_number": 21,
+      "target_phrase": "came down from her upper room",
+      "annotation_text": "Athena beautifies Penelope, who descends to rebuke Telemachus and — incidentally — to draw gifts from the suitors, as Ulysses had hoped. Her appearance is strategy and self-assertion at once; the queen is playing the suitors as her husband plays everyone. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "018.25-od106",
+      "line_number": 25,
+      "target_phrase": "presents",
+      "annotation_text": "The suitors send for brooches, necklaces and earrings; Penelope accepts, extracting wealth from the men eating her house. It is a small, satisfying reversal — the parasites made to pay court in the proper form they have always refused. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "home-and-household",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "018.29-od107",
+      "line_number": 29,
+      "target_phrase": "three braziers",
+      "annotation_text": "Ulysses tends the braziers for light, refusing the maids' help, and rebukes the insolent Melantho. The king as servant in his own hall keeps watch through the night he has chosen; every menial task is camouflage and surveillance. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "018.38-od108",
+      "line_number": 38,
+      "target_phrase": "caught hold of a footstool",
+      "annotation_text": "Eurymachus hurls a footstool that hits the cupbearer instead. The suitors' violence is becoming slapstick and sinister at once; Telemachus, emboldened, orders them to bed — the son beginning to command his house. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    }
+  ]
+}

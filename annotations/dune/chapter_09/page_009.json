@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Book I · Chapter 9 — The hunter-seeker",
+  "annotations": [
+    {
+      "id": "009.01-dune049",
+      "line_number": 1,
+      "target_phrase": "hunter-seeker",
+      "annotation_text": "A hunter-seeker, a tiny poisoned dart guided by an operator's hand, hunts Paul in his bedroom; assassination technology miniaturised to insect scale and court routine. Every technology here creates the tactic that defeats it. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.19-dune050",
+      "line_number": 19,
+      "target_phrase": "stillness as defence",
+      "annotation_text": "Paul survives by freezing, Bene Gesserit body control defeating a motion sensor; his mother's training saves him before his father's soldiers know he was attacked. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.37-dune051",
+      "line_number": 37,
+      "target_phrase": "Mapes enters",
+      "annotation_text": "Mapes's entry distracts the seeker and lets Paul destroy it; the Fremen housekeeper's timing, or knowledge, again exceeds her station's supposed limits. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.55-dune052",
+      "line_number": 55,
+      "target_phrase": "traitor among us",
+      "annotation_text": "Mapes warns Paul a traitor is already inside the household, converting an assassination attempt into evidence of the deeper breach everyone fears and mislocates. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.73-dune053",
+      "line_number": 73,
+      "target_phrase": "operator sealed in the wall",
+      "annotation_text": "The seeker's operator was walled into the residence before the Atreides arrived, Harkonnen patience expressed as architecture: the house itself was the weapon. Every technology here creates the tactic that defeats it. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.91-dune054",
+      "line_number": 91,
+      "target_phrase": "Paul's prescience stirs",
+      "annotation_text": "Paul's awareness sharpens under spice-laden air and danger, dreams beginning to sort into futures he can almost choose among. Manufactured prophecy works because genuine need receives it. Legend is a technology, and Herbert shows both its makers and its costs.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

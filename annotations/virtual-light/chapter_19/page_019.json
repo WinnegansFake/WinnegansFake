@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-vl109",
+      "line_number": 1,
+      "target_phrase": "Superball",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. A bouncing, unpredictable object as emblem: the glasses and their pursuers ricochet through the middle chapters. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech and redevelopment, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "019.19-vl110",
+      "line_number": 19,
+      "target_phrase": "ricochet plot",
+      "annotation_text": "The superball emblem captures Gibson's plotting, an object bouncing between parties, each impact redirecting the chase. Count Zero's box and Mona Lisa's Aleph bounce similarly. Gibson keeps the hardboiled operative's code, competence and loyalty, and tests it against employers who deserve neither. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "019.37-vl111",
+      "line_number": 37,
+      "target_phrase": "playthings and tools",
+      "annotation_text": "Cheap toys and serious devices share the street's material culture. Gibson's future is furnished from the same shops as the present. Street technology in Gibson is bricolage, tools repurposed by people the official economy has priced out of the future. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "019.55-vl112",
+      "line_number": 55,
+      "target_phrase": "the body in motion",
+      "annotation_text": "Chevette's cycling body is the novel's fastest honest machine, muscle and balance against helicopters and data. Gibson choreographs pursuit as physics. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "019.73-vl113",
+      "line_number": 73,
+      "target_phrase": "streets as court",
+      "annotation_text": "San Francisco's hills make the chase a game of angles and momentum. Geography is not scenery but a player. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "019.91-vl114",
+      "line_number": 91,
+      "target_phrase": "unpredictability as defence",
+      "annotation_text": "A superball cannot be intercepted by prediction, only by luck. Chevette's randomness is her encryption. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "idoru:025.01"
+      ]
+    }
+  ]
+}

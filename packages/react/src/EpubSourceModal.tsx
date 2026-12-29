@@ -159,8 +159,10 @@ export function EpubSourceModal({
       ? [
           {
             label:
-              activeWork.id === 'neuromancer' || activeWork.id === 'nm' || activeWork.id === 'inferno'
-                ? activeWork.id === 'inferno' ? 'Project Gutenberg #1001 (Longfellow Inferno)' : 'bdebooks.com Neuromancer Book Page'
+              activeWork.id === 'neuromancer'
+                ? 'bdebooks.com Neuromancer Book Page'
+                : activeWork.defaultEpubUrl?.includes('gutenberg.org')
+                ? `Project Gutenberg canonical EPUB (${activeWork.epubFilename || activeWork.title})`
                 : `Internet Archive Public Scan (${
                     activeWork.epubSizeBytes
                       ? (activeWork.epubSizeBytes / 1048576).toFixed(1) + ' MB'
@@ -173,7 +175,13 @@ export function EpubSourceModal({
                 : `Direct scan download from ${activeWork.archiveUrl || 'Internet Archive'}`,
           },
         ]
-      : []),
+      : [
+          {
+            label: 'Bring Your Own EPUB (in copyright, no checksum pin)',
+            url: '',
+            description: `No canonical edition is registered for ${activeWork.title}; select a DRM-free EPUB you already own via Option 2 — any file loads without a hash refusal and units map automatically.`,
+          },
+        ]),
   ];
 
   const copyToClipboard = async (text: string, key: string) => {

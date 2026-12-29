@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.01-sott019",
+      "line_number": 1,
+      "target_phrase": "Triskele",
+      "annotation_text": "A three-legged dog's name is also a three-armed emblem; Severian's secret nursing of Triskele is his first sustained mercy, remembered with disproportionate tenderness. Memory here is not storage but authorship: what Severian retains, repeats or withholds shapes the man he presents to posterity. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.16-sott020",
+      "line_number": 16,
+      "target_phrase": "the Bear Tower dog",
+      "annotation_text": "Triskele lost a leg where beasts are kept in the Citadel, a reminder that guild towers specialise in bodies: torturers, curators, bears and prisoners in adjoining hierarchies. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.31-sott021",
+      "line_number": 31,
+      "target_phrase": "tunnels under the Citadel",
+      "annotation_text": "Lost passages connect dungeons to gardens, mapping Urth's buried infrastructure; Wolfe's world is stratified, with older systems still functioning beneath decaying institutions. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.46-sott022",
+      "line_number": 46,
+      "target_phrase": "Atrium of Time",
+      "annotation_text": "The garden where Severian meets Valeria is named for time itself, an early hint that chronology in this memoir bends and that places preserve other eras. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.61-sott023",
+      "line_number": 61,
+      "target_phrase": "Valeria",
+      "annotation_text": "Valeria, of a declining family in the Atrium, seems a minor encounter; Wolfe plants women who return transformed by later knowledge, testing the reader's memory against Severian's. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.76-sott024",
+      "line_number": 76,
+      "target_phrase": "Triskele vanishes",
+      "annotation_text": "The dog's disappearance and later reappearances blur animal, memory and messenger; identity in Wolfe often arrives as a familiar form whose nature cannot be settled. Identity in the tetralogy is copied, eaten, masked and mirrored; alzabo memories make personhood a substance that can be transferred.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

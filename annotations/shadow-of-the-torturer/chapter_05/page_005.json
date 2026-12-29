@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.01-sott025",
+      "line_number": 1,
+      "target_phrase": "The Picture-Cleaner and Others",
+      "annotation_text": "The title's humble craftsman opens the Citadel's other guilds; cleaning pictures is curating a past whose images survive better than the knowledge that made them. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "005.16-sott026",
+      "line_number": 16,
+      "target_phrase": "senior apprentice",
+      "annotation_text": "Promotion of Drotte and Roche leaves Severian senior apprentice, with better food and work; guild rank is material, graded in meals, duties and proximity to secrets. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "005.31-sott027",
+      "line_number": 31,
+      "target_phrase": "Rudesind the Curator",
+      "annotation_text": "Rudesind tends paintings in the library tower, a comic, garrulous keeper of art; his talk shows how images on Urth are relics requiring maintenance, not transparent windows. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "005.46-sott028",
+      "line_number": 46,
+      "target_phrase": "Sieur Racho",
+      "annotation_text": "The optimate Racho embodies titled rank outside the guild; Severian's deference and resentment sketch Commonwealth caste, where exultants, optimates and armigers order every encounter. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "005.61-sott029",
+      "line_number": 61,
+      "target_phrase": "message to the archivist",
+      "annotation_text": "An errand between towers becomes a tour of memory institutions: torturers preserve pain, curators preserve pictures and books, and Severian moves between their archives. Severian's claimed perfect recall makes every such moment evidence, yet the older narrator's selection of it is itself an interpretation readers must test.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "005.76-sott030",
+      "line_number": 76,
+      "target_phrase": "art in a dying world",
+      "annotation_text": "Paintings outlast their makers on a cooling Urth; Wolfe repeatedly asks whether preserving forms without understanding them is fidelity, superstition or the seed of renewal. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

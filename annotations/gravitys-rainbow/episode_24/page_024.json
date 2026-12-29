@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 24,
+  "part": 2,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-gr139",
+      "line_number": 1,
+      "target_phrase": "Sir Stephen Dodson-Truck",
+      "annotation_text": "Sir Stephen Dodson-Truck: the medium's confession links the Casino plot to the White Visitation. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Set against confession, Eventyr and disappearances, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.19-gr140",
+      "line_number": 19,
+      "target_phrase": "Nora Dodson-Truck",
+      "annotation_text": "Nora Dodson-Truck: her name connects seance circles across episodes and years. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. Within confession, Eventyr and disappearances, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.37-gr141",
+      "line_number": 37,
+      "target_phrase": "Eventyr and Sachsa",
+      "annotation_text": "Eventyr and Sachsa: old seance figures tie Leni's story to the present conspiracy. Who is chosen and who is spent is the episode's quiet arithmetic, underneath the comedy and the plot. In the movement of confession, Eventyr and disappearances, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.55-gr142",
+      "line_number": 55,
+      "target_phrase": "Katje and Slothrop talk",
+      "annotation_text": "Katje and Slothrop talk: plot information passes through intimacy, neither fully trustworthy. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. Against the backdrop of confession, Eventyr and disappearances, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.73-gr143",
+      "line_number": 73,
+      "target_phrase": "Sir Stephen disappears",
+      "annotation_text": "Sir Stephen disappears: a man vanishing from the Casino enacts the novel's unstable evidence. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Set against confession, Eventyr and disappearances, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.91-gr144",
+      "line_number": 91,
+      "target_phrase": "confession as genre",
+      "annotation_text": "Confession as genre: telling secrets becomes another performance for watchers. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. Within confession, Eventyr and disappearances, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 67,
+  "page_number": 67,
+  "title": "Line 490 — Exeunt: Hazel's last scene",
+  "canto": 2,
+  "poem_line": "490",
+  "annotations": [
+    {
+      "id": "067.490-pf01",
+      "line_number": 490,
+      "target_phrase": "stage direction",
+      "annotation_text": "The theatrical abbreviation casts Hazel's death as an exit from a play, art's inadequate frame for unbearable fact. For readers tracking line 490, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "067.490-pf02",
+      "line_number": 490,
+      "target_phrase": "the lake",
+      "annotation_text": "Hazel drowns in the lake after the failed date, and Shade approaches the moment obliquely through form and allusion. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 490.",
+      "categories": [
+        "shade-and-poem",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "067.490-pf03",
+      "line_number": 490,
+      "target_phrase": "Shakespeare echo",
+      "annotation_text": "The Latin stage term recalls Shakespearean exits, preparing the title's later source in Timon of Athens. The cross-references around line 490 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "067.490-pf04",
+      "line_number": 490,
+      "target_phrase": "parents waiting",
+      "annotation_text": "The Shades' evening at home becomes retrospectively ominous, ordinary minutes charged by knowledge they did not have. What looks like a digression from line 490 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "067.490-pf05",
+      "line_number": 490,
+      "target_phrase": "Kinbote's haste",
+      "annotation_text": "Kinbote spends little tenderness here, eager to return to Gradus, and that haste is itself characterisation. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 490 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "067.490-pf06",
+      "line_number": 490,
+      "target_phrase": "couplet control",
+      "annotation_text": "Heroic couplets contain grief in rhymed pairs, Shade's craft holding what his life could not. Placed against line 490, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

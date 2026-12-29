@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 71,
+  "part": 4,
+  "page_number": 71,
+  "annotations": [
+    {
+      "id": "071.01-gr421",
+      "line_number": 1,
+      "target_phrase": "00001 trek",
+      "annotation_text": "00001 trek: the Herero move their rocket in pieces toward Lüneburg Heath. Pynchon keeps returning to the A4's material facts because the metaphysics grows out of them, not instead of them. Against the backdrop of the 00001, rocket theology, Ludwig and Katje, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    },
+    {
+      "id": "071.19-gr422",
+      "line_number": 19,
+      "target_phrase": "rocket theology",
+      "annotation_text": "Rocket theology: Enzian's faith makes the launch a people's redemption. Colonial violence is presented as the rocket's precondition, from South West Africa to the Mittelwerke's camp labour. Set against the 00001, rocket theology, Ludwig and Katje, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    },
+    {
+      "id": "071.37-gr423",
+      "line_number": 37,
+      "target_phrase": "Ludwig and Katje",
+      "annotation_text": "Ludwig and Katje: the boy with the lemming crosses Katje's path. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Within the 00001, rocket theology, Ludwig and Katje, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    },
+    {
+      "id": "071.55-gr424",
+      "line_number": 55,
+      "target_phrase": "Enzian as payload",
+      "annotation_text": "Enzian as payload: he intends to ride the rocket as sacrifice. Pynchon refuses to separate appetite from the systems that train, watch and spend it. In the movement of the 00001, rocket theology, Ludwig and Katje, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    },
+    {
+      "id": "071.73-gr425",
+      "line_number": 73,
+      "target_phrase": "parts shipped separately",
+      "annotation_text": "Parts shipped separately: the rocket travels disassembled, like Slothrop himself. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. Against the backdrop of the 00001, rocket theology, Ludwig and Katje, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    },
+    {
+      "id": "071.91-gr426",
+      "line_number": 91,
+      "target_phrase": "launch withheld",
+      "annotation_text": "Launch withheld: the 00001 is not fired within the novel. The rocket here is never only hardware: guidance, propellant and airframe carry the period's faith that systems can outrun the people who built them. Set against the 00001, rocket theology, Ludwig and Katje, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "072.01"
+      ]
+    }
+  ]
+}

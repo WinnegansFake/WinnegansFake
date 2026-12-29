@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.16-pu01",
+      "line_number": 16,
+      "target_phrase": "And I: “Through midst of Tuscany there wanders",
+      "annotation_text": "The Arno, born in the Apennines and flowing past Florence to the sea, becomes a thread of corruption in Guido's speech. Rivers in Dante carry moral meaning; this one waters a valley that has forgotten how to be human. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.86"
+      ]
+    },
+    {
+      "id": "014.81-pu02",
+      "line_number": 81,
+      "target_phrase": "that I Guido del Duca am",
+      "annotation_text": "Guido del Duca laments the Arno valley's towns as dens of beasts, pigs, curs, wolves and foxes, each city matched to an animal. The invective maps moral decay onto geography Dante knew street by street. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.43"
+      ]
+    },
+    {
+      "id": "014.82-pu03",
+      "line_number": 82,
+      "target_phrase": "My blood was so with envy set on fire",
+      "annotation_text": "Guido confesses his own envy so fierce he would have rejoiced at others' ruin, explaining his tears. The terrace's penitents diagnose themselves precisely; self-knowledge, impossible in Hell, is the mountain's daily work. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.97"
+      ]
+    },
+    {
+      "id": "014.88-pu04",
+      "line_number": 88,
+      "target_phrase": "This is Renier; this is the boast and honour",
+      "annotation_text": "Guido weeps beside Rinieri da Calboli, whose worth and lineage found no heirs of his virtue. Their grief is for a Romagna emptied of courtesy and valour, a generation Dante believed had squandered its inheritance. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.73"
+      ]
+    },
+    {
+      "id": "014.123-pu05",
+      "line_number": 123,
+      "target_phrase": "One who, degenerating, can obscure it",
+      "annotation_text": "Guido asks why human hearts fasten on goods that cannot be shared, when heaven offers a good that grows by sharing. The question previews Virgil's later teaching on love and the economics of grace in Canto XV. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.79"
+      ]
+    },
+    {
+      "id": "014.133-pu06",
+      "line_number": 133,
+      "target_phrase": "Shall slay me whosoever findeth me",
+      "annotation_text": "As Dante leaves, voices cry 'I am Cain' and 'I am Aglauros', examples of envy punished, startling him like thunder. The terrace's second lesson, by ear again, sends him upward with warnings ringing behind him. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.118"
+      ]
+    }
+  ]
+}

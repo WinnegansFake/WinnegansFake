@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 23,
+  "part": 2,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-gr133",
+      "line_number": 1,
+      "target_phrase": "Porkyevitch and Grigori",
+      "annotation_text": "Porkyevitch and Grigori: the octopus handler at sea prepares the animal actor for its scene. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. Against the backdrop of twenty-four hours at the Casino, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.19-gr134",
+      "line_number": 19,
+      "target_phrase": "octopus rescue",
+      "annotation_text": "Octopus rescue: Slothrop fights Grigori and wins Katje, exactly as scripted by others. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. Set against twenty-four hours at the Casino, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.37-gr135",
+      "line_number": 37,
+      "target_phrase": "secret gaming room",
+      "annotation_text": "Secret gaming room: hidden rooms inside the casino mirror hidden purposes inside the leave. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Within twenty-four hours at the Casino, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.55-gr136",
+      "line_number": 55,
+      "target_phrase": "chase through the Casino",
+      "annotation_text": "Chase through the Casino: pursuit turns luxury architecture into a funhouse of doors. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of twenty-four hours at the Casino, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.73-gr137",
+      "line_number": 73,
+      "target_phrase": "Slothrop's history again",
+      "annotation_text": "Slothrop's history again: more of his past is supplied while his present is being arranged. Against the Elect who administer the war, the preterite are those passed over by every plan, and the episode keeps its sympathy with them. Against the backdrop of twenty-four hours at the Casino, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.91-gr138",
+      "line_number": 91,
+      "target_phrase": "Katje as agent",
+      "annotation_text": "Katje as agent: her gratitude and desire cannot be separated from her instructions. The body in this episode is evidence, instrument and casualty at once, never simply private. Set against twenty-four hours at the Casino, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    }
+  ]
+}

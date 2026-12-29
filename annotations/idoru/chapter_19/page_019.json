@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-ido109",
+      "line_number": 1,
+      "target_phrase": "Arleigh",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Arleigh McCrae, Lo/Rez technician, enters Laney's orbit; the band's human machinery. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, idoru and virtual idols, colours everything that follows in the chapter.",
+      "categories": [
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "019.19-ido110",
+      "line_number": 19,
+      "target_phrase": "Arleigh McCrae",
+      "annotation_text": "Arleigh, a Lo/Rez technician, is celebrity's backstage labour, the person who makes the spectacle run. Gibson's romances grow in workplaces, among the crew. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "019.37-ido111",
+      "line_number": 37,
+      "target_phrase": "technician's body",
+      "annotation_text": "Arleigh's competence is embodied, hands, ears, judgement under show conditions. Against Rei's virtuality, Gibson sets the crew's physical craft. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "019.55-ido112",
+      "line_number": 55,
+      "target_phrase": "Laney and Arleigh",
+      "annotation_text": "Laney's attraction to Arleigh is to a person who reads systems as he does, practically. Their pairing is the novel's human-scale answer to Rez and Rei. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "019.73-ido113",
+      "line_number": 73,
+      "target_phrase": "the band as firm",
+      "annotation_text": "Lo/Rez is a corporation with employees, security and technicians; the marriage is also a merger. Arleigh's job exists inside that firm. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "019.91-ido114",
+      "line_number": 91,
+      "target_phrase": "backstage knowledge",
+      "annotation_text": "Technicians know what fans cannot, and fans know what technicians miss. The novel's intelligence comes from combining both archives. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}

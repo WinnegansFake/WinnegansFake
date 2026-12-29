@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 21,
+  "page_number": 21,
+  "unit_title": "Chapter XIX — Delial",
+  "annotations": [
+    {
+      "id": "021.01-hol121",
+      "line_number": 1,
+      "target_phrase": "the Delial photograph",
+      "annotation_text": "Zampano analyses Will's famous image of a starving child and a waiting vulture, an echo of Kevin Carter's real Pulitzer photograph, and asks what a camera owes its subject. The camera's presence never settles the question it was installed to answer.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.19-hol122",
+      "line_number": 19,
+      "target_phrase": "shot once, one way",
+      "annotation_text": "Will photographed Delial only once and in one way, restraint that reads as either respect or paralysis; the house offers him endless angles as a perverse second chance. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.37-hol123",
+      "line_number": 37,
+      "target_phrase": "better picture",
+      "annotation_text": "Zampano suggests Will returned for a better picture, art as the respectable name for compulsion, the explorer's motive finally stated in the photographer's own currency. The camera's presence never settles the question it was installed to answer. Read against the film's other reels, the moment shows documentation failing exactly where experience intensifies.",
+      "categories": [
+        "navidson-record-film"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.55-hol124",
+      "line_number": 55,
+      "target_phrase": "braille and blindness",
+      "annotation_text": "A passage rendered in braille in print reminds readers that Zampano composed by touch and dictation; typography here is biography, the blind author's hand on the page. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.73-hol125",
+      "line_number": 73,
+      "target_phrase": "guilt as architecture",
+      "annotation_text": "Delial's name, repeated in sleep, is Will's private hallway, a corridor in conscience that lengthens whenever he tries to lock it behind success. Echo is the house's native speech, every voice returned altered. Dread here works by postponement: the corridor withholds its creature and supplies the fear.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.91-hol126",
+      "line_number": 91,
+      "target_phrase": "Johnny and his mother",
+      "annotation_text": "Johnny's parallel guilt over his institutionalised mother Pelafina gathers force here, two sons of the book, Will and Johnny, each haunted by a woman he failed to save. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    }
+  ]
+}

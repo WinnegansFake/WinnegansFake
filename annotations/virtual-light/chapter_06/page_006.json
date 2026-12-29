@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-vl031",
+      "line_number": 1,
+      "target_phrase": "The bridge",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chevette's home: the earthquake-damaged Bay Bridge as squatter city, the trilogy's defining interstitial space. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "006.19-vl032",
+      "line_number": 19,
+      "target_phrase": "Bridge settlement",
+      "annotation_text": "The Bridge is a city accreted on infrastructure, shanties, stalls and walkways hung on a span the state abandoned. Scholars read it as the trilogy's heterotopia, improvised order in officialdom's gap. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "006.37-vl033",
+      "line_number": 37,
+      "target_phrase": "don't look down",
+      "annotation_text": "Bridge etiquette, one hand and one foot on the structure, is survival knowledge transmitted as folk rule. Gibson builds culture from constraint: altitude makes its own customs. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it.",
+      "categories": [
+        "street-tech-and-slang",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "006.55-vl034",
+      "line_number": 55,
+      "target_phrase": "Skinner",
+      "annotation_text": "Skinner, an early Bridge settler, embodies the community's founding generation and its memory. His room, first sketched in Gibson's story Skinner's Room, is the settlement's archive. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "006.73-vl035",
+      "line_number": 73,
+      "target_phrase": "abandoned infrastructure",
+      "annotation_text": "The state neither repairs nor clears the Bridge, tolerating a population it will not house. Neglect is a policy, and the redevelopment plan threatens to replace neglect with erasure. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "006.91-vl036",
+      "line_number": 91,
+      "target_phrase": "news helicopters",
+      "annotation_text": "The Bridge exists under media observation, its founding climb replayed on tape. Even the interstitial community is already an image in someone else's archive. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "idoru:005.01"
+      ]
+    }
+  ]
+}

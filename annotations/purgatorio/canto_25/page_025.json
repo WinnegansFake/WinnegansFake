@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.22-pu01",
+      "line_number": 22,
+      "target_phrase": "If thou wouldst call to mind how Meleager",
+      "annotation_text": "Dante's question about emaciation where no food is needed prompts a classical simile of Meleager wasting as his brand burned. Myth supplies the analogy; Statius supplies the science; poetry holds both together. The old gods survive as names for planets, virtues and vices, their power reinterpreted rather than denied.",
+      "categories": [
+        "classical-mythology",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.118"
+      ]
+    },
+    {
+      "id": "025.28-pu02",
+      "line_number": 28,
+      "target_phrase": "But that thou mayst content thee in thy wish",
+      "annotation_text": "Virgil asks Statius to answer Dante's question, since the Christian poet knows what the pagan cannot. Guidance is becoming collaborative, and Virgil's authority gracefully yields where revelation begins. Guidance in Dante is always personal: truth arrives through a face, a voice and a hand held out at the right moment.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.92"
+      ]
+    },
+    {
+      "id": "025.37-pu03",
+      "line_number": 37,
+      "target_phrase": "The perfect blood, which never is drunk up",
+      "annotation_text": "Statius explains generation and the soul's formation, how the vegetative and sensitive souls prepare for the rational soul God breathes in. Dante embeds scholastic embryology in verse, trusting poetry to carry hard doctrine. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.40"
+      ]
+    },
+    {
+      "id": "025.88-pu04",
+      "line_number": 88,
+      "target_phrase": "Soon as the place there circumscribeth it",
+      "annotation_text": "The separated soul forms an aerial body around itself, shaping features and expressions as air takes form from rain. This explains how shades can suffer, weep and be recognised: the body here is soul made visible. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.67"
+      ]
+    },
+    {
+      "id": "025.121-pu05",
+      "line_number": 121,
+      "target_phrase": "Summae Deus clementiae,” in the bosom",
+      "annotation_text": "The lustful walk within a wall of flame along the terrace's edge, singing hymns and crying examples of chastity. Fire that once burned as desire now burns as cure, the same element with opposite meaning. What looks like torment from outside is, from inside, the loosening of a habit the soul now longs to be rid of.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "025.128-pu06",
+      "line_number": 128,
+      "target_phrase": "Aloud they shouted, “Virum non cognosco",
+      "annotation_text": "The lustful cry 'Virum non cognosco', Mary's words, and examples of chastity from Diana to wives who kept faith. The terrace's liturgy rewrites desire's script with contrary stories, shouted through flame. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.73"
+      ]
+    }
+  ]
+}

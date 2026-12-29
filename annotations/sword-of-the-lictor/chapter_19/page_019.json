@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-sotl109",
+      "line_number": 1,
+      "target_phrase": "The Tale of the Boy Called Frog",
+      "annotation_text": "Severian tells little Severian a story, and the embedded tale, like Dr. Talos's play and the storytelling contest to come, mirrors the frame. Wolfe's inset narratives are never decoration; they are the memoir commenting on itself in disguise. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.16-sotl110",
+      "line_number": 16,
+      "target_phrase": "stories told to children",
+      "annotation_text": "What Severian chooses to tell the boy, and what he softens, shows his moral imagination at work. The torturer as storyteller is the memoirist in miniature, shaping violence into narrative for an audience he wishes to protect. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.31-sotl111",
+      "line_number": 31,
+      "target_phrase": "frog and transformation",
+      "annotation_text": "Frog tales carry transformation, humility, and hidden royalty in Earth's folklore, all themes Severian's own story is enacting. Wolfe plants the pattern where only rereading finds it, trusting the tale to work on the boy and reader alike. The episode belongs to the tetralogy's long argument about mercy, miracle, and the higher powers who may or may not be watching.",
+      "categories": [
+        "religion-and-conciliator",
+        "archaic-lexicon"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.46-sotl112",
+      "line_number": 46,
+      "target_phrase": "the brown book tradition",
+      "annotation_text": "Severian's storytelling descends from the book of legends he carried from the Citadel library. Urth's culture survives in such retellings, each narrator altering the tale, as Severian alters his own life in the telling. The archaic word is Wolfe's translation effect at work, an old Earth term standing for a far-future thing the reader must reconstruct.",
+      "categories": [
+        "archaic-lexicon",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.61-sotl113",
+      "line_number": 61,
+      "target_phrase": "a pause in the ascent",
+      "annotation_text": "The tale chapter rests the journey before the sorcerers' village, a breathing space Wolfe uses to deepen the father-son bond. The calm is structural: the reader must love the boy before the mountain takes him. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.76-sotl114",
+      "line_number": 76,
+      "target_phrase": "truth in fiction",
+      "annotation_text": "Embedded tales in Wolfe often state plainly what the frame cannot: that the lowly may be royal, that names conceal natures, that the dead return. Fiction inside the memoir is its most honest register, a paradox Severian never states. Wolfe's unreliable narration is not lying but framing, selection, and emphasis, which makes it harder, not easier, to correct for.",
+      "categories": [
+        "unreliable-narration",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ]
+}

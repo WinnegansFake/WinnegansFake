@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.01-sotl103",
+      "line_number": 1,
+      "target_phrase": "Severian and Severian",
+      "annotation_text": "Man and boy share a name, and the chapter title sets them side by side like the two heads of Typhon to come. Doubling is the volume's grammar: two Severians, two-headed emperor, sword and Claw, mercy and sentence. Who a person is, once memories can be inherited, eaten, or imposed, is the question this volume asks in every register available.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "018.16-sotl104",
+      "line_number": 16,
+      "target_phrase": "fatherhood improvised",
+      "annotation_text": "Severian feeds, carries, and teaches the boy with no model but the guild masters who raised him. His gentleness is real and his competence partial; Wolfe writes parenthood as another office learned by performing it badly at first. Severian's perfect memory preserves the scene entire, which is precisely why his arrangement of it must be questioned by the reader.",
+      "categories": [
+        "severian-and-memory",
+        "women-of-urth"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "018.31-sotl105",
+      "line_number": 31,
+      "target_phrase": "the boy's questions",
+      "annotation_text": "Little Severian asks the questions readers ask, about the Claw, the road, and the dead. Severian's answers, evasive or tender, reveal what he believes when forced to simplify, often less than he claims in narration. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "018.46-sotl106",
+      "line_number": 46,
+      "target_phrase": "a name as omen",
+      "annotation_text": "Severian is a saint's name in the old calendars Wolfe mines for his cast, borne by martyrs and bishops. That the boy shares it suggests either destiny or the commonness of the name among the poor, and Wolfe leaves both readings open. Such vocabulary is the Note on the Translation in action: equivalents chosen by a translator who never existed, for things that do not yet.",
+      "categories": [
+        "archaic-lexicon",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "018.61-sotl107",
+      "line_number": 61,
+      "target_phrase": "grief deferred",
+      "annotation_text": "The narrating Severian knows the boy's fate and writes these scenes under its shadow, yet withholds it. The tenderness is thus double-exposed: the man's present joy and the author's retrospective mourning occupying the same sentences. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "018.76-sotl108",
+      "line_number": 76,
+      "target_phrase": "the road shared",
+      "annotation_text": "Travelling with a child slows Severian and humanizes the journey, turning pilgrimage into escort. Wolfe measures the war's approach against a boy's pace, a reminder of what the Commonwealth's armies are supposedly defending. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ]
+}

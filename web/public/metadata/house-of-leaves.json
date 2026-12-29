@@ -1,0 +1,198 @@
+{
+  "id": "house-of-leaves",
+  "title": "House of Leaves",
+  "author": "Mark Z. Danielewski",
+  "year": 2000,
+  "pagination": {
+    "totalPages": 39,
+    "startPage": 1,
+    "endPage": 39,
+    "citationFormat": "HoL {page}.{line}",
+    "note": "chapter.line: page_number = unit (1-39: Foreword, Introduction, chapters I-XXIII, Exhibits One-Six, Appendix I A-F, Appendix II A-F, Appendix III), line_number = synthetic coordinate. Chapter titles are Zampano's 'Possible Chapter Titles' (Appendix I-A), not printed headings."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 2000 Mark Z. Danielewski. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 234,
+    "verbatim": 5,
+    "anchors": 229,
+    "units": 39,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "navidson-record-film",
+    "house-architecture-labyrinth",
+    "zampano-faux-scholarship",
+    "johnny-truant",
+    "pelafina-whalestoe",
+    "typography-colour-codes",
+    "horror-echo-minotaur",
+    "editors-exhibits-appendices"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Foreword"
+    },
+    {
+      "unit": 2,
+      "title": "Introduction: Johnny Truant finds the trunk"
+    },
+    {
+      "unit": 3,
+      "title": "Chapter I — The Film"
+    },
+    {
+      "unit": 4,
+      "title": "Chapter II — 1/4\""
+    },
+    {
+      "unit": 5,
+      "title": "Chapter III — Outpost"
+    },
+    {
+      "unit": 6,
+      "title": "Chapter IV — Navidson"
+    },
+    {
+      "unit": 7,
+      "title": "Chapter V — Echo"
+    },
+    {
+      "unit": 8,
+      "title": "Chapter VI — Animals"
+    },
+    {
+      "unit": 9,
+      "title": "Chapter VII — Holloway"
+    },
+    {
+      "unit": 10,
+      "title": "Chapter VIII — SOS"
+    },
+    {
+      "unit": 11,
+      "title": "Chapter IX — The Labyrinth"
+    },
+    {
+      "unit": 12,
+      "title": "Chapter X — The Rescue (Part One)"
+    },
+    {
+      "unit": 13,
+      "title": "Chapter XI — Tom's Story"
+    },
+    {
+      "unit": 14,
+      "title": "Chapter XII — The Rescue (Part Two)"
+    },
+    {
+      "unit": 15,
+      "title": "Chapter XIII — The Minotaur (struck through)"
+    },
+    {
+      "unit": 16,
+      "title": "Chapter XIV — Infidelity"
+    },
+    {
+      "unit": 17,
+      "title": "Chapter XV — Karen"
+    },
+    {
+      "unit": 18,
+      "title": "Chapter XVI — Science"
+    },
+    {
+      "unit": 19,
+      "title": "Chapter XVII — Reasons"
+    },
+    {
+      "unit": 20,
+      "title": "Chapter XVIII — History of Ash Tree Lane"
+    },
+    {
+      "unit": 21,
+      "title": "Chapter XIX — Delial"
+    },
+    {
+      "unit": 22,
+      "title": "Chapter XX — The Return"
+    },
+    {
+      "unit": 23,
+      "title": "Chapter XXI — Nightmares"
+    },
+    {
+      "unit": 24,
+      "title": "Chapter XXII — Faith"
+    },
+    {
+      "unit": 25,
+      "title": "Chapter XXIII — Passion"
+    },
+    {
+      "unit": 26,
+      "title": "Exhibits One–Six"
+    },
+    {
+      "unit": 27,
+      "title": "Appendix I-A — Outlines and Chapter Titles"
+    },
+    {
+      "unit": 28,
+      "title": "Appendix I-B — Bits"
+    },
+    {
+      "unit": 29,
+      "title": "Appendix I-C — ...and Pieces"
+    },
+    {
+      "unit": 30,
+      "title": "Appendix I-D — Letter to the Editor"
+    },
+    {
+      "unit": 31,
+      "title": "Appendix I-E — The Song of Quesada and Molino"
+    },
+    {
+      "unit": 32,
+      "title": "Appendix I-F — Poems"
+    },
+    {
+      "unit": 33,
+      "title": "Appendix II-A — Sketches and Polaroids"
+    },
+    {
+      "unit": 34,
+      "title": "Appendix II-B — The Pelican Poems"
+    },
+    {
+      "unit": 35,
+      "title": "Appendix II-C — Collages"
+    },
+    {
+      "unit": 36,
+      "title": "Appendix II-D — Obituary"
+    },
+    {
+      "unit": 37,
+      "title": "Appendix II-E — The Three Attic Whalestoe Institute Letters"
+    },
+    {
+      "unit": 38,
+      "title": "Appendix II-F — Various Quotes"
+    },
+    {
+      "unit": 39,
+      "title": "Appendix III — Contrary Evidence"
+    }
+  ],
+  "notes": "In copyright (Danielewski, Pantheon 2000): no reproduced text; original glosses from scholarship, wikis and study guides as cited per annotation. 39 units x 6 = 234: Foreword, Introduction, chapters I-XXIII (titles are Zampano's 'Possible Chapter Titles' from Appendix I-A, not printed headings), Exhibits One-Six as one unit, Appendix I A-F, Appendix II A-F, Appendix III. chapter_XX/page_0XX.json with page_number=unit 1-39, line_number spread 1/19/37/55/73/91. Typography is glossed throughout (38 typography-register annotations) (blue house-word, red struck Minotaur passages, boxed/mirrored/vertical footnotes, shrinking and accelerating pages) because reflow cannot reproduce layout; print full-colour edition remains the complete artefact. Verbatim count = short source-read anchor phrases only (chapter-title names, The Navidson Record, Five and a Half Minute Hallway, Exploration #4, and two phrases quoted in SuperSummary's guide); all other target_phrases are original topic anchors. epub:null - no faithful reflowable edition verified; user EPUB heading-split will need heavy manual validation.",
+  "epub": {
+    "filename": "house-of-leaves.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

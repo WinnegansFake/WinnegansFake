@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-pa01",
+      "line_number": 1,
+      "target_phrase": "After that Constantine the eagle turned",
+      "annotation_text": "The Roman eagle's flight from Troy through Alba, Rome, Caesar and Augustus to Constantine and Charlemagne is sacred history for Dante. Empire is providential; its standard is heaven's own heraldry, as Jupiter's eagle will show. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.74"
+      ]
+    },
+    {
+      "id": "006.10-pa02",
+      "line_number": 10,
+      "target_phrase": "Caesar I was, and am Justinian",
+      "annotation_text": "Justinian recounts how, converted from heresy by Pope Agapetus, he set to codifying the laws and left war to Belisarius. The emperor who ordered Roman law narrates empire as a sacred trust, not mere conquest. The meeting is brief, as all meetings here are, but Dante carries the name away with him, and carrying names is part of his task.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.30"
+      ]
+    },
+    {
+      "id": "006.12-pa03",
+      "line_number": 12,
+      "target_phrase": "Took from the laws the useless and redundant",
+      "annotation_text": "Justinian removed the vain and superfluous from the laws, a work Dante revered as reason's monument. In Mercury, lawgiving is a form of love of fame redeemed: order imposed for the common good. Dante's politics are inseparable from his theology: a disordered city is a soul writ large, and its cure resembles purgation.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.139"
+      ]
+    },
+    {
+      "id": "006.97-pa04",
+      "line_number": 97,
+      "target_phrase": "Now hast thou power to judge of such as those",
+      "annotation_text": "Justinian rebukes Guelphs and Ghibellines for opposing the eagle's standard, one party usurping it, the other resisting it. Dante's imperial politics speak with an emperor's voice; faction is the sin of his Italy. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.88"
+      ]
+    },
+    {
+      "id": "006.113-pa05",
+      "line_number": 113,
+      "target_phrase": "With the good spirits that have active been",
+      "annotation_text": "Mercury's souls loved fame, which diminished their charity's fervour, yet they are blessed and content. Dante grades even good motives: deeds for honour shine less than deeds for love, but they shine. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.127"
+      ]
+    },
+    {
+      "id": "006.127-pa06",
+      "line_number": 127,
+      "target_phrase": "And in the compass of this present pearl",
+      "annotation_text": "Romeo of Villeneuve, the faithful minister ruined by envious courtiers, shines in Mercury, begging his bread in old age. Dante honours obscure fidelity over famous success; heaven remembers what courts forgot. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.76"
+      ]
+    }
+  ]
+}

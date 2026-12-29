@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.19-pu01",
+      "line_number": 19,
+      "target_phrase": "And I by peradventure heard “Sweet Mary",
+      "annotation_text": "By night the terrace cries examples of generosity, Mary's poverty, Fabricius refusing bribes, Nicholas giving dowries. The avaricious learn the opposite virtue in the dark, voices teaching what their bound bodies cannot yet do. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.68"
+      ]
+    },
+    {
+      "id": "020.43-pu02",
+      "line_number": 43,
+      "target_phrase": "I was the root of that malignant plant",
+      "annotation_text": "Hugh Capet, founder of the French royal line, denounces his descendants' greed, from Charles of Anjou to Philip the Fair. A dynasty's founder judging his own house gives Dante's anti-French polemic unusual authority. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.31"
+      ]
+    },
+    {
+      "id": "020.82-pu03",
+      "line_number": 82,
+      "target_phrase": "What more, O Avarice, canst thou do to us",
+      "annotation_text": "Hugh traces how his line's avarice swallowed Provence, Normandy, Gascony and Flanders. Dante treats greed as the root political sin of his age, the she-wolf of Inferno I still hunting through royal houses. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.37"
+      ]
+    },
+    {
+      "id": "020.86-pu04",
+      "line_number": 86,
+      "target_phrase": "I see the flower-de-luce Alagna enter",
+      "annotation_text": "Hugh prophesies Philip the Fair's agents seizing Pope Boniface VIII at Anagni, Christ taken captive again in his vicar. Dante, who hated Boniface, still treats the outrage as sacrilege: office outranks the man. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.44"
+      ]
+    },
+    {
+      "id": "020.127-pu05",
+      "line_number": 127,
+      "target_phrase": "When I perceived, like something that is falling",
+      "annotation_text": "The whole mountain shakes and a shout of 'Gloria in excelsis Deo' rises, terrifying Dante. A soul has completed its purgation and is free to ascend; the earthquake is heaven's applause, explained in the next canto. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.130"
+      ]
+    },
+    {
+      "id": "020.133-pu06",
+      "line_number": 133,
+      "target_phrase": "Then upon all sides there began a cry",
+      "annotation_text": "Dante freezes, wanting to know and fearing to ask, while Virgil steadies him. The pilgrim's mixture of curiosity and dread at the earthquake mirrors the reader's; explanation is deferred to Statius, who caused it. Dante the pilgrim is often slower, frightened or distracted, and the poem never pretends otherwise; grace works with a reluctant pupil.",
+      "categories": [
+        "virgil-and-guidance",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ]
+}

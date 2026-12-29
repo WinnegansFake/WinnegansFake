@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/WinnegansFake/WinnegansFake/main/schemas/page-annotation.schema.json",
   "title": "PageAnnotation",
-  "description": "Schema defining collaborative annotations for a single page (or, for Dante's Inferno, a single canto: page_number = canto 1-34, line_number = verse line; or a single chapter for Count Zero / Mona Lisa Overdrive: page_number = chapter 1-36 / 1-45, line_number = synthetic line coordinate) of a registered work.",
+  "description": "Schema defining collaborative annotations for a single page/unit of a registered work: Finnegans Wake page, Ulysses/Neuromancer page, or unit works where page_number = canto (Inferno/Purgatorio/Paradiso), chapter (Count Zero, Mona Lisa Overdrive, Bridge/New Sun/Dune/House of Leaves/Canticle; Moby-Dick 0-136), book (Odyssey 1-24), section (Waste Land 1-5, Infinite Jest Carlisle 1-192), episode (Gravity's Rainbow 1-73), or note (Pale Fire 1-129). line_number bounds: Pale Fire poem line <=1000, Waste Land global line <=434, Moby-Dick/Odyssey paragraph generous (<=1000), others <=200 (Dante exact canto lines enforced by validate.js).",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -51,9 +51,9 @@
     },
     "page_number": {
       "type": "integer",
-      "minimum": 1,
+      "minimum": 0,
       "maximum": 2000,
-      "description": "Pagination page number."
+      "description": "Page or unit number (Moby-Dick front matter is unit 0)."
     },
     "annotations": {
       "type": "array",
@@ -72,14 +72,14 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^[0-9]{3,4}\\.[0-9]{2,3}-[a-zA-Z0-9_-]{2,16}$",
+            "pattern": "^[0-9]{3,4}\\.[0-9]{2,4}-[a-zA-Z0-9_-]{2,16}$",
             "description": "Unique annotation identifier incorporating page.line and short hash/token, e.g. 001.01-a1b2."
           },
           "line_number": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 200,
-            "description": "Line number on the page, verse line within the canto for Inferno (cantos run 115-157 lines), or synthetic line coordinate within the chapter for Count Zero / Mona Lisa Overdrive."
+            "maximum": 1000,
+            "description": "Line/paragraph/poem-line coordinate: Pale Fire <=1000, Waste Land <=434, Moby-Dick/Odyssey paragraph generous, others <=200 (per-work bounds enforced by validate.js)."
           },
           "target_phrase": {
             "type": "string",
@@ -104,10 +104,11 @@
           },
           "cross_references": {
             "type": "array",
-            "description": "Other page and line occurrences in standard notation (e.g., ['004.18', '628.16']).",
+            "description": "Other page and line occurrences (PPP.LL), optionally work-prefixed (work:PPP.LL) or a named intertext reference.",
             "items": {
               "type": "string",
-              "pattern": "^[0-9]{3}\\.[0-9]{2,3}$"
+              "minLength": 1,
+              "maxLength": 160
             },
             "uniqueItems": true
           },
@@ -167,7 +168,38 @@
         "integer",
         "string"
       ],
-      "description": "Canto number in works structured into cantos (Dante's Inferno: 1-34, equal to page_number)."
+      "description": "Canto number (Inferno 1-34 / Purgatorio 1-33 / Paradiso 1-33, equal to page_number; Pale Fire: poem canto 1-4)."
+    },
+    "section": {
+      "type": [
+        "integer",
+        "string"
+      ],
+      "description": "Section number (Waste Land 1-5; Infinite Jest Carlisle section 1-192, equal to page_number)."
+    },
+    "note": {
+      "type": [
+        "integer",
+        "string"
+      ],
+      "description": "Commentary note unit (Pale Fire Kinbote note 1-129, equal to page_number)."
+    },
+    "title": {
+      "type": "string",
+      "description": "Unit title (e.g. Pale Fire note heading)."
+    },
+    "unit_title": {
+      "type": "string",
+      "description": "Unit title (e.g. Dune / House of Leaves chapter label)."
+    },
+    "poem_line": {
+      "type": [
+        "integer",
+        "string"
+      ],
+      "minimum": 1,
+      "maximum": 1000,
+      "description": "Poem line a Pale Fire note addresses (1-1000)."
     }
   }
 }

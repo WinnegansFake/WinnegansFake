@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.49-pu01",
+      "line_number": 49,
+      "target_phrase": "Every substantial form, that segregate",
+      "annotation_text": "The soul's innate love is drawn to whatever pleases it, as fire rises; reason must guard the threshold of assent. Dante's psychology is scholastic but dramatised: every terrace is a place where assent was once given wrongly. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.107"
+      ]
+    },
+    {
+      "id": "018.66-pu02",
+      "line_number": 66,
+      "target_phrase": "As good and guilty loves it takes and winnows",
+      "annotation_text": "Virgil explains how the mind, presented with a pleasing image, may consent or withhold consent, and in that threshold lies free will. Beatrice, he adds, calls it free will too, deferring to a higher authority he cannot replace. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.70"
+      ]
+    },
+    {
+      "id": "018.73-pu03",
+      "line_number": 73,
+      "target_phrase": "The noble virtue Beatrice understands",
+      "annotation_text": "Virgil repeatedly defers to Beatrice on matters beyond reason, preparing Dante for the handover in the Earthly Paradise. The guide's humility is itself a lesson: reason that knows its limit points beyond itself. Guidance in Dante is always personal: truth arrives through a face, a voice and a hand held out at the right moment.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.67"
+      ]
+    },
+    {
+      "id": "018.76-pu04",
+      "line_number": 76,
+      "target_phrase": "The moon, belated almost unto midnight",
+      "annotation_text": "The moon rises late and Dante, drowsy, is overtaken by sleep as the canto ends, his thoughts turning to dreams. The mountain's rhythm of labour and rest continues; even doctrine must pause for the body's night. To see more is to love more in this cantica, since vision and charity grow together or not at all.",
+      "categories": [
+        "light-and-glory",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.130"
+      ]
+    },
+    {
+      "id": "018.97-pu05",
+      "line_number": 97,
+      "target_phrase": "Full soon they were upon us, because running",
+      "annotation_text": "The running souls cry out examples of sloth punished, the Israelites who died before Jordan, Aeneas's companions who stayed in Sicily. Zeal's school uses history as spur: those who would not move are moved by stories. What looks like torment from outside is, from inside, the loosening of a habit the soul now longs to be rid of.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.91"
+      ]
+    },
+    {
+      "id": "018.118-pu06",
+      "line_number": 118,
+      "target_phrase": "I was San Zeno’s Abbot at Verona",
+      "annotation_text": "The abbot of San Zeno prophesies against Alberto della Scala, who forced his deformed son into the abbacy. Even among the slothful, Dante's political anger finds targets; church office treated as family property is a recurring crime. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.13"
+      ]
+    }
+  ]
+}

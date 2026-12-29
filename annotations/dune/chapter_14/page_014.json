@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Book I · Chapter 14 — Leto's farewell to Paul",
+  "annotations": [
+    {
+      "id": "014.01-dune079",
+      "line_number": 1,
+      "target_phrase": "apparent distrust explained",
+      "annotation_text": "Leto tells Paul his coldness to Jessica is a feint against the traitor, entrusting the boy with the truth and the burden of watching his mother be slandered. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-dune080",
+      "line_number": 19,
+      "target_phrase": "propaganda lesson",
+      "annotation_text": "Leto teaches that rule rests on story as much as force, a lesson Paul will apply at religious scale when Fremen legend becomes his army. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-dune081",
+      "line_number": 37,
+      "target_phrase": "guerrilla war foreseen",
+      "annotation_text": "Leto foresees Paul leading resistance from the desert if the house falls, planning past his own death with a father's and a duke's double vision. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-dune082",
+      "line_number": 55,
+      "target_phrase": "farewell disguised as briefing",
+      "annotation_text": "The conversation is a goodbye wearing instruction's clothes; Leto's fatalism tells Paul, and readers, that the Duke does not expect to survive Arrakis. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-dune083",
+      "line_number": 73,
+      "target_phrase": "Atreides honour",
+      "annotation_text": "Leto's code, loyalty downward as well as up, is the house's real weapon and the quality the Emperor feared more than its soldiers. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-dune084",
+      "line_number": 91,
+      "target_phrase": "Paul as heir",
+      "annotation_text": "Succession passes in this chapter emotionally before it does legally; Paul begins carrying the house while his father still wears the signet. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

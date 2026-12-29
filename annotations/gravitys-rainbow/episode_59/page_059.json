@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 59,
+  "part": 3,
+  "page_number": 59,
+  "annotations": [
+    {
+      "id": "059.01-gr349",
+      "line_number": 1,
+      "target_phrase": "Lyle Bland",
+      "annotation_text": "Lyle Bland: Slothrop's uncle by marriage links family to corporate America. Paranoia in this episode is less a symptom than a method, and the question is whose method it serves. Against the backdrop of business, Masons, pinball and astral travel, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "059.19-gr350",
+      "line_number": 19,
+      "target_phrase": "Bland's business",
+      "annotation_text": "Bland's business: paper, money and influence move through respectable channels. Colonial violence is presented as the rocket's precondition, from South West Africa to the Mittelwerke's camp labour. Set against business, Masons, pinball and astral travel, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "059.37-gr351",
+      "line_number": 37,
+      "target_phrase": "the Masons",
+      "annotation_text": "The Masons: fraternal ritual mirrors the novel's other secret orders. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. Within business, Masons, pinball and astral travel, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "059.55-gr352",
+      "line_number": 55,
+      "target_phrase": "pinball fiasco",
+      "annotation_text": "Pinball fiasco: a pinball scheme reduces American enterprise to farce. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of business, Masons, pinball and astral travel, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "059.73-gr353",
+      "line_number": 73,
+      "target_phrase": "astral travel",
+      "annotation_text": "Astral travel: Bland leaves his body, escaping the system he served. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Against the backdrop of business, Masons, pinball and astral travel, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    },
+    {
+      "id": "059.91-gr354",
+      "line_number": 91,
+      "target_phrase": "uncle as agent",
+      "annotation_text": "Uncle as agent: kinship itself may have delivered Slothrop to Jamf. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Set against business, Masons, pinball and astral travel, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "060.01"
+      ]
+    }
+  ]
+}

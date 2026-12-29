@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 34,
+  "part": 3,
+  "page_number": 34,
+  "annotations": [
+    {
+      "id": "034.01-gr199",
+      "line_number": 1,
+      "target_phrase": "Tchitcherine",
+      "annotation_text": "Tchitcherine: the Soviet officer, more metal than flesh, hunts his half-brother Enzian. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. In the movement of Seven Rivers, language and the Kirghiz Light, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.19-gr200",
+      "line_number": 19,
+      "target_phrase": "Seven Rivers",
+      "annotation_text": "Seven Rivers: a Central Asian language programme shows empire engineering speech. The Herero presence refuses any account of 1945 that begins in 1939. Against the backdrop of Seven Rivers, language and the Kirghiz Light, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.37-gr201",
+      "line_number": 37,
+      "target_phrase": "Dzaqyp Qulan",
+      "annotation_text": "Dzaqyp Qulan: Tchitcherine's companion embodies the peoples alphabets are imposed on. Colonial violence is presented as the rocket's precondition, from South West Africa to the Mittelwerke's camp labour. Set against Seven Rivers, language and the Kirghiz Light, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.55-gr202",
+      "line_number": 55,
+      "target_phrase": "alphabet and molecules",
+      "annotation_text": "Alphabet and molecules: letters and chemistry are compared as systems of combination. Statistics and thermodynamics offer rival consolations here, pattern without purpose and purpose without rescue. Within Seven Rivers, language and the Kirghiz Light, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.73-gr203",
+      "line_number": 73,
+      "target_phrase": "singing duel",
+      "annotation_text": "Singing duel: an aqyn's song contests imposed language with oral art. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. In the movement of Seven Rivers, language and the Kirghiz Light, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.91-gr204",
+      "line_number": 91,
+      "target_phrase": "Kirghiz Light",
+      "annotation_text": "Kirghiz Light: an awakening at dawn offers Tchitcherine a vision he cannot keep. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Against the backdrop of Seven Rivers, language and the Kirghiz Light, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    }
+  ]
+}

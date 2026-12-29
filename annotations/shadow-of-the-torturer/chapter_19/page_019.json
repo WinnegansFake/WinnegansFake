@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-sott109",
+      "line_number": 1,
+      "target_phrase": "The Botanic Gardens",
+      "annotation_text": "Father Inire's gardens contain bioscapes larger inside than out; preserved ecosystems are both museum and trap under a dying sun. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.16-sott110",
+      "line_number": 16,
+      "target_phrase": "Pelerines explained",
+      "annotation_text": "Agia calls them professional virgins in scarlet for the New Sun's descending light; outsider slang and doctrine collide in her brisk, irreverent summary. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.31-sott111",
+      "line_number": 31,
+      "target_phrase": "the Conciliator",
+      "annotation_text": "The Master of Power who could negate time and appear in any era is Urth's Christ-figure, awaited and already past; conciliation bridges humanity and higher powers. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.46-sott112",
+      "line_number": 46,
+      "target_phrase": "Garden of Sand",
+      "annotation_text": "A desert bioscape nearly holds Severian for a watch; suggestible visitors may be kept to make scenes real, art consuming its audience. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.61-sott113",
+      "line_number": 61,
+      "target_phrase": "Father Inire's conjuration",
+      "annotation_text": "Inire invests gardens with compulsion; the Autarch's archimage engineers perception itself, as mirrors and bioscapes become technologies of rule. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.76-sott114",
+      "line_number": 76,
+      "target_phrase": "jungle preserved",
+      "annotation_text": "The Jungle Garden keeps old growth from when the sun was young; conservation on Urth is time travel by horticulture, mourning a brighter world. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

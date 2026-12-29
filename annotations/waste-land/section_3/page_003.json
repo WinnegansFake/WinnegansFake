@@ -1,0 +1,575 @@
+{
+  "schema_version": "1.0.0",
+  "work": "waste-land",
+  "section": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.173-wl051",
+      "line_number": 173,
+      "target_phrase": "The river's tent is broken",
+      "annotation_text": "The Fire Sermon opens on the Thames in autumn: the river's tent broken, leaves clutching the wet bank, the nymphs departed. Eliot's note cites Spenser's Prothalamion, whose bridal Thames is now littered with the debris of summer nights. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Spenser, Prothalamion (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.176-wl052",
+      "line_number": 176,
+      "target_phrase": "Sweet Thames, run softly",
+      "annotation_text": "Spenser's refrain — sweet Thames, run softly till I end my song — is repeated over a river bearing bottles, sandwich papers and cigarette ends. The pastoral wedding song and the polluted modern river indict each other across three centuries. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Spenser, Prothalamion (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.180-wl053",
+      "line_number": 180,
+      "target_phrase": "the loitering heirs of city directors",
+      "annotation_text": "The nymphs' friends, heirs of city directors, have departed and left no addresses. The summer assignations by the river are over; the section's sexuality will be winter, transactional and joyless, in bedsits rather than on banks. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, the Thames-daughters"
+      ]
+    },
+    {
+      "id": "003.182-wl054",
+      "line_number": 182,
+      "target_phrase": "By the waters of Leman I sat down and wept",
+      "annotation_text": "Psalm 137's exiles wept by the waters of Babylon; Eliot, finishing the poem at Lausanne, substitutes Lake Leman. The modern poet is an exile by a foreign lake, and the song of Zion is this broken collage. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Psalm 137 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.186-wl055",
+      "line_number": 186,
+      "target_phrase": "the rattle of the bones",
+      "annotation_text": "At his back in a cold blast he hears the rattle of bones and a chuckle from ear to ear — Marvell's time's winged chariot turned skeletal. Eliot's note names Marvell; mortality rides behind every erotic invitation in the section. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Marvell, To His Coy Mistress (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.187-wl056",
+      "line_number": 187,
+      "target_phrase": "A rat crept softly",
+      "annotation_text": "Fishing in the dull canal behind the gashouse, the speaker muses on the king his brother's wreck — the Fisher King and the drowned sailor merge. A rat drags its slimy belly through the vegetation: the waste land's fauna is vermin. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "water-and-drought",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, rats' alley"
+      ]
+    },
+    {
+      "id": "003.198-wl057",
+      "line_number": 198,
+      "target_phrase": "Sweeney to Mrs. Porter",
+      "annotation_text": "Horns and motors shall bring Sweeney to Mrs Porter in the spring — a music-hall assignation dressed in a Jacobean allusion Eliot's note traces to John Day. Spring's fertility rite survives as a Sunday outing and feet washed in soda water. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Eliot, Sweeney poems; Day, Parliament of Bees (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.202-wl058",
+      "line_number": 202,
+      "target_phrase": "Et O ces voix d'enfants",
+      "annotation_text": "Verlaine's line on children's voices singing in the dome — from his sonnet on Wagner's Parsifal — floats over Mrs Porter's soda water. The Grail chapel's choir is quoted inside a brothel scene; Eliot's note makes the collision explicit. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Verlaine, Parsifal (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.203-wl059",
+      "line_number": 203,
+      "target_phrase": "Twit twit twit",
+      "annotation_text": "The nightingale's song is now only twit and jug, so rudely forced, ending in the name Tereu — Tereus, Philomel's rapist. Birdsong in the waste land is a trauma repeated, not a consolation offered. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ovid, Metamorphoses VI; the nightingale"
+      ]
+    },
+    {
+      "id": "003.209-wl060",
+      "line_number": 209,
+      "target_phrase": "Mr. Eugenides",
+      "annotation_text": "Mr Eugenides, the Smyrna merchant with a pocket full of currants, invites the speaker to luncheon and a weekend at the Metropole. The one-eyed merchant of the tarot reappears as a commercial traveller making a homosexual proposition in demotic French. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, the one-eyed merchant"
+      ]
+    },
+    {
+      "id": "003.215-wl061",
+      "line_number": 215,
+      "target_phrase": "At the violet hour",
+      "annotation_text": "The violet hour — Sappho's phrase, Eliot's note says — is when eyes and back turn upward from the desk and the human engine waits like a throbbing taxi. The evening homecoming of clerks and typists begins the section's central scene. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Sappho, fragment (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.218-wl062",
+      "line_number": 218,
+      "target_phrase": "I Tiresias",
+      "annotation_text": "Tiresias, blind, throbbing between two lives, old man with wrinkled female breasts, is named by Eliot's note as the poem's most important personage, uniting all the rest. Having been both sexes, he has foresuffered every scene he watches. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "voices-and-speakers",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ovid, Metamorphoses III (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.222-wl063",
+      "line_number": 222,
+      "target_phrase": "The typist home at teatime",
+      "annotation_text": "The typist clears her breakfast, lights her stove, lays out food in tins; her drying combinations hang in the sun's last rays. The inventory of a bedsit life is rendered without condescension and without hope — the modern Philomel awaits her Tereus.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, Lil and Albert"
+      ]
+    },
+    {
+      "id": "003.231-wl064",
+      "line_number": 231,
+      "target_phrase": "the young man carbuncular",
+      "annotation_text": "The house agent's clerk arrives with one bold stare, assurance sitting on him like a silk hat on a Bradford millionaire. The seduction is a class transaction as much as a sexual one, and Tiresias has already foretold its every move. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, Tiresias"
+      ]
+    },
+    {
+      "id": "003.238-wl065",
+      "line_number": 238,
+      "target_phrase": "unreproved, if undesired",
+      "annotation_text": "His caresses are unreproved if undesired; flushed and decided, he assaults at once, and exploring hands encounter no defence. The diction is clinical and damning: indifference is made to serve as consent, and vanity requires no response. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, the lady's nerves"
+      ]
+    },
+    {
+      "id": "003.243-wl066",
+      "line_number": 243,
+      "target_phrase": "have foresuffered all",
+      "annotation_text": "Tiresias has foresuffered all enacted on this same divan or bed, having sat by Thebes and walked among the lowest of the dead. Eliot's note makes him the poem's unifying consciousness — every voice is, in some sense, his. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ovid, Metamorphoses III (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.247-wl067",
+      "line_number": 247,
+      "target_phrase": "one final patronising kiss",
+      "annotation_text": "The clerk bestows one final patronising kiss and gropes his way down unlit stairs. The adjective does the moral work of the scene: what happened was not love, lust or even cruelty, but condescension followed by departure. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, the gramophone"
+      ]
+    },
+    {
+      "id": "003.252-wl068",
+      "line_number": 252,
+      "target_phrase": "Well now that's done",
+      "annotation_text": "The typist's half-formed thought — well now that's done, and I'm glad it's over — is followed by Goldsmith's lines on lovely woman stooping to folly. Eliot's note marks the borrowing; the eighteenth-century moral and the modern shrug measure each other. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Goldsmith, The Vicar of Wakefield (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.256-wl069",
+      "line_number": 256,
+      "target_phrase": "puts a record on the gramophone",
+      "annotation_text": "Alone, she smooths her hair with automatic hand and puts a record on the gramophone. Mechanical music consoles where human contact failed; the poem's fragments, too, are recordings — voices replayed by a machine of quotation. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, that Shakespeherian Rag"
+      ]
+    },
+    {
+      "id": "003.257-wl070",
+      "line_number": 257,
+      "target_phrase": "This music crept by me upon the waters",
+      "annotation_text": "Ariel's music creeps along the Strand and up Queen Victoria Street — the Tempest's enchanted island overlaid on the City. Eliot's note cites the play again; the sea-change music is heard beside a public bar in Lower Thames Street. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, The Tempest I.2 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.264-wl071",
+      "line_number": 264,
+      "target_phrase": "Magnus Martyr",
+      "annotation_text": "The walls of St Magnus Martyr hold inexplicable splendour of Ionian white and gold. Wren's church, threatened in Eliot's day, gleams inside the commercial city — a fragment of glory the poem shores against ruin without explaining it. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The City churches"
+      ]
+    },
+    {
+      "id": "003.266-wl072",
+      "line_number": 266,
+      "target_phrase": "The river sweats",
+      "annotation_text": "The barges drift with the turning tide, red sails wide to leeward, past Greenwich and the Isle of Dogs. The working river is rendered in short, drifting lines — a lyric interlude whose beauty is inseparable from oil and tar. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, Elizabeth and Leicester"
+      ]
+    },
+    {
+      "id": "003.277-wl073",
+      "line_number": 277,
+      "target_phrase": "Weialala leia",
+      "annotation_text": "The Rhinemaidens' refrain from Wagner's Götterdämmerung frames the Thames barges and, next, Elizabeth and Leicester. Eliot's note names the source; the Rhine's stolen gold and the Thames's commerce sing the same lament. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Wagner, Götterdämmerung (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.279-wl074",
+      "line_number": 279,
+      "target_phrase": "Elizabeth and Leicester",
+      "annotation_text": "Elizabeth and Leicester beat oars in a gilded shell, red and gold, while bells peal from white towers. Eliot's note cites Froude's description; the queen's river pageant is the Thames's splendid past, set against oil, tar and the typist's divan. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Froude, History of England (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.293-wl075",
+      "line_number": 293,
+      "target_phrase": "Highbury bore me",
+      "annotation_text": "The Thames-daughters sing their undoing in turn: Highbury bore me, Richmond and Kew undid me, by Richmond I raised my knees in a narrow canoe. The river that bore brides in Spenser now bears seductions recited without resentment or hope. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Thames-daughters' songs"
+      ]
+    },
+    {
+      "id": "003.296-wl076",
+      "line_number": 296,
+      "target_phrase": "My feet are at Moorgate",
+      "annotation_text": "The second daughter's heart is under her feet at Moorgate; after the event he wept and promised a new start, and she made no comment. The flatness is the wound: what should I resent? The waste land's damage is past protest. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, the violet hour"
+      ]
+    },
+    {
+      "id": "003.300-wl077",
+      "line_number": 300,
+      "target_phrase": "On Margate Sands",
+      "annotation_text": "On Margate Sands the third voice can connect nothing with nothing — broken fingernails, humble people who expect nothing. Eliot wrote at Margate on sick leave; the line is the poem's compositional confession, fragments refusing to join. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Eliot at Margate, 1921"
+      ]
+    },
+    {
+      "id": "003.307-wl078",
+      "line_number": 307,
+      "target_phrase": "To Carthage then I came",
+      "annotation_text": "Augustine's arrival in Carthage, where a cauldron of unholy loves sang about his ears, is quoted in five words. Eliot's note pairs Augustine with the Buddha: East and West meet in the diagnosis of burning desire. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "east-and-west"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "St Augustine, Confessions III (Eliot's note)"
+      ]
+    },
+    {
+      "id": "003.308-wl079",
+      "line_number": 308,
+      "target_phrase": "Burning burning burning burning",
+      "annotation_text": "The section ends in the Buddha's Fire Sermon — all things burning with desire — fused with Augustine's cry, O Lord Thou pluckest me out. Eliot's note calls the collocation no accident: two traditions name the same fire. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "east-and-west",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Buddha, Fire Sermon; Augustine (Eliot's note)"
+      ]
+    }
+  ]
+}

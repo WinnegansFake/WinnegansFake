@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 99,
+  "page_number": 99,
+  "title": "Line 768 — Address: the letter to Disa",
+  "canto": 3,
+  "poem_line": "768",
+  "annotations": [
+    {
+      "id": "099.768-pf01",
+      "line_number": 768,
+      "target_phrase": "letter to Disa",
+      "annotation_text": "Kinbote preserves his April letter warning Disa not to write to his home address. The cross-references around line 768 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "099.768-pf02",
+      "line_number": 768,
+      "target_phrase": "mailbox fear",
+      "annotation_text": "A raided mailbox is his stated fear, persecution paranoia or genuine danger left undecided. What looks like a digression from line 768 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "099.768-pf03",
+      "line_number": 768,
+      "target_phrase": "office address",
+      "annotation_text": "Wordsmith office becomes his safe channel, the university sheltering the supposed king. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 768 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "chess-and-games"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "099.768-pf04",
+      "line_number": 768,
+      "target_phrase": "betrayed boarder",
+      "annotation_text": "A young man who lived with him betrayed him, Kinbote claims, adding erotic grievance to exile. Placed against line 768, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "099.768-pf05",
+      "line_number": 768,
+      "target_phrase": "older neighbour",
+      "annotation_text": "Shade is the neighbour in the letter, reduced to a clue in Kinbote's own correspondence. For readers tracking line 768, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "099.768-pf06",
+      "line_number": 768,
+      "target_phrase": "documentary fiction",
+      "annotation_text": "Letters inside commentary fake an archive, Nabokov building evidence for a world that may not exist. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 768.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

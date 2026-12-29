@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.01-cota025",
+      "line_number": 1,
+      "target_phrase": "lazaret",
+      "annotation_text": "A lazaret is a hospital for the infectious, named for Lazarus, and Wolfe's word choice loads the Pelerines' field hospital with resurrection associations. Severian, who raises the dead, lies among men the sisters can only nurse. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "005.16-cota026",
+      "line_number": 16,
+      "target_phrase": "Foila",
+      "annotation_text": "Foila, a fellow patient, is courted by three wounded men and proposes a storytelling contest to choose among them, with Severian as judge. Her device governs the volume's middle: tales told for love, judged by a torturer. Desire, kinship, and judgment meet in Severian's dealings with women, and the memoir's proportions betray more than its statements do.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "005.31-cota027",
+      "line_number": 31,
+      "target_phrase": "the suitors",
+      "annotation_text": "Miles, Melito, and Hallvard, Foila's suitors and Severian's ward-mates, embody the war's human material: damaged, hopeful, and competing in narrative. Their stories will range across Urth's history and futures, a compressed tetralogy in miniature. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "005.46-cota028",
+      "line_number": 46,
+      "target_phrase": "Pelerine sisters",
+      "annotation_text": "The sisters who nurse Severian neither revere nor condemn him; they are professionals of mercy as he was of pain. Wolfe sets the two orders, torturers and Pelerines, as mirror vocations, both cloistered, both serving the Commonwealth's soul. Wolfe's women direct the moral education of his hero, and this encounter is one lesson in a curriculum Severian never enrolled in.",
+      "categories": [
+        "women-of-urth",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "005.61-cota029",
+      "line_number": 61,
+      "target_phrase": "convalescence",
+      "annotation_text": "Recovery gives Severian leisure to observe, and the memoir's pace becomes observational rather than driven. Wolfe trusts the sickroom: character revealed in ward talk will matter more than the coming battle's choreography. The older Severian writing this memoir knows the outcome, and that knowledge silently recolours every detail he chooses to record here.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "005.76-cota030",
+      "line_number": 76,
+      "target_phrase": "the Claw beneath the altar",
+      "annotation_text": "With the Claw surrendered, Severian is relic-less for the first time since Nessus, and the narrative tests his significance without it. The answer, that powers still seek him, reframes the relic as sign rather than source. Wolfe's Catholic imagination works through sacrament and sign here, grace arriving in forms the recipient cannot verify or command.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ]
+}

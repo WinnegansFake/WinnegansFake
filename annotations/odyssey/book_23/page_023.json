@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-od133",
+      "line_number": 1,
+      "target_phrase": "Euryclea",
+      "annotation_text": "Euryclea wakes Penelope with the news; Penelope, burned by false hopes, calls her mad. Twenty years of caution have made joy itself suspect — the queen will not be fooled at the last fence, even by her own nurse. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "023.09-od134",
+      "line_number": 9,
+      "target_phrase": "sat down opposite Ulysses",
+      "annotation_text": "Penelope sits across the fire in silence, now seeing her husband, now a stranger, while Telemachus scolds her coldness. The spouses study each other like negotiators; recognition between equals must be earned, not announced. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "023.17-od135",
+      "line_number": 17,
+      "target_phrase": "the bed",
+      "annotation_text": "Penelope orders the marriage bed moved; Ulysses erupts — he built it round a living olive trunk, immovable. The secret only they share is the proof: identity is established by the marriage's own knowledge, and her test is as cunning as any of his.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "023.19-od136",
+      "line_number": 19,
+      "target_phrase": "flung her arms about his neck",
+      "annotation_text": "Penelope runs to him, weeping, begging forgiveness for her caution. Athena holds back the dawn to lengthen their night; the reunion is granted extra time by the goddess, as if heaven itself owed them hours. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "023.21-od138",
+      "line_number": 21,
+      "target_phrase": "Teiresias",
+      "annotation_text": "Ulysses tells her of Tiresias's prophecy: one more journey inland, an oar on his shoulder, until he finds people who mistake it for a winnowing fan. Homecoming is not the end; the sea's debt must be paid far from the sea. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "gods-and-fate",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "023.26-od137",
+      "line_number": 26,
+      "target_phrase": "told her what he had suffered",
+      "annotation_text": "In bed they exchange their twenty years — her besieged fidelity, his wanderings — until sleep takes them. The poem's deepest homecoming is narrative: two stories rejoining into one household, the apologoi finally told to their true audience. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "storytelling",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 71,
+  "page_number": 71,
+  "title": "Line 502 — IPH: preparing for hereafter",
+  "canto": 3,
+  "poem_line": "502",
+  "annotations": [
+    {
+      "id": "071.502-pf01",
+      "line_number": 502,
+      "target_phrase": "Institute of Preparation",
+      "annotation_text": "Shade satirises an institute that rehearses people for the afterlife, as if eternity were a course to pass. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 502 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "071.502-pf02",
+      "line_number": 502,
+      "target_phrase": "If abbreviation",
+      "annotation_text": "The institute's initials spell a condition, perfectly naming the uncertainty its curriculum pretends to remove. Placed against line 502, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "071.502-pf03",
+      "line_number": 502,
+      "target_phrase": "reincarnation lessons",
+      "annotation_text": "Absurd preparations for returning as animals mock every system that claims detailed knowledge of the beyond. For readers tracking line 502, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "071.502-pf04",
+      "line_number": 502,
+      "target_phrase": "young Shade",
+      "annotation_text": "The younger Shade lectured there, so satire is also self-mockery of his own earlier hunger for answers. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 502.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "071.502-pf05",
+      "line_number": 502,
+      "target_phrase": "Kinbote's objection",
+      "annotation_text": "Kinbote dislikes the mockery because he needs spiritual hope respectable, revealing his conventional piety. The cross-references around line 502 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "071.502-pf06",
+      "line_number": 502,
+      "target_phrase": "satire and grief",
+      "annotation_text": "After Hazel, the jokes curdle: what was comic speculation becomes a father's desperate research. What looks like a digression from line 502 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

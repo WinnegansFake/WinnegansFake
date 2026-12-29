@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.01-sotl025",
+      "line_number": 1,
+      "target_phrase": "Cyriaca",
+      "annotation_text": "Cyriaca, wife of a Thrax notable and once a postulant of the Pelerines, is the woman Abdiesus wants quietly dead. Severian first mistakes her for a true Pelerine, and the error is thematic: she wears the red of a vocation she left, as he wears fuligin for one he cannot.",
+      "categories": [
+        "women-of-urth",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "005.16-sotl026",
+      "line_number": 16,
+      "target_phrase": "the masked party",
+      "annotation_text": "At the archon's masked entertainment, identities are costume and conversation is code. Wolfe returns to masks throughout the volume, from this party to the Hierodules, asking whether a face shown or hidden is the truer statement of the self. Severian is never only himself after Thecla, and Wolfe keeps finding external forms for that internal, composite condition of being.",
+      "categories": [
+        "alzabo-and-identity",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "005.31-sotl027",
+      "line_number": 31,
+      "target_phrase": "the legend of the archives",
+      "annotation_text": "Cyriaca tells of lost archives sealed beneath Nessus, which Severian recognizes as the Citadel library of his childhood. Legend and memory describe the same place from opposite sides; Urth's past survives as folklore even where it still physically exists. The episode belongs to the tetralogy's long argument about mercy, miracle, and the higher powers who may or may not be watching.",
+      "categories": [
+        "religion-and-conciliator",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "005.46-sotl028",
+      "line_number": 46,
+      "target_phrase": "a former postulant",
+      "annotation_text": "Cyriaca's abandoned Pelerine vocation parallels Severian's broken guild obedience: both were formed by orders and now live outside their rules. Their intimacy is a meeting of apostates, each recognizing in the other a discipline survived rather than fulfilled. Wolfe's women direct the moral education of his hero, and this encounter is one lesson in a curriculum Severian never enrolled in.",
+      "categories": [
+        "women-of-urth",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "005.61-sotl029",
+      "line_number": 61,
+      "target_phrase": "the oblique order",
+      "annotation_text": "Abdiesus never plainly commands Cyriaca's death; he arranges for Severian to understand. Wolfe's politics of indirection mirrors his narration: the most consequential instructions, like the most consequential facts, arrive slantwise and must be inferred. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "005.76-sotl030",
+      "line_number": 76,
+      "target_phrase": "mercy rehearsed",
+      "annotation_text": "Severian's attraction to Cyriaca repeats the Thecla pattern, desire for a woman under sentence, with Dorcas displaced. Whether he spares her from love, lust, Thecla's memories, or conscience is left deliberately overdetermined, as his mercies always are. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "women-of-urth"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    }
+  ]
+}

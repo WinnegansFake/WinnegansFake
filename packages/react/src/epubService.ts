@@ -57,45 +57,6 @@ function romanToInt(roman: string): number {
   return total || NaN;
 }
 
-/**
- * Canto number from a spine document's <title>/<h1>/<h2> heading
- * (Gutenberg #1001: <title>Inferno: Canto XVII</title> and
- * <h2>Inferno: Canto XVII</h2>). Headings only: the front-matter
- * document lists every canto in its Contents links, and
- * extractPageText() drops <h2> text entirely, which is why splitting
- * the extracted text on "Canto <roman>" never fired.
- */
-function cantoNumberFromHeadings(html: string): number {
-  const headings = html.match(/<(?:title|h1|h2)\b[^>]*>[\s\S]*?<\/(?:title|h1|h2)>/gi) || [];
-  for (const h of headings) {
-    const text = h.replace(/<[^>]+>/g, ' ');
-    const m = text.match(/\bCanto\s+([IVXL]+)\b/i);
-    if (m) return romanToInt(m[1].toUpperCase());
-  }
-  return NaN;
-}
-
-/**
- * Verse lines of a canto document: each tercet is a <p> whose lines are
- * separated by <br/>. Preserving the breaks keeps rendered line N equal
- * to verse line N instead of a character-proportional approximation.
- */
-function extractVerseLines(html: string): string[] {
-  const lines: string[] = [];
-  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(html)) !== null) {
-    for (const part of m[1].split(/<br\s*\/?>/i)) {
-      const text = decodeEntities(part.replace(/<[^>]+>/g, ' '))
-        .replace(/\s+/g, ' ')
-        .trim();
-      if (text) lines.push(text);
-    }
-  }
-  return lines;
-}
-
-
 /** Hard cap on EPUB size (compressed fetch/file and total uncompressed
  * zip entries). The largest canonical edition (Finnegans Wake scan) is
  * ~42 MB; 100 MB leaves headroom while refusing zip-bomb-scale inputs
@@ -470,11 +431,13 @@ export class BrowserEpubService {
         });
         curr++;
       }
-    } else if (work.id === 'count-zero' || work.id === 'mona-lisa-overdrive') {
-      // Chapter = page unit (36 / 45 titled chapters). The shared
-      // TitledChapterMapper generalizes the Inferno canto heading
-      // split to titled chapters; no checksum pin is registered, so
-      // the reader's own EPUB is never hash-refused.
+    } else if (work.id !== 'finnegans-wake') {
+      // Unit works (all registered works besides the Wake): page = unit.
+      // Shared @winnegans/epub-reader mappers handle titled headings,
+      // Gutenberg splits, spelled-number chapters, and the sequential
+      // modes (Dune/IJ/HoL/Pale Fire/Gravity's Rainbow). PD works carry
+      // a SHA-256 pin verified before mapping; in-copyright works
+      // register no pin and are never hash-refused.
       const mapper = getMapperForWork(work.id);
       const archive = {
         getSpine: () => this.spine,
@@ -485,54 +448,6 @@ export class BrowserEpubService {
         },
       };
       this.pageMap = await mapper.mapPages(archive);
-    } else if (work.id === 'inferno') {
-      // Inferno: canto = page unit. Split combined spine text on canto
-      // headings when present, else sequential substantial items, cap 34.
-      const items: Array<{ href: string; text: string }> = [];
-      for (const href of this.spine) {
-        if (/toc|colophon|cover/i.test(href)) continue;
-        const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
-        const fileEntry = zip.file(fullPath);
-        if (!fileEntry) continue;
-        try {
-          const text = extractPageText(await fileEntry.async('text'));
-          if (text.length > 200) items.push({ href, text });
-        } catch { continue; }
-      }
-      // Primary: one spine document per canto, identified by its
-      // heading. Front matter has no canto heading and is skipped, so
-      // page N is canto N (the sequential fallback below shifted every
-      // canto by one and dropped Canto XXXIV).
-      for (const href of this.spine) {
-        if (/toc|colophon|cover/i.test(href)) continue;
-        const fullPath = this.opfDir ? `${this.opfDir}/${href}` : href;
-        const fileEntry = zip.file(fullPath);
-        if (!fileEntry) continue;
-        try {
-          const rawHtml = await fileEntry.async('text');
-          const canto = cantoNumberFromHeadings(rawHtml);
-          if (!(canto >= 1 && canto <= 34)) continue;
-          const verseLines = extractVerseLines(rawHtml);
-          if (verseLines.length >= 50) {
-            this.pageMap.set(canto, { href, text: verseLines.join('\n') });
-          }
-        } catch { continue; }
-      }
-      if (this.pageMap.size < 30) {
-        this.pageMap.clear();
-        const combined = items.map((i) => i.text).join(' ');
-        const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
-          .map((t) => t.trim()).filter((t) => t.length > 200);
-        if (parts.length >= 30) {
-          parts.slice(0, 34).forEach((text, idx) => {
-            this.pageMap.set(idx + 1, { href: items[0]?.href || '', text });
-          });
-        } else {
-          items.slice(0, 34).forEach((item, idx) => {
-            this.pageMap.set(idx + 1, { href: item.href, text: item.text });
-          });
-        }
-      }
     } else {
       // General work mapping
       let pageCounter = work.startPage || 1;
@@ -624,8 +539,8 @@ export class BrowserEpubService {
     // line coordinate (corpus spreads lines 1-91). Segment chapter
     // prose into exactly 100 proportional lines so every annotation
     // line anchors to a rendered line in any supplied edition.
-    const chapterUnitWork = ['count-zero', 'cz', 'mona-lisa-overdrive', 'mlo']
-      .includes(this.currentWorkId);
+    const chapterUnitWork = !['finnegans-wake', 'ulysses', 'neuromancer', 'inferno',
+      'purgatorio', 'paradiso', 'waste-land', 'odyssey', 'moby-dick'].includes(this.currentWorkId);
     if (chapterUnitWork) {
       const flatWords = rawText.split(/\s+/).filter(Boolean);
       const gridLines = 100;
@@ -650,8 +565,10 @@ export class BrowserEpubService {
     // Inferno text is stored as verse lines joined by '\n' (see
     // extractVerseLines): rendered line N is verse line N exactly.
     if (rawText.includes('\n')) {
+      const wlOffset = this.currentWorkId === 'waste-land'
+        ? [0, 76, 172, 311, 321][pageNum - 1] || 0 : 0;
       return rawText.split('\n').map((t) => t.trim()).filter(Boolean)
-        .map((t, idx) => ({ line: idx + 1, text: t }));
+        .map((t, idx) => ({ line: idx + 1 + wlOffset, text: t }));
     }
 
     // Finnegans Wake annotations are PPP.LL-indexed to the printed edition

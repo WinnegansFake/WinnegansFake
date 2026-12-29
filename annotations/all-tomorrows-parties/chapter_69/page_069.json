@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 69,
+  "page_number": 69,
+  "annotations": [
+    {
+      "id": "069.01-atp409",
+      "line_number": 1,
+      "target_phrase": "Everything Takes Forever",
+      "annotation_text": "The title Everything Takes Forever is the chapter's own gloss, an ALL-CAPS signpost in a novel built from short, titled movements. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. Following aftermath and duration shows how that signpost points both backward and forward. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.37"
+      ]
+    },
+    {
+      "id": "069.19-atp410",
+      "line_number": 19,
+      "target_phrase": "everything takes forever",
+      "annotation_text": "Street level, everything takes forever is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. With aftermath and duration, Gibson honours that competence without romanticising the poverty that produced it. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.55"
+      ]
+    },
+    {
+      "id": "069.37-atp411",
+      "line_number": 37,
+      "target_phrase": "consequences at human speed",
+      "annotation_text": "Bodily, consequences at human speed asks who counts as a person and what a person is made of, flesh, code, story, or all three. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. The aftermath and duration thread keeps identity practical: who can be hurt, who can be owned, who can refuse. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.73"
+      ]
+    },
+    {
+      "id": "069.55-atp412",
+      "line_number": 55,
+      "target_phrase": "grief and repair",
+      "annotation_text": "The anchor grief and repair belongs to the novel's interstitial geography, the spaces between corporate and state control where Gibson's people actually live. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. In the thread of aftermath and duration, such in-between places are not backdrop but method: survival by occupying the gaps. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.91"
+      ]
+    },
+    {
+      "id": "069.73-atp413",
+      "line_number": 73,
+      "target_phrase": "rebuilding",
+      "annotation_text": "rebuilding is a media problem before it is anything else, a question of who is seen, who is simulated, and who profits from the seeing. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. Following aftermath and duration keeps the celebrity machinery and its human costs in the same frame. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "media-celebrity-simulation",
+        "tokyo-california-place"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "069.91-atp414",
+      "line_number": 91,
+      "target_phrase": "after the instant",
+      "annotation_text": "Materially, after the instant points toward the nanotech horizon of the trilogy, matter becoming programmable and therefore contestable. Everything takes forever: after the nodal instant, consequences unfold at human speed, grief, repair, and rebuilding included. Through aftermath and duration, Gibson keeps that abstraction attached to objects, hands, and hunger. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.19"
+      ]
+    }
+  ]
+}

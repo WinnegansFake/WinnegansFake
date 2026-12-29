@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-cotc091",
+      "line_number": 1,
+      "target_phrase": "Jonas",
+      "annotation_text": "The chapter named for Jonas reveals the companion: a crashed robot partly covered in human flesh, identity as salvage and disguise. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.16-cotc092",
+      "line_number": 16,
+      "target_phrase": "reading to calm Jonas",
+      "annotation_text": "Severian reads the brown book's tale to Jonas in the antechamber; storytelling is care, a voice holding a disintegrating person together. Wolfe lets recollection carry plot and guilt together, so remembering becomes an act with moral consequences, not a neutral gift. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.31-cotc093",
+      "line_number": 31,
+      "target_phrase": "escape through secret door",
+      "annotation_text": "The pass phrase opens a hidden way out; House Absolute is honeycombed with passages its prisoners and rulers use differently. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.46-cotc094",
+      "line_number": 46,
+      "target_phrase": "Jonas's steel hand",
+      "annotation_text": "The metal hand was the visible clue all along; Wolfe plants identity in plain sight, rewarding rereaders who noticed what Severian normalised. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.61-cotc095",
+      "line_number": 61,
+      "target_phrase": "robot from a crashed ship",
+      "annotation_text": "Jonas came from the stars and was repaired with flesh; Urth's visitors become natives, technology wearing humanity as prosthesis. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.76-cotc096",
+      "line_number": 76,
+      "target_phrase": "promise to return for Jolenta",
+      "annotation_text": "Jonas loves Jolenta and vows to come back healed; a machine's devotion exposes Severian's comparatively careless treatment of women. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

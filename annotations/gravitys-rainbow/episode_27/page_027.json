@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 27,
+  "part": 2,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.01-gr157",
+      "line_number": 1,
+      "target_phrase": "party at Raoul's",
+      "annotation_text": "Party at Raoul's: a Riviera party gathers agents, deserters and black marketeers. Songs, films and music-hall turns are not decoration: popular forms carry what official language cannot say about the war. Against the backdrop of Waxwing, a Sherman tank and a new costume, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.19-gr158",
+      "line_number": 19,
+      "target_phrase": "Blodgett Waxwing",
+      "annotation_text": "Blodgett Waxwing: the American fixer will matter again in the Counterforce. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Set against Waxwing, a Sherman tank and a new costume, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.37-gr159",
+      "line_number": 37,
+      "target_phrase": "Sherman tank",
+      "annotation_text": "Sherman tank: armour at a party turns war surplus into social capital. Pynchon keeps returning to the A4's material facts because the metaphysics grows out of them, not instead of them. Within Waxwing, a Sherman tank and a new costume, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.55-gr160",
+      "line_number": 55,
+      "target_phrase": "zoot suit",
+      "annotation_text": "Zoot suit: Slothrop's flamboyant suit begins his series of Zone costumes. Songs, films and music-hall turns are not decoration: popular forms carry what official language cannot say about the war. In the movement of Waxwing, a Sherman tank and a new costume, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.73-gr161",
+      "line_number": 73,
+      "target_phrase": "costume as identity",
+      "annotation_text": "Costume as identity: clothes let Slothrop pass, perform and disappear. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Against the backdrop of Waxwing, a Sherman tank and a new costume, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.91-gr162",
+      "line_number": 91,
+      "target_phrase": "black market",
+      "annotation_text": "Black market: the party economy runs on goods the official war cannot account for. The episode measures how much order a system can keep before its own processes dissolve it. Set against Waxwing, a Sherman tank and a new costume, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ]
+}

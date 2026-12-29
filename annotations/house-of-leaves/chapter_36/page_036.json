@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 36,
+  "page_number": 36,
+  "unit_title": "Appendix II-D — Obituary",
+  "annotations": [
+    {
+      "id": "036.01-hol211",
+      "line_number": 1,
+      "target_phrase": "obituary",
+      "annotation_text": "Zampano's obituary, a few lines of public record, is the smallest room in the book: a whole life and monograph compressed to column inches. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses. What the Editors keep, and what they refuse to explain, is itself interpretation.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.19-hol212",
+      "line_number": 19,
+      "target_phrase": "public record, private work",
+      "annotation_text": "The obituary knows nothing of the Navidson study, dramatising how completely Zampano's life's work existed outside every institution that might have preserved it. Citation, real or invented, is how this book builds walls it then walks through. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.37-hol213",
+      "line_number": 37,
+      "target_phrase": "Johnny reads the obituary",
+      "annotation_text": "For Johnny the obituary is proof the old man was real and is gone, the one document in the trunk that behaves like ordinary evidence. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.55-hol214",
+      "line_number": 55,
+      "target_phrase": "Editors' juxtaposition",
+      "annotation_text": "Placing the obituary among Johnny's materials, rather than Zampano's, assigns the death to the survivor's archive, where grief actually lives. What the Editors keep, and what they refuse to explain, is itself interpretation. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.73-hol215",
+      "line_number": 73,
+      "target_phrase": "typography of death notices",
+      "annotation_text": "Newspaper column type is the book's plainest typography, and its plainness accuses every elaborate page around it of being a way to avoid this simplicity. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.91-hol216",
+      "line_number": 91,
+      "target_phrase": "name without a house",
+      "annotation_text": "The obituary gives Zampano a name, dates, and no dwelling worth mentioning, though he built the century's strangest house out of sentences. Echo is the house's native speech, every voice returned altered. Dread here works by postponement: the corridor withholds its creature and supplies the fear.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ]
+}

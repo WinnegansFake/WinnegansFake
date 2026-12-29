@@ -20,14 +20,8 @@ import { SearchScope, SearchAnnotationItem } from '@/components/SearchContext';
 import {
   getBasePath,
   getBookAndChapterInfo,
-  ANALYTICAL_REGISTERS,
-  ULYSSES_REGISTERS,
-  NEUROMANCER_REGISTERS,
-  INFERNO_REGISTERS,
-  COUNT_ZERO,
-  MONA_LISA_OVERDRIVE,
-  COUNT_ZERO_REGISTERS,
-  MONA_LISA_OVERDRIVE_REGISTERS,
+  getAllWorks,
+  getWork,
 } from '@/lib/constants';
 
 const ULYSSES_EPISODES = [
@@ -77,16 +71,6 @@ const NEUROMANCER_CHAPTERS = [
   { num: 23, name: '23: Fusion & Transcendence' },
   { num: 24, name: '24: Departure and Arrival' },
 ];
-
-const COUNT_ZERO_CHAPTERS = COUNT_ZERO.divisions.map((d) => ({
-  num: Number(d.number),
-  name: `${d.number}: ${d.subtitle}`,
-}));
-
-const MONA_LISA_OVERDRIVE_CHAPTERS = MONA_LISA_OVERDRIVE.divisions.map((d) => ({
-  num: Number(d.number),
-  name: `${d.number}: ${d.subtitle}`,
-}));
 
 function SearchPageContent() {
   const router = useRouter();
@@ -231,11 +215,8 @@ function SearchPageContent() {
           // page = canto
           return it.page === epNum;
         }
-        if (normWork === 'countzero' || normWork === 'monalisaoverdrive') {
-          // page = chapter
-          return it.page === epNum;
-        }
-        return false;
+        // Unit works: page = canto/chapter/book/section/episode/note
+        return it.page === epNum;
       });
     }
 
@@ -283,15 +264,12 @@ function SearchPageContent() {
   }, [items, query, workFilter, episodeFilter, scope, registerFilter]);
 
   const availableRegisters = useMemo(() => {
-    const norm = (w?: string) => (w || '').replace(/[-_]/g, '').toLowerCase();
-    const w = norm(workFilter);
-    if (w === 'neuromancer' || w === 'nm') return NEUROMANCER_REGISTERS;
-    if (w === 'inferno' || w === 'inf') return INFERNO_REGISTERS;
-    if (w === 'countzero' || w === 'cz') return COUNT_ZERO_REGISTERS;
-    if (w === 'monalisaoverdrive' || w === 'mlo') return MONA_LISA_OVERDRIVE_REGISTERS;
-    if (w === 'ulysses' || w === 'u') return ULYSSES_REGISTERS;
-    if (w === 'finneganswake' || w === 'finnegans-wake' || w === 'fw') return ANALYTICAL_REGISTERS;
-    return [...ANALYTICAL_REGISTERS, ...ULYSSES_REGISTERS, ...NEUROMANCER_REGISTERS, ...INFERNO_REGISTERS, ...COUNT_ZERO_REGISTERS, ...MONA_LISA_OVERDRIVE_REGISTERS];
+    if (workFilter === 'all') {
+      const seen = new Map<string, ReturnType<typeof getWork>['registers'][number]>();
+      for (const w of getAllWorks()) for (const r of w.registers) if (!seen.has(r.id)) seen.set(r.id, r);
+      return [...seen.values()];
+    }
+    return getWork(workFilter).registers;
   }, [workFilter]);
 
   const scopeTabs: { id: SearchScope; label: string }[] = [
@@ -322,6 +300,10 @@ function SearchPageContent() {
     { label: 'The Boxmaker', query: 'boxmaker', work: 'count-zero' },
     { label: 'The Aleph', query: 'aleph', work: 'mona-lisa-overdrive' },
     { label: 'Simstim', query: 'simstim', work: 'mona-lisa-overdrive' },
+    { label: 'Spice', query: 'spice', work: 'dune' },
+    { label: 'White Whale', query: 'whale', work: 'moby-dick' },
+    { label: 'Waxwing', query: 'waxwing', work: 'pale-fire' },
+    { label: 'Carlisle Sections', query: 'section', work: 'infinite-jest' },
   ];
 
   return (
@@ -336,7 +318,7 @@ function SearchPageContent() {
           Search Scholarly Annotations
         </h1>
         <p className="text-sm text-slate-400">
-          Query glosses, multilingual lemmata, Homeric parallels, and cyberpunk registers across Finnegans Wake, Ulysses, Neuromancer, Count Zero, Mona Lisa Overdrive, and Dante&apos;s Inferno.
+          Query glosses, multilingual lemmata, Homeric parallels, and analytical registers across all 24 works — Joyce, Dante, Homer, Melville, Eliot, Gibson, Pynchon, Wallace, Nabokov, Danielewski, Herbert, Wolfe, and Miller.
         </p>
       </div>
 
@@ -369,77 +351,26 @@ function SearchPageContent() {
           <div className="flex items-center space-x-1.5">
             <BookOpen className="w-4 h-4 text-slate-400" />
             <span className="text-slate-400 font-medium">Work:</span>
-            <div className="inline-flex rounded-lg bg-slate-950 p-0.5 border border-slate-800">
+            <div className="inline-flex flex-wrap rounded-lg bg-slate-950 p-0.5 border border-slate-800 max-w-2xl">
               <button
                 onClick={() => handleWorkChange('all')}
                 className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'all'
-                    ? 'bg-emerald-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
+                  workFilter === 'all' ? 'bg-emerald-600 text-white font-semibold' : 'text-slate-400 hover:text-slate-200'
                 }`}
               >
                 All Works
               </button>
-              <button
-                onClick={() => handleWorkChange('finnegans-wake')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'finnegans-wake' || workFilter === 'finneganswake'
-                    ? 'bg-emerald-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Finnegans Wake
-              </button>
-              <button
-                onClick={() => handleWorkChange('ulysses')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'ulysses'
-                    ? 'bg-indigo-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Ulysses
-              </button>
-              <button
-                onClick={() => handleWorkChange('neuromancer')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'neuromancer'
-                    ? 'bg-cyan-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Neuromancer
-              </button>
-              <button
-                onClick={() => handleWorkChange('inferno')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'inferno'
-                    ? 'bg-red-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Inferno
-              </button>
-              <button
-                onClick={() => handleWorkChange('count-zero')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'count-zero'
-                    ? 'bg-fuchsia-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Count Zero
-              </button>
-              <button
-                onClick={() => handleWorkChange('mona-lisa-overdrive')}
-                className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
-                  workFilter === 'mona-lisa-overdrive'
-                    ? 'bg-violet-600 text-white font-semibold'
-                    : 'text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                Mona Lisa Overdrive
-              </button>
+              {getAllWorks().map((w) => (
+                <button
+                  key={w.id}
+                  onClick={() => handleWorkChange(w.id)}
+                  className={`px-2.5 py-1 rounded-md transition-all cursor-pointer ${
+                    workFilter === w.id ? 'bg-emerald-600 text-white font-semibold' : 'text-slate-400 hover:text-slate-200'
+                  }`}
+                >
+                  {w.title}
+                </button>
+              ))}
             </div>
           </div>
 
@@ -464,40 +395,19 @@ function SearchPageContent() {
               </div>
             )}
 
-            {workFilter === 'inferno' && (
+            {workFilter !== 'all' && workFilter !== 'ulysses' && workFilter !== 'neuromancer' && workFilter !== 'finnegans-wake' && (
               <div className="flex items-center space-x-1.5">
                 <Layers className="w-4 h-4 text-slate-400" />
-                <span className="text-slate-400 font-medium">Canto:</span>
+                <span className="text-slate-400 font-medium">{getWork(workFilter).divisionType}:</span>
                 <select
                   value={episodeFilter}
                   onChange={(e) => handleEpisodeChange(e.target.value)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1 text-slate-300 text-xs focus:outline-none focus:ring-1 focus:ring-red-500 cursor-pointer"
+                  className="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1 text-slate-300 text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 cursor-pointer max-w-[220px]"
                 >
-                  <option value="all">All Cantos (1–34)</option>
-                  {Array.from({ length: 34 }, (_, i) => i + 1).map((n) => (
-                    <option key={n} value={String(n)}>
-                      Canto {n}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            )}
-
-            {(workFilter === 'count-zero' || workFilter === 'mona-lisa-overdrive') && (
-              <div className="flex items-center space-x-1.5">
-                <Layers className="w-4 h-4 text-slate-400" />
-                <span className="text-slate-400 font-medium">Chapter:</span>
-                <select
-                  value={episodeFilter}
-                  onChange={(e) => handleEpisodeChange(e.target.value)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1 text-slate-300 text-xs focus:outline-none focus:ring-1 focus:ring-fuchsia-500 cursor-pointer"
-                >
-                  <option value="all">
-                    {workFilter === 'count-zero' ? 'All Chapters (1–36)' : 'All Chapters (1–45)'}
-                  </option>
-                  {(workFilter === 'count-zero' ? COUNT_ZERO_CHAPTERS : MONA_LISA_OVERDRIVE_CHAPTERS).map((ch) => (
-                    <option key={ch.num} value={String(ch.num)}>
-                      {ch.name}
+                  <option value="all">All {getWork(workFilter).divisionType}s</option>
+                  {getWork(workFilter).divisions.map((d) => (
+                    <option key={String(d.number)} value={String(d.number)}>
+                      {d.title}
                     </option>
                   ))}
                 </select>
@@ -635,47 +545,19 @@ function SearchPageContent() {
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {results.map((item) => {
-            const norm = (w?: string) => (w || '').replace(/[-_]/g, '').toLowerCase();
-            const itWork = norm(item.work || 'finneganswake');
-            let workSlug = 'finnegans-wake';
-            let workBadgeColor = 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40';
-            let workLabel = 'Finnegans Wake';
-            let coordPrefix = 'FW';
-
-            if (itWork === 'neuromancer' || itWork === 'nm') {
-              workSlug = 'neuromancer';
-              workBadgeColor = 'bg-cyan-950/60 text-cyan-300 border-cyan-500/40';
-              workLabel = 'Neuromancer';
-              coordPrefix = 'NM';
-            } else if (itWork === 'ulysses' || itWork === 'u') {
-              workSlug = 'ulysses';
-              workBadgeColor = 'bg-indigo-950/60 text-indigo-300 border-indigo-500/40';
-              workLabel = 'Ulysses';
-              coordPrefix = 'U';
-            } else if (itWork === 'inferno') {
-              workSlug = 'inferno';
-              workBadgeColor = 'bg-red-950/60 text-red-300 border-red-500/40';
-              workLabel = "Dante's Inferno";
-              coordPrefix = 'Inf.';
-            } else if (itWork === 'countzero') {
-              workSlug = 'count-zero';
-              workBadgeColor = 'bg-fuchsia-950/60 text-fuchsia-300 border-fuchsia-500/40';
-              workLabel = 'Count Zero';
-              coordPrefix = 'CZ';
-            } else if (itWork === 'monalisaoverdrive') {
-              workSlug = 'mona-lisa-overdrive';
-              workBadgeColor = 'bg-violet-950/60 text-violet-300 border-violet-500/40';
-              workLabel = 'Mona Lisa Overdrive';
-              coordPrefix = 'MLO';
-            }
+            const resultWork = getWork(item.work || 'finnegans-wake');
+            const workSlug = resultWork.id;
+            const workBadgeColor = 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40';
+            const workLabel = resultWork.title;
+            const coordPrefix = resultWork.shortTitle;
 
             const padP = String(item.page).padStart(3, '0');
             const padL = String(item.line).padStart(2, '0');
             const coord = `${coordPrefix} ${padP}.${padL}`;
 
             const bookInfo = getBookAndChapterInfo(item.page, workSlug);
-            const isFW = itWork === 'finneganswake' || itWork === 'fw';
-            const isNM = itWork === 'neuromancer' || itWork === 'nm';
+            const isFW = workSlug === 'finnegans-wake';
+            const isNM = workSlug === 'neuromancer';
 
             return (
               <div

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "work": "moby-dick",
+  "chapter": 120,
+  "page_number": 120,
+  "annotations": [
+    {
+      "id": "120.02-md01",
+      "line_number": 2,
+      "target_phrase": "band is working loose",
+      "annotation_text": "The wording “band is working loose” in “The Deck Towards the End of the First Night Watch” is worth pausing on, in a chapter where the Pequod's voyage proceeds through “The Deck Towards the End of the First Night Watch”. Work is the novel's counterweight to metaphysics: main-top-sail, working, half-stranded must be done by hand, in weather, with lives staked on rope, iron and timing. Melville's comedy and terror share sentences like this, which is part of the book's enduring strangeness.",
+      "categories": [
+        "whaling-craft",
+        "the-whale"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Leeper, Evelyn C., 'Annotations and Commentary on Moby-Dick' (leepers.us/evelyn/Moby-Dick_Annotations.htm)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.06-md02",
+      "line_number": 6,
+      "target_phrase": "to it.—By masts",
+      "annotation_text": "Melville's “to it.—By masts” (“The Deck Towards the End of the First Night Watch”) concentrates the chapter's pressure: the Pequod's voyage proceeds through “The Deck Towards the End of the First Night Watch”. The economics matter too — oil, bone and lays — so wind, strike, nothing quietly prices the spiritual quest in barrels and wages. It is the kind of detail the annotations track because the novel's largest claims are built from such working particulars.",
+      "categories": [
+        "whaling-craft",
+        "fate-omens-sea"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SparkNotes, 'Moby-Dick' study guide (sparknotes.com/lit/mobydick/)",
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

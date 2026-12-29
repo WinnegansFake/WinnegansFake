@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 87,
+  "page_number": 87,
+  "title": "Line 678 — Into French: Sybil's translations",
+  "canto": 3,
+  "poem_line": "678",
+  "annotations": [
+    {
+      "id": "087.678-pf01",
+      "line_number": 678,
+      "target_phrase": "Sybil translating",
+      "annotation_text": "Sybil renders English poets into French, a real literary labour Kinbote patronises and envies. The cross-references around line 678 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "087.678-pf02",
+      "line_number": 678,
+      "target_phrase": "journal publication",
+      "annotation_text": "Her translations appeared in print, unlike Kinbote's Zemblan scholarship with its imaginary audience. What looks like a digression from line 678 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "087.678-pf03",
+      "line_number": 678,
+      "target_phrase": "Zemblan rhyming",
+      "annotation_text": "Kinbote claims lines mime and rhyme in Zemblan, the mirror tongue, praise that centres himself. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 678 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "087.678-pf04",
+      "line_number": 678,
+      "target_phrase": "Conmal translator",
+      "annotation_text": "Uncle Conmal translated Shakespeare into Zemblan, the family precedent for Kinbote's editorial ambitions. Placed against line 678, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "087.678-pf05",
+      "line_number": 678,
+      "target_phrase": "marriage of poets",
+      "annotation_text": "John and Sybil share a literary household, the intimacy Kinbote watches from across the lane. For readers tracking line 678, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "087.678-pf06",
+      "line_number": 678,
+      "target_phrase": "translation as love",
+      "annotation_text": "Sybil's careful renderings contrast Kinbote's appropriation, fidelity against possession. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 678. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

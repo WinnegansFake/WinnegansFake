@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 37,
+  "page_number": 37,
+  "unit_title": "Book II · Chapter 15 — Jessica becomes Reverend Mother",
+  "annotations": [
+    {
+      "id": "037.01-dune217",
+      "line_number": 1,
+      "target_phrase": "Ceremony of the Seed",
+      "annotation_text": "Before thousands of Fremen, Jessica undergoes the ceremony to succeed the dying Reverend Mother, religion and succession in a single rite. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    },
+    {
+      "id": "037.19-dune218",
+      "line_number": 19,
+      "target_phrase": "Chani as Sayyadina",
+      "annotation_text": "Chani, as Sayyadina, gives Jessica the Water of Life, priestess serving priestess; the younger woman's office binds her to Paul's family before marriage does. Manufactured prophecy works because genuine need receives it. Legend is a technology, and Herbert shows both its makers and its costs.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    },
+    {
+      "id": "037.37-dune219",
+      "line_number": 37,
+      "target_phrase": "Water of Life transformed",
+      "annotation_text": "Jessica changes the poison's chemistry within her body, Bene Gesserit mastery meeting Fremen sacrament; survival is the credential no argument can counterfeit. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    },
+    {
+      "id": "037.55-dune220",
+      "line_number": 55,
+      "target_phrase": "ancestral memories",
+      "annotation_text": "The dying Reverend Mother's memories pass to Jessica, Other Memory opening generations of women's lives; identity becomes a library with a body attached. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    },
+    {
+      "id": "037.73-dune221",
+      "line_number": 73,
+      "target_phrase": "Alia awakened in the womb",
+      "annotation_text": "Because Jessica is pregnant, unborn Alia receives the memories too, awakened before birth; the Bene Gesserit call such a child abomination, and fear her. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    },
+    {
+      "id": "037.91-dune222",
+      "line_number": 91,
+      "target_phrase": "Paul and Chani commit",
+      "annotation_text": "Paul and Chani commit to one another amid the ceremony's aftermath, love entering the legend's machinery as both refuge and fuel. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "038.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

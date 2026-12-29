@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.46-pu01",
+      "line_number": 46,
+      "target_phrase": "Lombard was I, and I was Marco called",
+      "annotation_text": "Marco Lombardo, a courteous Lombard courtier, speaks from within the smoke and asks Dante's prayers. His clarity about the world's corruption, delivered blind in the murk, makes him one of Purgatorio's great political voices. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "016.67-pu02",
+      "line_number": 67,
+      "target_phrase": "Ye who are living every cause refer",
+      "annotation_text": "Marco insists the heavens incline but do not compel; human beings have free will and are responsible for their deeds. Against astrological fatalism Dante sets moral agency, without which purgation itself would be meaningless theatre. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.88"
+      ]
+    },
+    {
+      "id": "016.85-pu03",
+      "line_number": 85,
+      "target_phrase": "Forth from the hand of Him, who fondles it",
+      "annotation_text": "Marco describes the soul issuing from God's hand like a child at play, innocent yet drawn to whatever delights it. Education and law must bridle that appetite; where guidance fails, the world goes astray. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.140"
+      ]
+    },
+    {
+      "id": "016.96-pu04",
+      "line_number": 96,
+      "target_phrase": "Of the true city should discern the tower",
+      "annotation_text": "Laws exist but no one enforces them, Marco says, because the shepherd who leads can chew the cud but lacks cloven hoof, discernment. The Levitical image indicts a clergy that teaches without judging rightly. Empire and Church, rightly ordered, are for Dante the two remedies God provided for human greed and faction.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.145"
+      ]
+    },
+    {
+      "id": "016.106-pu05",
+      "line_number": 106,
+      "target_phrase": "Rome, that reformed the world, accustomed was",
+      "annotation_text": "Rome once had two suns, pope and emperor, lighting the road of God and the road of the world; now one has quenched the other. The image states Dante's political theology more memorably than any treatise he wrote. Exile sharpens every such passage; the man writing has lost his city and judges it with a lover's exactness.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.67"
+      ]
+    },
+    {
+      "id": "016.115-pu06",
+      "line_number": 115,
+      "target_phrase": "In the land laved by Po and Adige",
+      "annotation_text": "Marco mourns Lombardy and the marches where courtesy and valour once lived, now corrupted. His regional lament widens Guido del Duca's: for Dante, Italy's decline is measured town by town, court by court. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.82"
+      ]
+    }
+  ]
+}

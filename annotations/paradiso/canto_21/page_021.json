@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.13-pa01",
+      "line_number": 13,
+      "target_phrase": "We are uplifted to the seventh splendour",
+      "annotation_text": "In Saturn, seventh heaven, contemplatives descend and ascend a golden ladder, and Beatrice does not smile, lest her beauty shatter Dante. Joy itself is rationed; the higher the heaven, the more glory must be veiled. Dante climbs through the very order Beatrice described, testing doctrine against experience sphere by sphere.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.89"
+      ]
+    },
+    {
+      "id": "021.28-pa02",
+      "line_number": 28,
+      "target_phrase": "Coloured like gold, on which the sunshine gleams",
+      "annotation_text": "The ladder, gold and towering beyond sight, recalls Jacob's dream of angels ascending and descending. Contemplation connects earth and heaven; the monks of Saturn are its traffic, moving between prayer and vision. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.58"
+      ]
+    },
+    {
+      "id": "021.43-pa03",
+      "line_number": 43,
+      "target_phrase": "And that which nearest unto us remained",
+      "annotation_text": "Peter Damian, hermit and cardinal, denounces luxurious prelates who ride fat horses while apostles walked barefoot. The contemplative heaven thunders against clerical wealth; withdrawal from the world sharpens, not softens, judgement. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.68"
+      ]
+    },
+    {
+      "id": "021.76-pa04",
+      "line_number": 76,
+      "target_phrase": "But this is what seems hard for me to see",
+      "annotation_text": "Peter Damian cannot say why he was chosen to greet Dante, nor can any creature see into predestination's depth. Even the blessed confess ignorance here; mystery is not a failure of heaven but its condition. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.94"
+      ]
+    },
+    {
+      "id": "021.118-pa05",
+      "line_number": 118,
+      "target_phrase": "That cloister used to render to these heavens",
+      "annotation_text": "The souls of Saturn were contemplatives who, fired by divine love, rose above earthly things. Their silence in this heaven, no singing, marks a different mode of blessedness: stillness rather than choir. Personal history matters in this poem because salvation is personal; no soul is an allegory only, however much it signifies.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.97"
+      ]
+    },
+    {
+      "id": "021.139-pa06",
+      "line_number": 139,
+      "target_phrase": "Round about this one came they and stood still",
+      "annotation_text": "At Peter Damian's denunciation the souls shout like thunder, and Dante, terrified, turns to Beatrice as a child to its mother. Heaven's anger at corruption is real; Dante must be comforted even among the blessed. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.109"
+      ]
+    }
+  ]
+}

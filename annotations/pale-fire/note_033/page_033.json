@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 33,
+  "title": "Line 172 — books and people",
+  "canto": 2,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.172-pf01",
+      "line_number": 172,
+      "target_phrase": "books and people",
+      "annotation_text": "Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. Shade distinguishes the conspiracy of books and people from any simple faith, preparing a portrait of marriage and daughter. The governing motif is conversation as evidence. Read against the poem, the note clarifies by contrast: Shade's concern stays human and particular, while the gloss keeps escaping toward exile, kingship and pursuit.",
+      "categories": [
+        "botany-and-nature",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Chupin, 'The Poetics of re-reading in Nabokov's Pale Fire and Barthes' S/Z', Postgraduate English 8 (2003)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.172-pf02",
+      "line_number": 172,
+      "target_phrase": "review indifference",
+      "annotation_text": "Shade distinguishes the conspiracy of books and people from any simple faith, preparing a portrait of marriage and daughter. Kinbote's handling is revealing: Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. The mirror structure matters here, because doubles, reflections and impersonators let Nabokov test which self is original and which is only a surface that answers back.",
+      "categories": [
+        "chess-and-games",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.172-pf03",
+      "line_number": 172,
+      "target_phrase": "Botkin exoneration",
+      "annotation_text": "The motif of conversation as evidence organises this note. Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. That expansion should not eclipse Shade's line, where Shade distinguishes the conspiracy of books and people from any simple faith, preparing a portrait of marriage and daughter. Death is the pressure under the detail, since Shade writes after Hazel's loss and before his own murder, while Kinbote keeps translating mortality into plot.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.172-pf04",
+      "line_number": 172,
+      "target_phrase": "symbolism error",
+      "annotation_text": "A reader coming from the poem meets a swerve: Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. Yet the swerve is the novel's method, and conversation as evidence links the two texts. Nature is never mere backdrop in Shade; birds, trees, insects and weather carry memory, whereas Kinbote treats them as coded messages addressed to himself.",
+      "categories": [
+        "botany-and-nature",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.172-pf05",
+      "line_number": 172,
+      "target_phrase": "sincerity error",
+      "annotation_text": "Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. Set beside it, Shade's purpose looks plainer and sadder: Shade distinguishes the conspiracy of books and people from any simple faith, preparing a portrait of marriage and daughter. Nabokov lets both accounts stand, neither quite cancelling the other. The game element is structural: cross-references, synchronised journeys and planted names invite the reader to move pieces, then warn that pattern may be madness.",
+      "categories": [
+        "chess-and-games",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.172-pf06",
+      "line_number": 172,
+      "target_phrase": "transcribed talk",
+      "annotation_text": "For orientation: Shade distinguishes the conspiracy of books and people from any simple faith, preparing a portrait of marriage and daughter. Kinbote answers with a story of his own, since Kinbote transcribes conversations in which Shade shrugs at reviews, mocks a Russian department head while exonerating Botkin, and lists student errors about symbolism and sincerity. The friction around conversation as evidence is where Pale Fire lives.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 149-214' (litcharts.com/lit/pale-fire/commentary-lines-149-214)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

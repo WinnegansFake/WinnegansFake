@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 12,
+  "page_number": 12,
+  "annotations": [
+    {
+      "id": "012.16-pu01",
+      "line_number": 16,
+      "target_phrase": "As, that some memory may exist of them",
+      "annotation_text": "The pavement Dante walks on is carved with examples of pride punished: Lucifer, Nimrod, Niobe, Arachne, Rehoboam. The proud must tread on images of their own sin's end, and Dante, looking down, reads the floor like a book. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.28"
+      ]
+    },
+    {
+      "id": "012.25-pu02",
+      "line_number": 25,
+      "target_phrase": "I saw that one who was created noble",
+      "annotation_text": "Lucifer falling from heaven heads the pavement's catalogue, pride's first and greatest instance. The terrace's lesson begins before human history: the sin that made Hell is the first that must be unmade on the mountain. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.55"
+      ]
+    },
+    {
+      "id": "012.79-pu03",
+      "line_number": 79,
+      "target_phrase": "Lo there an Angel who is making haste",
+      "annotation_text": "The angel of humility brushes Dante's forehead with his wing, erasing the first P, and Dante feels lighter. Forgiveness here is tactile and progressive; each terrace completed removes a letter and a weight at once. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.13"
+      ]
+    },
+    {
+      "id": "012.110-pu04",
+      "line_number": 110,
+      "target_phrase": "Beati pauperes spiritu,” voices",
+      "annotation_text": "The angel sings the first Beatitude, 'Blessed are the poor in spirit', as Dante leaves the terrace. Each terrace ends with its contrary virtue blessed aloud, turning moral therapy into liturgy and promise. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.112"
+      ]
+    },
+    {
+      "id": "012.115-pu05",
+      "line_number": 115,
+      "target_phrase": "We now were hunting up the sacred stairs",
+      "annotation_text": "The stair to the next terrace is far easier than the needle's eye below, confirming Virgil's rule that climbing lightens. Dante notices his own body: purgation is registered physically before it is understood intellectually. Purgation is slow because character is slow; Dante refuses any shortcut between forgiveness and fitness for heaven.",
+      "categories": [
+        "penance-and-purgation",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.140"
+      ]
+    },
+    {
+      "id": "012.121-pu06",
+      "line_number": 121,
+      "target_phrase": "He answered: “When the P’s which have remained",
+      "annotation_text": "Dante touches his forehead and finds only six P's remain, though he had not felt one removed. Virgil smiles at the gesture: the pilgrim still checks his progress by touch, like a man counting coins he is learning to spend. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.106"
+      ]
+    }
+  ]
+}

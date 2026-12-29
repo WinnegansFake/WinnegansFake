@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 22,
+  "part": "Fiat Lux",
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-cfl127",
+      "line_number": 1,
+      "target_phrase": "All Saints, November",
+      "annotation_text": "The chapter opens near All Saints, 1 November, the feast of the dead in glory, as Paulo's own death approaches. Miller's liturgical calendar keeps scoring the action: feasts of fools, assumption, maundy washing, now the communion of saints. Time in the abbey is cyclical and hopeful even when history is not.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.61"
+      ]
+    },
+    {
+      "id": "022.16-cfl128",
+      "line_number": 16,
+      "target_phrase": "the interdict",
+      "annotation_text": "Rome lays Texarkana under interdict, suspending sacraments to pressure Hannegan through his subjects' spiritual hunger. The weapon is medieval and, in a believing age, real; it is also collective punishment. Miller shows the Church wielding the only power it has left and asks what such power does to the wielder.",
+      "categories": [
+        "abbey-and-order",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "022.31-cfl129",
+      "line_number": 31,
+      "target_phrase": "unknown bishops' signatures",
+      "annotation_text": "Hannegan's proclamation bears bishops' names Paulo does not recognize, suggesting invented or coerced signatories. Forged authority is the prince's answer to the archive: if documents confer legitimacy, manufacture documents. Against the Memorabilia's slow authentication, Miller sets propaganda's speed, a contest the twentieth century would recognize.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.31"
+      ]
+    },
+    {
+      "id": "022.46-cfl130",
+      "line_number": 46,
+      "target_phrase": "Diluvium Ignis",
+      "annotation_text": "'Flame Deluge' in Latin, Diluvium Ignis, is the learned form of the monks' name for nuclear war. Translation into the Church's tongue canonizes the event and distances it at once. Taddeo's century can say the words fluently while rebuilding the capacity, which is Miller's definition of a lesson unlearned.",
+      "categories": [
+        "latin-and-liturgy",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "022.61-cfl131",
+      "line_number": 61,
+      "target_phrase": "the R.U.R. fragment",
+      "annotation_text": "Taddeo has been misled by a fragment of Capek's R.U.R. into wondering whether humans were artificially created in the twentieth century. The error is comic and profound: recovered texts without context generate confident falsehoods. Miller warns every future reader of fragments, including readers of his own novel's sources.",
+      "categories": [
+        "memorabilia-and-texts",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.31"
+      ]
+    },
+    {
+      "id": "022.76-cfl132",
+      "line_number": 76,
+      "target_phrase": "Nunc dimittis",
+      "annotation_text": "Simeon's canticle, 'now lettest thou thy servant depart in peace, for mine eyes have seen thy salvation,' accompanies Paulo's dying. He has seen the light return and the war coming, salvation and catastrophe in one vision. The prayer is neither optimism nor despair but release, the abbot's final act of custody.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ]
+}

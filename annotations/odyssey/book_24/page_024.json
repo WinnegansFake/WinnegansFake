@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-od139",
+      "line_number": 1,
+      "target_phrase": "Mercury",
+      "annotation_text": "Hermes leads the suitors' ghosts, squeaking like bats, down to Hades. The second Nekyia frames the revenge from the dead's side: the killed arrive still astonished, and the heroes of Troy debate whose death was best. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "gods-and-fate",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "024.03-od140",
+      "line_number": 3,
+      "target_phrase": "Agamemnon",
+      "annotation_text": "Agamemnon envies Ulysses his faithful wife and declares Penelope's fame will be sung forever — the anti-Clytemnestra verdict from the man who most needed the contrast. The marriage plot receives its epitaph from the underworld. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "iliads-shadow",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "024.10-od141",
+      "line_number": 10,
+      "target_phrase": "Laertes",
+      "annotation_text": "Ulysses finds Laertes digging in his orchard, ragged with grief, and — incorrigible — tests him with another false tale before revealing himself. Even at the poem's end, recognition must pass through fiction; the old man collapses, then revives into vigour. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "024.21-od142",
+      "line_number": 21,
+      "target_phrase": "the trees",
+      "annotation_text": "He proves himself by naming the fruit trees Laertes gave him as a child — thirteen pear, ten apple, forty fig. Identity is rooted in the orchard's inventory: the estate, lovingly counted, is the family's memory and the son's credential. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "024.24-od144",
+      "line_number": 24,
+      "target_phrase": "Minerva",
+      "annotation_text": "Athena, with Zeus's sanction, halts the battle and imposes peace oaths between Ulysses and Ithaca. The ending is famously abrupt: order is restored not by reconciliation but by divine command, the goddess closing the story she opened. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "024.29-od143",
+      "line_number": 29,
+      "target_phrase": "Eupeithes",
+      "annotation_text": "The suitors' kin arm for vengeance; Laertes, rejuvenated by Athena, kills Eupeithes, Antinous's father. The feud threatens to restart the cycle — blood answering blood — until heaven intervenes to stop the poem from unravelling. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    }
+  ]
+}

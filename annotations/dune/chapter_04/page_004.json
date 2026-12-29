@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Book I · Chapter 4 — Hawat and Gurney train Paul",
+  "annotations": [
+    {
+      "id": "004.01-dune019",
+      "line_number": 1,
+      "target_phrase": "Thufir Hawat",
+      "annotation_text": "The Atreides Mentat Hawat briefs Paul on Arrakis, computation and loyalty in one ageing body; his later deception will hurt because his competence is real. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-dune020",
+      "line_number": 19,
+      "target_phrase": "Gurney Halleck spars",
+      "annotation_text": "Gurney forces a practice duel into lethal seriousness, wounding Paul's feelings to save his life: Harkonnens will not fence by school rules, so neither can his teacher. Every technology here creates the tactic that defeats it. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-dune021",
+      "line_number": 37,
+      "target_phrase": "shield fighting",
+      "annotation_text": "Personal shields stop fast blades, so fighters slow their strokes at the shield's edge; Herbert builds a whole martial art, and a politics, out of one technology's constraint. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-dune022",
+      "line_number": 55,
+      "target_phrase": "Fremen briefing",
+      "annotation_text": "Hawat's intelligence on the Fremen, underestimated by every offworlder, plants the novel's central correction: the desert people are a nation, not a nuisance. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-dune023",
+      "line_number": 73,
+      "target_phrase": "poison and assassins",
+      "annotation_text": "Paul's training covers poisons, traps, and court murder as routine curriculum for a duke's heir; in this Imperium, education and survival are the same subject. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-dune024",
+      "line_number": 91,
+      "target_phrase": "baliset and loyalty",
+      "annotation_text": "Gurney's music and scarred loyalty embody Atreides household culture, the warmth that makes the house's fall a bereavement rather than a chess move. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

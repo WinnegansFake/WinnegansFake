@@ -1,0 +1,571 @@
+{
+  "schema_version": "1.0.0",
+  "work": "waste-land",
+  "section": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.001-wl001",
+      "line_number": 1,
+      "target_phrase": "April is the cruellest month",
+      "annotation_text": "The opening reverses Chaucer's sweet April showers: spring is cruel because it stirs life in a land that would rather stay numb. Eliot's note points to the vegetation rites behind the poem — renewal itself has become an affliction to the spiritually dead.",
+      "categories": [
+        "myth-and-ritual",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Chaucer, Canterbury Tales, General Prologue"
+      ]
+    },
+    {
+      "id": "001.002-wl002",
+      "line_number": 2,
+      "target_phrase": "Lilacs out of the dead land",
+      "annotation_text": "April breeds lilacs from dead land, mixing memory and desire. The fertility imagery of the old rites persists, but as disturbance: what should promise rebirth only wakes a longing the waste land cannot satisfy. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Eliot's note on the vegetation ceremonies"
+      ]
+    },
+    {
+      "id": "001.005-wl003",
+      "line_number": 5,
+      "target_phrase": "Winter kept us warm",
+      "annotation_text": "Winter, covering earth in forgetful snow, was kind; it fed a little life with dried tubers. The paradox governs the section: sterility is restful, growth is pain — a world that prefers anaesthesia to resurrection. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, What the Thunder Said"
+      ]
+    },
+    {
+      "id": "001.008-wl004",
+      "line_number": 8,
+      "target_phrase": "summer surprised us",
+      "annotation_text": "The voice shifts to a remembered scene at the Starnbergersee, coffee in the Hofgarten. Fragments of a privileged, pre-war Europe surface without transition; the poem's method is collage, and its speakers are shards of a broken culture. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, A Game of Chess"
+      ]
+    },
+    {
+      "id": "001.016-wl005",
+      "line_number": 16,
+      "target_phrase": "Marie, hold on tight",
+      "annotation_text": "Marie recalls sledding with her cousin the archduke, frightened and exhilarated: 'In the mountains, there you feel free.' The anecdote, drawn from a real countess's memoir, gives the waste land a human voice remembering vitality it can no longer reach. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "voices-and-speakers",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, the hyacinth girl"
+      ]
+    },
+    {
+      "id": "001.019-wl006",
+      "line_number": 19,
+      "target_phrase": "What are the roots that clutch",
+      "annotation_text": "The prophet's address — 'Son of man' — opens a vision of stony rubbish where roots clutch and branches fail to grow. Eliot's note cites Ezekiel and Ecclesiastes; the biblical desert and the modern city are superimposed as one landscape. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "myth-and-ritual",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ezekiel 2:1; Ecclesiastes 12:5 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.022-wl007",
+      "line_number": 22,
+      "target_phrase": "A heap of broken images",
+      "annotation_text": "The famous phrase describes both the waste land and the poem's own method: broken images heaped where the sun beats. Eliot builds meaning from fragments of scripture, myth and city speech, refusing the consolations of a unified style. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "composition-and-pound",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, 'These fragments I have shored'"
+      ]
+    },
+    {
+      "id": "001.024-wl008",
+      "line_number": 24,
+      "target_phrase": "the dry stone no sound of water",
+      "annotation_text": "The dead tree gives no shelter, the cricket no relief, the stone no sound of water. Drought is the poem's master symbol — spiritual, sexual, cultural — and every section will thirst for the rain that only the thunder finally promises. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, 'Here is no water but only rock'"
+      ]
+    },
+    {
+      "id": "001.025-wl009",
+      "line_number": 25,
+      "target_phrase": "shadow under this red rock",
+      "annotation_text": "The voice invites us under the red rock's shadow, promising to show fear in a handful of dust. Isaiah's image of shelter in a weary land is turned ominous: the refuge reveals mortality, not comfort. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Isaiah 32:2 (shadow of a great rock)"
+      ]
+    },
+    {
+      "id": "001.030-wl010",
+      "line_number": 30,
+      "target_phrase": "fear in a handful of dust",
+      "annotation_text": "The section's most quoted line condenses its burial theme: dust to dust. What the prophet shows is not a vision of renewal but the fact of death held in the hand — the handful that every fertility rite must somehow make live.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ecclesiastes; the Burial Service"
+      ]
+    },
+    {
+      "id": "001.031-wl011",
+      "line_number": 31,
+      "target_phrase": "Frisch weht der Wind",
+      "annotation_text": "A sailor's song from Tristan — fresh blows the wind homeward, my Irish child, where do you linger? Eliot's note names Wagner; the longing for home and the beloved enters as quotation, already mediated by art. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Wagner, Tristan und Isolde, Act I (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.035-wl012",
+      "line_number": 35,
+      "target_phrase": "hyacinths first a year ago",
+      "annotation_text": "The hyacinth girl remembers being given flowers; her lover, returning with arms full and hair wet, could not speak, neither living nor dead. The moment of erotic and spiritual intensity collapses into paralysis — vision without the power to respond. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, 'Oed' und leer das Meer'"
+      ]
+    },
+    {
+      "id": "001.041-wl013",
+      "line_number": 41,
+      "target_phrase": "Looking into the heart of light, the silence",
+      "annotation_text": "The line inverts Conrad's heart of darkness: a heart of light, and silence. Ecstasy and vacancy become indistinguishable; the poem repeatedly places mystical illumination beside emotional numbness and lets them contaminate each other. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Dante, Paradiso; Conrad, Heart of Darkness"
+      ]
+    },
+    {
+      "id": "001.042-wl014",
+      "line_number": 42,
+      "target_phrase": "Oed' und leer das Meer",
+      "annotation_text": "'Desolate and empty is the sea' — the shepherd's report that no ship is coming for the dying Tristan. After the hyacinth garden's silence, Wagner supplies the verdict: the expected vessel, lover or saviour does not arrive. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Wagner, Tristan und Isolde, Act III (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.043-wl015",
+      "line_number": 43,
+      "target_phrase": "Madame Sosostris",
+      "annotation_text": "The famous clairvoyante, with a bad cold and a wicked pack of cards, is the poem's degraded prophet. Eliot's note points to Huxley's novel; ancient divination survives as a commercial performance, yet her cards prove horribly accurate. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "voices-and-speakers",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Huxley, Crome Yellow (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.047-wl016",
+      "line_number": 47,
+      "target_phrase": "the drowned Phoenician Sailor",
+      "annotation_text": "The first card is the drowned Phoenician Sailor — Phlebas, whose death by water will fill section IV. In the fertility myths the drowned god is the seed of renewal; here the card is dealt by a fortune-teller to a client with a cold.",
+      "categories": [
+        "myth-and-ritual",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land IV, Death by Water"
+      ]
+    },
+    {
+      "id": "001.048-wl017",
+      "line_number": 48,
+      "target_phrase": "Those are pearls that were his eyes",
+      "annotation_text": "Ariel's song of sea-change — pearls for eyes — is quoted as an aside. In The Tempest drowning is transfigured by art; in the waste land the same words recur as a refrain of loss that no transformation redeems. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, The Tempest I.2 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.049-wl018",
+      "line_number": 49,
+      "target_phrase": "Belladonna, the Lady of the Rocks",
+      "annotation_text": "Belladonna, lady of situations, merges the Madonna of Leonardo's painting with a poisonous plant and a society woman. Eliot's note cites Pater; the sacred feminine survives in the poem as ambiguity — mother, seductress, poison. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Leonardo, Virgin of the Rocks; Pater (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.051-wl019",
+      "line_number": 51,
+      "target_phrase": "the man with three staves",
+      "annotation_text": "Eliot's note confesses he is not familiar with the tarot's exact constitution and has suited the cards to his convenience — a rare candour inside the 'bogus scholarship'. The man with three staves and the Wheel become fertility and fortune symbols by poetic fiat.",
+      "categories": [
+        "myth-and-ritual",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Tarot; Frazer, The Golden Bough (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.052-wl020",
+      "line_number": 52,
+      "target_phrase": "the one-eyed merchant",
+      "annotation_text": "The one-eyed merchant, carrying something blank on his back that Sosostris is forbidden to see, will reappear as Mr Eugenides in section III. The poem's figures recur transformed, like cards reshuffled — identity itself is a dealt hand. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, Mr Eugenides"
+      ]
+    },
+    {
+      "id": "001.054-wl021",
+      "line_number": 54,
+      "target_phrase": "I do not find",
+      "annotation_text": "The Hanged Man — the sacrificed god whose death fertilises the land — is missing from the pack. Eliot's note links him to Frazer's dying gods; his absence is the waste land's condition: the sacrifice that would renew the world has not happened, or not been recognised.",
+      "categories": [
+        "myth-and-ritual",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Frazer, The Golden Bough (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.055-wl022",
+      "line_number": 55,
+      "target_phrase": "Fear death by water",
+      "annotation_text": "Sosostris's warning is the section's prophecy and the poem's paradox: water, the element the drought craves, is also death. Renewal and drowning share a symbol, and the poem will not separate them until the thunder speaks. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land IV, Death by Water"
+      ]
+    },
+    {
+      "id": "001.056-wl023",
+      "line_number": 56,
+      "target_phrase": "crowds of people, walking round in a ring",
+      "annotation_text": "The crowds circling recall Dante's neutrals chasing a banner in the vestibule of Hell, and the London commuters to come. Eliot's note directs us to Inferno III and IV: the modern city crowd is already among the damned. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Dante, Inferno III (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.060-wl024",
+      "line_number": 60,
+      "target_phrase": "Unreal City",
+      "annotation_text": "'Unreal City, under the brown fog of a winter dawn' — Eliot's note quotes Baudelaire's swarming city full of dreams. London becomes the type of all unreal cities, a place where the living move like the dead. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Baudelaire, Les Sept Vieillards (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.062-wl025",
+      "line_number": 62,
+      "target_phrase": "A crowd flowed over London Bridge",
+      "annotation_text": "The commuters flow over London Bridge, so many that death had undone so many — Dante's line on the damned applied to office workers. Each man fixes his eyes before his feet; the rush hour is a procession of the spiritually dead.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Dante, Inferno III.55-57 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.067-wl026",
+      "line_number": 67,
+      "target_phrase": "Saint Mary Woolnoth kept the hours",
+      "annotation_text": "The church clock strikes nine with a dead sound — the start of the working day as a tolling bell. Eliot worked in the City; its churches, soon to be threatened with demolition, mark time for a population that no longer hears them.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land III, the City churches"
+      ]
+    },
+    {
+      "id": "001.069-wl027",
+      "line_number": 69,
+      "target_phrase": "Stetson",
+      "annotation_text": "The speaker accosts Stetson, who was with him in the ships at Mylae — a Punic War battle fought by modern Londoners. All wars are one war; the veterans of the Great War walk the bridge with the veterans of antiquity. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, the corpse in the garden"
+      ]
+    },
+    {
+      "id": "001.071-wl028",
+      "line_number": 71,
+      "target_phrase": "That corpse you planted last year",
+      "annotation_text": "The corpse planted in the garden, asked whether it has begun to sprout, fuses the fertility rite — the buried god as seed — with a suburban garden and a murderer's guilt. Eliot's note sends us to Webster: keep the Dog far hence, lest he dig it up.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Frazer; Webster, The White Devil (Eliot's note)"
+      ]
+    },
+    {
+      "id": "001.076-wl029",
+      "line_number": 76,
+      "target_phrase": "hypocrite lecteur",
+      "annotation_text": "The section ends by accusing the reader in Baudelaire's words: hypocrite reader, my likeness, my brother. The waste land is not a spectacle but a mirror; whoever reads is among the crowd on the bridge. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Baudelaire, Au Lecteur (Eliot's note)"
+      ]
+    }
+  ]
+}

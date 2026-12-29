@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-sotl145",
+      "line_number": 1,
+      "target_phrase": "Typhon",
+      "annotation_text": "Typhon, the two-headed monarch of Urth's imperial past, revives from desiccation in his mountain dome when Severian brings moisture and the boy's corpse within. He ruled Urth and worlds beyond, and offers Severian the same dominion for an oath. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.16-sotl146",
+      "line_number": 16,
+      "target_phrase": "Piaton",
+      "annotation_text": "Piaton is the slave whose body Typhon grafted his head onto for immortality, and whose will never yielded. The two heads argue within one body, Wolfe's most literal image of the divided self Severian carries invisibly with Thecla. Severian is never only himself after Thecla, and Wolfe keeps finding external forms for that internal, composite condition of being.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.31-sotl147",
+      "line_number": 31,
+      "target_phrase": "the desiccated emperor",
+      "annotation_text": "Typhon's revival parodies resurrection: moisture restores a tyrant, while the Claw could not restore a child. Wolfe sets false and true returns from death side by side and lets the reader feel the difference without stating it. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.46-sotl148",
+      "line_number": 46,
+      "target_phrase": "the offer of dominion",
+      "annotation_text": "Typhon offers Severian rule of Urth in exchange for swearing on the Claw, a temptation aimed precisely at the relic's keeper. Severian's refusal is the volume's moral summit, though his motives, pride, grief, Thecla, remain mixed. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.61-sotl149",
+      "line_number": 61,
+      "target_phrase": "two heads, one heart",
+      "annotation_text": "Typhon and Piaton share a heart, so killing the slave kills the master. The physiology is the allegory: every composite self, Severian and Thecla, Autarch and his hundreds, lives or dies by a single shared organ. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.76-sotl150",
+      "line_number": 76,
+      "target_phrase": "the mountain's eye",
+      "annotation_text": "Typhon dangles Severian from the carved face's eye socket, making the mountain itself an instrument of torture. The lictor, hung over the drop he has contemplated since Thrax, finally occupies the prisoner's position in full. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    }
+  ]
+}

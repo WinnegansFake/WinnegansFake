@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 45,
+  "page_number": 45,
+  "annotations": [
+    {
+      "id": "045.01-ido265",
+      "line_number": 1,
+      "target_phrase": "Lucky",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chia home in Seattle, luck assessed; the chapter Bookey's index drops, restored here as forty-five. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "045.19-ido266",
+      "line_number": 19,
+      "target_phrase": "Chia home",
+      "annotation_text": "Back in Seattle, Chia is less active in the chapter, her devotion complicated by knowledge. Fandom after contact with the real is the novel's quiet theme. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "045.37-ido267",
+      "line_number": 37,
+      "target_phrase": "luck as pattern",
+      "annotation_text": "Luck, for Laney and Chia alike, is pattern perceived after the fact. The title asks whether survival was chance or design, Zona's, Masahiko's, hers. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "045.55-ido268",
+      "line_number": 55,
+      "target_phrase": "the returned body",
+      "annotation_text": "Chia's body comes home shaken, first class, older than it left. Travel's cost is registered in the traveller. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "045.73-ido269",
+      "line_number": 73,
+      "target_phrase": "Seattle again",
+      "annotation_text": "Seattle's managed landscape looks different after Tokyo and Hak Nam. Home is a place one returns to with new eyes, Gibson's modest bildungsroman. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "045.91-ido270",
+      "line_number": 91,
+      "target_phrase": "Rei proceeding",
+      "annotation_text": "Rez and Rei's union proceeds without Chia's verdict; the idoru does not need fan permission. Celebrity's autonomy is the rumour's final answer. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "046.01",
+        "count-zero:004.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-cota007",
+      "line_number": 1,
+      "target_phrase": "The Living Soldier",
+      "annotation_text": "Miles, as Severian names the revived man, is living proof and living question: who is he now, and to whom does his second life belong? Wolfe pairs the chapter titles, dead and living, to frame resurrection as a change of state, not a return.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "002.16-cota008",
+      "line_number": 16,
+      "target_phrase": "Miles",
+      "annotation_text": "Miles is Latin for soldier, a generic name Severian gives a man whose own is lost with his speech. Naming is Severian's habit of possession, Dorcas, little Severian, Miles, and the memoir rarely asks whether the named consent. The archaic word is Wolfe's translation effect at work, an old Earth term standing for a far-future thing the reader must reconstruct.",
+      "categories": [
+        "archaic-lexicon",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "002.31-cota009",
+      "line_number": 31,
+      "target_phrase": "speechlessness",
+      "annotation_text": "Miles's silence may be injury, trauma, or the condition of the revived, and Severian narrates around it. A companion who cannot correct the memoir is convenient for its author, a convenience Wolfe makes visible by the man's persistent presence. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "002.46-cota010",
+      "line_number": 46,
+      "target_phrase": "the road to the Pelerines",
+      "annotation_text": "Severian seeks the Pelerines to surrender the Claw at last, travelling with a man the Claw raised as his credential. The errand that structured two volumes approaches completion just as its meaning is about to be refused. Wolfe's Catholic imagination works through sacrament and sign here, grace arriving in forms the recipient cannot verify or command.",
+      "categories": [
+        "religion-and-conciliator",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "002.61-cota011",
+      "line_number": 61,
+      "target_phrase": "fever approaching",
+      "annotation_text": "Severian's weakness after the lake, hunger, wounds, and exposure, gathers into fever. The hero enters the final volume as a patient, and the Pelerines' lazaret will reverse his roles: the torturer tended, the lictor judged by storytellers. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "002.76-cota012",
+      "line_number": 76,
+      "target_phrase": "what resurrection costs",
+      "annotation_text": "Each raising in the tetralogy, Dorcas, Miles, the boy who was not raised, prices the miracle differently. Wolfe's economy of grace refuses a tariff, and Severian's inability to predict the Claw is his education in humility. The Conciliator's faith, and the Pelerines who guard its relics, supply the sacred frame Severian inhabits without ever fully professing it.",
+      "categories": [
+        "religion-and-conciliator",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    }
+  ]
+}

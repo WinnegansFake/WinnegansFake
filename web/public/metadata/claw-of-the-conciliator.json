@@ -1,0 +1,166 @@
+{
+  "id": "claw-of-the-conciliator",
+  "title": "The Claw of the Conciliator",
+  "author": "Gene Wolfe",
+  "year": 1981,
+  "pagination": {
+    "totalPages": 31,
+    "startPage": 1,
+    "endPage": 31,
+    "citationFormat": "COTC {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-31), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1981 Gene Wolfe. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 186,
+    "verbatim": 31,
+    "anchors": 155,
+    "units": 31,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "severian-and-memory",
+    "torturers-and-guilds",
+    "urth-and-dying-sun",
+    "archaic-lexicon",
+    "religion-and-conciliator",
+    "alzabo-and-identity",
+    "women-of-urth",
+    "unreliable-narration"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "I · The Village of Saltus"
+    },
+    {
+      "unit": 2,
+      "title": "II · The Man in the Dark"
+    },
+    {
+      "unit": 3,
+      "title": "III · The Showman's Tent"
+    },
+    {
+      "unit": 4,
+      "title": "IV · The Bouquet"
+    },
+    {
+      "unit": 5,
+      "title": "V · The Bourne"
+    },
+    {
+      "unit": 6,
+      "title": "VI · Blue Light"
+    },
+    {
+      "unit": 7,
+      "title": "VII · The Assassins"
+    },
+    {
+      "unit": 8,
+      "title": "VIII · The Cultellarii"
+    },
+    {
+      "unit": 9,
+      "title": "IX · The Liege of Leaves"
+    },
+    {
+      "unit": 10,
+      "title": "X · Thea"
+    },
+    {
+      "unit": 11,
+      "title": "XI · Thecla"
+    },
+    {
+      "unit": 12,
+      "title": "XII · The Notules"
+    },
+    {
+      "unit": 13,
+      "title": "XIII · The Claw of the Conciliator"
+    },
+    {
+      "unit": 14,
+      "title": "XIV · The Antechamber"
+    },
+    {
+      "unit": 15,
+      "title": "XV · Fool's Fire"
+    },
+    {
+      "unit": 16,
+      "title": "XVI · Jonas"
+    },
+    {
+      "unit": 17,
+      "title": "XVII · The Tale of the Student and His Son"
+    },
+    {
+      "unit": 18,
+      "title": "XVIII · Mirrors"
+    },
+    {
+      "unit": 19,
+      "title": "XIX · Closets"
+    },
+    {
+      "unit": 20,
+      "title": "XX · Pictures"
+    },
+    {
+      "unit": 21,
+      "title": "XXI · Hydromancy"
+    },
+    {
+      "unit": 22,
+      "title": "XXII · Personifications"
+    },
+    {
+      "unit": 23,
+      "title": "XXIII · Jolenta"
+    },
+    {
+      "unit": 24,
+      "title": "XXIV · Dr. Talos's Play: Eschatology and Genesis"
+    },
+    {
+      "unit": 25,
+      "title": "XXV · The Attack on the Hierodules"
+    },
+    {
+      "unit": 26,
+      "title": "XXVI · Parting"
+    },
+    {
+      "unit": 27,
+      "title": "XXVII · Toward Thrax"
+    },
+    {
+      "unit": 28,
+      "title": "XXVIII · The Odalisque of Abaia"
+    },
+    {
+      "unit": 29,
+      "title": "XXIX · The Herdsmen"
+    },
+    {
+      "unit": 30,
+      "title": "XXX · The Badger Again"
+    },
+    {
+      "unit": 31,
+      "title": "XXXI · The Cleansing"
+    }
+  ],
+  "notes": "In copyright (Wolfe 1981, Book of the New Sun): no reproduced novel text and no pirated text consulted; original glosses from WolfeWiki detailed summaries, Guide of the New Sun, Alzabo Soup chapter discussions, Urth.net archive and Lexicon Urthus as cited per annotation (paraphrase only). 31 Roman-numeral titled chapters I The Village of Saltus to XXXI The Cleansing, plus Appendixes (not chapters, not annotated); Saltus, alzabo feast, House Absolute, Dr Talos's play ch.XXIV, stone town. Nebula winner. Chapter titles verified against jehlp.net contents listing and Open Library Shadow & Claw table of contents. page_number = chapter within volume, dir annotations/claw-of-the-conciliator/chapter_XX/page_0XX.json, chapter.line indexing, 6 annotations/chapter = 186, lines 1/16/31/46/61/76. Verbatim = 31 chapter-title target phrases only; all other 155 target phrases are topic anchors (names, terms, episodes), not quotations. Registers are the eight shared across all four New Sun volumes. epub null: no canonical EPUB or hash pin; Tor/Orb ebooks are DRM-free omnibus editions (Shadow & Claw vols.1-2 ISBN 9781429966276; Complete Book of the New Sun ISBN 9781250179111), so a reader-supplied omnibus would need volume-boundary splitting first, then Roman-numeral titled-heading split validating sequence within the volume.",
+  "epub": {
+    "filename": "claw-of-the-conciliator.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

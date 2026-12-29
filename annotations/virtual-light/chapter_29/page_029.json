@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 29,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-vl169",
+      "line_number": 1,
+      "target_phrase": "Dead mall",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. A dead shopping mall: consumer capital's ruin, the Bridge's mirror image. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, street tech and slang, colours everything that follows in the chapter.",
+      "categories": [
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "029.19-vl170",
+      "line_number": 19,
+      "target_phrase": "dead mall",
+      "annotation_text": "The abandoned mall is capital's interstitial space, a ruin produced by investment rather than neglect of the poor. Gibson pairs it with the Bridge as two kinds of leftover. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "029.37-vl171",
+      "line_number": 37,
+      "target_phrase": "consumer ruins",
+      "annotation_text": "Faded signage and empty food courts record the media-consumer order in decay. The mall was a temple; its ruin is the novel's memento mori for enclave wealth. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "029.55-vl172",
+      "line_number": 55,
+      "target_phrase": "squatting the mall",
+      "annotation_text": "Reuse of dead retail by the marginal is Bridge logic applied to suburbia. Improvised habitation follows capital's retreat everywhere. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "street-tech-and-slang",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "029.73-vl173",
+      "line_number": 73,
+      "target_phrase": "development cycles",
+      "annotation_text": "Malls die when capital moves on, as the Bridge would die if capital moved in. Gibson's urbanism is a cycle of investment and abandonment. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "029.91-vl174",
+      "line_number": 91,
+      "target_phrase": "teenage territory",
+      "annotation_text": "Malls were adolescent commons, and their death displaces the young first. Chia's Seattle in Idoru inherits this landscape of managed consumption. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

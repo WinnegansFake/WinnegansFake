@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 33,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.43-pu01",
+      "line_number": 43,
+      "target_phrase": "Within which a Five-hundred, Ten, and Five",
+      "annotation_text": "Beatrice prophesies a Five Hundred Ten and Five, a DXV, who will slay the harlot and giant and restore the Church. The riddle's solution is still debated; its function is hope against the corruption just witnessed. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "033.64-pu02",
+      "line_number": 64,
+      "target_phrase": "Thy genius slumbers, if it deem it not",
+      "annotation_text": "Beatrice chides Dante's dull understanding and bids him remember her words for the living. The pilgrim is becoming a prophet-scribe; what he has seen must be written for a world still in the dark wood. The meeting is brief, as all meetings here are, but Dante carries the name away with him, and carrying names is part of his task.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.133"
+      ]
+    },
+    {
+      "id": "033.85-pu03",
+      "line_number": 85,
+      "target_phrase": "That thou mayst recognize,” she said, “the school",
+      "annotation_text": "Beatrice mocks the schools Dante followed, whose teaching could not show him the way she shows. Human philosophy, honoured through Virgil, is finally subordinated to revelation without being despised. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.145"
+      ]
+    },
+    {
+      "id": "033.118-pu04",
+      "line_number": 118,
+      "target_phrase": "For such a prayer, ’twas said unto me, “Pray",
+      "annotation_text": "Matelda leads Dante and Statius to Eunoe and immerses them, her work complete. The garden's keeper, active virtue herself, performs the last rite of the mountain before heaven opens. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.64"
+      ]
+    },
+    {
+      "id": "033.127-pu05",
+      "line_number": 127,
+      "target_phrase": "But Eunoe behold, that yonder rises",
+      "annotation_text": "Dante drinks from Eunoe, which restores the memory of good deeds, and emerges remade like new plants in spring. Forgetting sin and remembering good together complete his healing; he is ready for the stars. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.115"
+      ]
+    },
+    {
+      "id": "033.145-pu06",
+      "line_number": 145,
+      "target_phrase": "Pure and disposed to mount unto the stars",
+      "annotation_text": "The cantica ends with Dante 'pure and disposed to mount unto the stars'. Each cantica ends on the word stars; here they are no longer distant signs but a destination he is finally fit to enter. Light in Dante is never mere scenery; it is knowledge, joy and being itself made visible to the eye.",
+      "categories": [
+        "light-and-glory",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.121"
+      ]
+    }
+  ]
+}

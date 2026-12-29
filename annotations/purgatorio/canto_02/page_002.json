@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.31-pu01",
+      "line_number": 31,
+      "target_phrase": "See how he scorneth human arguments",
+      "annotation_text": "The souls arrive singing from the Tiber mouth in a boat steered by an angel, needing no oar or sail but his wings. The effortless crossing contrasts Charon's brutal ferry: these dead are already God's, travelling toward cleansing rather than judgement. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.30"
+      ]
+    },
+    {
+      "id": "002.46-pu02",
+      "line_number": 46,
+      "target_phrase": "In exitu Israel de Aegypto",
+      "annotation_text": "The arriving souls sing Psalm 114, 'When Israel went out of Egypt', the Church's funeral psalm of exodus. Purgatory is thus a second Exodus: the soul leaves bondage, crosses water, and moves through a wilderness toward the promised land. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.49"
+      ]
+    },
+    {
+      "id": "002.76-pu03",
+      "line_number": 76,
+      "target_phrase": "One from among them saw I coming forward",
+      "annotation_text": "Casella, a musician friend from Dante's Florentine life, embraces him in vain, since shades cannot be held. The failed embrace measures Dante's still-earthly habits of affection, and Casella's delay in coming shows how even saved souls may wait. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.97"
+      ]
+    },
+    {
+      "id": "002.112-pu04",
+      "line_number": 112,
+      "target_phrase": "Love, that within my mind discourses with me",
+      "annotation_text": "Casella sings Dante's own canzone from the Convivio, and the souls pause, entranced, until Cato rebukes their lingering. Art that consoles can also detain: on this mountain even beautiful song must yield to the urgency of purification. Dante is always aware that he is making a poem, and the making itself is part of his subject and his penance.",
+      "categories": [
+        "vernacular-poetics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.34"
+      ]
+    },
+    {
+      "id": "002.121-pu05",
+      "line_number": 121,
+      "target_phrase": "What negligence, what standing still is this",
+      "annotation_text": "Cato's sharp rebuke scatters the listening souls like doves startled from grain. The simile makes their negligence visible: they are not damned, but they can still waste time, and Purgatory's discipline begins with refusing delay. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.122"
+      ]
+    },
+    {
+      "id": "002.122-pu06",
+      "line_number": 122,
+      "target_phrase": "Run to the mountain to strip off the slough",
+      "annotation_text": "To 'despoil' themselves of the slough that hides God from them is the whole programme of the terraces. Purgatorial pain is not retribution but stripping away: each terrace removes a disordered love that blocks the vision of God. Nothing on the terraces is wasted; even delay, weight and hunger are instruments tuned to a particular disorder of love.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ]
+}

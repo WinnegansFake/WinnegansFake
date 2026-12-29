@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.01-cota181",
+      "line_number": 1,
+      "target_phrase": "The Sand Garden",
+      "annotation_text": "Severian emerges from the corridors of time to a beach and a sand garden, a place of raked patterns and a rose bush with black thorns and white blossoms. Wolfe's landscapes after revelation are quiet, as if the world must be re-entered gently. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "031.16-cota182",
+      "line_number": 16,
+      "target_phrase": "the rose bush",
+      "annotation_text": "The bush bears white thorn-flowers and one black thorn, the Claw returned to Severian by the powers that took it. Grace in Wolfe is a thorn among thorns, indistinguishable except to the hand that has carried it. Wolfe's Catholic imagination works through sacrament and sign here, grace arriving in forms the recipient cannot verify or command.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "031.31-cota183",
+      "line_number": 31,
+      "target_phrase": "the Claw regained",
+      "annotation_text": "Severian takes the black thorn, the Claw restored after surrender, rejection, and loss. The relic's itinerary, altar, sabretache, altar, beach, is a parable of possession: it is his only when he has given it up. The episode belongs to the tetralogy's long argument about mercy, miracle, and the higher powers who may or may not be watching.",
+      "categories": [
+        "religion-and-conciliator",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "031.46-cota184",
+      "line_number": 46,
+      "target_phrase": "beach and beginning",
+      "annotation_text": "A beach is where Severian's story might restart, southward now, toward Nessus and rule. Wolfe reverses the tetralogy's direction: the exile who travelled north to war returns south to govern, carrying the war's meaning with him. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "031.61-cota185",
+      "line_number": 61,
+      "target_phrase": "patterns in sand",
+      "annotation_text": "A sand garden's raked patterns are order imposed on entropy, beautiful and temporary, like a memoir. Severian, now a ruler of hundreds of minds, contemplates pattern as his office: to rake, knowing the wind. The reader must triangulate: what happened, what Severian says happened, and what the older Autarch writing this memoir needs believed.",
+      "categories": [
+        "unreliable-narration",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "031.76-cota186",
+      "line_number": 76,
+      "target_phrase": "what the thorn means",
+      "annotation_text": "Severian ponders the Claw's relation to higher beings, time, and the New Sun without reaching doctrine. Wolfe ends his tetralogy in contemplation rather than explanation, the thorn's meaning reserved for the coda he had not yet written. Wolfe's Catholic imagination works through sacrament and sign here, grace arriving in forms the recipient cannot verify or command.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

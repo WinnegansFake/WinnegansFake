@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.44-pu01",
+      "line_number": 44,
+      "target_phrase": "And to go up by night we are not able",
+      "annotation_text": "No one may climb the mountain at night; darkness itself forbids ascent, though descent and wandering remain possible. The rule gives Purgatory a daily rhythm of effort and rest, and forces Dante to accept limits his will cannot override. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.10"
+      ]
+    },
+    {
+      "id": "007.65-pu02",
+      "line_number": 65,
+      "target_phrase": "When I perceived the mount was hollowed out",
+      "annotation_text": "The Valley of the Princes, flower-strewn and fragrant, houses rulers who neglected their souls for affairs of state. Its beauty is real but it is still a waiting room: even kings must sit out their delay before climbing. Brightness increases by degrees because glory, unmediated, would destroy the very sight it exists to bless.",
+      "categories": [
+        "light-and-glory",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "007.82-pu03",
+      "line_number": 82,
+      "target_phrase": "Salve Regina,” on the green and flowers",
+      "annotation_text": "The princes sing the Salve Regina at evening, the antiphon to Mary as queen and advocate of exiles. In a valley of displaced rulers, the hymn's 'poor banished children of Eve' describes them exactly, and Dante too. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.145"
+      ]
+    },
+    {
+      "id": "007.91-pu04",
+      "line_number": 91,
+      "target_phrase": "He who sits highest, and the semblance bears",
+      "annotation_text": "Sordello points out the great negligent rulers of Europe, each named and placed. The catalogue reads like a chronicle of Dante's political disappointments, yet all are saved: negligence delays, but does not damn, the finally repentant. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.30"
+      ]
+    },
+    {
+      "id": "007.94-pu05",
+      "line_number": 94,
+      "target_phrase": "Rudolph the Emperor was",
+      "annotation_text": "Rudolph of Habsburg, who could have healed Italy's wounds and did not, sits highest and silent. Dante's judgement on negligent rulers is severe: power unused for the common good is a sin of omission with public consequences. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.25"
+      ]
+    },
+    {
+      "id": "007.121-pu06",
+      "line_number": 121,
+      "target_phrase": "Not oftentimes upriseth through the branches",
+      "annotation_text": "Sordello observes that human probity seldom rises through the branches of a family tree; virtue is not inherited like a crown. The negligent princes' heirs mostly squandered their fathers' worth, which is why Dante's politics keep seeking a ruler whose excellence is personal, not merely dynastic.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.98",
+        "007.133"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 66,
+  "part": 4,
+  "page_number": 66,
+  "annotations": [
+    {
+      "id": "066.01-gr391",
+      "line_number": 1,
+      "target_phrase": "Thanatz survives",
+      "annotation_text": "Thanatz survives: Erdmann's husband emerges from the Anubis world alive. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. In the movement of lightning, the camp and S-Gerät knowledge, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    },
+    {
+      "id": "066.19-gr392",
+      "line_number": 19,
+      "target_phrase": "lightning-struck undertaker",
+      "annotation_text": "Lightning-struck undertaker: a death professional marked by heaven's electricity. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. Against the backdrop of lightning, the camp and S-Gerät knowledge, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    },
+    {
+      "id": "066.37-gr393",
+      "line_number": 37,
+      "target_phrase": "homosexual camp",
+      "annotation_text": "Homosexual camp: Thanatz passes through a camp for gay prisoners. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Set against lightning, the camp and S-Gerät knowledge, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    },
+    {
+      "id": "066.55-gr394",
+      "line_number": 55,
+      "target_phrase": "displaced person",
+      "annotation_text": "Displaced person: he is shipped back to Berlin as human cargo. Against the Elect who administer the war, the preterite are those passed over by every plan, and the episode keeps its sympathy with them. Within lightning, the camp and S-Gerät knowledge, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    },
+    {
+      "id": "066.73-gr395",
+      "line_number": 73,
+      "target_phrase": "S-Gerät knowledge given",
+      "annotation_text": "S-Gerät knowledge given: Thanatz tells the Schwarzkommando what the device is. The rocket here is never only hardware: guidance, propellant and airframe carry the period's faith that systems can outrun the people who built them. In the movement of lightning, the camp and S-Gerät knowledge, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    },
+    {
+      "id": "066.91-gr396",
+      "line_number": 91,
+      "target_phrase": "witness as courier",
+      "annotation_text": "Witness as courier: knowledge travels in damaged people, not files. The episode measures how much order a system can keep before its own processes dissolve it. Against the backdrop of lightning, the camp and S-Gerät knowledge, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "067.01"
+      ]
+    }
+  ]
+}

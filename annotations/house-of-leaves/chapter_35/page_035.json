@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 35,
+  "page_number": 35,
+  "unit_title": "Appendix II-C — Collages",
+  "annotations": [
+    {
+      "id": "035.01-hol205",
+      "line_number": 1,
+      "target_phrase": "collages",
+      "annotation_text": "Johnny's collages assemble found images and text into new meanings, his editorial method made visible: cut, paste, and call the arrangement a self. What the Editors keep, and what they refuse to explain, is itself interpretation. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.19-hol206",
+      "line_number": 19,
+      "target_phrase": "found materials",
+      "annotation_text": "Collage typography, mismatched fonts and torn edges, is the appendix's argument that Johnny's book, like Zampano's trunk, is made of other people's scraps. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.37-hol207",
+      "line_number": 37,
+      "target_phrase": "Johnny as maker",
+      "annotation_text": "The collages prove Johnny was making art before he was transcribing it, complicating any reading of him as merely the manuscript's victim. The frame narrator is never outside the house he describes. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.55-hol208",
+      "line_number": 55,
+      "target_phrase": "print and reproduction",
+      "annotation_text": "Reproduced collages lose texture, scale, and glue; a text reader can only gloss their existence and direct readers to the print artefact. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.73-hol209",
+      "line_number": 73,
+      "target_phrase": "Editors preserve ephemera",
+      "annotation_text": "Preserving a young man's collages in a scholarly edition elevates ephemera to evidence, the Editors betting that Johnny's scraps matter as Zampano's did. What the Editors keep, and what they refuse to explain, is itself interpretation. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.91-hol210",
+      "line_number": 91,
+      "target_phrase": "house of paper",
+      "annotation_text": "A collage is a house of paper, rooms of images pasted over other rooms, and Johnny's appendix builds the novel's architecture at tabletop scale. Space in this novel is a relationship, not a container, and it changes with whoever enters.",
+      "categories": [
+        "house-architecture-labyrinth"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    }
+  ]
+}

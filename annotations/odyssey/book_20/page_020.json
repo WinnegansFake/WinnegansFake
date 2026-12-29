@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-od115",
+      "line_number": 1,
+      "target_phrase": "His heart growled within him",
+      "annotation_text": "Ulysses lies awake in the porch, his heart barking like a bitch over her pups at the sight of the faithless maids. He masters it with the memory of worse endured in the Cyclops's cave — self-command as the hero's defining discipline.",
+      "categories": [
+        "man-of-many-turns",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "020.06-od116",
+      "line_number": 6,
+      "target_phrase": "prayed to Diana",
+      "annotation_text": "Penelope wakes weeping from a dream of Ulysses beside her and prays for death or deliverance. Husband and wife, separated by a wall, keep the same vigil; the poem cross-cuts their insomnia like a marriage still in sync. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "020.08-od117",
+      "line_number": 8,
+      "target_phrase": "thunder",
+      "annotation_text": "Zeus thunders from a clear sky and a mill-woman prays that the suitors' feast be their last. Omens now answer prayers in real time; the divine machinery is aligned for the reckoning, and even the servants can read the weather. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 14 (Oxen of the Sun)"
+      ]
+    },
+    {
+      "id": "020.16-od118",
+      "line_number": 16,
+      "target_phrase": "Philoetius",
+      "annotation_text": "Philoetius the cowherd greets the beggar kindly and weeps for his lost master. Ulysses, testing, finds another loyal heart and hints at the return; the small alliance of herdsmen will lock the doors of the killing hall. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "hospitality-xenia",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "020.27-od119",
+      "line_number": 27,
+      "target_phrase": "Ctesippus",
+      "annotation_text": "Ctesippus throws an ox-hoof at the beggar as a 'guest-gift'. The perversion of xenia's language is the suitors' signature; Telemachus warns him that the throw might have cost his life, and the hall senses the temperature change. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "hospitality-xenia",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "020.32-od120",
+      "line_number": 32,
+      "target_phrase": "laughed heartily",
+      "annotation_text": "Athena sets the suitors laughing uncontrollably, their meat dripping blood, while Theoclymenus sees darkness and ghosts. The suitors' mirth curdles into omen; they jeer at the prophet and feast on, blind at the edge of the pit. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 15 (Circe)"
+      ]
+    }
+  ]
+}

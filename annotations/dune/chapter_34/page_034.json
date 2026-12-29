@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 34,
+  "page_number": 34,
+  "unit_title": "Book II · Chapter 12 — Jamis's funeral",
+  "annotations": [
+    {
+      "id": "034.01-dune199",
+      "line_number": 1,
+      "target_phrase": "water recovered from the dead",
+      "annotation_text": "Jamis's body water is recovered for the tribe, Fremen funerary economics: the dead return their moisture to the living without sentimentality or waste. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.19-dune200",
+      "line_number": 19,
+      "target_phrase": "belongings distributed",
+      "annotation_text": "Jamis's possessions are distributed by custom, Paul taking the baliset; inheritance here binds the killer to the killed man's household. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.37-dune201",
+      "line_number": 37,
+      "target_phrase": "tears for the dead",
+      "annotation_text": "Paul sheds tears at the funeral, astonishing Fremen who count water given to the dead as sacred generosity; grief becomes a sign in the legend. Manufactured prophecy works because genuine need receives it. Legend is a technology, and Herbert shows both its makers and its costs.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.55-dune202",
+      "line_number": 55,
+      "target_phrase": "water rings and courtship",
+      "annotation_text": "Asking Chani to hold his water rings accidentally begins a courtship ritual, custom interpreting gesture faster than intention can correct it. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.73-dune203",
+      "line_number": 73,
+      "target_phrase": "hidden reservoirs",
+      "annotation_text": "Stilgar reveals immense water reservoirs saved for Arrakis's transformation, the ecological project's treasury and its proof of Fremen patience. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.91-dune204",
+      "line_number": 91,
+      "target_phrase": "legend strengthening",
+      "annotation_text": "Paul sees his survival feeding the religious movement he hoped to avoid; every correct act in Fremen grammar writes another verse of Muad'Dib. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

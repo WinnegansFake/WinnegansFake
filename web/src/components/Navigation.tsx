@@ -86,7 +86,7 @@ export function Navigation() {
         {
           href: '/library',
           label: 'Works Catalog',
-          description: 'Browse Finnegans Wake, Ulysses, the Sprawl trilogy, Inferno & upcoming editions',
+          description: 'Browse all 24 works: Joyce, Dante, Homer, Melville, Eliot, Gibson, Pynchon, Wallace, Nabokov, Danielewski, Herbert, Wolfe & Miller',
           icon: Library,
           badge: '6 Editions',
         },

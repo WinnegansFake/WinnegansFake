@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 16,
+  "part": 1,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-gr091",
+      "line_number": 1,
+      "target_phrase": "midget truck",
+      "annotation_text": "Midget truck: a tiny vehicle episode turns transport into music-hall surrealism. Pynchon's vaudeville register lets horror and farce share a stage, so neither cancels the other out. Set against Roger, Jessica, the midget truck and evensong, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-gr092",
+      "line_number": 19,
+      "target_phrase": "Jessica's hair",
+      "annotation_text": "Jessica's hair: Roger finds her hair in strange circumstances, intimacy becoming omen. Signs proliferate faster than interpretations, which is the novel's epistemology in miniature. Within Roger, Jessica, the midget truck and evensong, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-gr093",
+      "line_number": 37,
+      "target_phrase": "Beaver compared",
+      "annotation_text": "Beaver compared: Jessica weighs Roger's love against Beaver's secure conventionality. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. In the movement of Roger, Jessica, the midget truck and evensong, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-gr094",
+      "line_number": 55,
+      "target_phrase": "Christmas church service",
+      "annotation_text": "Christmas church service: evensong in Kent gathers the passed-over whom the war has not chosen. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. Against the backdrop of Roger, Jessica, the midget truck and evensong, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-gr095",
+      "line_number": 73,
+      "target_phrase": "patient who was the war",
+      "annotation_text": "Patient who was the war: a casualty embodies the conflict in one damaged body and mind. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Set against Roger, Jessica, the midget truck and evensong, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-gr096",
+      "line_number": 91,
+      "target_phrase": "Advent judgement",
+      "annotation_text": "Advent judgement: the service's waiting for judgement frames rockets, birth and death together. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Within Roger, Jessica, the midget truck and evensong, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ]
+}

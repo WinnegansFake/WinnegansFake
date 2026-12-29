@@ -1,0 +1,194 @@
+{
+  "id": "citadel-of-the-autarch",
+  "title": "The Citadel of the Autarch",
+  "author": "Gene Wolfe",
+  "year": 1983,
+  "pagination": {
+    "totalPages": 38,
+    "startPage": 1,
+    "endPage": 38,
+    "citationFormat": "COTA {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-38), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1983 Gene Wolfe. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 228,
+    "verbatim": 50,
+    "anchors": 178,
+    "units": 38,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "severian-and-memory",
+    "torturers-and-guilds",
+    "urth-and-dying-sun",
+    "archaic-lexicon",
+    "religion-and-conciliator",
+    "alzabo-and-identity",
+    "women-of-urth",
+    "unreliable-narration"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "The Dead Soldier"
+    },
+    {
+      "unit": 2,
+      "title": "The Living Soldier"
+    },
+    {
+      "unit": 3,
+      "title": "Through Dust"
+    },
+    {
+      "unit": 4,
+      "title": "Fever"
+    },
+    {
+      "unit": 5,
+      "title": "The Lazaret"
+    },
+    {
+      "unit": 6,
+      "title": "Miles, Foila, Melito, and Hallvard"
+    },
+    {
+      "unit": 7,
+      "title": "Hallvard's Story—The Two Sealers"
+    },
+    {
+      "unit": 8,
+      "title": "The Pelerine"
+    },
+    {
+      "unit": 9,
+      "title": "Melito's Story—The Cock, the Angel, and the Eagle"
+    },
+    {
+      "unit": 10,
+      "title": "Ava"
+    },
+    {
+      "unit": 11,
+      "title": "Loyal to the Group of Seventeen's Story—The Just Man"
+    },
+    {
+      "unit": 12,
+      "title": "Winnoc"
+    },
+    {
+      "unit": 13,
+      "title": "Foila's Story—The Armiger's Daughter"
+    },
+    {
+      "unit": 14,
+      "title": "Mannea"
+    },
+    {
+      "unit": 15,
+      "title": "The Last House"
+    },
+    {
+      "unit": 16,
+      "title": "The Anchorite"
+    },
+    {
+      "unit": 17,
+      "title": "Ragnarok—The Final Winter"
+    },
+    {
+      "unit": 18,
+      "title": "Foila's Request"
+    },
+    {
+      "unit": 19,
+      "title": "Guasacht"
+    },
+    {
+      "unit": 20,
+      "title": "Patrol"
+    },
+    {
+      "unit": 21,
+      "title": "Deployment"
+    },
+    {
+      "unit": 22,
+      "title": "Battle"
+    },
+    {
+      "unit": 23,
+      "title": "The Pelagic Argosy Sights Land"
+    },
+    {
+      "unit": 24,
+      "title": "The Flier"
+    },
+    {
+      "unit": 25,
+      "title": "The Mercy of Agia"
+    },
+    {
+      "unit": 26,
+      "title": "Above the Jungle"
+    },
+    {
+      "unit": 27,
+      "title": "Before Vodalus"
+    },
+    {
+      "unit": 28,
+      "title": "On the March"
+    },
+    {
+      "unit": 29,
+      "title": "Autarch of the Commonwealth"
+    },
+    {
+      "unit": 30,
+      "title": "The Corridors of Time"
+    },
+    {
+      "unit": 31,
+      "title": "The Sand Garden"
+    },
+    {
+      "unit": 32,
+      "title": "The Samru"
+    },
+    {
+      "unit": 33,
+      "title": "The Citadel of the Autarch"
+    },
+    {
+      "unit": 34,
+      "title": "The Key to the Universe"
+    },
+    {
+      "unit": 35,
+      "title": "Father Inire's Letter"
+    },
+    {
+      "unit": 36,
+      "title": "Of Bad Gold and Burning"
+    },
+    {
+      "unit": 37,
+      "title": "Across the River Again"
+    },
+    {
+      "unit": 38,
+      "title": "Resurrection"
+    }
+  ],
+  "notes": "Fourth and final volume of The Book of the New Sun. 38 titled chapters (I-XXXVIII) plus an Appendix (The Arms of the Autarch and the Ships of the Hierodules), which is not annotated as a chapter. The Urth of the New Sun (1987), the later coda, is excluded from this slice and from the tetralogy count. Wolfe is in copyright: all glosses are original, written from scholarship and summaries; target phrases are verbatim chapter titles or source-attested names/terms, otherwise descriptive topic anchors. No novel text reproduced. chapter.line indexing: page_number = chapter, line_number = synthetic coordinate.",
+  "epub": {
+    "filename": "citadel-of-the-autarch.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

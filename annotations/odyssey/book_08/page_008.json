@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.03-od043",
+      "line_number": 3,
+      "target_phrase": "Demodocus",
+      "annotation_text": "The blind bard Demodocus sings of Troy, and Ulysses weeps into his cloak. The hero hearing his own legend is the poem's central mirror: fame is sweet to everyone except the man who paid for it, and song turns suffering into other people's pleasure.",
+      "categories": [
+        "storytelling",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 11 (Sirens)"
+      ]
+    },
+    {
+      "id": "008.15-od045",
+      "line_number": 15,
+      "target_phrase": "seized a disc",
+      "annotation_text": "Stung by a young Phaeacian's taunt, Ulysses hurls a discus far beyond all marks, then challenges anyone at any sport but running. The ageing hero's pride is intact; anonymity chafes him, and his body keeps betraying the legend he is hiding. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "man-of-many-turns",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 13 (Nausicaa)"
+      ]
+    },
+    {
+      "id": "008.19-od044",
+      "line_number": 19,
+      "target_phrase": "the loves of Mars and Venus",
+      "annotation_text": "Demodocus's second song tells how Hephaestus netted Ares and Aphrodite in bed. The comic divine adultery contrasts with the mortal marriages at stake — Penelope's fidelity, Helen's flight — and lets the hall laugh at what Ithaca bleeds over. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "storytelling",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 11 (Sirens)"
+      ]
+    },
+    {
+      "id": "008.38-od047",
+      "line_number": 38,
+      "target_phrase": "the presents began to make their appearance",
+      "annotation_text": "The Phaeacian nobles shower the still-unnamed guest with presents — cloaks, gold, a sword — before knowing who he is. Guest-gifts precede identity here, the purest xenia in the poem, and the treasure will be buried on Ithaca as the household's restored fortune in waiting.",
+      "categories": [
+        "hospitality-xenia",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 13 (Nausicaa)"
+      ]
+    },
+    {
+      "id": "008.46-od048",
+      "line_number": 46,
+      "target_phrase": "hidden within the horse",
+      "annotation_text": "At Ulysses' own request Demodocus sings the Wooden Horse, and the hero weeps like a widow over a slain husband. He asked for the song of his greatest stratagem and cannot bear it; Alcinous stops the bard and finally asks the guest who he is.",
+      "categories": [
+        "iliads-shadow",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    },
+    {
+      "id": "008.49-od046",
+      "line_number": 49,
+      "target_phrase": "tell me the name",
+      "annotation_text": "Alcinous at last asks the guest's name, country and wanderings outright. The delay has been the etiquette: feed, entertain, gift — then ask. What follows, Books 9-12, is the most famous first-person narrative in ancient literature. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "storytelling",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    }
+  ]
+}

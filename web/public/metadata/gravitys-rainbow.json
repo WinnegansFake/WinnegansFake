@@ -1,0 +1,334 @@
+{
+  "id": "gravitys-rainbow",
+  "title": "Gravity's Rainbow",
+  "author": "Thomas Pynchon",
+  "year": 1973,
+  "pagination": {
+    "totalPages": 73,
+    "startPage": 1,
+    "endPage": 73,
+    "citationFormat": "GR {page}.{line}",
+    "note": "episode.line: page_number = global episode (1-73; parts split 21/8/32/12), line_number = synthetic coordinate spread through the episode."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1973 Thomas Pynchon. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 438,
+    "verbatim": 1,
+    "anchors": 437,
+    "units": 73,
+    "unitType": "episode"
+  },
+  "registers": [
+    "rocket-and-v2",
+    "paranoia-and-control",
+    "preterite-and-elect",
+    "songs-and-pop-culture",
+    "sex-and-death",
+    "entropy-and-thermodynamics",
+    "occult-and-tarot",
+    "colonialism-and-herero"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Part 1, Episode 1 — Evacuation dream and Pirate Prentice (Beyond the Zero)"
+    },
+    {
+      "unit": 2,
+      "title": "Part 1, Episode 2 — The Banana Breakfast (Beyond the Zero)"
+    },
+    {
+      "unit": 3,
+      "title": "Part 1, Episode 3 — Bloat photographs Slothrop's map (Beyond the Zero)"
+    },
+    {
+      "unit": 4,
+      "title": "Part 1, Episode 4 — Slothrop at the impact site (Beyond the Zero)"
+    },
+    {
+      "unit": 5,
+      "title": "Part 1, Episode 5 — Seance and the microfilm drill (Beyond the Zero)"
+    },
+    {
+      "unit": 6,
+      "title": "Part 1, Episode 6 — Roger, Jessica and Pointsman's dogs (Beyond the Zero)"
+    },
+    {
+      "unit": 7,
+      "title": "Part 1, Episode 7 — Hunting the dog (Beyond the Zero)"
+    },
+    {
+      "unit": 8,
+      "title": "Part 1, Episode 8 — Spectro, Pointsman and the octopus (Beyond the Zero)"
+    },
+    {
+      "unit": 9,
+      "title": "Part 1, Episode 9 — Mexico at work, Jessica at home (Beyond the Zero)"
+    },
+    {
+      "unit": 10,
+      "title": "Part 1, Episode 10 — Slothrop under sodium amytal (Beyond the Zero)"
+    },
+    {
+      "unit": 11,
+      "title": "Part 1, Episode 11 — Pirate, Scorpia and Kryptosam (Beyond the Zero)"
+    },
+    {
+      "unit": 12,
+      "title": "Part 1, Episode 12 — The White Visitation briefing (Beyond the Zero)"
+    },
+    {
+      "unit": 13,
+      "title": "Part 1, Episode 13 — Theories of Slothrop's condition (Beyond the Zero)"
+    },
+    {
+      "unit": 14,
+      "title": "Part 1, Episode 14 — Katje, Gottfried and Blicero (Beyond the Zero)"
+    },
+    {
+      "unit": 15,
+      "title": "Part 1, Episode 15 — Slothrop, Darlene and English candy (Beyond the Zero)"
+    },
+    {
+      "unit": 16,
+      "title": "Part 1, Episode 16 — Christmas in Kent (Beyond the Zero)"
+    },
+    {
+      "unit": 17,
+      "title": "Part 1, Episode 17 — Spectro's death and Pointsman at night (Beyond the Zero)"
+    },
+    {
+      "unit": 18,
+      "title": "Part 1, Episode 18 — Gifts of the freaks (Beyond the Zero)"
+    },
+    {
+      "unit": 19,
+      "title": "Part 1, Episode 19 — Leni and Franz Pokler (Beyond the Zero)"
+    },
+    {
+      "unit": 20,
+      "title": "Part 1, Episode 20 — Pointsman, Gwenhidwy and the City Paranoiac (Beyond the Zero)"
+    },
+    {
+      "unit": 21,
+      "title": "Part 1, Episode 21 — Boxing Day pantomime (Beyond the Zero)"
+    },
+    {
+      "unit": 22,
+      "title": "Part 2, Episode 1 — Slothrop on the Riviera (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 23,
+      "title": "Part 2, Episode 2 — Grigori, Katje and the secret gaming room (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 24,
+      "title": "Part 2, Episode 3 — Sir Stephen Dodson-Truck (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 25,
+      "title": "Part 2, Episode 4 — Pudding and the Mistress of the Night (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 26,
+      "title": "Part 2, Episode 5 — Rocket material and the cartels (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 27,
+      "title": "Part 2, Episode 6 — Raoul's party and the zoot suit (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 28,
+      "title": "Part 2, Episode 7 — Imipolex G and Rocket 00000 (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 29,
+      "title": "Part 2, Episode 8 — Pointsman at the seaside (Un Perm' au Casino Hermann Goering)"
+    },
+    {
+      "unit": 30,
+      "title": "Part 3, Episode 1 — Into the Zone by train (In the Zone)"
+    },
+    {
+      "unit": 31,
+      "title": "Part 3, Episode 2 — Tour of the Mittelwerke (In the Zone)"
+    },
+    {
+      "unit": 32,
+      "title": "Part 3, Episode 3 — Enzian and the Schwarzkommando (In the Zone)"
+    },
+    {
+      "unit": 33,
+      "title": "Part 3, Episode 4 — Balloon to Berlin (In the Zone)"
+    },
+    {
+      "unit": 34,
+      "title": "Part 3, Episode 5 — Tchitcherine and the alphabet (In the Zone)"
+    },
+    {
+      "unit": 35,
+      "title": "Part 3, Episode 6 — Rocketman outfit and the Chicago Bar (In the Zone)"
+    },
+    {
+      "unit": 36,
+      "title": "Part 3, Episode 7 — Berlin morning, Max Schlepzig (In the Zone)"
+    },
+    {
+      "unit": 37,
+      "title": "Part 3, Episode 8 — Argentine U-boat (In the Zone)"
+    },
+    {
+      "unit": 38,
+      "title": "Part 3, Episode 9 — Interrogation recalled (In the Zone)"
+    },
+    {
+      "unit": 39,
+      "title": "Part 3, Episode 10 — Margherita Erdmann (In the Zone)"
+    },
+    {
+      "unit": 40,
+      "title": "Part 3, Episode 11 — Pokler at Peenemünde (In the Zone)"
+    },
+    {
+      "unit": 41,
+      "title": "Part 3, Episode 12 — Imipolex chess knight (In the Zone)"
+    },
+    {
+      "unit": 42,
+      "title": "Part 3, Episode 13 — Toiletship Rücksichtslos (In the Zone)"
+    },
+    {
+      "unit": 43,
+      "title": "Part 3, Episode 14 — Aboard the Anubis (In the Zone)"
+    },
+    {
+      "unit": 44,
+      "title": "Part 3, Episode 15 — Bianca and Slothrop (In the Zone)"
+    },
+    {
+      "unit": 45,
+      "title": "Part 3, Episode 16 — Ensign Morituri's story (In the Zone)"
+    },
+    {
+      "unit": 46,
+      "title": "Part 3, Episode 17 — Erdmann's past in fragments (In the Zone)"
+    },
+    {
+      "unit": 47,
+      "title": "Part 3, Episode 18 — Reflection aboard the Anubis (In the Zone)"
+    },
+    {
+      "unit": 48,
+      "title": "Part 3, Episode 19 — Frau Gnahb's boat and Springer (In the Zone)"
+    },
+    {
+      "unit": 49,
+      "title": "Part 3, Episode 20 — Rescue of Springer (In the Zone)"
+    },
+    {
+      "unit": 50,
+      "title": "Part 3, Episode 21 — Schwarzkommando and Maria (In the Zone)"
+    },
+    {
+      "unit": 51,
+      "title": "Part 3, Episode 22 — Swinemünde and the parcel (In the Zone)"
+    },
+    {
+      "unit": 52,
+      "title": "Part 3, Episode 23 — Katje watches the films (In the Zone)"
+    },
+    {
+      "unit": 53,
+      "title": "Part 3, Episode 24 — Old Firm Convention (In the Zone)"
+    },
+    {
+      "unit": 54,
+      "title": "Part 3, Episode 25 — Town on the way to Cuxhaven (In the Zone)"
+    },
+    {
+      "unit": 55,
+      "title": "Part 3, Episode 26 — Russian uniform, Marvy and Chiclitz (In the Zone)"
+    },
+    {
+      "unit": 56,
+      "title": "Part 3, Episode 27 — Raid on the Schwarzkommando (In the Zone)"
+    },
+    {
+      "unit": 57,
+      "title": "Part 3, Episode 28 — Pig festival at Cuxhaven (In the Zone)"
+    },
+    {
+      "unit": 58,
+      "title": "Part 3, Episode 29 — Pokler reflects to Slothrop (In the Zone)"
+    },
+    {
+      "unit": 59,
+      "title": "Part 3, Episode 30 — Lyle Bland's story (In the Zone)"
+    },
+    {
+      "unit": 60,
+      "title": "Part 3, Episode 31 — Cuxhaven: Marvy castrated (In the Zone)"
+    },
+    {
+      "unit": 61,
+      "title": "Part 3, Episode 32 — What happened to everyone (In the Zone)"
+    },
+    {
+      "unit": 62,
+      "title": "Part 4, Episode 1 — Slothrop in the mountains (The Counterforce)"
+    },
+    {
+      "unit": 63,
+      "title": "Part 4, Episode 2 — Roger Mexico and the Counterforce (The Counterforce)"
+    },
+    {
+      "unit": 64,
+      "title": "Part 4, Episode 3 — Byron the Bulb (The Counterforce)"
+    },
+    {
+      "unit": 65,
+      "title": "Part 4, Episode 4 — Katje meets Enzian (The Counterforce)"
+    },
+    {
+      "unit": 66,
+      "title": "Part 4, Episode 5 — Thanatz and the undertaker (The Counterforce)"
+    },
+    {
+      "unit": 67,
+      "title": "Part 4, Episode 6 — Superheroes and fragments (The Counterforce)"
+    },
+    {
+      "unit": 68,
+      "title": "Part 4, Episode 7 — Tchitcherine haunted (The Counterforce)"
+    },
+    {
+      "unit": 69,
+      "title": "Part 4, Episode 8 — Gross Suckling Conference (The Counterforce)"
+    },
+    {
+      "unit": 70,
+      "title": "Part 4, Episode 9 — Geli's witchery, Blicero and Gottfried (The Counterforce)"
+    },
+    {
+      "unit": 71,
+      "title": "Part 4, Episode 10 — Schwarzkommando trek to Lüneburg (The Counterforce)"
+    },
+    {
+      "unit": 72,
+      "title": "Part 4, Episode 11 — Brothers pass at evening (The Counterforce)"
+    },
+    {
+      "unit": 73,
+      "title": "Part 4, Episode 12 — Descent: the last rocket (The Counterforce)"
+    }
+  ],
+  "notes": "In copyright (Pynchon, Viking 1973): no reproduced text; original glosses from Weisenburger companion summaries, G.R.A.M.S./McHoul and Bell episode summaries, Pynchon Wiki and scholarship as cited per annotation. Verbatim count = 1 short famous opening phrase as target anchor only; all other target_phrase values are topic anchors (names/objects/themes), no song lyrics or passages. Episode.line: page_number = global episode 1-73 continuous, line_number spread 1-91 (1,19,37,55,73,91), dir episode_XX/page_0XX.json, fields episode + part. Part boundaries: Part 1 Beyond the Zero episodes 1-21 (within-part 1-21); Part 2 Un Perm' au Casino Hermann Goering episodes 22-29 (1-8); Part 3 In the Zone episodes 30-61 (1-32); Part 4 The Counterforce episodes 62-73 (1-12). 21+8+32+12=73 episodes x6 = 438 annotations. Episodes are untitled in the novel; unit titles give part name plus devised episode descriptors. epub null: user-supplied EPUB mapping must not rely on episode separator squares alone (seven squares in original editions, one in later), which may vanish in conversion.",
+  "epub": {
+    "filename": "gravitys-rainbow.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

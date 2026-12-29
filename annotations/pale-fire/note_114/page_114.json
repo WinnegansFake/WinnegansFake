@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 114,
+  "page_number": 114,
+  "title": "Line 920 — Little hairs stand on end",
+  "canto": 4,
+  "poem_line": "920",
+  "annotations": [
+    {
+      "id": "114.920-pf01",
+      "line_number": 920,
+      "target_phrase": "shaving hairs",
+      "annotation_text": "Shade's razor meets hairs standing on end, the body resisting its morning ritual. Placed against line 920, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.920-pf02",
+      "line_number": 920,
+      "target_phrase": "Housman opposite",
+      "annotation_text": "Housman's Shropshire Lad says raised hairs hinder shaving differently, Kinbote correcting by allusion. For readers tracking line 920, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.920-pf03",
+      "line_number": 920,
+      "target_phrase": "gooseflesh",
+      "annotation_text": "Skin's small rebellion prefigures the chill of death approaching through ordinary sensation. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 920. That doubleness is exactly the point here.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.920-pf04",
+      "line_number": 920,
+      "target_phrase": "razor type",
+      "annotation_text": "Kinbote specifies the razor, pedantry standing in for understanding. The cross-references around line 920 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.920-pf05",
+      "line_number": 920,
+      "target_phrase": "poet's body",
+      "annotation_text": "Canto Four insists the ageing body is where metaphysics happens, not despite it. What looks like a digression from line 920 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.920-pf06",
+      "line_number": 920,
+      "target_phrase": "allusion habit",
+      "annotation_text": "Shade's lines keep opening into other poets, a library carried in one skull. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 920 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

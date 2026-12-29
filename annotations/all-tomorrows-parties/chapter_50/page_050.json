@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 50,
+  "page_number": 50,
+  "annotations": [
+    {
+      "id": "050.01-atp295",
+      "line_number": 1,
+      "target_phrase": "'More Trouble'",
+      "annotation_text": "Chapter title as anchor: 'More Trouble' names the pressure under which this section operates. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. Read through escalating pursuit, the title stops being decoration and becomes Gibson's compressed thesis for the scene. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.37"
+      ]
+    },
+    {
+      "id": "050.19-atp296",
+      "line_number": 19,
+      "target_phrase": "more trouble",
+      "annotation_text": "Power in this novel rarely announces itself, and more trouble shows its preferred disguise: franchise, contract, public relations, procedure. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. The escalating pursuit thread measures what such quiet power does to people with no leverage. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "corporate-state-power",
+        "street-tech-slang"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.55"
+      ]
+    },
+    {
+      "id": "050.37-atp297",
+      "line_number": 37,
+      "target_phrase": "Harwood's operatives",
+      "annotation_text": "Place does explanatory work around Harwood's operatives: Tokyo and California are not settings swapped for colour but two ends of one Pacific system. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. Tracking escalating pursuit maps that system at street level, station, store, and span. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.73"
+      ]
+    },
+    {
+      "id": "050.55-atp298",
+      "line_number": 55,
+      "target_phrase": "organised violence",
+      "annotation_text": "As pattern, organised violence is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. The escalating pursuit thread lets readers feel nodal pressure building before anyone can name it. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.91"
+      ]
+    },
+    {
+      "id": "050.73-atp299",
+      "line_number": 73,
+      "target_phrase": "fragile routines",
+      "annotation_text": "Street level, fragile routines is slang, salvage, and improvised technique, the vernacular technology of people the official future forgot. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. With escalating pursuit, Gibson honours that competence without romanticising the poverty that produced it. The Sprawl books' cyberspace has become infrastructure in the Bridge trilogy, less a place to jack into than the medium everyone already swims in.",
+      "categories": [
+        "street-tech-slang",
+        "media-celebrity-simulation"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.01"
+      ]
+    },
+    {
+      "id": "050.91-atp300",
+      "line_number": 91,
+      "target_phrase": "escalation",
+      "annotation_text": "Bodily, escalation asks who counts as a person and what a person is made of, flesh, code, story, or all three. More trouble arrives as Harwood's operatives press harder, and the Bridge's fragile routines begin to break under organised violence. The escalating pursuit thread keeps identity practical: who can be hurt, who can be owned, who can refuse. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "bodies-identity",
+        "nanotech-materials"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "068.19"
+      ]
+    }
+  ]
+}

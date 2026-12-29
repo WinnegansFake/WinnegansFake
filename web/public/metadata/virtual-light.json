@@ -1,0 +1,198 @@
+{
+  "id": "virtual-light",
+  "title": "Virtual Light",
+  "author": "William Gibson",
+  "year": 1993,
+  "pagination": {
+    "totalPages": 39,
+    "startPage": 1,
+    "endPage": 39,
+    "citationFormat": "VL {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-39), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1993 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 234,
+    "verbatim": 39,
+    "anchors": 195,
+    "units": 39,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "bridge-and-sprawl-geography",
+    "media-and-celebrity",
+    "nanotech-and-redevelopment",
+    "corporate-and-state-power",
+    "street-tech-and-slang",
+    "bodies-and-identity",
+    "pattern-and-data",
+    "hardboiled-noir-intertext"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "The luminous flesh of giants"
+    },
+    {
+      "unit": 2,
+      "title": "Cruising with gunhead"
+    },
+    {
+      "unit": 3,
+      "title": "Not a nice party"
+    },
+    {
+      "unit": 4,
+      "title": "Career opportunities"
+    },
+    {
+      "unit": 5,
+      "title": "Hay problemas"
+    },
+    {
+      "unit": 6,
+      "title": "The bridge"
+    },
+    {
+      "unit": 7,
+      "title": "See you do okay"
+    },
+    {
+      "unit": 8,
+      "title": "Morning after"
+    },
+    {
+      "unit": 9,
+      "title": "When diplomacy fails"
+    },
+    {
+      "unit": 10,
+      "title": "The modern dance"
+    },
+    {
+      "unit": 11,
+      "title": "Pulling tags"
+    },
+    {
+      "unit": 12,
+      "title": "Eye movement"
+    },
+    {
+      "unit": 13,
+      "title": "Tweaking"
+    },
+    {
+      "unit": 14,
+      "title": "Loveless"
+    },
+    {
+      "unit": 15,
+      "title": "In 1015"
+    },
+    {
+      "unit": 16,
+      "title": "Sunflower"
+    },
+    {
+      "unit": 17,
+      "title": "The trap"
+    },
+    {
+      "unit": 18,
+      "title": "Capacitor"
+    },
+    {
+      "unit": 19,
+      "title": "Superball"
+    },
+    {
+      "unit": 20,
+      "title": "The big empty"
+    },
+    {
+      "unit": 21,
+      "title": "Cognitive dissidents"
+    },
+    {
+      "unit": 22,
+      "title": "Rub-a-dub"
+    },
+    {
+      "unit": 23,
+      "title": "Gone and done it"
+    },
+    {
+      "unit": 24,
+      "title": "Song of the central pier"
+    },
+    {
+      "unit": 25,
+      "title": "Without a paddle"
+    },
+    {
+      "unit": 26,
+      "title": "Colored people"
+    },
+    {
+      "unit": 27,
+      "title": "After the storm"
+    },
+    {
+      "unit": 28,
+      "title": "RV"
+    },
+    {
+      "unit": 29,
+      "title": "Dead mall"
+    },
+    {
+      "unit": 30,
+      "title": "Carnival of souls"
+    },
+    {
+      "unit": 31,
+      "title": "Driver side"
+    },
+    {
+      "unit": 32,
+      "title": "Fallonville"
+    },
+    {
+      "unit": 33,
+      "title": "Notebook"
+    },
+    {
+      "unit": 34,
+      "title": "Punching out of paradise"
+    },
+    {
+      "unit": 35,
+      "title": "The republic of desire"
+    },
+    {
+      "unit": 36,
+      "title": "Notebook (z)"
+    },
+    {
+      "unit": 37,
+      "title": "Century city"
+    },
+    {
+      "unit": 38,
+      "title": "Miracle mile"
+    },
+    {
+      "unit": 39,
+      "title": "Celebration on a gray day"
+    }
+  ],
+  "notes": "Bridge trilogy 1. In copyright; original glosses from summaries/scholarship/wikis, no novel text reproduced. Verbatim = chapter-title target phrases only (one per chapter, from Bookey chapter index corroborated by Wikiquote chapter tags); all other target phrases are topic anchors. chapter.line: page_number=chapter 1-39, line_number spread 1-91. Cross-references to Idoru and Sprawl trilogy (Neuromancer/Count Zero/Mona Lisa Overdrive). No epub pin. Unverified titles: ch.5 'Hay problemas' (audio listing: 'Ay Problemas'), ch.21 'Cognitive dissidents' (variants: Cognitive Dissidents/Dissonance), ch.36 'Notebook (z)' (Bookey: 'Notebook (2)'; audio: 'Notebook II'); full TOC rests on Bookey index + Wikiquote tags, verify against user EPUB TOC.",
+  "epub": {
+    "filename": "virtual-light.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.01-cota043",
+      "line_number": 1,
+      "target_phrase": "The Pelerine",
+      "annotation_text": "A Pelerine, perhaps the order's leader in the camp, deals with Severian directly, and the encounter measures his errand's failure: the thorn is not accepted as the Claw. The priestess's scepticism is institutional, not personal, and therefore immovable. She is not an episode in Severian's journey but a judge of it, as Wolfe's women invariably prove to be on rereading.",
+      "categories": [
+        "women-of-urth",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "008.16-cota044",
+      "line_number": 16,
+      "target_phrase": "the order of the Pelerines",
+      "annotation_text": "The Pelerines guard the Conciliator's relics and serve the wounded, a female order balancing the male guilds of Nessus. Severian's debt to them, theft by accident and return by pilgrimage, structures the tetralogy's sacred plot. The Conciliator's faith, and the Pelerines who guard its relics, supply the sacred frame Severian inhabits without ever fully professing it.",
+      "categories": [
+        "religion-and-conciliator",
+        "women-of-urth"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "008.31-cota045",
+      "line_number": 31,
+      "target_phrase": "disbelief in the thorn",
+      "annotation_text": "That the Claw's keepers reject the true Claw is Wolfe's irony of recognition: institutions preserve the casing and lose the thorn. Severian's secret placement beneath the altar bypasses their judgment, an act of faith or of presumption. Religion on Urth is lived as custom, relic, and hope rather than system, and Severian's uncertainty is the reader's appointed position.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "008.46-cota046",
+      "line_number": 46,
+      "target_phrase": "a mission given",
+      "annotation_text": "The Pelerines send Severian to bring their friend Master Ash down from his mountain house, out of the war's path. The errand replaces the discharged one, as Wolfe's quests do: surrender the relic, receive a rescue. Wolfe's Catholic imagination works through sacrament and sign here, grace arriving in forms the recipient cannot verify or command.",
+      "categories": [
+        "religion-and-conciliator",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "008.61-cota047",
+      "line_number": 61,
+      "target_phrase": "Severian and the sisters",
+      "annotation_text": "Severian's dealings with the Pelerines are marked by guilt he cannot confess and gratitude he cannot express. The memoir's reticence here is eloquent; some debts its author can only narrate around. She is not an episode in Severian's journey but a judge of it, as Wolfe's women invariably prove to be on rereading.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "008.76-cota048",
+      "line_number": 76,
+      "target_phrase": "red and fuligin",
+      "annotation_text": "Pelerine red and torturer fuligin are the tetralogy's opposed colours, mercy and pain in livery. Severian has worn one and carried the other's relic; the volume asks which colour his life finally declares. The archaic word is Wolfe's translation effect at work, an old Earth term standing for a far-future thing the reader must reconstruct.",
+      "categories": [
+        "archaic-lexicon",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ]
+}

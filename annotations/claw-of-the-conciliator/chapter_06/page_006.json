@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-cotc031",
+      "line_number": 1,
+      "target_phrase": "Blue Light",
+      "annotation_text": "The Claw's blue radiance is this volume's signature theophany, cold and celestine; light that heals also exposes, attracts predators and marks its bearer. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.16-cotc032",
+      "line_number": 16,
+      "target_phrase": "escaping the cave",
+      "annotation_text": "Severian's account of man-apes, light and vast waking thing is breathless and partial; terror edits memory even in a man who claims total recall. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.31-cotc033",
+      "line_number": 31,
+      "target_phrase": "Agia's ambush",
+      "annotation_text": "Outside, Agia and hired assassins wait; the forged Thecla letter was hers, love and revenge using the dead woman's name as lure. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.46-cotc034",
+      "line_number": 46,
+      "target_phrase": "assassin killed by man-ape",
+      "annotation_text": "One attacker dies by the cave creatures, not Severian's sword; Wolfe's violence often arrives sideways, denying clean heroic accounting. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.61-cotc035",
+      "line_number": 61,
+      "target_phrase": "sparing Agia",
+      "annotation_text": "Severian prepares to execute Agia, then lets her go; mercy to the woman who tried to kill him repeats Thecla's knife in a darker key. Thecla, Dorcas, Agia and Jolenta each expose a different failure in Severian's seeing, and a different form of agency under constraint.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "006.76-cotc036",
+      "line_number": 76,
+      "target_phrase": "return to Saltus",
+      "annotation_text": "Riding back, Severian carries knowledge the Claw heals; each miracle becomes a memory he must integrate with his self-image as mere torturer. Wolfe lets recollection carry plot and guilt together, so remembering becomes an act with moral consequences, not a neutral gift. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

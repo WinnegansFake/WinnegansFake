@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 72,
+  "part": 4,
+  "page_number": 72,
+  "annotations": [
+    {
+      "id": "072.01-gr427",
+      "line_number": 1,
+      "target_phrase": "Geli's spell cast",
+      "annotation_text": "Geli's spell cast: her witchery finally reaches Tchitcherine. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Set against Geli's spell and the meeting that is not one, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "072.19-gr428",
+      "line_number": 19,
+      "target_phrase": "Tchitcherine meets Enzian",
+      "annotation_text": "Tchitcherine meets Enzian: the half-brothers pass briefly, almost without recognition. Empire's returns structure the episode: techniques tested on colonised peoples come home to Europe. Within Geli's spell and the meeting that is not one, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "072.37-gr429",
+      "line_number": 37,
+      "target_phrase": "edge of the evening",
+      "annotation_text": "Edge of the evening: the famous near-meeting is glossed in scholarship as missed kinship. Who is chosen and who is spent is the episode's quiet arithmetic, underneath the comedy and the plot. In the movement of Geli's spell and the meeting that is not one, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "072.55-gr430",
+      "line_number": 55,
+      "target_phrase": "vengeance dissolved",
+      "annotation_text": "Vengeance dissolved: the hunt ends not in killing but in passing by. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. Against the backdrop of Geli's spell and the meeting that is not one, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "072.73-gr431",
+      "line_number": 73,
+      "target_phrase": "empire's brothers",
+      "annotation_text": "Empire's brothers: coloniser's sons by different mothers inherit one violence. Empire's returns structure the episode: techniques tested on colonised peoples come home to Europe. Set against Geli's spell and the meeting that is not one, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    },
+    {
+      "id": "072.91-gr432",
+      "line_number": 91,
+      "target_phrase": "shortest episode",
+      "annotation_text": "Shortest episode: brevity itself enacts how little history allows them. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Within Geli's spell and the meeting that is not one, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "073.01"
+      ]
+    }
+  ]
+}

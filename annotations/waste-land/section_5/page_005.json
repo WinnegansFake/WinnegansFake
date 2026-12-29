@@ -1,0 +1,538 @@
+{
+  "schema_version": "1.0.0",
+  "work": "waste-land",
+  "section": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.322-wl086",
+      "line_number": 322,
+      "target_phrase": "After the torchlight red on sweaty faces",
+      "annotation_text": "What the Thunder Said opens after the Passion: torchlight, frosty silence in gardens, agony in stony places. The shouting and crying, prison and palace, reverberate like thunder of spring over distant mountains — resurrection is approached through a landscape of rock. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Gospels; the Agony in the Garden"
+      ]
+    },
+    {
+      "id": "005.328-wl087",
+      "line_number": 328,
+      "target_phrase": "He who was living is now dead",
+      "annotation_text": "He who was living is now dead; we who were living are now dying with a little patience. Christ, Phlebas and the Hanged Man converge; the waiting for renewal is measured in patience, not certainty. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "myth-and-ritual",
+        "east-and-west"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land IV, Phlebas"
+      ]
+    },
+    {
+      "id": "005.331-wl088",
+      "line_number": 331,
+      "target_phrase": "Here is no water but only rock",
+      "annotation_text": "The drought litany reaches its purest form: rock and no water and the sandy road. The lines enact thirst rhythmically, each conditional — if there were water — collapsing back into stone. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, the dry stone"
+      ]
+    },
+    {
+      "id": "005.335-wl089",
+      "line_number": 335,
+      "target_phrase": "If there were water we should stop and drink",
+      "annotation_text": "Amongst the rock one cannot stop or think; sweat is dry and feet are in the sand. The hypothetical water governs the passage like a mirage, until the thunder finally answers the condition with rain. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, DA"
+      ]
+    },
+    {
+      "id": "005.339-wl090",
+      "line_number": 339,
+      "target_phrase": "Dead mountain mouth of carious teeth",
+      "annotation_text": "The mountain is a dead mouth of decayed teeth that cannot spit; here one can neither stand nor lie nor sit. The landscape is a body failing at every function — the waste land as anatomy, awaiting a voice from outside itself.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, stony rubbish"
+      ]
+    },
+    {
+      "id": "005.342-wl091",
+      "line_number": 342,
+      "target_phrase": "dry sterile thunder without rain",
+      "annotation_text": "There is not even silence, not even solitude: dry sterile thunder without rain, red sullen faces sneering from mudcracked houses. Thunder that brings no rain is the section's false promise, before the true thunder speaks in Sanskrit. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, Then spoke the thunder"
+      ]
+    },
+    {
+      "id": "005.353-wl092",
+      "line_number": 353,
+      "target_phrase": "If there were the sound of water only",
+      "annotation_text": "The wish narrows to sound alone — water over a rock where the hermit-thrush sings in the pine trees. Eliot's note identifies the bird from a Quebec ornithology book; drip drop drip drop is the rain imagined before it falls. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "water-and-drought",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The hermit-thrush (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.360-wl093",
+      "line_number": 360,
+      "target_phrase": "Who is the third who walks always beside you",
+      "annotation_text": "The hooded third figure gliding beside the travellers comes, Eliot's note says, from Shackleton's account of delusion on the Antarctic march. Emmaus and the expedition merge: the companion who may be Christ, or exhaustion, walks the white road. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "voices-and-speakers",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shackleton's Antarctic expedition (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.367-wl094",
+      "line_number": 367,
+      "target_phrase": "What is that sound high in the air",
+      "annotation_text": "Maternal lamentation and hooded hordes swarm over endless plains; the city over the mountains cracks and reforms in violet air. Eliot's note cites Hesse on Eastern Europe's collapse: Jerusalem, Athens, Alexandria, Vienna, London — unreal, falling towers all. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Hermann Hesse, Blick ins Chaos (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.374-wl095",
+      "line_number": 374,
+      "target_phrase": "Falling towers",
+      "annotation_text": "The list of capitals is the poem's civilisational verdict: every city is the Unreal City. The towers fall in the violet air of a post-war Europe that has seen empires end and suspects its own foundations. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, Unreal City"
+      ]
+    },
+    {
+      "id": "005.380-wl096",
+      "line_number": 380,
+      "target_phrase": "bats with baby faces",
+      "annotation_text": "A woman fiddles whisper music on her hair; bats with baby faces crawl head downward down a blackened wall, towers stand upside down in air. The surreal inventory is the waste land at its most hallucinatory, just before the chapel. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, the empty chapel"
+      ]
+    },
+    {
+      "id": "005.389-wl097",
+      "line_number": 389,
+      "target_phrase": "the empty chapel, only the wind's home",
+      "annotation_text": "The Grail chapel is empty, windowless, its door swinging, dry bones harming no one. In Weston's romance the chapel is the quest's goal; here it is a ruin in decayed mountains — and yet a cock crows, lightning flashes, and rain is coming.",
+      "categories": [
+        "myth-and-ritual",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Weston, From Ritual to Romance (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.393-wl098",
+      "line_number": 393,
+      "target_phrase": "Co co rico",
+      "annotation_text": "The cock on the rooftree crows in a flash of lightning, then a damp gust brings rain. The sound recalls Peter's denial and every dawn resurrection at once; the drought breaks, quietly, in weather before doctrine. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "myth-and-ritual",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The cockcrow; Peter's denial"
+      ]
+    },
+    {
+      "id": "005.396-wl099",
+      "line_number": 396,
+      "target_phrase": "Ganga was sunken",
+      "annotation_text": "The scene shifts to India: the Ganges sunken, limp leaves waiting for rain, black clouds gathering over Himavant, the jungle crouched in silence. Eliot's note points to the Upanishad; the thunder is about to speak the poem's answer. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "east-and-west",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.400-wl100",
+      "line_number": 400,
+      "target_phrase": "Then spoke the thunder",
+      "annotation_text": "The thunder speaks a single syllable: DA. In the Upanishad, gods, men and demons each hear their own command in the same sound. Eliot structures the ending on the three hearings — give, sympathise, control. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "east-and-west",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.402-wl101",
+      "line_number": 402,
+      "target_phrase": "Datta: what have we given",
+      "annotation_text": "Datta — give: what have we given? The awful daring of a moment's surrender, which an age of prudence can never retract, is the only existence not found in obituaries. Giving is redefined as the self's surrender, not charity's accounting. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "east-and-west",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.412-wl102",
+      "line_number": 412,
+      "target_phrase": "Dayadhvam: I have heard the key",
+      "annotation_text": "Dayadhvam — sympathise: the key turns in the door once, and each, thinking of the key, confirms a prison. Eliot's note cites Dante's Ugolino; sympathy is the recognition that every self is locked in, listening for the same key. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "east-and-west",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad; Dante, Inferno XXXIII (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.419-wl103",
+      "line_number": 419,
+      "target_phrase": "Damyata: The boat responded",
+      "annotation_text": "Damyata — control: the boat responded gaily to the hand expert with sail and oar, the sea calm. After Phlebas's whirlpool, water is at last navigable; self-command is figured as seamanship, the heart answering controlling hands. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "east-and-west",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.424-wl104",
+      "line_number": 424,
+      "target_phrase": "I sat upon the shore",
+      "annotation_text": "The Fisher King sits fishing with the arid plain behind him, asking shall I at least set my lands in order. Eliot's note returns to Weston; the king's wound and the land's waste are one, and ordering is the modest form hope now takes.",
+      "categories": [
+        "myth-and-ritual",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Weston, From Ritual to Romance (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.427-wl105",
+      "line_number": 427,
+      "target_phrase": "London Bridge is falling down",
+      "annotation_text": "The nursery rhyme of the falling bridge tolls over the City where the crowd flowed in section I. Children's song, Dante's Arnaut Daniel hiding in the refining fire, and Nerval's ruined tower follow in a rush of fragments. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Nursery rhyme; Dante, Purgatorio XXVI (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.428-wl106",
+      "line_number": 428,
+      "target_phrase": "Poi s'ascose nel foco che gli affina",
+      "annotation_text": "'Then he hid himself in the fire that refines them' — Arnaut Daniel, the troubadour in Purgatory's flames, is Eliot's image of the poet purified by suffering. The fire of section III becomes, at last, refining rather than merely burning. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "east-and-west"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Dante, Purgatorio XXVI (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.429-wl107",
+      "line_number": 429,
+      "target_phrase": "Quando fiam ceu chelidon",
+      "annotation_text": "'When shall I be as the swallow?' asks the Latin hymn to Venus, echoing Philomel changed to a bird. Eliot's note cites the Pervigilium; the violated singer's transformation is still longed for as the form renewal might take. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Pervigilium Veneris (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.430-wl108",
+      "line_number": 430,
+      "target_phrase": "Le Prince d'Aquitaine à la tour abolie",
+      "annotation_text": "Nerval's disinherited prince of the ruined tower joins the fragments: the poet as dispossessed heir. Eliot's note names the sonnet; identity in the waste land is a title to a tower that no longer stands. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Nerval, El Desdichado (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.431-wl109",
+      "line_number": 431,
+      "target_phrase": "These fragments I have shored against my ruins",
+      "annotation_text": "The poem's ars poetica: fragments shored against ruins. The heap of broken images from section I is now a deliberate structure — quotation as salvage, the only building material a ruined culture leaves its poet. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "composition-and-pound",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, a heap of broken images"
+      ]
+    },
+    {
+      "id": "005.432-wl110",
+      "line_number": 432,
+      "target_phrase": "Hieronymo's mad againe",
+      "annotation_text": "'Why then Ile fit you. Hieronymo's mad againe' — Kyd's revenger, feigning or truly mad, fits the fragments into a play. Eliot's note cites the Spanish Tragedy; the poet as mad Hieronymo stages his ruin as theatre. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Kyd, The Spanish Tragedy (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.433-wl111",
+      "line_number": 433,
+      "target_phrase": "Datta. Dayadhvam. Damyata.",
+      "annotation_text": "The thunder's three commands are repeated as a bare litany — give, sympathise, control — before the final benediction. The poem's answer to the waste land is ethical, not magical: three disciplines, heard in one syllable. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "east-and-west",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Brihadaranyaka Upanishad (Eliot's note)"
+      ]
+    },
+    {
+      "id": "005.434-wl112",
+      "line_number": 434,
+      "target_phrase": "Shantih",
+      "annotation_text": "Shantih, repeated as a formal ending to an Upanishad, is glossed in Eliot's note as the peace which passeth understanding. The poem ends not with rain described but with peace pronounced — in another tradition's words, like everything else it has shored.",
+      "categories": [
+        "east-and-west",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Upanishads (Eliot's note)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.03-od049",
+      "line_number": 3,
+      "target_phrase": "the Cicons",
+      "annotation_text": "The apologoi begin with the raid on the Cicones, where Ulysses' men linger feasting and are slaughtered. The first disaster is self-inflicted indiscipline — a pattern: the crew's appetites will cost more lives than any monster. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "sea-and-voyaging",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 9 (Scylla and Charybdis)"
+      ]
+    },
+    {
+      "id": "009.05-od050",
+      "line_number": 5,
+      "target_phrase": "lotus",
+      "annotation_text": "The Lotus-eaters offer a food that erases the desire for home; Ulysses drags his weeping men back and ties them under the benches. Forgetfulness is the poem's subtlest monster — the opposite of the memory that storytelling, and homecoming, require. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "monsters-and-others",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 5 (Lotus-Eaters)"
+      ]
+    },
+    {
+      "id": "009.24-od052",
+      "line_number": 24,
+      "target_phrase": "Noman",
+      "annotation_text": "'My name is Noman,' Ulysses tells the Cyclops, so the blinded giant's cries bring no help: 'Noman is killing me.' The trick is linguistic polytropos, but it also states his condition — to survive he must be no one, as he will be again in Ithaca.",
+      "categories": [
+        "man-of-many-turns",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 12 (Cyclops)"
+      ]
+    },
+    {
+      "id": "009.27-od051",
+      "line_number": 27,
+      "target_phrase": "Polyphemus",
+      "annotation_text": "Polyphemus the Cyclops is xenia inverted: he asks his guests' names, then eats them, mocking Zeus the guest-protector. The cave is a household without law, agriculture or assembly — everything Greek civilisation defines itself against. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "monsters-and-others",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 12 (Cyclops)"
+      ]
+    },
+    {
+      "id": "009.29-od054",
+      "line_number": 29,
+      "target_phrase": "pray to your father Neptune",
+      "annotation_text": "Safe at sea, Ulysses cannot resist shouting his true name — and Polyphemus prays to Poseidon for revenge. Kleos and survival pull opposite ways; the boast that makes the legend also makes the ten years' wandering. He chooses fame and pays. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "gods-and-fate",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 12 (Cyclops)"
+      ]
+    },
+    {
+      "id": "009.32-od053",
+      "line_number": 32,
+      "target_phrase": "the ram",
+      "annotation_text": "The men escape tied beneath the rams, Ulysses clinging to the great ram's belly while Polyphemus strokes its back and speaks to it. The scene's tenderness toward the animal sharpens the horror: the monster loves his flock and eats his guests. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "man-of-many-turns",
+        "monsters-and-others"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 12 (Cyclops)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-ido145",
+      "line_number": 1,
+      "target_phrase": "The Idoru",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney meets Rei Toei and sees her as information, an Antarctica of it, inducing nodal vision as narrative. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "025.19-ido146",
+      "line_number": 19,
+      "target_phrase": "meeting Rei Toei",
+      "annotation_text": "Laney expected a synthesis of media faces and finds a person-shaped immensity, coded histories in bone geometry. Gibson writes the virtual idol as sublime, not as trick. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "025.37-ido147",
+      "line_number": 37,
+      "target_phrase": "information, not flesh",
+      "annotation_text": "Rei is information whose volume induces Laney's gift unprecedentedly, pattern become narrative. She is the nodal point that reads the reader. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "025.55-ido148",
+      "line_number": 55,
+      "target_phrase": "her face",
+      "annotation_text": "The face that must not be looked at directly is Medusa rewritten as data. Desire and danger share a geometry. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "025.73-ido149",
+      "line_number": 73,
+      "target_phrase": "celebrity as substance",
+      "annotation_text": "In Rei, celebrity is not applied to a person but is the person, fame with no substrate. Kathy's god-flesh of the anointed, purified of flesh. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "025.91-ido150",
+      "line_number": 91,
+      "target_phrase": "designed person",
+      "annotation_text": "Information-designers made Rei, yet she exceeds her design in Laney's perception. Gibson's constructs, from Neuromancer onward, always exceed their makers. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}

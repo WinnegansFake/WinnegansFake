@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-cota145",
+      "line_number": 1,
+      "target_phrase": "The Mercy of Agia",
+      "annotation_text": "Agia, Severian's persistent enemy, arrives with Vodalus's party at the crash site and spares or rescues him, mercy from the woman who sent the salamander. Wolfe's title is exact and ironic: Agia's mercy is real, and it is not forgiveness. The women of Urth, priestesses, widows, rebels, and the resurrected, consistently see Severian more clearly than he sees himself in narration.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "025.16-cota146",
+      "line_number": 16,
+      "target_phrase": "Vodalus's party",
+      "annotation_text": "Vodalus, the rebel whose gold coin Severian has carried since the necropolis, now collects the Autarch and his heir. The rebellion and the throne are organs of one body, as Typhon and Piaton were, and Severian is being transferred between them. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "025.31-cota147",
+      "line_number": 31,
+      "target_phrase": "Agia transformed",
+      "annotation_text": "Agia, once a rag-shop schemer, now moves with rebels and higher powers, her hatred matured into a role in the design. Wolfe's antagonist has an arc equal to the hero's, and her mercy is its turning. She is not an episode in Severian's journey but a judge of it, as Wolfe's women invariably prove to be on rereading.",
+      "categories": [
+        "women-of-urth",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "025.46-cota148",
+      "line_number": 46,
+      "target_phrase": "Severian reluctant",
+      "annotation_text": "Severian hesitates to perform the alzabo rite on the Autarch, though he underwent it for Thecla. Eating a ruler's flesh to inherit hundreds of minds is a threshold even his formation baulks at, and delay is his last private act. Severian's perfect memory preserves the scene entire, which is precisely why his arrangement of it must be questioned by the reader.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "025.61-cota149",
+      "line_number": 61,
+      "target_phrase": "the vial at the neck",
+      "annotation_text": "The alzabo vial the Autarch wears is regalia and sacrament, the means of succession carried against the skin. Wolfe's sacred objects are always portable and bodily: thorn, vial, coin, sword. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "025.76-cota150",
+      "line_number": 76,
+      "target_phrase": "rescue as capture",
+      "annotation_text": "Rescued by Vodalus's men, Severian and the Autarch become prisoners in all but name, flown north into Ascian-held jungle. Wolfe's rescues are transfers of custody, and Severian's keepers keep changing until he becomes the keeper of all. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    }
+  ]
+}

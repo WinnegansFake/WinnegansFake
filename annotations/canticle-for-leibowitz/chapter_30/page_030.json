@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 30,
+  "part": "Fiat Voluntas Tua",
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-cfl175",
+      "line_number": 1,
+      "target_phrase": "the starship launches",
+      "annotation_text": "From a secret site the Church's ship lifts Joshua, monks, bishops, and children toward the colonies, carrying the Memorabilia into exile. The launch is barely described, a departure rather than a triumph. Miller trusts the reader to feel both: something is saved, and the saving required abandoning the Earth that made it.",
+      "categories": [
+        "science-and-faith",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.76"
+      ]
+    },
+    {
+      "id": "030.16-cfl176",
+      "line_number": 16,
+      "target_phrase": "sandals shaken off",
+      "annotation_text": "The last monk aboard slaps his sandals together, echoing Christ's instruction to shake the dust from one's feet against a town that refuses the message. Earth is the town. The gesture is judgement and grief in one motion, performed by a man who will never see the planet again.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.76"
+      ]
+    },
+    {
+      "id": "030.31-cfl177",
+      "line_number": 31,
+      "target_phrase": "Sic transit mundus",
+      "annotation_text": "'Thus passes the world' adapts the papal coronation warning, sic transit gloria mundi, thus passes the glory of the world. Miller widens glory to world itself. The Latin that carried the Church through two deluges now pronounces the epitaph and, in the ship's cargo, the seed of whatever comes next.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.76"
+      ]
+    },
+    {
+      "id": "030.46-cfl178",
+      "line_number": 46,
+      "target_phrase": "the shark",
+      "annotation_text": "The novel closes not with the ship but with a shark swimming into deep, cold water, hungry in a poisoned sea. Life persists without meaning well, as the buzzards persisted over Francis. Miller's final image refuses both despair and consolation: the world ends, the animal continues, the archive is elsewhere.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.76"
+      ]
+    },
+    {
+      "id": "030.61-cfl179",
+      "line_number": 61,
+      "target_phrase": "optimism or pessimism",
+      "annotation_text": "The ending's verdict remains contested because Miller built it from irreconcilables: Rachel's grace, the ship's hope, the shark's hunger, Earth's ashes. Scholarship generally reads it as neither cycle nor progress but a warning with a sacrament inside it. The Memorabilia survive; whether their new readers will do better is left, deliberately, to them.",
+      "categories": [
+        "cycles-of-history",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.76"
+      ]
+    },
+    {
+      "id": "030.76-cfl180",
+      "line_number": 76,
+      "target_phrase": "canticle as form",
+      "annotation_text": "A canticle is a liturgical song, and the novel is structured as one: three movements, recurring Latin refrains, buzzards and wanderer as antiphons. Miller's title claims the book itself belongs in the archive it describes, a song for Leibowitz preserved against the next dark. Dante's Commedia is the model and the measure.",
+      "categories": [
+        "latin-and-liturgy",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "dune",
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "year": 1965,
+  "pagination": {
+    "totalPages": 48,
+    "startPage": 1,
+    "endPage": 48,
+    "citationFormat": "Dune {page}.{line}",
+    "note": "chapter.line: page_number = global chapter (1-48; Book I 1-22, Book II 23-37, Book III 38-48 — guide numbering, not printed in the novel), line_number = synthetic coordinate. Chapters are unnumbered and untitled, headed by Irulan epigraphs."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1965 Frank Herbert. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 288,
+    "verbatim": 5,
+    "anchors": 283,
+    "units": 48,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "houses-imperium-politics",
+    "bene-gesserit-breeding",
+    "fremen-desert-ecology",
+    "spice-guild-choam",
+    "religion-manufactured-prophecy",
+    "language-terminology",
+    "mentats-weapons-technology",
+    "epigraphs-irulan-histories"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book I · Chapter 1 — The gom jabbar test"
+    },
+    {
+      "unit": 2,
+      "title": "Book I · Chapter 2 — The Baron's lesson"
+    },
+    {
+      "unit": 3,
+      "title": "Book I · Chapter 3 — Mohiam rebukes Jessica"
+    },
+    {
+      "unit": 4,
+      "title": "Book I · Chapter 4 — Hawat and Gurney train Paul"
+    },
+    {
+      "unit": 5,
+      "title": "Book I · Chapter 5 — Yueh gives Paul a Bible"
+    },
+    {
+      "unit": 6,
+      "title": "Book I · Chapter 6 — Leto explains spice and CHOAM"
+    },
+    {
+      "unit": 7,
+      "title": "Book I · Chapter 7 — Shadout Mapes and the crysknife"
+    },
+    {
+      "unit": 8,
+      "title": "Book I · Chapter 8 — Jessica and Yueh on water"
+    },
+    {
+      "unit": 9,
+      "title": "Book I · Chapter 9 — The hunter-seeker"
+    },
+    {
+      "unit": 10,
+      "title": "Book I · Chapter 10 — The conservatory and Margot's warning"
+    },
+    {
+      "unit": 11,
+      "title": "Book I · Chapter 11 — Leto governs his rage"
+    },
+    {
+      "unit": 12,
+      "title": "Book I · Chapter 12 — Council; Stilgar's spit"
+    },
+    {
+      "unit": 13,
+      "title": "Book I · Chapter 13 — Hawat suspects Jessica"
+    },
+    {
+      "unit": 14,
+      "title": "Book I · Chapter 14 — Leto's farewell to Paul"
+    },
+    {
+      "unit": 15,
+      "title": "Book I · Chapter 15 — Kynes and the spice crawler"
+    },
+    {
+      "unit": 16,
+      "title": "Book I · Chapter 16 — The dinner party"
+    },
+    {
+      "unit": 17,
+      "title": "Book I · Chapter 17 — Jessica demonstrates the Voice"
+    },
+    {
+      "unit": 18,
+      "title": "Book I · Chapter 18 — Yueh betrays Leto"
+    },
+    {
+      "unit": 19,
+      "title": "Book I · Chapter 19 — Jessica and Paul escape"
+    },
+    {
+      "unit": 20,
+      "title": "Book I · Chapter 20 — Yueh prepares the escape"
+    },
+    {
+      "unit": 21,
+      "title": "Book I · Chapter 21 — Leto's poison tooth"
+    },
+    {
+      "unit": 22,
+      "title": "Book I · Chapter 22 — Paul's awakening in the tent"
+    },
+    {
+      "unit": 23,
+      "title": "Book II · Chapter 1 — Digging out at sunset"
+    },
+    {
+      "unit": 24,
+      "title": "Book II · Chapter 2 — Hawat among the Fremen"
+    },
+    {
+      "unit": 25,
+      "title": "Book II · Chapter 3 — Duncan and Kynes rescue"
+    },
+    {
+      "unit": 26,
+      "title": "Book II · Chapter 4 — The Baron installs Rabban"
+    },
+    {
+      "unit": 27,
+      "title": "Book II · Chapter 5 — Sandslide and the buried pack"
+    },
+    {
+      "unit": 28,
+      "title": "Book II · Chapter 6 — Gurney with the smugglers"
+    },
+    {
+      "unit": 29,
+      "title": "Book II · Chapter 7 — Crossing the sand"
+    },
+    {
+      "unit": 30,
+      "title": "Book II · Chapter 8 — Kynes abandoned in the desert"
+    },
+    {
+      "unit": 31,
+      "title": "Book II · Chapter 9 — Jessica subdues Stilgar"
+    },
+    {
+      "unit": 32,
+      "title": "Book II · Chapter 10 — Cave of Ridges"
+    },
+    {
+      "unit": 33,
+      "title": "Book II · Chapter 11 — Paul kills Jamis"
+    },
+    {
+      "unit": 34,
+      "title": "Book II · Chapter 12 — Jamis's funeral"
+    },
+    {
+      "unit": 35,
+      "title": "Book II · Chapter 13 — Feyd's hundredth gladiator"
+    },
+    {
+      "unit": 36,
+      "title": "Book II · Chapter 14 — Sietch Tabr"
+    },
+    {
+      "unit": 37,
+      "title": "Book II · Chapter 15 — Jessica becomes Reverend Mother"
+    },
+    {
+      "unit": 38,
+      "title": "Book III · Chapter 1 — Feyd's assassination attempt"
+    },
+    {
+      "unit": 39,
+      "title": "Book III · Chapter 2 — Hawat explains the Emperor's fear"
+    },
+    {
+      "unit": 40,
+      "title": "Book III · Chapter 3 — Paul prepares to ride the worm"
+    },
+    {
+      "unit": 41,
+      "title": "Book III · Chapter 4 — Jessica and Harah in the south"
+    },
+    {
+      "unit": 42,
+      "title": "Book III · Chapter 5 — Paul rides the worm"
+    },
+    {
+      "unit": 43,
+      "title": "Book III · Chapter 6 — Gurney reunited"
+    },
+    {
+      "unit": 44,
+      "title": "Book III · Chapter 7 — Paul drinks the Water of Life"
+    },
+    {
+      "unit": 45,
+      "title": "Book III · Chapter 8 — Paul wakes after three weeks"
+    },
+    {
+      "unit": 46,
+      "title": "Book III · Chapter 9 — The storm attack"
+    },
+    {
+      "unit": 47,
+      "title": "Book III · Chapter 10 — Alia kills the Baron"
+    },
+    {
+      "unit": 48,
+      "title": "Book III · Chapter 11 — Paul takes the throne"
+    }
+  ],
+  "notes": "In copyright (Herbert, Chilton 1965): no reproduced text; original glosses from chapter summaries, study guides and wikis as cited per annotation. 48 unnumbered, untitled, epigraph-headed chapters x 6 = 288, chapter.line with page_number=global chapter 1-48 (Book I Dune 1-22, Book II Muad'Dib 23-37, Book III The Prophet 38-48; numbering follows Dune Notes/CliffsNotes convention, not printed in the novel), line_number spread 1/19/37/55/73/91. Verbatim count = short epigraph fragments/titles as indexed by Dune Notes (chapters 1, 2, 3, 22, 38); all other target_phrases are original topic anchors, epigraphs glossed by function rather than quoted. Appendices and Terminology of the Imperium are dossier-level, not chapter units. epub:null - commercial EPUB is DRM'd and spine uninspected; mapper needs sequential counter plus epigraph fingerprint with 22/15/11 count validation.",
+  "epub": {
+    "filename": "dune.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

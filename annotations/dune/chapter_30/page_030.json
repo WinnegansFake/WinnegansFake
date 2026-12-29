@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 30,
+  "page_number": 30,
+  "unit_title": "Book II · Chapter 8 — Kynes abandoned in the desert",
+  "annotations": [
+    {
+      "id": "030.01-dune175",
+      "line_number": 1,
+      "target_phrase": "Kynes left without water",
+      "annotation_text": "Harkonnens abandon Kynes in the desert without stillsuit or water, executing the planetologist with his own planet. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system. The detail rewards rereading once later chapters reveal its full weight in the design.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.19-dune176",
+      "line_number": 19,
+      "target_phrase": "father's voice",
+      "annotation_text": "Delirious, Kynes hears his dead father Pardot explain the ecological plan, inheritance as hallucination: the terraforming dream was a family religion. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.37-dune177",
+      "line_number": 37,
+      "target_phrase": "hero warning",
+      "annotation_text": "The father's voice warns against surrendering the plan to a hero, Herbert's thesis spoken at a deathbed: charismatic leaders are ecology's and freedom's danger. Manufactured prophecy works because genuine need receives it. Legend is a technology, and Herbert shows both its makers and its costs.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.55-dune178",
+      "line_number": 55,
+      "target_phrase": "pre-spice mass",
+      "annotation_text": "Kynes recognises a pre-spice mass beneath him, the fungal stage of the worm cycle about to erupt; spice production is a planetary process, not a mine. Whoever can interrupt melange can command emperors without an army. Spice dependence makes every institution a hostage of one desert.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.73-dune179",
+      "line_number": 73,
+      "target_phrase": "spice blow kills Kynes",
+      "annotation_text": "The eruption kills Kynes in the process he studied all his life, Arrakis claiming its prophet of transformation before the transformation. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.91-dune180",
+      "line_number": 91,
+      "target_phrase": "Liet dies, legend remains",
+      "annotation_text": "Kynes's death removes the Fremen leader who might have restrained Paul; the ecological project loses its scientist and gains a messiah. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

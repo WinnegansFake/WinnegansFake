@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "all-tomorrows-parties",
+  "chapter": 40,
+  "page_number": 40,
+  "annotations": [
+    {
+      "id": "040.01-atp235",
+      "line_number": 1,
+      "target_phrase": "Yellow Ribbon",
+      "annotation_text": "Chapter title as anchor: Yellow Ribbon names the pressure under which this section operates. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. Read through signals and waiting, the title stops being decoration and becomes Gibson's compressed thesis for the scene. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "bridge-interstitial",
+        "corporate-state-power"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.37"
+      ]
+    },
+    {
+      "id": "040.19-atp236",
+      "line_number": 19,
+      "target_phrase": "yellow ribbon",
+      "annotation_text": "yellow ribbon is a media problem before it is anything else, a question of who is seen, who is simulated, and who profits from the seeing. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. Following signals and waiting keeps the celebrity machinery and its human costs in the same frame. Where Neuromancer imagined console cowboys, Gibson here watches couriers, clerks, and children negotiate systems too large to see whole.",
+      "categories": [
+        "media-celebrity-simulation",
+        "tokyo-california-place"
+      ],
+      "sources": [
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.55"
+      ]
+    },
+    {
+      "id": "040.37-atp237",
+      "line_number": 37,
+      "target_phrase": "waiting and return",
+      "annotation_text": "Materially, waiting and return points toward the nanotech horizon of the trilogy, matter becoming programmable and therefore contestable. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. Through signals and waiting, Gibson keeps that abstraction attached to objects, hands, and hunger. Count Zero and Mona Lisa Overdrive treated emergent machine personhood as mystery; Rei Toei makes that mystery walk toward embodiment.",
+      "categories": [
+        "nanotech-materials",
+        "pattern-nodal-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces and multiple histories in Gibson's Virtual Light, via UWA Research Repository (research-repository.uwa.edu.au)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.73"
+      ]
+    },
+    {
+      "id": "040.55-atp238",
+      "line_number": 55,
+      "target_phrase": "signals",
+      "annotation_text": "Power in this novel rarely announces itself, and signals shows its preferred disguise: franchise, contract, public relations, procedure. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. The signals and waiting thread measures what such quiet power does to people with no leverage. Virtual Light's earthquake Bridge and Idoru's virtual idol converge here, place and person both refusing their assigned categories.",
+      "categories": [
+        "corporate-state-power",
+        "street-tech-slang"
+      ],
+      "sources": [
+        "Publishers Weekly, All Tomorrow's Parties review (publishersweekly.com/9780399145797)",
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.91"
+      ]
+    },
+    {
+      "id": "040.73-atp239",
+      "line_number": 73,
+      "target_phrase": "storylines converging",
+      "annotation_text": "Place does explanatory work around storylines converging: Tokyo and California are not settings swapped for colour but two ends of one Pacific system. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. Tracking signals and waiting maps that system at street level, station, store, and span. Read against Virtual Light, where Rydell and Chevette first met on this same Bridge, the moment gathers a trilogy's worth of unfinished business.",
+      "categories": [
+        "tokyo-california-place",
+        "bodies-identity"
+      ],
+      "sources": [
+        "BookBrowse, All Tomorrow's Parties summary and reviews (bookbrowse.com/reviews/index.cfm/book_number/475/All-Tomorrow)",
+        "Encyclopedia / TheFreeDictionary, All Tomorrow's Parties: plot summary and characters (encyclopedia.thefreedictionary.com/All+Tomorrow%27s+Parties+(novel))"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.01"
+      ]
+    },
+    {
+      "id": "040.91-atp240",
+      "line_number": 91,
+      "target_phrase": "pause before crisis",
+      "annotation_text": "As pattern, pause before crisis is the kind of detail Laney would circle, small, repeated, and suddenly load-bearing. A yellow ribbon, a signal of waiting and return, threads the chapter's pauses as the separate storylines draw toward the Bridge. The signals and waiting thread lets readers feel nodal pressure building before anyone can name it. Idoru supplies the backstory here: Laney's gift, Rei Toei's emergence, and the Walled City all arrive carrying that novel's consequences.",
+      "categories": [
+        "pattern-nodal-data",
+        "bridge-interstitial"
+      ],
+      "sources": [
+        "Wikipedia, All Tomorrow's Parties (novel): plot, themes and reception (en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(novel))",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "058.19"
+      ]
+    }
+  ]
+}

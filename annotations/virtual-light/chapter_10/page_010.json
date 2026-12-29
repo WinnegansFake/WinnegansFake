@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 10,
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.01-vl055",
+      "line_number": 1,
+      "target_phrase": "The modern dance",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Shinya Yamazaki, a Japanese sociologist studying the Bridge, reflects on Skinner, the courier girl and the settlement's founding. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, media and celebrity, colours everything that follows in the chapter.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "010.19-vl056",
+      "line_number": 19,
+      "target_phrase": "Yamazaki",
+      "annotation_text": "Yamazaki, later Laney's colleague in Idoru, studies the Bridge as an existential sociologist, an observer who will become a participant. He is the trilogy's connective tissue between California and Tokyo. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "010.37-vl057",
+      "line_number": 37,
+      "target_phrase": "information and geography",
+      "annotation_text": "Yamazaki marvels that Chevette earns her living moving matter through a world of instantaneous communication. Her bag gives data a location, and location gives it security. The slang does world-building at ground level, marking who belongs to a subculture and who is only passing through it.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "010.55-vl058",
+      "line_number": 55,
+      "target_phrase": "founding of the Bridge",
+      "annotation_text": "The founding climb, crowds on the cables, thirty falling, is the settlement's origin myth, preserved on news tape. Gibson gives his squatter city a history and martyrs. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "010.73-vl059",
+      "line_number": 73,
+      "target_phrase": "watching the tapes",
+      "annotation_text": "Yamazaki knows the Bridge first through recordings in Osaka, ethnography at media distance. His arc, from tape to attachment, is the novel's argument about mediated knowledge. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "010.91-vl060",
+      "line_number": 91,
+      "target_phrase": "Skinner's dwelling",
+      "annotation_text": "Skinner's room, shared with the courier, pairs the Bridge's past with its present. Housing here is biography, built from salvage and memory alike. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "neuromancer:001.01"
+      ]
+    }
+  ]
+}

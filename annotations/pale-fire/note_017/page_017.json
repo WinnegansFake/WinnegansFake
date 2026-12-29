@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 17,
+  "title": "Lines 90-93 — her room",
+  "canto": 1,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.090-pf01",
+      "line_number": 90,
+      "target_phrase": "Her room",
+      "annotation_text": "Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. Shade preserves Maud's room intact as a still life of paperweight, verse book, guitar, skull and newspaper curio. The governing motif is room as still life. Read against the poem, the note clarifies by contrast: Shade's concern stays human and particular, while the gloss keeps escaping toward exile, kingship and pursuit.",
+      "categories": [
+        "botany-and-nature",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Chupin, 'The Poetics of re-reading in Nabokov's Pale Fire and Barthes' S/Z', Postgraduate English 8 (2003)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.090-pf02",
+      "line_number": 90,
+      "target_phrase": "Luna moth variant",
+      "annotation_text": "Shade preserves Maud's room intact as a still life of paperweight, verse book, guitar, skull and newspaper curio. Kinbote's handling is revealing: Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. The mirror structure matters here, because doubles, reflections and impersonators let Nabokov test which self is original and which is only a surface that answers back.",
+      "categories": [
+        "chess-and-games",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.090-pf03",
+      "line_number": 90,
+      "target_phrase": "Moon clash",
+      "annotation_text": "The motif of room as still life organises this note. Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. That expansion should not eclipse Shade's line, where Shade preserves Maud's room intact as a still life of paperweight, verse book, guitar, skull and newspaper curio. Death is the pressure under the detail, since Shade writes after Hazel's loss and before his own murder, while Kinbote keeps translating mortality into plot.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.090-pf04",
+      "line_number": 90,
+      "target_phrase": "preserved room",
+      "annotation_text": "A reader coming from the poem meets a swerve: Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. Yet the swerve is the novel's method, and room as still life links the two texts. Nature is never mere backdrop in Shade; birds, trees, insects and weather carry memory, whereas Kinbote treats them as coded messages addressed to himself.",
+      "categories": [
+        "botany-and-nature",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.090-pf05",
+      "line_number": 90,
+      "target_phrase": "still-life objects",
+      "annotation_text": "Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. Set beside it, Shade's purpose looks plainer and sadder: Shade preserves Maud's room intact as a still life of paperweight, verse book, guitar, skull and newspaper curio. Nabokov lets both accounts stand, neither quite cancelling the other. The game element is structural: cross-references, synchronised journeys and planted names invite the reader to move pieces, then warn that pattern may be madness.",
+      "categories": [
+        "chess-and-games",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.090-pf06",
+      "line_number": 90,
+      "target_phrase": "editorial guess",
+      "annotation_text": "For orientation: Shade preserves Maud's room intact as a still life of paperweight, verse book, guitar, skull and newspaper curio. Kinbote answers with a story of his own, since Kinbote reports a draft Luna moth cocoon in Maud's room and guesses Shade cut it to avoid clashing with Moon nearby. The friction around room as still life is where Pale Fire lives. Unreliability is the point to keep visible: variants, dates and conversations reach us through Kinbote, whose need for significance edits every fact he touches.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
     // gloss-sized while leaving >2x headroom. Mirrors
     // schemas/page-annotation.schema.json.
     maxAnnotationTextLength = 2000,
-    maxLinesPerPage = 200,
+    maxLinesPerPage = 1000,
     maxPageNumber = 2000,
   } = options;
 
@@ -61,11 +61,33 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
       },
       canto: {
         type: ["integer", "string"],
-        description: "Canto number (Dante's Inferno: 1-34, equal to page_number)."
+        description: "Canto number (Inferno 1-34 / Purgatorio 1-33 / Paradiso 1-33, equal to page_number; Pale Fire: poem canto 1-4)."
+      },
+      section: {
+        type: ["integer", "string"],
+        description: "Section number (Waste Land 1-5; Infinite Jest Carlisle section 1-192, equal to page_number)."
+      },
+      note: {
+        type: ["integer", "string"],
+        description: "Commentary note unit (Pale Fire Kinbote note 1-129, equal to page_number)."
+      },
+      title: {
+        type: "string",
+        description: "Unit title (e.g. Pale Fire note heading)."
+      },
+      unit_title: {
+        type: "string",
+        description: "Unit title (e.g. Dune / House of Leaves chapter label)."
+      },
+      poem_line: {
+        type: ["integer", "string"],
+        minimum: 1,
+        maximum: 1000,
+        description: "Poem line a Pale Fire note addresses (1-1000)."
       },
       page_number: {
         type: "integer",
-        minimum: 1,
+        minimum: 0,
         maximum: maxPageNumber,
         description: "Standard canonical printed page coordinate."
       },
@@ -84,7 +106,7 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
           properties: {
             id: {
               type: "string",
-              pattern: "^\\d{1,4}\\.\\d{1,3}(-[a-zA-Z0-9_-]+)?$",
+              pattern: "^\\d{1,4}\\.\\d{1,4}(-[a-zA-Z0-9_-]+)?$",
               description: "Unique annotation ID formatted as PPP.LL or PPP.LL-suffix."
             },
             line_number: {
@@ -118,9 +140,10 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
               type: "array",
               items: {
                 type: "string",
-                pattern: "^\\d{1,4}\\.\\d{1,3}$"
+                minLength: 1,
+                maxLength: 160
               },
-              description: "Coordinates of related passages (e.g. PPP.LL)."
+              description: "Coordinates of related passages (PPP.LL), optionally work-prefixed (work:PPP.LL) or a named intertext reference."
             },
             sources: {
               type: "array",
@@ -143,6 +166,18 @@ export function getPageAnnotationJsonSchema(options: SchemaCustomizationOptions 
               type: "string",
               pattern: "^[a-z0-9-]+$",
               description: "Optional work identifier for the annotation (e.g. 'finnegans-wake', 'ulysses')."
+            },
+            external_links: {
+              type: "array",
+              items: {
+                type: "object",
+                required: ["title", "url"],
+                properties: {
+                  title: { type: "string", minLength: 1, maxLength: 120 },
+                  url: { type: "string", pattern: "^https?://" },
+                  source: { type: "string" }
+                }
+              }
             }
           }
         }

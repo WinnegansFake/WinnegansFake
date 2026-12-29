@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "work": "moby-dick",
+  "chapter": 43,
+  "page_number": 43,
+  "annotations": [
+    {
+      "id": "043.03-md01",
+      "line_number": 3,
+      "target_phrase": "to his neighbor, a Cholo",
+      "annotation_text": "Melville's “to his neighbor, a Cholo” (“Hark!”) concentrates the chapter's pressure: the Pequod's voyage proceeds through “Hark!”. The craft detail is exact because Melville had shipped on whalers; repose, cordon, after-hatches belongs to a real sequence of labour whose danger and skill the novel refuses to romanticise away. Such moments keep the Pequod credible as a ship even as she becomes an emblem.",
+      "categories": [
+        "whaling-craft",
+        "the-whale"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "043.11-md02",
+      "line_number": 11,
+      "target_phrase": "miles at sea from",
+      "annotation_text": "At “miles at sea from” in “Hark!”, the prose tightens around its subject, for here the Pequod's voyage proceeds through “Hark!”. The sea is Melville's great indifferent text, and Nantucket, quakeress, knitting-needles sets human purpose against weather and water that answer to no sermon. Placed in sequence, it helps explain why the voyage feels at once documentary and apocalyptic.",
+      "categories": [
+        "fate-omens-sea",
+        "whaling-craft"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Leeper, Evelyn C., 'Annotations and Commentary on Moby-Dick' (leepers.us/evelyn/Moby-Dick_Annotations.htm)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

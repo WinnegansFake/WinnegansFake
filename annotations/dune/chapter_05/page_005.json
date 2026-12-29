@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book I · Chapter 5 — Yueh gives Paul a Bible",
+  "annotations": [
+    {
+      "id": "005.01-dune025",
+      "line_number": 1,
+      "target_phrase": "Orange Catholic Bible",
+      "annotation_text": "Yueh gives Paul a rare printed Orange Catholic Bible, scripture of a syncretic future faith; the gift is genuine kindness from the man arranging his family's destruction. Legend is a technology, and Herbert shows both its makers and its costs.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-dune026",
+      "line_number": 19,
+      "target_phrase": "filmbooks on Arrakis",
+      "annotation_text": "Yueh's filmbooks teach Paul the desert in advance, knowledge as the Atreides' only luggage that matters, though no book survives contact with sand unchanged. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-dune027",
+      "line_number": 37,
+      "target_phrase": "Wanna Yueh",
+      "annotation_text": "Yueh's Bene Gesserit wife Wanna is the lever the Baron holds; love, the order's great uncontrolled variable, breaks conditioning no torture could. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-dune028",
+      "line_number": 55,
+      "target_phrase": "hatred as camouflage",
+      "annotation_text": "Yueh's real hatred of Harkonnens conceals his betrayal from Mentat scrutiny, a lesson in Herbert's epistemology: true feelings can hide false conclusions. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-dune029",
+      "line_number": 73,
+      "target_phrase": "Suk conditioning",
+      "annotation_text": "The Suk School's imperial conditioning supposedly makes its doctors incapable of harm; the term's authority is the vulnerability, since nobody guards against the impossible. The Arabic-derived lexicon ties Arrakis to real desert histories. Herbert's terminology does political work: a name can be a claim.",
+      "categories": [
+        "language-terminology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-dune030",
+      "line_number": 91,
+      "target_phrase": "Paul's kindness",
+      "annotation_text": "Paul's courtesy to Yueh deepens the doctor's torment and foreshadows the debt Yueh repays by saving Paul and Jessica while destroying their house. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Book I · Chapter 17 — Jessica demonstrates the Voice",
+  "annotations": [
+    {
+      "id": "017.01-dune097",
+      "line_number": 1,
+      "target_phrase": "drunken Duncan accuses",
+      "annotation_text": "Duncan, drunk, accuses Jessica of treachery, proving Hawat has spread his suspicion through the household; the feint is working on the wrong audience too. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-dune098",
+      "line_number": 19,
+      "target_phrase": "the Voice",
+      "annotation_text": "Jessica summons Hawat and demonstrates the Voice, pitch and timbre tuned to command obedience; Bene Gesserit power, usually hidden, is shown as a warning. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-dune099",
+      "line_number": 37,
+      "target_phrase": "why the order hides",
+      "annotation_text": "Jessica explains the sisterhood conceals such abilities to avoid persecution, power choosing invisibility across millennia of witch-hunting memory. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-dune100",
+      "line_number": 55,
+      "target_phrase": "Hawat shaken",
+      "annotation_text": "Hawat leaves shaken but unconvinced in the way that matters; the demonstration proves Jessica could betray them, which his logic cannot unsee. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-dune101",
+      "line_number": 73,
+      "target_phrase": "divided trust",
+      "annotation_text": "Atreides trust fractures along Piter's intended seam while Yueh watches unexamined; the house falls first in its own estimation of itself. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-dune102",
+      "line_number": 91,
+      "target_phrase": "Jessica's restraint",
+      "annotation_text": "Jessica could command far more than she does; her restraint is the order's discipline and a mother's calculation of what Paul must not learn to fear. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-cota163",
+      "line_number": 1,
+      "target_phrase": "On the March",
+      "annotation_text": "Marching with captors and the dying Autarch, Severian moves through the war's northern theatre as prisoner and heir. Wolfe's marches measure destiny in miles: every road in the tetralogy has led to this transfer of minds. The Seekers for Truth and Penitence cast their shadow here, as they do over every act of mercy Severian performs against orders.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.16-cota164",
+      "line_number": 16,
+      "target_phrase": "alone with the Autarch",
+      "annotation_text": "Left alone together, Severian finally performs the rite: drinks the vial and consumes the Autarch's flesh. The act is narrated with ritual restraint, communion and horror held in one register, Wolfe's sacramental imagination at full stretch. Identity in Wolfe is transferable, edible, and survivable, and this episode is one station in that unsettling argument about the self.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.31-cota165",
+      "line_number": 31,
+      "target_phrase": "hundreds of minds",
+      "annotation_text": "The Autarch's accumulated predecessors, hundreds of rulers absorbed by the same rite, enter Severian and incapacitate him. Identity becomes a parliament; the memoir's single voice is henceforth, impossibly, a chorus claiming to be a man. The alzabo's logic, minds persisting in other bodies, stands behind the scene whether or not the beast itself appears within it.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.46-cota166",
+      "line_number": 46,
+      "target_phrase": "the rite's cost",
+      "annotation_text": "As with Thecla, the transfer is irreversible and total: Severian will remember being Autarchs, men and women, across centuries. Wolfe prices omniscience as dissolution, the self diluted by everything it inherits. Severian is never only himself after Thecla, and Wolfe keeps finding external forms for that internal, composite condition of being.",
+      "categories": [
+        "alzabo-and-identity",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.61-cota167",
+      "line_number": 61,
+      "target_phrase": "incapacitated",
+      "annotation_text": "Overwhelmed by the incoming minds, Severian is helpless in enemy country, dependent on rescuers. The new Autarch's first state is prostration, Wolfe's insistence that power arrives as wound before it becomes authority. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.76-cota168",
+      "line_number": 76,
+      "target_phrase": "succession accomplished",
+      "annotation_text": "By the rite Severian is Autarch, though no court has crowned him and no subject knows. Legitimacy on Urth is a substance transferred body to body, older than ceremony, and the Commonwealth's throne is a mind, not a chair. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 11,
+  "page_number": 11,
+  "annotations": [
+    {
+      "id": "011.02-od061",
+      "line_number": 2,
+      "target_phrase": "blood run into the trench",
+      "annotation_text": "At the edge of Ocean Ulysses digs a pit, pours libations and sheep's blood, and the dead crowd up to drink and speak. The Nekyia is the poem's darkest voyage: to get home he must first consult the one prophet who is dead.",
+      "categories": [
+        "monsters-and-others",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "011.02-od062",
+      "line_number": 2,
+      "target_phrase": "Teiresias",
+      "annotation_text": "Tiresias, alone among the dead keeping his mind, foretells the cattle of the Sun, the suitors' killing, and a final inland journey with an oar. The prophecy gives the rest of the poem its map — and its strange, unfinished horizon beyond Ithaca.",
+      "categories": [
+        "gods-and-fate",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "011.12-od063",
+      "line_number": 12,
+      "target_phrase": "my mother",
+      "annotation_text": "Anticleia, his mother, died of grief for him; three times he tries to embrace her and three times she slips like shadow. The failed embrace is the emotional centre of the underworld — homecoming's cost counted in those who did not live to see it.",
+      "categories": [
+        "home-and-household",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "011.13-od064",
+      "line_number": 13,
+      "target_phrase": "Agamemnon",
+      "annotation_text": "Agamemnon, murdered by his wife and her lover, warns Ulysses to return in secret and trust no woman wholly. The anti-Penelope is Clytemnestra; the poem's marriage plot is shadowed throughout by the king who came home openly and died in his bath.",
+      "categories": [
+        "iliads-shadow",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "011.40-od065",
+      "line_number": 40,
+      "target_phrase": "Achilles",
+      "annotation_text": "Achilles rejects his own legend: better a living serf than king of all the dead. The Iliad's supreme value — glory bought with life — is repudiated by its own hero, and the Odyssey's ethic of survival receives its strongest endorsement. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "iliads-shadow",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "011.52-od066",
+      "line_number": 52,
+      "target_phrase": "Sisyphus",
+      "annotation_text": "Sisyphus rolls his stone, Tantalus thirsts, Tityus is torn — the great sinners of myth displayed in a gallery. Their punishments are eternal versions of earthly appetites and impieties, a moral cosmology glimpsed at the world's edge. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "monsters-and-others",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    }
+  ]
+}

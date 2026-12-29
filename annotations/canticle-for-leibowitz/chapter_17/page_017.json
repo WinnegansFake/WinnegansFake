@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 17,
+  "part": "Fiat Lux",
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-cfl097",
+      "line_number": 1,
+      "target_phrase": "Taddeo arrives",
+      "annotation_text": "The scholar's formal arrival, with retinue and instruments, turns the abbey into a stage where two civilizations inspect each other. Monks see a proud secularist; Taddeo sees picturesque custodians of possibly forged relics. Miller's comedy of manners carries the stakes: whichever side misreads the other first will help start the war.",
+      "categories": [
+        "science-and-faith",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.61"
+      ]
+    },
+    {
+      "id": "017.16-cfl098",
+      "line_number": 16,
+      "target_phrase": "lion and lamb",
+      "annotation_text": "Isaiah's peaceable kingdom, lion lying down with lamb, is invoked ironically as scholar and monks circle each other. The prophecy measures the distance between the age's hopes and its arrangements, in which the lion is armed and the lamb is chained to a desk. Miller's scripture quotations almost always work as such measuring rods.",
+      "categories": [
+        "latin-and-liturgy",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.16"
+      ]
+    },
+    {
+      "id": "017.31-cfl099",
+      "line_number": 31,
+      "target_phrase": "Tibi adsum",
+      "annotation_text": "'I am here for you,' at your service, is the courteous formula with which the abbey receives its dangerous guest. Hospitality is a monastic obligation even toward the man who may ruin you. The phrase returns in Zerchi's century in other mouths, since service, unlike empires, is a practice that can actually be repeated.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "017.46-cfl100",
+      "line_number": 46,
+      "target_phrase": "the statue reminds Paulo of Benjamin",
+      "annotation_text": "Fingo's Leibowitz, carved from Francis's pilgrim sketches, now looks to Paulo like old Benjamin, tightening the novel's central identification without confirming it. Images accumulate meanings their makers never intended. Miller trusts readers to hold the possibility open, as Francis held open the question of who visited him in the desert.",
+      "categories": [
+        "memorabilia-and-texts",
+        "wandering-jew-figure"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.31"
+      ]
+    },
+    {
+      "id": "017.61-cfl101",
+      "line_number": 61,
+      "target_phrase": "invention threatening the abbey",
+      "annotation_text": "New devices, whether lamp, press, or weapons in nomad hands, threaten the abbey's monopoly on the past and its physical safety at once. Paulo sees that custody is ending whatever he decides. The threat is not knowledge itself but the speed at which princes convert knowledge into force.",
+      "categories": [
+        "science-and-faith",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.46"
+      ]
+    },
+    {
+      "id": "017.76-cfl102",
+      "line_number": 76,
+      "target_phrase": "Paulo's courtesy and dread",
+      "annotation_text": "Paulo receives Taddeo with genuine warmth and private foreboding, refusing to let dread curdle into refusal. He is Miller's best abbot because he can hold both: the archive must open, and opening it may kill us. Zerchi will inherit the same structure of choice with the stakes raised to extinction.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ]
+}

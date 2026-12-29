@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.01-od084",
+      "line_number": 1,
+      "target_phrase": "the swineherd",
+      "annotation_text": "Eumaeus tells how he was kidnapped as a child and sold to Laertes, yet counts himself lucky in a kind master. Slavery's violence underlies the poem's warmest relationship; the text lets the swineherd narrate it without ever questioning the order that holds him.",
+      "categories": [
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "014.02-od079",
+      "line_number": 2,
+      "target_phrase": "the dogs",
+      "annotation_text": "Eumaeus's dogs rush the beggar and are called off; the swineherd apologises and seats him on brushwood with a goatskin. The humble welcome — food, shelter, no questions first — is xenia at its purest, from the man with least to give.",
+      "categories": [
+        "home-and-household",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "014.05-od080",
+      "line_number": 5,
+      "target_phrase": "picked out two which he brought back",
+      "annotation_text": "Eumaeus sacrifices a pig for his guest, dividing the meat with ritual care and offering the gods their portion. In the hut, the forms hold; in the palace, the suitors slaughter another man's herds without sacrifice or shame. The contrast is the argument.",
+      "categories": [
+        "hospitality-xenia",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "014.08-od083",
+      "line_number": 8,
+      "target_phrase": "a cloak",
+      "annotation_text": "Cold at night, the beggar tells a story about Ulysses at Troy contriving a cloak for a freezing comrade — and Eumaeus takes the hint, lending his own. The tale-within-tale is a begging technique and a test: the master, disguised, is still managing his household.",
+      "categories": [
+        "hospitality-xenia",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "014.09-od082",
+      "line_number": 9,
+      "target_phrase": "Ulysses will return in this self same year",
+      "annotation_text": "Eumaeus refuses to believe the beggar's news that Ulysses will return, having been fooled by travellers before. His scepticism is loyalty grown scar tissue; hope, in this house, has been exploited too often to be given cheaply. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "014.12-od081",
+      "line_number": 12,
+      "target_phrase": "a Cretan",
+      "annotation_text": "The beggar spins his 'Cretan tale' — a false autobiography mixing Troy, Egypt, Phoenicia and shipwreck. The lies are plausible because they are built from the truth's materials; Ulysses' fiction-making is his survival skill and his art. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "storytelling",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    }
+  ]
+}

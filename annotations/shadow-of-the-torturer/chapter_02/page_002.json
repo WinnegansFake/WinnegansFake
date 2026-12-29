@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-sott007",
+      "line_number": 1,
+      "target_phrase": "Severian",
+      "annotation_text": "The self-titled chapter is memoir as self-invention: Severian explains origins he cannot know, from a vantage after the events, inviting trust while controlling every disclosure. Wolfe lets recollection carry plot and guilt together, so remembering becomes an act with moral consequences, not a neutral gift.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.16-sott008",
+      "line_number": 16,
+      "target_phrase": "orphans of the guild",
+      "annotation_text": "Torturers recruit boys who do not know their ancestry, severing family loyalty so the guild becomes parent, home and moral horizon; Severian's later attachments strain that design. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.31-sott009",
+      "line_number": 31,
+      "target_phrase": "the adopted mausoleum",
+      "annotation_text": "His secret tomb-hideaway, marked with a flying-ship device, is a child's imagined ancestry and a proleptic emblem; memory here is place, emblem and wish at once. Memory here is not storage but authorship: what Severian retains, repeats or withholds shapes the man he presents to posterity.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.46-sott010",
+      "line_number": 46,
+      "target_phrase": "near-drowning in the Gyoll",
+      "annotation_text": "Trapped among nenuphar roots in the poisoned river, Severian nearly dies before the story properly begins, then is cast out as if by a power refusing him. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.61-sott011",
+      "line_number": 61,
+      "target_phrase": "Master Malrubius vision",
+      "annotation_text": "The dead master appearing in extremity begins a pattern of mentors returning across death; whether ghost, memory or hierodule mask is left for later volumes to complicate. Identity in the tetralogy is copied, eaten, masked and mirrored; alzabo memories make personhood a substance that can be transferred.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.76-sott012",
+      "line_number": 76,
+      "target_phrase": "nenuphar",
+      "annotation_text": "An archaic word for water-lily, nenuphar exemplifies Wolfe's method: real, obscure English stands in for far-future concepts, making Urth feel translated rather than invented. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

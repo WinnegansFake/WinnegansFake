@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.05-pu01",
+      "line_number": 5,
+      "target_phrase": "Say, say if this be true; to such a charge",
+      "annotation_text": "Beatrice demands Dante confess his turning away, and he answers, weeping, that present things with their false pleasure drew him. Confession, rehearsed on the gate's three steps, is now performed in full before the beloved. Nothing on the terraces is wasted; even delay, weight and hunger are instruments tuned to a particular disorder of love.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "031.85-pu02",
+      "line_number": 85,
+      "target_phrase": "So pricked me then the thorn of penitence",
+      "annotation_text": "Dante's shame, Beatrice says, should make him stronger against future temptation, as nettles sting into caution. Even humiliation is medicinal here; the reproach was designed to heal, not to crush. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.118"
+      ]
+    },
+    {
+      "id": "031.94-pu03",
+      "line_number": 94,
+      "target_phrase": "Up to my throat she in the stream had drawn me",
+      "annotation_text": "Matelda draws Dante through Lethe, submerging him until he swallows the water, forgetting his sins. The baptism-like immersion completes what the terraces began: memory itself is washed, not merely conduct corrected. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.59"
+      ]
+    },
+    {
+      "id": "031.106-pu04",
+      "line_number": 106,
+      "target_phrase": "‘We here are Nymphs, and in the Heaven are stars",
+      "annotation_text": "The four cardinal virtues, once stars, and the three theological virtues present Dante to Beatrice and plead for his sight to be unveiled. Virtue personified escorts the pilgrim to the vision he has earned. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.67"
+      ]
+    },
+    {
+      "id": "031.118-pu05",
+      "line_number": 118,
+      "target_phrase": "A thousand longings, hotter than the flame",
+      "annotation_text": "Beatrice unveils, and Dante sees her beauty surpass its earthly form as she gazes at the griffin. Her eyes reflect the griffin's double nature; looking at her, he learns to see Christ through the beloved. To see more is to love more in this cantica, since vision and charity grow together or not at all.",
+      "categories": [
+        "light-and-glory",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.103"
+      ]
+    },
+    {
+      "id": "031.136-pu06",
+      "line_number": 136,
+      "target_phrase": "In grace do us the grace that thou unveil",
+      "annotation_text": "Dante confesses no poet could describe Beatrice's unveiled beauty, surpassing her first beauty as the living surpass the dead. The ineffability topos begins here and will dominate Paradiso's attempts to report heaven. The vernacular, once thought fit only for love songs, is here stretched to carry theology, politics and the whole cosmos.",
+      "categories": [
+        "vernacular-poetics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 18,
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.01-ido103",
+      "line_number": 1,
+      "target_phrase": "The Otaku",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Masahiko, Mitsuko's brother, lives in his room and in Hak Nam; otaku withdrawal as competence. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, media and celebrity, colours everything that follows in the chapter.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "018.19-ido104",
+      "line_number": 19,
+      "target_phrase": "Masahiko",
+      "annotation_text": "Masahiko, seventeen, has withdrawn from school and society into networked space, where he is expert and connected. Gibson refuses the simple pathology reading of otaku life. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "018.37-ido105",
+      "line_number": 37,
+      "target_phrase": "boy-nightmare room",
+      "annotation_text": "Masahiko's room, floor vanished under clothes and ramen wrappers, is the otaku body in its habitat, unkempt and clean at once. Chia reads it as anthropology. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "018.55-ido106",
+      "line_number": 55,
+      "target_phrase": "Hak Nam",
+      "annotation_text": "Masahiko's real residence is Hak Nam, the virtual Walled City, where he has standing and friends. The room is a terminal; the city is the life. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "018.73-ido107",
+      "line_number": 73,
+      "target_phrase": "technical skill",
+      "annotation_text": "Masahiko's hacking and network knowledge become Chia's survival equipment. Withdrawal has produced the competence the plot needs, Gibson's recurring bargain. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "018.91-ido108",
+      "line_number": 91,
+      "target_phrase": "school refusal",
+      "annotation_text": "Refusing school, Masahiko refuses the official pattern of Japanese adolescence. His dissent is cognitive and domestic, a one-boy autonomous zone. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01",
+        "virtual-light:015.01"
+      ]
+    }
+  ]
+}

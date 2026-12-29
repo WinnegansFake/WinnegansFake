@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.01-ido157",
+      "line_number": 1,
+      "target_phrase": "That Physical Thing",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Embodiment insisted on: the module, the body, the thing that cannot be uploaded away. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, idoru and virtual idols, colours everything that follows in the chapter.",
+      "categories": [
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "027.19-ido158",
+      "line_number": 19,
+      "target_phrase": "the physical module",
+      "annotation_text": "The assembler is stubbornly physical, a thing to carry, hide and surrender. Gibson's virtual plots always snag on matter. The assembler is the Bridge trilogy's equivalent of a Sprawl icebreaker, a small device whose possession rearranges every power around it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "027.37-ido159",
+      "line_number": 37,
+      "target_phrase": "that physical thing",
+      "annotation_text": "Desire, fear and hunger keep reasserting the body against every virtual transcendence. Rei's marriage plot is shadowed by this insistence. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "027.55-ido160",
+      "line_number": 55,
+      "target_phrase": "data needs carriers",
+      "annotation_text": "Modules, glasses, notebooks, bodies: information in the trilogy always rides on something. The physical thing is data's tax. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "027.73-ido161",
+      "line_number": 73,
+      "target_phrase": "possession as power",
+      "annotation_text": "Whoever physically holds the module holds the negotiation, whatever the contracts say. Possession is the informal economy's law. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "027.91-ido162",
+      "line_number": 91,
+      "target_phrase": "Chia's burden",
+      "annotation_text": "Chia has carried the thing across an ocean without knowing it; the burden's physicality is her danger. Couriers pay for cargo with their bodies. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01",
+        "count-zero:004.01"
+      ]
+    }
+  ]
+}

@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import { useSearch, SearchScope, SearchAnnotationItem } from './SearchContext';
 import { browserEpub, TextSearchResult } from '@/lib/epubReader';
-import { getBookAndChapterInfo, ANALYTICAL_REGISTERS } from '@/lib/constants';
+import { getBookAndChapterInfo, ANALYTICAL_REGISTERS, getAllWorks, getWork } from '@/lib/constants';
 
 interface SearchModalProps {
   onNavigateToPage?: (page: number, line?: number, workId?: string) => void;
@@ -371,72 +371,20 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
         <div className="px-4 py-2 border-b border-inherit/20 bg-inherit/10 flex items-center justify-between text-xs">
           <div className="flex items-center space-x-1.5 overflow-x-auto">
             <span className="text-[11px] font-mono opacity-50 mr-1 shrink-0">Book:</span>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('finnegans-wake')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'finnegans-wake'
-                  ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Finnegans Wake
-            </button>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('ulysses')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'ulysses'
-                  ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Ulysses
-            </button>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('neuromancer')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'neuromancer'
-                  ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Neuromancer
-            </button>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('inferno')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'inferno'
-                  ? 'bg-red-500/20 text-red-300 border border-red-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Inferno
-            </button>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('count-zero')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'count-zero'
-                  ? 'bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Count Zero
-            </button>
-            <button
-              type="button"
-              onClick={() => setWorkFilter('mona-lisa-overdrive')}
-              className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer ${
-                workFilter === 'mona-lisa-overdrive'
-                  ? 'bg-violet-500/20 text-violet-300 border border-violet-500/40 font-semibold'
-                  : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
-              }`}
-            >
-              Mona Lisa Overdrive
-            </button>
+            {getAllWorks().map((w) => (
+              <button
+                key={w.id}
+                type="button"
+                onClick={() => setWorkFilter(w.id)}
+                className={`px-2.5 py-0.5 rounded-md text-xs font-medium transition-all cursor-pointer shrink-0 ${
+                  workFilter === w.id
+                    ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-semibold'
+                    : 'border border-transparent opacity-70 hover:opacity-100 hover:bg-inherit/30'
+                }`}
+              >
+                {w.title}
+              </button>
+            ))}
             <button
               type="button"
               onClick={() => setWorkFilter('all')}
@@ -625,17 +573,7 @@ export function SearchModal({ onNavigateToPage, onOpenEpubModal, workId }: Searc
                                 : 'bg-emerald-950 text-emerald-300 border border-emerald-500/40'
                             }`}
                           >
-                            {workId === 'neuromancer' || workId === 'nm'
-                              ? 'NEUROMANCER'
-                              : workId === 'ulysses' || workId === 'u'
-                              ? 'ULYSSES'
-                              : workId === 'inferno'
-                              ? 'INFERNO'
-                              : workId === 'count-zero'
-                              ? 'COUNT ZERO'
-                              : workId === 'mona-lisa-overdrive'
-                              ? 'MONA LISA OVERDRIVE'
-                              : 'FINNEGANS WAKE'}
+                            {getWork(workId).title.toUpperCase()}
                           </span>
                         )}
                         <span

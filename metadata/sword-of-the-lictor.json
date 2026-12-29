@@ -1,0 +1,194 @@
+{
+  "id": "sword-of-the-lictor",
+  "title": "The Sword of the Lictor",
+  "author": "Gene Wolfe",
+  "year": 1982,
+  "pagination": {
+    "totalPages": 38,
+    "startPage": 1,
+    "endPage": 38,
+    "citationFormat": "SOTL {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-38), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1982 Gene Wolfe. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 228,
+    "verbatim": 45,
+    "anchors": 183,
+    "units": 38,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "severian-and-memory",
+    "torturers-and-guilds",
+    "urth-and-dying-sun",
+    "archaic-lexicon",
+    "religion-and-conciliator",
+    "alzabo-and-identity",
+    "women-of-urth",
+    "unreliable-narration"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Master of the House of Chains"
+    },
+    {
+      "unit": 2,
+      "title": "Upon the Cataract"
+    },
+    {
+      "unit": 3,
+      "title": "Outside the Jacal"
+    },
+    {
+      "unit": 4,
+      "title": "In the Bartizan of the Vincula"
+    },
+    {
+      "unit": 5,
+      "title": "Cyriaca"
+    },
+    {
+      "unit": 6,
+      "title": "The Library of the Citadel"
+    },
+    {
+      "unit": 7,
+      "title": "Attractions"
+    },
+    {
+      "unit": 8,
+      "title": "Upon the Cliff"
+    },
+    {
+      "unit": 9,
+      "title": "The Salamander"
+    },
+    {
+      "unit": 10,
+      "title": "Lead"
+    },
+    {
+      "unit": 11,
+      "title": "The Hand of the Past"
+    },
+    {
+      "unit": 12,
+      "title": "Following the Flood"
+    },
+    {
+      "unit": 13,
+      "title": "Into the Mountains"
+    },
+    {
+      "unit": 14,
+      "title": "The Widow's House"
+    },
+    {
+      "unit": 15,
+      "title": "He Is Ahead of You!"
+    },
+    {
+      "unit": 16,
+      "title": "The Alzabo"
+    },
+    {
+      "unit": 17,
+      "title": "The Sword of the Lictor"
+    },
+    {
+      "unit": 18,
+      "title": "Severian and Severian"
+    },
+    {
+      "unit": 19,
+      "title": "The Tale of the Boy Called Frog"
+    },
+    {
+      "unit": 20,
+      "title": "The Circle of the Sorcerers"
+    },
+    {
+      "unit": 21,
+      "title": "The Duel of Magic"
+    },
+    {
+      "unit": 22,
+      "title": "The Skirts of the Mountain"
+    },
+    {
+      "unit": 23,
+      "title": "The Cursed Town"
+    },
+    {
+      "unit": 24,
+      "title": "The Corpse"
+    },
+    {
+      "unit": 25,
+      "title": "Typhon and Piaton"
+    },
+    {
+      "unit": 26,
+      "title": "The Eyes of the World"
+    },
+    {
+      "unit": 27,
+      "title": "On High Paths"
+    },
+    {
+      "unit": 28,
+      "title": "The Hetman's Dinner"
+    },
+    {
+      "unit": 29,
+      "title": "The Hetman's Boat"
+    },
+    {
+      "unit": 30,
+      "title": "Natrium"
+    },
+    {
+      "unit": 31,
+      "title": "The People of the Lake"
+    },
+    {
+      "unit": 32,
+      "title": "To the Castle"
+    },
+    {
+      "unit": 33,
+      "title": "Ossipago, Barbatus, and Famulimus"
+    },
+    {
+      "unit": 34,
+      "title": "Masks"
+    },
+    {
+      "unit": 35,
+      "title": "The Signal"
+    },
+    {
+      "unit": 36,
+      "title": "The Fight in the Bailey"
+    },
+    {
+      "unit": 37,
+      "title": "Terminus Est"
+    },
+    {
+      "unit": 38,
+      "title": "The Claw"
+    }
+  ],
+  "notes": "Third volume of The Book of the New Sun. 38 titled chapters (I-XXXVIII) plus an Appendix (A Note on Provincial Administration), which is not annotated as a chapter. Some tables of contents misprint chapter XIX as IX; titles and sequence verified against the contents listing cited in sources. The Urth of the New Sun (1987), the later coda, is excluded from this slice and from the tetralogy count. Wolfe is in copyright: all glosses are original, written from scholarship and summaries; target phrases are verbatim chapter titles or source-attested names/terms, otherwise descriptive topic anchors. No novel text reproduced. chapter.line indexing: page_number = chapter, line_number = synthetic coordinate.",
+  "epub": {
+    "filename": "sword-of-the-lictor.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

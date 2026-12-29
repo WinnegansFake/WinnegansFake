@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 26,
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.40-pu01",
+      "line_number": 40,
+      "target_phrase": "The new-come people: “Sodom and Gomorrah",
+      "annotation_text": "Two companies of lustful souls meet, kiss briefly in greeting, and part, one crying Sodom, the other Pasiphae. Dante places homosexual and heterosexual excess on the same terrace, judged by disordered desire, not by kind alone. Purgation is slow because character is slow; Dante refuses any shortcut between forgiveness and fitness for heaven.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.76"
+      ]
+    },
+    {
+      "id": "026.92-pu02",
+      "line_number": 92,
+      "target_phrase": "I’m Guido Guinicelli",
+      "annotation_text": "Guido Guinicelli, father of Dante and other poets in the sweet new style, walks in the flame and is honoured with reverence. Dante calls him father, acknowledging a literary genealogy even while surpassing it. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.07"
+      ]
+    },
+    {
+      "id": "026.117-pu03",
+      "line_number": 117,
+      "target_phrase": "Was of the mother tongue a better smith",
+      "annotation_text": "Guido points out Arnaut as the better smith of the mother tongue, ranking poets inside Purgatory. Literary judgement continues after death, but without envy: Guido praises the rival who surpassed him. The vernacular, once thought fit only for love songs, is here stretched to carry theology, politics and the whole cosmos.",
+      "categories": [
+        "vernacular-poetics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.124"
+      ]
+    },
+    {
+      "id": "026.130-pu04",
+      "line_number": 130,
+      "target_phrase": "To him repeat for me a Paternoster",
+      "annotation_text": "Arnaut asks Dante to repeat a Paternoster for him when he reaches heaven's cloister. Even near the summit, souls beg prayers; the mountain's intercessory economy operates to the very top. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.115"
+      ]
+    },
+    {
+      "id": "026.140-pu05",
+      "line_number": 140,
+      "target_phrase": "‘Tan m’ abellis vostre cortes deman",
+      "annotation_text": "Arnaut Daniel, the Provençal troubadour Dante calls the better craftsman of the mother tongue, speaks in his own language from the fire. Dante lets him keep his Provençal, honouring vernacular poetry in its variety. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.16"
+      ]
+    },
+    {
+      "id": "026.148-pu06",
+      "line_number": 148,
+      "target_phrase": "Then hid him in the fire that purifies them",
+      "annotation_text": "Arnaut hides himself in the fire that purifies them, weeping and singing as he goes. The terrace's last image fuses pain and song: purification is suffered gladly by those who know its end. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.82"
+      ]
+    }
+  ]
+}

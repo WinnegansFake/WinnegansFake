@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 81,
+  "page_number": 81,
+  "title": "Line 615 — Two tongues",
+  "canto": 3,
+  "poem_line": "615",
+  "annotations": [
+    {
+      "id": "081.615-pf01",
+      "line_number": 615,
+      "target_phrase": "language pairs",
+      "annotation_text": "Kinbote lists bilingual combinations, a catalogue that reveals his own Russian and invented Zemblan underneath. The cross-references around line 615 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "081.615-pf02",
+      "line_number": 615,
+      "target_phrase": "English and Russian",
+      "annotation_text": "The pairing that matters is the one Kinbote cannot admit, Botkin's native tongue beside his adopted one. What looks like a digression from line 615 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "081.615-pf03",
+      "line_number": 615,
+      "target_phrase": "Zemblan tongue",
+      "annotation_text": "Invented Zemblan is a mirror language, assembled from northern European scraps by a homesick exile. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 615 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "kinbote-and-zembla",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "081.615-pf04",
+      "line_number": 615,
+      "target_phrase": "American and European",
+      "annotation_text": "The final pair jokes that one language can still be two worlds, as Shade and Kinbote prove. Placed against line 615, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "081.615-pf05",
+      "line_number": 615,
+      "target_phrase": "bilingual Shade",
+      "annotation_text": "Shade's French and Popean English make him a translator-poet, at home between tongues. For readers tracking line 615, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "081.615-pf06",
+      "line_number": 615,
+      "target_phrase": "identity in language",
+      "annotation_text": "Who Kinbote is depends on which language he dreams in, and the note dodges that question with a list. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 615.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

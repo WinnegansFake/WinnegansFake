@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-sott175",
+      "line_number": 1,
+      "target_phrase": "Night",
+      "annotation_text": "The night before an execution, Severian walks Nessus with Dorcas and thinks about death; memoir pauses plot for philosophy earned by insomnia. Severian's claimed perfect recall makes every such moment evidence, yet the older narrator's selection of it is itself an interpretation readers must test.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.16-sott176",
+      "line_number": 16,
+      "target_phrase": "the small gray man",
+      "annotation_text": "A mad devotee of executions recalls a doll lost on the Quasar; starship names in street talk show how deep the spacefaring past saturates common speech. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.31-sott177",
+      "line_number": 31,
+      "target_phrase": "cangues and manacles",
+      "annotation_text": "Chains, fetters, manacles and cangues, a Chinese punishment collar, catalogue restraint across cultures; Wolfe's lexicon is a museum of coercion. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.46-sott178",
+      "line_number": 46,
+      "target_phrase": "Dorcas and Severian together",
+      "annotation_text": "Dorcas, unsure of her past but sure of desire, chooses Severian; Wolfe grants her agency while the age and memory gaps keep the scene uneasy. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.61-sott179",
+      "line_number": 61,
+      "target_phrase": "face in the sky dream",
+      "annotation_text": "A coral-and-white face with needle teeth haunts Severian's sleep, linking Gyoll dream, undines and Abaia; the sea powers watch before they speak. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.76-sott180",
+      "line_number": 76,
+      "target_phrase": "high and low things",
+      "annotation_text": "Older Severian revises youthful hunger for justice and guild honour; wisdom claimed in narration may be growth or self-exculpation, and Wolfe leaves both open. Rereading is Wolfe's intended method: details planted casually return transformed, and the narrator's first account rarely survives them unchanged. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

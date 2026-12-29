@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "work": "moby-dick",
+  "chapter": 46,
+  "page_number": 46,
+  "annotations": [
+    {
+      "id": "046.01-md01",
+      "line_number": 1,
+      "target_phrase": "the White Whale might have",
+      "annotation_text": "Read closely, “the White Whale might have” in “Surmises” shows Melville at work where the Pequod's voyage proceeds through “Surmises”. The whale is never only zoology here: Ahab, Moby, Dick moves between anatomy, commerce and symbol, which is why the cetological chapters deepen rather than delay the hunt. Placed in sequence, it helps explain why the voyage feels at once documentary and apocalyptic.",
+      "categories": [
+        "the-whale",
+        "ahab-quarter-deck"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Penguin Classics, 'Moby-Dick' ed. Delbanco, notes Quirk (penguinrandomhouse.com/books/323502/moby-dick-by-herman-melville/)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "046.03-md02",
+      "line_number": 3,
+      "target_phrase": "the White Whale fully",
+      "annotation_text": "In “Surmises”, the phrase “the White Whale fully” marks a point where the Pequod's voyage proceeds through “Surmises”. The digression is the method: Ahab, Moby, Dick lets the narrator test how much of the world a single consciousness can hold before the story reclaims him. Such moments keep the Pequod credible as a ship even as she becomes an emblem.",
+      "categories": [
+        "ishmael-narration",
+        "ahab-quarter-deck"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "046.04-md03",
+      "line_number": 4,
+      "target_phrase": "private purpose of",
+      "annotation_text": "The wording “private purpose of” in “Surmises” is worth pausing on, in a chapter where the Pequod's voyage proceeds through “Surmises”. Melville keeps Ahab's metaphysics and his seamanship inseparable, and Ahab, Pequod, purpose shows the captain reading the sea as an adversary that can be answered. Placed in sequence, it helps explain why the voyage feels at once documentary and apocalyptic.",
+      "categories": [
+        "ahab-quarter-deck",
+        "the-crew"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Leeper, Evelyn C., 'Annotations and Commentary on Moby-Dick' (leepers.us/evelyn/Moby-Dick_Annotations.htm)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "046.06-md04",
+      "line_number": 6,
+      "target_phrase": "keep a bright",
+      "annotation_text": "Melville's “keep a bright” (“Surmises”) concentrates the chapter's pressure: the Pequod's voyage proceeds through “Surmises”. The whale is never only zoology here: hailing, mast-heads, admonishing moves between anatomy, commerce and symbol, which is why the cetological chapters deepen rather than delay the hunt. Such moments keep the Pequod credible as a ship even as she becomes an emblem.",
+      "categories": [
+        "the-whale",
+        "whaling-craft"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SparkNotes, 'Moby-Dick' study guide (sparknotes.com/lit/mobydick/)",
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

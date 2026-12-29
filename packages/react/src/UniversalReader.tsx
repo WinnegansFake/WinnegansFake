@@ -141,7 +141,7 @@ export function UniversalReader({
     return initialWorkId;
   });
 
-  const defaultPage = initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(initialWorkId) ? 1 : 3);
+  const defaultPage = initialPage || (initialWorkId === 'finnegans-wake' ? 3 : getWork(initialWorkId).startPage);
   const [currentPage, setCurrentPage] = useState<number>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
@@ -149,10 +149,10 @@ export function UniversalReader({
       const targetWork = getWork(workParam);
       const maxP = targetWork.totalPages || 628;
       const p = parseInt(params.get('page') || '', 10);
-      if (!isNaN(p) && p >= 1 && p <= maxP) {
+      if (!isNaN(p) && p >= targetWork.startPage && p <= maxP) {
         return p;
       }
-      return initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(workParam) ? 1 : 3);
+      return initialPage || (workParam === 'finnegans-wake' ? 3 : targetWork.startPage);
     }
     return defaultPage;
   });
@@ -374,7 +374,7 @@ export function UniversalReader({
 
       let p = parseInt(params.get('page') || '', 10);
       if (isNaN(p) || p < 1 || p > maxP) {
-        p = ['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(workParam) ? 1 : 3;
+        p = workParam === 'finnegans-wake' ? 3 : getWork(workParam).startPage;
       }
       setCurrentPage(p);
       setPageInput(String(p));
@@ -418,7 +418,7 @@ export function UniversalReader({
     if (newWorkId === currentWorkId) return;
     setCurrentWorkId(newWorkId);
     const targetWork = getWork(newWorkId);
-    const startP = ['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(newWorkId) ? 1 : 3;
+    const startP = newWorkId === 'finnegans-wake' ? 3 : targetWork.startPage;
     setCurrentPage(startP);
     setPageInput(String(startP));
     setAnnotationsData(null); // Clear previous annotations immediately
@@ -470,7 +470,7 @@ export function UniversalReader({
       switchWork(targetWorkId);
     }
     const maxP = getWork(effectiveWorkId).totalPages || 628;
-    const valid = Math.max(1, Math.min(maxP, p));
+    const valid = Math.max(getWork(effectiveWorkId).startPage, Math.min(maxP, p));
     setCurrentPage(valid);
     setPageInput(String(valid));
     if (typeof window !== 'undefined' && window.history.replaceState) {
@@ -513,7 +513,7 @@ export function UniversalReader({
 
   const handlePageChange = (p: number) => {
     const maxP = getWork(currentWorkId).totalPages || 628;
-    if (p >= 1 && p <= maxP) {
+    if (p >= getWork(currentWorkId).startPage && p <= maxP) {
       goToPage(p);
     }
   };
@@ -522,7 +522,7 @@ export function UniversalReader({
     e.preventDefault();
     const maxP = getWork(currentWorkId).totalPages || 628;
     const parsed = parseInt(pageInput, 10);
-    if (!isNaN(parsed) && parsed >= 1 && parsed <= maxP) {
+    if (!isNaN(parsed) && parsed >= getWork(currentWorkId).startPage && parsed <= maxP) {
       goToPage(parsed);
     } else {
       setPageInput(String(currentPage));
@@ -1727,9 +1727,9 @@ export function UniversalReader({
                   <div className={`p-3 rounded-lg border space-y-2 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'bg-slate-900/90 border-cyan-500/40' : 'bg-slate-900 border-slate-800'}`}>
                     <div className="font-semibold text-white text-xs flex items-center space-x-1.5">
                       <ExternalLink className={`w-3.5 h-3.5 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'text-cyan-400' : 'text-indigo-400'}`} />
-                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? '3: Bring Your Own EPUB' : '3: Download Scan'}</span>
+                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : !activeWork?.defaultEpubUrl ? '3: Bring Your Own EPUB' : '3: Download Scan'}</span>
                     </div>
-                    {currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? (
+                    {!activeWork?.defaultEpubUrl ? (
                       <div className="space-y-2">
                         <p className="text-[11px] text-slate-300 leading-normal">
                           No download is offered here: use an EPUB of <em>{activeWork?.title}</em> that you already own, from your usual ebook store or library, then click <strong className="text-slate-200">&ldquo;1: Load Local File&rdquo;</strong>. Titled chapters map to {activeWork?.shortTitle} chapter.line automatically — no checksum pin, any edition loads.

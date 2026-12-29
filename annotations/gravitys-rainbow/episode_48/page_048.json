@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 48,
+  "part": 3,
+  "page_number": 48,
+  "annotations": [
+    {
+      "id": "048.01-gr283",
+      "line_number": 1,
+      "target_phrase": "Frau Gnahb",
+      "annotation_text": "Frau Gnahb: the boatwoman ferries Slothrop toward Springer and the coast. Against the Elect who administer the war, the preterite are those passed over by every plan, and the episode keeps its sympathy with them. Set against contract for the S-Gerät, Peenemünde raid, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    },
+    {
+      "id": "048.19-gr284",
+      "line_number": 19,
+      "target_phrase": "contract with Springer",
+      "annotation_text": "Contract with Springer: Slothrop bargains for the Schwarzgerät as if it were cargo. The rocket here is never only hardware: guidance, propellant and airframe carry the period's faith that systems can outrun the people who built them. Within contract for the S-Gerät, Peenemünde raid, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    },
+    {
+      "id": "048.37-gr285",
+      "line_number": 37,
+      "target_phrase": "trip to Peenemünde",
+      "annotation_text": "Trip to Peenemünde: the rocket's birthplace is revisited as a smugglers' destination. Pynchon keeps returning to the A4's material facts because the metaphysics grows out of them, not instead of them. In the movement of contract for the S-Gerät, Peenemünde raid, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    },
+    {
+      "id": "048.55-gr286",
+      "line_number": 55,
+      "target_phrase": "Zhdaev raid",
+      "annotation_text": "Zhdaev raid: Soviet forces raid Springer in a slapstick of competing empires. The scene asks whether connection is discovery or manufacture, since every agency in the novel profits from believing its own pattern. Against the backdrop of contract for the S-Gerät, Peenemünde raid, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    },
+    {
+      "id": "048.73-gr287",
+      "line_number": 73,
+      "target_phrase": "Springer's philosophy",
+      "annotation_text": "Springer's philosophy: the smuggler articulates a creed of movement and markets. Statistics and thermodynamics offer rival consolations here, pattern without purpose and purpose without rescue. Set against contract for the S-Gerät, Peenemünde raid, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    },
+    {
+      "id": "048.91-gr288",
+      "line_number": 91,
+      "target_phrase": "Mother Conspiracy",
+      "annotation_text": "Mother Conspiracy: Otto Gnahb's theory of mothers anticipates Part 4's father conspiracy. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Within contract for the S-Gerät, Peenemünde raid, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "049.01"
+      ]
+    }
+  ]
+}

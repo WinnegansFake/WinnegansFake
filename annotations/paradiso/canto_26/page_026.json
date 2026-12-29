@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 26,
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.07-pa01",
+      "line_number": 7,
+      "target_phrase": "Begin then, and declare to what thy soul",
+      "annotation_text": "Saint John, while Dante is blind, examines him on charity, asking where his love is directed. Blindness literalises the test: Dante must answer about love without the distraction of sight. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.92"
+      ]
+    },
+    {
+      "id": "026.16-pa02",
+      "line_number": 16,
+      "target_phrase": "The Good, that gives contentment to this Court",
+      "annotation_text": "Dante answers that God, alpha and omega of all love, is his charity's object, learned from philosophy and Scripture alike. Reason and revelation converge on the same conclusion at heaven's summit. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.140"
+      ]
+    },
+    {
+      "id": "026.76-pa03",
+      "line_number": 76,
+      "target_phrase": "So from before mine eyes did Beatrice",
+      "annotation_text": "Beatrice's gaze restores Dante's sight, as Ananias healed Paul, and he sees better than before. Her eyes, which drew him through fire, now heal the blindness glory caused; love is the organ of vision. To follow well is the pilgrim's whole art; understanding follows obedience more often than it precedes it.",
+      "categories": [
+        "virgil-and-guidance",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.40"
+      ]
+    },
+    {
+      "id": "026.82-pa04",
+      "line_number": 82,
+      "target_phrase": "And said my Lady: “There within those rays",
+      "annotation_text": "Adam appears, and Dante questions him on the Fall, the language he spoke, and his years in Limbo. The first man is interviewed like the others; heaven's citizens answer for their histories. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.148"
+      ]
+    },
+    {
+      "id": "026.115-pa05",
+      "line_number": 115,
+      "target_phrase": "Now, son of mine, the tasting of the tree",
+      "annotation_text": "Adam explains his exile was not for tasting the fruit itself but for transgressing the boundary set. Sin is disobedience before appetite; the first sin is defined with scholastic care by its perpetrator. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.130"
+      ]
+    },
+    {
+      "id": "026.124-pa06",
+      "line_number": 124,
+      "target_phrase": "The language that I spake was quite extinct",
+      "annotation_text": "Adam says his language died before Babel, that God was called El, then Eli, as custom changed. Dante the linguist interrogates the first speaker; even Eden's tongue was mortal, a lesson for his own vernacular hopes. The vernacular, once thought fit only for love songs, is here stretched to carry theology, politics and the whole cosmos.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.117"
+      ]
+    }
+  ]
+}

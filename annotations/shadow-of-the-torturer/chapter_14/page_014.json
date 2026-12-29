@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.01-sott079",
+      "line_number": 1,
+      "target_phrase": "Terminus Est",
+      "annotation_text": "The sword's Latin name is glossed as this is the line of division; Severian himself becomes a boundary between guild and world, life and death, eras. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.16-sott080",
+      "line_number": 16,
+      "target_phrase": "Master Palaemon's gift",
+      "annotation_text": "Palaemon gives the great sword because Severian was his best scholar since Gurloes; affection inside the guild is real, which makes exile a bereavement, not escape. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.31-sott081",
+      "line_number": 31,
+      "target_phrase": "hydrargyrum in the blade",
+      "annotation_text": "Mercury running in a channel shifts the sword's balance as it falls; dying-earth craft combines metallurgy and ritual, a machine disguised as a relic. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.46-sott082",
+      "line_number": 46,
+      "target_phrase": "leaving the Citadel",
+      "annotation_text": "Severian smiles believing many days remain, while the older narrator corrects him; dramatic irony is memory's privilege, and Wolfe uses it to shadow every hope. Wolfe lets recollection carry plot and guilt together, so remembering becomes an act with moral consequences, not a neutral gift.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.61-sott083",
+      "line_number": 61,
+      "target_phrase": "fuligin cloak challenged",
+      "annotation_text": "Fuligin, soot-black darker than black, marks the torturer; guards treat the cloak as illegal costume, showing how guild identity frightens even state soldiers. Wolfe's Note on the Translation explains the method: real archaic words replace undiscovered future concepts, suggestive rather than definitive, never merely invented.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.76-sott084",
+      "line_number": 76,
+      "target_phrase": "lochage and peltast",
+      "annotation_text": "Greek-derived ranks, lochage for commander and peltast for light infantry, populate Nessus with classical military vocabulary; translation renders future ranks as ancient ones. The archaic lexicon is the translation conceit at work, making Urth feel excavated from English's own past rather than coined. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 14,
+  "title": "Line 71 — parents",
+  "canto": 1,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.071-pf01",
+      "line_number": 71,
+      "target_phrase": "parents",
+      "annotation_text": "Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. Shade, orphaned in infancy, tries to evoke parents he cannot remember, except through words like bad heart and cancer. The governing motif is orphans and invented fathers. Unreliability is the point to keep visible: variants, dates and conversations reach us through Kinbote, whose need for significance edits every fact he touches.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Chupin, 'The Poetics of re-reading in Nabokov's Pale Fire and Barthes' S/Z', Postgraduate English 8 (2003)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.071-pf02",
+      "line_number": 71,
+      "target_phrase": "Hurley obituary",
+      "annotation_text": "Shade, orphaned in infancy, tries to evoke parents he cannot remember, except through words like bad heart and cancer. Kinbote's handling is revealing: Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. Wordplay is Nabokov's signature and trap, delighting in names and reversals while asking whether verbal coincidence can bear metaphysical weight.",
+      "categories": [
+        "doubles-and-mirrors",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.071-pf03",
+      "line_number": 71,
+      "target_phrase": "ornithologist parents",
+      "annotation_text": "The motif of orphans and invented fathers organises this note. Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. That expansion should not eclipse Shade's line, where Shade, orphaned in infancy, tries to evoke parents he cannot remember, except through words like bad heart and cancer.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.071-pf04",
+      "line_number": 71,
+      "target_phrase": "Botkin etymology",
+      "annotation_text": "A reader coming from the poem meets a swerve: Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. Yet the swerve is the novel's method, and orphans and invented fathers links the two texts. Read against the poem, the note clarifies by contrast: Shade's concern stays human and particular, while the gloss keeps escaping toward exile, kingship and pursuit.",
+      "categories": [
+        "botany-and-nature",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.071-pf05",
+      "line_number": 71,
+      "target_phrase": "King Alfin",
+      "annotation_text": "Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. Set beside it, Shade's purpose looks plainer and sadder: Shade, orphaned in infancy, tries to evoke parents he cannot remember, except through words like bad heart and cancer. Nabokov lets both accounts stand, neither quite cancelling the other.",
+      "categories": [
+        "chess-and-games",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.071-pf06",
+      "line_number": 71,
+      "target_phrase": "palace map",
+      "annotation_text": "For orientation: Shade, orphaned in infancy, tries to evoke parents he cannot remember, except through words like bad heart and cancer. Kinbote answers with a story of his own, since Kinbote attacks Hurley's obituary, mines it for Shade's ornithologist parents, explains Botkin as a shoemaker name, then veers to Alfin, Charles's childhood and a palace map he wants returned. The friction around orphans and invented fathers is where Pale Fire lives.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 49-98' (litcharts.com/lit/pale-fire/commentary-lines-49-98)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -20,7 +20,7 @@ import {
   Users,
   Play,
 } from 'lucide-react';
-import { ANALYTICAL_REGISTERS, ARCHIVE_EPUB_URL, GITHUB_REPO_URL } from '@/lib/constants';
+import { ANALYTICAL_REGISTERS, ARCHIVE_EPUB_URL, GITHUB_REPO_URL, getAllWorks } from '@/lib/constants';
 
 export default function HomePage() {
   const [activeRegister, setActiveRegister] = useState(ANALYTICAL_REGISTERS[0]);
@@ -415,6 +415,45 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* v4.0.0 — 18 new works */}
+      <section className="py-16 bg-slate-950 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="space-y-2">
+            <h2 className="text-3xl font-serif font-bold text-white">New in v4.0.0: 18 Works, 6,350 Annotations</h2>
+            <p className="text-slate-400 text-sm max-w-3xl">
+              Dante completed, Gibson&apos;s Bridge trilogy, Homer, Melville, Eliot, Pynchon, Wallace,
+              Nabokov, Danielewski, Herbert, Wolfe&apos;s Book of the New Sun, and Miller — 24 works in all,
+              each indexed by its own units (canto, chapter, book, section, episode, note).
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {getAllWorks().slice(6).map((w) => (
+              <div key={w.id} className="rounded-2xl bg-slate-900/80 border border-slate-800 overflow-hidden flex flex-col group hover:border-amber-500/50 transition-all">
+                <div className="h-36 overflow-hidden relative">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/images/${w.id}-hero.jpg`} alt={`${w.title} artwork`} className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/30 to-transparent" />
+                  <div className="absolute bottom-2.5 right-3 bg-slate-950/80 text-slate-300 font-mono text-[11px] px-2 py-0.5 rounded border border-slate-700 backdrop-blur-sm">
+                    {w.shortTitle} {w.divisionType}.line
+                  </div>
+                </div>
+                <div className="p-5 space-y-2 flex-1">
+                  <h3 className="text-lg font-serif font-black text-white group-hover:text-amber-300 transition-colors">{w.title}</h3>
+                  <p className="text-xs text-slate-400">{w.author} ({w.year}) · {w.divisions.length} {w.divisionType}s</p>
+                  <p className="text-xs text-slate-300 leading-relaxed">{w.description}</p>
+                </div>
+                <div className="px-5 pb-5 flex items-center justify-between border-t border-slate-900 pt-3">
+                  <Link href={`/schemas/${w.id}`} className="text-[11px] font-mono text-amber-400 hover:underline">Dossier &rarr;</Link>
+                  <Link href={`/reader?work=${w.id}&page=${w.startPage}`} className="inline-flex items-center space-x-1.5 text-xs font-semibold text-amber-400 hover:text-amber-300">
+                    <span>Open Reader</span><ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 35,
+  "page_number": 35,
+  "annotations": [
+    {
+      "id": "035.01-cota205",
+      "line_number": 1,
+      "target_phrase": "Father Inire's Letter",
+      "annotation_text": "A letter from Father Inire conveys counsel, warning, or history in the counsellor's oblique manner. Wolfe's documents, letters, notes, tales, are his plot's true messengers, each requiring the interpretation Severian keeps learning. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "035.16-cota206",
+      "line_number": 16,
+      "target_phrase": "the counsellor's voice",
+      "annotation_text": "Inire writes as one who has served many Autarchs and expects to serve this one, his loyalty to the office rather than the man. Severian, a parliament of office-holders, is uniquely placed to understand and to resent it. Severian is never only himself after Thecla, and Wolfe keeps finding external forms for that internal, composite condition of being.",
+      "categories": [
+        "alzabo-and-identity",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "035.31-cota207",
+      "line_number": 31,
+      "target_phrase": "what Inire withholds",
+      "annotation_text": "Inire's letter, like his mirrors, shows a framed portion of a larger reality. Wolfe's most knowledgeable character is also his most reticent, and the tetralogy's mysteries are partly his filing system. Rereading revises the scene entirely, since Wolfe plants his revelations in details the narrator records without weighing at the time.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "035.46-cota208",
+      "line_number": 46,
+      "target_phrase": "the Botanic Gardens remembered",
+      "annotation_text": "Inire made the gardens where Dorcas rose from the lake of the dead; his letter recalls Severian to that beginning. The counsellor's works have shaped the Autarch's life at every turn, a providence with a signature. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "women-of-urth"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "035.61-cota209",
+      "line_number": 61,
+      "target_phrase": "letters in the memoir",
+      "annotation_text": "The dead soldier's letter, the waiter's note, Inire's letter: Wolfe's plot turns on writings misdelivered, misread, or read too late. Severian's memoir is the largest such letter, addressed to a reader he cannot know. The reader must triangulate: what happened, what Severian says happened, and what the older Autarch writing this memoir needs believed.",
+      "categories": [
+        "unreliable-narration",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "035.76-cota210",
+      "line_number": 76,
+      "target_phrase": "counsel and command",
+      "annotation_text": "Severian must decide how far Inire advises and how far he governs, the eternal question of the throne he now occupies. His hundreds of predecessors have all faced the counsellor; their memories offer no unanimous answer. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    }
+  ]
+}

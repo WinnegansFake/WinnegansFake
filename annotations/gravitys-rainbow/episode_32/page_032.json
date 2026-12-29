@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 32,
+  "part": 3,
+  "page_number": 32,
+  "annotations": [
+    {
+      "id": "032.01-gr187",
+      "line_number": 1,
+      "target_phrase": "Schwarzkommando at Nordhausen",
+      "annotation_text": "Schwarzkommando at Nordhausen: Herero rocketeers search the works for their own rocket. The Herero presence refuses any account of 1945 that begins in 1939. Set against Herero history and Blicero identified, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.19-gr188",
+      "line_number": 19,
+      "target_phrase": "Herero history",
+      "annotation_text": "Herero history: German colonial genocide in South West Africa is recalled as precondition. Colonial violence is presented as the rocket's precondition, from South West Africa to the Mittelwerke's camp labour. Within Herero history and Blicero identified, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.37-gr189",
+      "line_number": 37,
+      "target_phrase": "death theme",
+      "annotation_text": "Death theme: Enzian's people organise survival around a theology of death and return. The body in this episode is evidence, instrument and casualty at once, never simply private. In the movement of Herero history and Blicero identified, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.55-gr190",
+      "line_number": 55,
+      "target_phrase": "Blicero is Weissmann",
+      "annotation_text": "Blicero is Weissmann: the SS officer is identified with the colonial officer of earlier fiction. The Herero presence refuses any account of 1945 that begins in 1939. Against the backdrop of Herero history and Blicero identified, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "colonialism-and-herero"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.73-gr191",
+      "line_number": 73,
+      "target_phrase": "Tchitcherine and Enzian",
+      "annotation_text": "Tchitcherine and Enzian: half-brothers divided by empire move toward confrontation. Against the Elect who administer the war, the preterite are those passed over by every plan, and the episode keeps its sympathy with them. Set against Herero history and Blicero identified, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.91-gr192",
+      "line_number": 91,
+      "target_phrase": "Gödel reference",
+      "annotation_text": "Gödel reference: incompleteness is invoked for systems that cannot prove themselves. Statistics and thermodynamics offer rival consolations here, pattern without purpose and purpose without rescue. Within Herero history and Blicero identified, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    }
+  ]
+}

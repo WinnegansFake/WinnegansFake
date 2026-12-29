@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 33,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.01-ido193",
+      "line_number": 1,
+      "target_phrase": "Topology",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney sees celebrity's topology: fans' data outweighing the band's, art as fragment of the whole. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "033.19-ido194",
+      "line_number": 19,
+      "target_phrase": "topology of fame",
+      "annotation_text": "Laney perceives that fan-generated data about Lo/Rez exceeds the band's own output; the music is a fragment of the celebrity object. It is Gibson's media theory as vision. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing.",
+      "categories": [
+        "pattern-and-data",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "033.37-ido195",
+      "line_number": 37,
+      "target_phrase": "celebrity as paradox",
+      "annotation_text": "Celebrity appears as a quality inherent in the world's substance, not applied to persons. Rei Toei is that quality with a face. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "media-and-celebrity",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "033.55-ido196",
+      "line_number": 55,
+      "target_phrase": "fans as authors",
+      "annotation_text": "The audience authors the celebrity it worships, archives, walls, chapters. Chia's labour is literally part of Lo/Rez's substance. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "033.73-ido197",
+      "line_number": 73,
+      "target_phrase": "human in every detail",
+      "annotation_text": "The vision begins in a face, human in every detail and then not so. Topology starts from bodies and ends in systems. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "033.91-ido198",
+      "line_number": 91,
+      "target_phrase": "Rei as topology",
+      "annotation_text": "Rei is the topology made person, a shape in data-space that can be married, negotiated with, desired. Gibson's abstraction achieves character. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01",
+        "count-zero:004.01"
+      ]
+    }
+  ]
+}

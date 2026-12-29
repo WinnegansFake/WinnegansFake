@@ -38,8 +38,8 @@ export default function LibraryPage() {
       title: 'Divina Commedia',
       author: 'Dante Alighieri',
       year: 'c. 1308–1320',
-      structure: 'Inferno live (34 cantos, Longfellow); Purgatorio & Paradiso to come',
-      status: 'Inferno Live',
+      structure: 'All three canticles live (34+33+33 cantos, Longfellow)',
+      status: 'Complete — Live',
       description: 'The monumental medieval journey through Hell, Purgatory, and Paradise, structured around the four senses of scriptural exegesis and Ptolemaic-Aristotelian cosmology.',
       registers: ['Fourfold Allegory', 'Florentine Topography & Guelf Politics', 'Thomistic Theology', 'Terza Rima Metrics'],
       accentColor: 'rose',
@@ -51,8 +51,8 @@ export default function LibraryPage() {
       title: 'The Waste Land',
       author: 'T.S. Eliot',
       year: '1922',
-      structure: '5 Sections, 433 Lines',
-      status: 'In Curation',
+      structure: '5 Sections, 434 printed lines (US PD; UK/EU © to end-2035)',
+      status: 'Live',
       description: 'High modernist montage combining the Grail legend of the Fisher King, Baudelaire\'s Paris, Dante\'s Limbo, and the Sanskrit thunder of the Brihadaranyaka Upanishad.',
       registers: ['Grail & Golden Bough Myth', 'London Topography & The City', 'Sanskrit & Buddhist Exegesis', 'Wagnerian Allusion'],
       accentColor: 'amber',
@@ -924,6 +924,61 @@ export default function LibraryPage() {
                 </div>
               </div>
             </div>
+            {/* v4.0.0 works — data-driven cards for the 18 additions */}
+            {registeredWorks.slice(6).map((w) => (
+              <div key={w.id} className="rounded-2xl bg-slate-900/80 border border-slate-700/60 p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden shadow-2xl group hover:border-amber-500/50 transition-all">
+                <div className="-mx-6 -mt-6 sm:-mx-8 sm:-mt-8 mb-6 h-44 overflow-hidden relative">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/images/${w.id}-hero.jpg`} alt={`${w.title} dossier artwork`} className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
+                  <div className="absolute top-3 left-3 bg-slate-950/80 border border-slate-600 text-slate-200 font-mono text-[11px] px-2 py-0.5 rounded backdrop-blur-sm">
+                    {w.shortTitle} {w.startPage}.1–{w.totalPages}.LL
+                  </div>
+                </div>
+                <div className="space-y-5 relative z-10">
+                  <div>
+                    <div className="flex items-center space-x-2 mb-1">
+                      <span className="text-xs font-mono uppercase tracking-wider text-amber-400 font-semibold">{w.divisionType} = page unit</span>
+                      <span className="bg-slate-800 text-slate-300 border border-slate-600 text-[11px] px-2 py-0.5 rounded-full font-mono">
+                        {w.isPublicDomain ? 'Public Domain' : w.id === 'waste-land' ? 'US PD · UK/EU © to end-2035' : `Protected (© ${w.year})`}
+                      </span>
+                    </div>
+                    <h3 className="text-3xl font-serif font-black text-white group-hover:text-amber-300 transition-colors">{w.title}</h3>
+                    <p className="text-slate-400 text-sm">{w.author} ({w.year})</p>
+                  </div>
+                  <p className="text-slate-300 text-sm leading-relaxed">{w.description}</p>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-3 text-xs">
+                    <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800"><span className="text-slate-500 block">Structure</span><span className="font-semibold text-slate-200">{w.divisions.length} {w.divisionType}s</span></div>
+                    <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800"><span className="text-slate-500 block">Indexing</span><span className="font-semibold text-slate-200">{w.divisionType}.line</span></div>
+                    <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800"><span className="text-slate-500 block">Citation</span><span className="font-mono text-amber-400">{w.citationFormat.replace('{page}', '001').replace('{line}', '01')}</span></div>
+                    <div className="p-2.5 rounded-lg bg-slate-950/60 border border-slate-800"><span className="text-slate-500 block">EPUB</span><span className="font-semibold text-slate-200">{w.epubSha256 ? 'Gutenberg pin' : 'Bring your own'}</span></div>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400 block mb-2 font-medium">{w.registers.length} Analytical Registers:</span>
+                    <div className="flex flex-wrap gap-1.5">
+                      {w.registers.slice(0, 5).map((reg) => (
+                        <span key={reg.id} className="text-[11px] px-2 py-0.5 rounded-md bg-slate-800/80 text-slate-300 border border-slate-700/60">{reg.name}</span>
+                      ))}
+                      <span className="text-[11px] px-2 py-0.5 rounded-md bg-amber-950/40 text-amber-400 border border-amber-500/20">+{w.registers.length - 5} more</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="pt-6 border-t border-slate-800/80 mt-6 flex items-center justify-between">
+                  <div className="flex items-center space-x-2 text-xs text-slate-400">
+                    <ShieldCheck className="w-4 h-4 text-amber-400" />
+                    <span>{w.epubSha256 ? 'Zero-Copyright · Checksum Pin' : 'Zero-Copyright · Bring Your Own EPUB'}</span>
+                  </div>
+                  <div className="flex items-center space-x-2">
+                    <Link href={`/schemas/${w.id}`} className="inline-flex items-center space-x-1 px-2.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 font-medium text-xs transition-colors border border-amber-500/30">
+                      <Terminal className="w-3.5 h-3.5" /><span>Dossier</span>
+                    </Link>
+                    <Link href={`/reader?work=${w.id}&page=${w.startPage}`} className="inline-flex items-center space-x-2 px-3.5 py-2 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-medium text-sm transition-all shadow-lg hover:scale-[1.02]">
+                      <span>Open Reader</span><ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </section>
 

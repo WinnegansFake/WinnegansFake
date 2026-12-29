@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.01-cotc019",
+      "line_number": 1,
+      "target_phrase": "The Bouquet",
+      "annotation_text": "Flowers for the condemned turn execution into ritual offering; Morwenna's bouquet, like Thecla's books, is courtesy inside a machinery of death. Thecla, Dorcas, Agia and Jolenta each expose a different failure in Severian's seeing, and a different form of agency under constraint. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.16-cotc020",
+      "line_number": 16,
+      "target_phrase": "Morwenna executed",
+      "annotation_text": "Severian beheads Morwenna, accused as a witch; women who know herbs, secrets or too much are processed by village fear and state sword alike. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.31-cotc021",
+      "line_number": 31,
+      "target_phrase": "witchcraft accusation",
+      "annotation_text": "Witch is a legal-religious label on Urth where real witches, the Cumaean's order, exist; accusation and actual power rarely coincide neatly. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.46-cotc022",
+      "line_number": 46,
+      "target_phrase": "the carnifex's routine",
+      "annotation_text": "Severian's professional calm at Saltus contrasts his Agilus nerves; practice makes execution craft, and craft threatens to anaesthetise conscience. Institutions in Wolfe preserve forms with great fidelity and meanings hardly at all, a tension Severian embodies in his fuligin cloak. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.61-cotc023",
+      "line_number": 61,
+      "target_phrase": "Jonas at dinner",
+      "annotation_text": "Jonas shares the inn meal and Severian's confidences; his dry companionship steadies a narrator whose other intimacies are with dead or absent women. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "004.76-cotc024",
+      "line_number": 76,
+      "target_phrase": "letter from Thecla",
+      "annotation_text": "A letter claiming Thecla faked her death summons Severian to a cave; hope of her survival is the perfect bait because guilt wants resurrection to be true. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

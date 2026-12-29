@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 11,
+  "page_number": 11,
+  "annotations": [
+    {
+      "id": "011.01-ido061",
+      "line_number": 1,
+      "target_phrase": "Collapse of New Buildings",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Nanotech construction and its failures; Tokyo's self-assembling architecture examined. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, idoru and virtual idols, colours everything that follows in the chapter.",
+      "categories": [
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "011.19-ido062",
+      "line_number": 19,
+      "target_phrase": "self-assembling buildings",
+      "annotation_text": "New Tokyo buildings grow by nanotech assembly, architecture as controlled crystal. The assembler module Chia carries is this process in portable, illegal form. The assembler is the Bridge trilogy's equivalent of a Sprawl icebreaker, a small device whose possession rearranges every power around it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "011.37-ido063",
+      "line_number": 37,
+      "target_phrase": "collapse",
+      "annotation_text": "Collapse is the risk inside programmable matter: what assembles can disassemble, in buildings and in plots. Gibson's futures always include their failure modes. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "011.55-ido064",
+      "line_number": 55,
+      "target_phrase": "construction capital",
+      "annotation_text": "Whoever owns assembly owns the rebuilt city, as redevelopment's owners would have owned San Francisco. Nanotech is the glasses' plan made general. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "011.73-ido065",
+      "line_number": 73,
+      "target_phrase": "bodies in new buildings",
+      "annotation_text": "People inhabit structures younger than themselves, grown around them. The built environment's timescale has overtaken biography. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "011.91-ido066",
+      "line_number": 91,
+      "target_phrase": "building as data",
+      "annotation_text": "A grown building is data executed in matter, a file with tenants. Gibson's trilogy steadily dissolves the line between information and architecture. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

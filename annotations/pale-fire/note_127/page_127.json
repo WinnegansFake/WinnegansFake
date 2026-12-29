@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 127,
+  "page_number": 127,
+  "title": "Line 998 — The gardener",
+  "canto": 4,
+  "poem_line": "998",
+  "annotations": [
+    {
+      "id": "127.998-pf01",
+      "line_number": 998,
+      "target_phrase": "gardener watched",
+      "annotation_text": "Kinbote ogles the gardener and imagines costuming him, desire and racism intertwined. For readers tracking line 998, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "127.998-pf02",
+      "line_number": 998,
+      "target_phrase": "botany student",
+      "annotation_text": "The gardener studies plants and literature, a person Kinbote reduces to a body. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 998.",
+      "categories": [
+        "botany-and-nature",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "127.998-pf03",
+      "line_number": 998,
+      "target_phrase": "Moorish costume",
+      "annotation_text": "The fantasy outfit exposes Kinbote's colonial imagination, Zembla's court as theatre. The cross-references around line 998 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "127.998-pf04",
+      "line_number": 998,
+      "target_phrase": "Goldsworth warning",
+      "annotation_text": "Kinbote hopes no maniacs stalk the judge, hinting Grey sought Goldsworth, not the king. What looks like a digression from line 998 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "127.998-pf05",
+      "line_number": 998,
+      "target_phrase": "barrow image",
+      "annotation_text": "The empty barrow closes Shade's poem, labour continuing past the poet's death. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 998 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "127.998-pf06",
+      "line_number": 998,
+      "target_phrase": "witness and rescuer",
+      "annotation_text": "The gardener fells the killer, the novel's most effective act by its most objectified man. Placed against line 998, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "botany-and-nature",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

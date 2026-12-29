@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-pa01",
+      "line_number": 1,
+      "target_phrase": "Appeared before me with its wings outspread",
+      "annotation_text": "The eagle speaks as one person though formed of many souls, 'I' and 'my' for a multitude. Dante marvels at the grammar of unity: in heaven, many wills sound as a single voice without ceasing to be many. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.19"
+      ]
+    },
+    {
+      "id": "019.58-pa02",
+      "line_number": 58,
+      "target_phrase": "Therefore into the justice sempiternal",
+      "annotation_text": "God's justice is like the sea's depth, visible at shore, hidden in the deep; human sight cannot sound it. The eagle teaches epistemic humility before mystery, a theme the blessed repeat at every height. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.99"
+      ]
+    },
+    {
+      "id": "019.70-pa03",
+      "line_number": 70,
+      "target_phrase": "For saidst thou: ‘Born a man is on the shore",
+      "annotation_text": "Dante asks how a man born on the Indus, who never heard of Christ, can be justly damned. The eagle rebukes the question's presumption yet honours its compassion; it is Paradiso's hardest theological problem. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.115"
+      ]
+    },
+    {
+      "id": "019.103-pa04",
+      "line_number": 103,
+      "target_phrase": "It recommenced: “Unto this kingdom never",
+      "annotation_text": "No one ascends, the eagle says, who did not believe in Christ before or after the Crucifixion, yet many cry 'Christ, Christ' who will be farther from him than some who never knew him. Profession without deeds is weighed and found light.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.120"
+      ]
+    },
+    {
+      "id": "019.112-pa05",
+      "line_number": 112,
+      "target_phrase": "What to your kings may not the Persians say",
+      "annotation_text": "At the judgement, Persians will condemn Christian kings whose lives betrayed their faith. Dante reverses the expected tribunal: the unevangelised may judge the baptised who had every advantage and wasted it. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.43"
+      ]
+    },
+    {
+      "id": "019.115-pa06",
+      "line_number": 115,
+      "target_phrase": "There shall be seen, among the deeds of Albert",
+      "annotation_text": "The eagle denounces the Christian kings of 1300, Albert, Philip, Edward, the Spanish and Sicilian rulers, whose deeds will be read in judgement. Heaven's justice names names; Dante's political anger is given an eagle's voice. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.133"
+      ]
+    }
+  ]
+}

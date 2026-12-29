@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 20,
+  "part": "Fiat Lux",
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-cfl115",
+      "line_number": 1,
+      "target_phrase": "Taddeo's seminar",
+      "annotation_text": "The lecture presents recovered science to monks who preserved its sources, a homecoming and a dispossession at once. Taddeo's clarity is genuine generosity, and his condescension is genuine too. Miller lets the seminar succeed intellectually while failing politically, since understanding each other does not disarm Hannegan.",
+      "categories": [
+        "science-and-faith",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.61"
+      ]
+    },
+    {
+      "id": "020.16-cfl116",
+      "line_number": 16,
+      "target_phrase": "the Poet on scapegoats",
+      "annotation_text": "The Poet predicts Leibowitz will become the new scapegoat, blamed for the knowledge his order saved, as Benjamin warned with his goat speech. Fool and prophet agree because both stand outside the institutions competing for the archive. Miller's marginal figures consistently see the pattern his principals are inside.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.31"
+      ]
+    },
+    {
+      "id": "020.31-cfl117",
+      "line_number": 31,
+      "target_phrase": "Augustine misused",
+      "annotation_text": "A young monk deploys Augustine against Taddeo in a way that rebounds, since Augustine's own curiosity about nature was wider than his quoters remember. Miller, well read in the Fathers, enjoys showing tradition mis-cited by its defenders. The archive problem repeats in theology: preservation is not the same as understanding.",
+      "categories": [
+        "latin-and-liturgy",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.61"
+      ]
+    },
+    {
+      "id": "020.46-cfl118",
+      "line_number": 46,
+      "target_phrase": "Taddeo's prediction",
+      "annotation_text": "Taddeo foresees science advancing through upheaval, a new age of machines born, as he accepts, through violence. He calls it inevitable, which Paulo hears as abdication. The prediction comes true across six centuries, and Miller's question is whether inevitability was a description or a permission Taddeo granted himself.",
+      "categories": [
+        "science-and-faith",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.76"
+      ]
+    },
+    {
+      "id": "020.61-cfl119",
+      "line_number": 61,
+      "target_phrase": "how it might be saved",
+      "annotation_text": "Paulo's counter-argument, that knowledge must be joined to moral restraint or it will destroy its possessors again, is the novel's thesis stated plainly. Taddeo hears a monk's fear; readers, who know Fiat Voluntas Tua is coming, hear prophecy. Miller risks didacticism here and earns it by everything around the speech.",
+      "categories": [
+        "science-and-faith",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.16"
+      ]
+    },
+    {
+      "id": "020.76-cfl120",
+      "line_number": 76,
+      "target_phrase": "Benjamin appears and speaks",
+      "annotation_text": "Benjamin's intervention at the abbey, ancient and unimpressed, reminds both parties that he has watched empires and renaissances before. His presence rebukes Taddeo's novelty and Paulo's custody alike. Then he resumes wandering, since witness, not settlement, is his portion, a fate Miller treats with more sympathy than the legend usually allows.",
+      "categories": [
+        "wandering-jew-figure",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.76"
+      ]
+    }
+  ]
+}
