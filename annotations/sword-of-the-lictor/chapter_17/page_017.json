@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-sotl097",
+      "line_number": 1,
+      "target_phrase": "The Sword of the Lictor",
+      "annotation_text": "The volume's title chapter centres the blade that defines Severian's office. A lictor's sword is an instrument of sentence, not war; Wolfe keeps asking what happens when the executioner must use it to protect, to flee, and finally to renounce. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "017.16-sotl098",
+      "line_number": 16,
+      "target_phrase": "Terminus Est as inheritance",
+      "annotation_text": "Given by Master Palaemon at Severian's exile, Terminus Est is both tool and patrimony, the guild's parting gift to a disgraced son. Severian's care for the blade, its cleaning and naming, is filial piety toward the institution that expelled him. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "archaic-lexicon"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "017.31-sotl099",
+      "line_number": 31,
+      "target_phrase": "the boy and the sword",
+      "annotation_text": "Little Severian's fascination with the great sword mirrors the apprentice Severian's awe in the Matachin Tower. Wolfe sets the cycle of boys and blades before us and asks whether this child, at least, might be spared the guild's shaping. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "017.46-sotl100",
+      "line_number": 46,
+      "target_phrase": "violence after Thrax",
+      "annotation_text": "Freed of office, Severian's sword-work becomes defensive and desperate rather than ritual. The change measures his distance from the Vincula, though the memoir's relish for technique shows the torturer's eye surviving the torturer's post. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "017.61-sotl101",
+      "line_number": 61,
+      "target_phrase": "the Claw against the sword",
+      "annotation_text": "Severian carries two instruments, the sword that kills and the Claw that is said to heal, and the volume is their contest. His identity will be decided by which one he finally keeps, and which one breaks in his hand. Religion on Urth is lived as custom, relic, and hope rather than system, and Severian's uncertainty is the reader's appointed position.",
+      "categories": [
+        "religion-and-conciliator",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "017.76-sotl102",
+      "line_number": 76,
+      "target_phrase": "a title within the title",
+      "annotation_text": "Wolfe titles the book for the sword and a chapter likewise, doubling the emphasis. The memoir itself is the third artefact of the lictor, written with the same care as the blade was maintained, and as capable of cutting its subject. Wolfe's unreliable narration is not lying but framing, selection, and emphasis, which makes it harder, not easier, to correct for.",
+      "categories": [
+        "unreliable-narration",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ]
+}

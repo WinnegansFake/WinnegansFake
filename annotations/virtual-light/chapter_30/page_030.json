@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-vl175",
+      "line_number": 1,
+      "target_phrase": "Carnival of souls",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The dead, the missing and the media-haunted: Sammy presumed gone, the plot's ghosts assembled. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "030.19-vl176",
+      "line_number": 19,
+      "target_phrase": "ghosts of the plot",
+      "annotation_text": "Blix dead, Sammy presumed dead, Rydell's career dead: the carnival is of casualties the scheme has produced. Noir counts its dead to price its victory. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "030.37-vl177",
+      "line_number": 37,
+      "target_phrase": "haunted media",
+      "annotation_text": "Recordings keep the dead present, tapes of the Bridge founding, reruns of Rydell's shooting. Gibson's media are a technology for haunting. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "030.55-vl178",
+      "line_number": 55,
+      "target_phrase": "presumed dead",
+      "annotation_text": "Sammy's absence works on Chevette as guilt and motive. The body not found is noir's oldest suspense device, and Gibson honours it. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "030.73-vl179",
+      "line_number": 73,
+      "target_phrase": "carnival space",
+      "annotation_text": "Carnival inverts order, the low made high for a night. The Bridge is carnival made permanent, which is why officialdom cannot abide it. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "030.91-vl180",
+      "line_number": 91,
+      "target_phrase": "the missing as data",
+      "annotation_text": "Missing persons are gaps in the record that pattern-readers notice. Laney's gift in Idoru begins in such absences, Rez's too-clean trail. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "idoru:005.01"
+      ]
+    }
+  ]
+}

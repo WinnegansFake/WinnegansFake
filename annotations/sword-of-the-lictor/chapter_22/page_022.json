@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-sotl127",
+      "line_number": 1,
+      "target_phrase": "the skirts of the mountain",
+      "annotation_text": "The mountain's lower slopes, its skirts, are where human habitation thins into the ancient and the inhuman. Severian's ascent passes from villages to ruins, from Urth's present to its imperial past, in a single climb. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "022.16-sotl128",
+      "line_number": 16,
+      "target_phrase": "ruins of the old empire",
+      "annotation_text": "Carved stone and worked passages on the mountain testify to the age of Typhon, when Urth was ruled and its rulers reached the stars. Severian reads the ruins as a torturer reads a body, professionally and incompletely. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "022.31-sotl129",
+      "line_number": 31,
+      "target_phrase": "the carved face",
+      "annotation_text": "A colossal carved figure on the mountain, with a ring on its hand, embodies the old empire's scale and its traps. Little Severian's attraction to the shining ring is a child's, and Wolfe makes the reader watch the mechanism close. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "022.46-sotl130",
+      "line_number": 46,
+      "target_phrase": "father and son ascending",
+      "annotation_text": "The climb together is the volume's idyll and its approach to catastrophe. Severian's memoir lingers here, and the lingering is the tell: the narrator is delaying, in prose, the moment he could not delay in life. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "022.61-sotl131",
+      "line_number": 61,
+      "target_phrase": "cold and thin air",
+      "annotation_text": "Altitude punishes the boy more than the man, and Severian's care, carrying, wrapping, rationing, is fatherhood as logistics. Wolfe grounds the coming metaphysical horror in a child's chapped hands and short breath. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "022.76-sotl132",
+      "line_number": 76,
+      "target_phrase": "what the mountain keeps",
+      "annotation_text": "Mountains in Wolfe keep the dead: emperors in domes, archives under cities, gods in carved stone. Severian climbs toward a resurrection he will perform by accident and regret at leisure, the inverse of the Claw's mercies. The Conciliator's faith, and the Pelerines who guard its relics, supply the sacred frame Severian inhabits without ever fully professing it.",
+      "categories": [
+        "religion-and-conciliator",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0.0",
+  "work": "waste-land",
+  "section": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.077-wl030",
+      "line_number": 77,
+      "target_phrase": "The Chair she sat in, like a burnished throne",
+      "annotation_text": "The boudoir scene opens by echoing Enobarbus on Cleopatra's barge: the chair like a burnished throne, glass, candelabra, jewels. Eliot's note names the source; the modern lady is framed by a grandeur her world can only imitate. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "allusion-and-quotation",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, Antony and Cleopatra II.2 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.082-wl031",
+      "line_number": 82,
+      "target_phrase": "sevenbranched candelabra",
+      "annotation_text": "The candelabra's light doubles in the mirror, as Dido's hall blazed in the Aeneid — Eliot's note cites Virgil. Sacred and epic furnishings crowd a room where nothing sacred or epic can happen; opulence substitutes for meaning. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "allusion-and-quotation",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The menorah; Virgil, Aeneid I (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.087-wl032",
+      "line_number": 87,
+      "target_phrase": "strange synthetic perfumes",
+      "annotation_text": "Ivory and coloured glass vials hold perfumes that drown the sense in odours. The artificial scents, stirred by window air, ascend to the coffered ceiling — a hothouse atmosphere for a marriage suffocating in luxury and nerves. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, 'My nerves are bad to-night'"
+      ]
+    },
+    {
+      "id": "002.092-wl033",
+      "line_number": 92,
+      "target_phrase": "laquearia",
+      "annotation_text": "The Latin word for panelled ceilings, lifted from Virgil's description of Dido's feast, is left untranslated. Eliot's notes perform erudition while the scene enacts sterility; the gap between the allusion's world and this room is the meaning. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "composition-and-pound"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Virgil, Aeneid I.726 (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.099-wl034",
+      "line_number": 99,
+      "target_phrase": "the change of Philomel",
+      "annotation_text": "Above the mantel hangs Philomel, raped by the barbarous king and changed into a nightingale. Eliot's note cites Ovid; the painting decorates the room with the myth the section keeps re-enacting — violated women, and song wrung from violation. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "myth-and-ritual",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ovid, Metamorphoses VI (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.103-wl035",
+      "line_number": 103,
+      "target_phrase": "Jug Jug",
+      "annotation_text": "The nightingale's song, in the old poets a sweet 'jug jug', is heard by dirty ears as mere noise. The world pursues Philomel still; art's transfiguration of suffering is received by an age that cannot hear it. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Elizabethan bird-song refrains"
+      ]
+    },
+    {
+      "id": "002.104-wl036",
+      "line_number": 104,
+      "target_phrase": "withered stumps of time",
+      "annotation_text": "Other withered stumps of time were told upon the walls — staring forms leaning out, hushing the room. The décor itself watches; the couple's silence is upholstered, ancestral, and airless, a museum of a marriage. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, the pub scene"
+      ]
+    },
+    {
+      "id": "002.109-wl037",
+      "line_number": 109,
+      "target_phrase": "Spread out in fiery points",
+      "annotation_text": "Under the firelight her hair spreads in fiery points, glows into words, then is savagely still. Eliot's note cites Webster's Duchess of Malfi; the woman's beauty and menace flare and freeze, communication failing at the point of intensity. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Webster; Middleton (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.111-wl038",
+      "line_number": 111,
+      "target_phrase": "My nerves are bad to-night",
+      "annotation_text": "The lady's refrain — speak to me, why do you never speak — is the section's marital core: two people in a rich room unable to reach each other. Her nerves, repeated and unanswered, are the waste land indoors. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, Lil and Albert"
+      ]
+    },
+    {
+      "id": "002.115-wl039",
+      "line_number": 115,
+      "target_phrase": "rats' alley",
+      "annotation_text": "'I think we are in rats' alley, where the dead men lost their bones' — the man's only answer, borrowed from Webster. Eliot's note gives the source; the trenches, where rats fed on the dead, speak through a Jacobean line inside a London drawing room.",
+      "categories": [
+        "allusion-and-quotation",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Webster, The Devil's Law-Case (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.118-wl040",
+      "line_number": 118,
+      "target_phrase": "The wind under the door",
+      "annotation_text": "'What is that noise?' — the wind under the door. 'What is that noise now?' — nothing again nothing. The exchange, echoing Webster, reduces dialogue to dread and denial; something is always trying to get in. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Webster, The Devil's Law-Case (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.125-wl041",
+      "line_number": 125,
+      "target_phrase": "Those are pearls that were his eyes",
+      "annotation_text": "Asked if he remembers nothing, the man remembers the pearls that were eyes. Memory itself is quotation now; the drowned sailor's transfiguration is the one thing that surfaces, and it answers nothing his wife asks. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "allusion-and-quotation",
+        "water-and-drought"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, The Tempest (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.128-wl042",
+      "line_number": 128,
+      "target_phrase": "that Shakespeherian Rag",
+      "annotation_text": "The music-hall song 'that Shakespeherian Rag' breaks in — elegant, intelligent. Popular culture and high culture are equally fragments in the heap; the rag's jauntiness inside the marital deadlock is the poem's bleak comedy. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "allusion-and-quotation",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Music-hall song, 1912"
+      ]
+    },
+    {
+      "id": "002.131-wl043",
+      "line_number": 131,
+      "target_phrase": "What shall I do now",
+      "annotation_text": "Her panic — what shall I do, what shall we ever do — is answered by a timetable: hot water at ten, a closed car at four, a game of chess. Routine is the anaesthetic this class prescribes itself, pressing lidless eyes and waiting for a knock.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, 'What shall we ever do?'"
+      ]
+    },
+    {
+      "id": "002.137-wl044",
+      "line_number": 137,
+      "target_phrase": "a game of chess",
+      "annotation_text": "The title's chess game comes from Middleton, where a game distracts a mother while her daughter is seduced. Eliot's note points there; in the poem, chess is what a marriage plays instead of speaking — strategy without intimacy. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Middleton, Women Beware Women (Eliot's note)"
+      ]
+    },
+    {
+      "id": "002.139-wl045",
+      "line_number": 139,
+      "target_phrase": "When Lil's husband got demobbed",
+      "annotation_text": "The scene drops to a pub, where a woman recounts warning Lil to smarten up for Albert's return from the army. The working-class marriage mirrors the boudoir one: sex as duty, money as leverage, exhaustion as the common ground. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "sex-marriage-and-nerves"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, the lady's nerves"
+      ]
+    },
+    {
+      "id": "002.141-wl046",
+      "line_number": 141,
+      "target_phrase": "HURRY UP PLEASE IT'S TIME",
+      "annotation_text": "The barman's call punctuates the pub monologue like a refrain of mortality: hurry up please, it's time. Closing time in the pub becomes the poem's memento mori, tolling under the gossip about teeth, pills and Albert. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "london-and-the-unreal-city",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Pub closing-time call"
+      ]
+    },
+    {
+      "id": "002.159-wl047",
+      "line_number": 159,
+      "target_phrase": "them pills I took",
+      "annotation_text": "Lil took pills to bring off a pregnancy — she has had five children and nearly died of the last — and has never been the same. Abortion, contraception and marital coercion are stated in pub vernacular, the section's Philomel story in modern dress.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, Philomel"
+      ]
+    },
+    {
+      "id": "002.164-wl048",
+      "line_number": 164,
+      "target_phrase": "What you get married for",
+      "annotation_text": "'What you get married for if you don't want children?' The question reduces marriage to reproduction and entitlement; Albert, demobbed after four years, 'wants a good time'. Both classes of the section agree on the transaction and its joylessness. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "sex-marriage-and-nerves",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, the game of chess"
+      ]
+    },
+    {
+      "id": "002.166-wl049",
+      "line_number": 166,
+      "target_phrase": "hot gammon",
+      "annotation_text": "Sunday's hot gammon, the invitation to dinner — the monologue trails into domestic detail as the call repeats. The poem lets speech dissolve into the noise of a life; the refrain, not the story, is what continues. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "voices-and-speakers",
+        "london-and-the-unreal-city"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land II, HURRY UP PLEASE IT'S TIME"
+      ]
+    },
+    {
+      "id": "002.170-wl050",
+      "line_number": 170,
+      "target_phrase": "Goonight Bill",
+      "annotation_text": "The pub farewells — goonight Bill, Lou, May — slide into Ophelia's mad good nights: good night, ladies, sweet ladies. Eliot's note marks Hamlet; the section ends with a drowned woman's song inside a closing pub. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "voices-and-speakers",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321",
+        "Eliot's Notes on The Waste Land (1922), gloss rewritten in editor's own words"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, Hamlet IV.5 (Eliot's note)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-sotl115",
+      "line_number": 1,
+      "target_phrase": "the sorcerers' village",
+      "annotation_text": "Severian and the boy reach a village of men who claim to be sorcerers, rustic magicians whose powers Severian initially discounts. Wolfe's dying earth keeps real power in unlikely, degraded forms, and Severian's scepticism is a recurring liability. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.16-sotl116",
+      "line_number": 16,
+      "target_phrase": "sorcery on Urth",
+      "annotation_text": "What passes for magic on Urth is usually forgotten technology, alien gifts, or genuine uncanny power, and Wolfe declines to sort them. The ambiguity is theological: a world unsure whether its wonders are machines or miracles. The archaic word is Wolfe's translation effect at work, an old Earth term standing for a far-future thing the reader must reconstruct.",
+      "categories": [
+        "archaic-lexicon",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.31-sotl117",
+      "line_number": 31,
+      "target_phrase": "the circle",
+      "annotation_text": "A circle of sorcerers suggests ritual, rank, and mutual surveillance, another guild in miniature. Severian keeps encountering orders, torturers, Pelerines, Vodalarii, sorcerers, each with initiations and secrets, each claiming to explain the world. Religion on Urth is lived as custom, relic, and hope rather than system, and Severian's uncertainty is the reader's appointed position.",
+      "categories": [
+        "religion-and-conciliator",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.46-sotl118",
+      "line_number": 46,
+      "target_phrase": "Severian judged",
+      "annotation_text": "The sorcerers assess Severian as he once assessed prisoners, and find more in him than he admits. Wolfe reverses the gaze repeatedly: the torturer examined, the lictor sentenced, the narrator read by others more accurately than by himself. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.61-sotl119",
+      "line_number": 61,
+      "target_phrase": "the boy among strangers",
+      "annotation_text": "Little Severian's presence changes how villages receive his protector, softening suspicion and raising stakes. Wolfe uses the child as a lens: men reveal themselves by how they treat a boy who is no one's heir. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.76-sotl120",
+      "line_number": 76,
+      "target_phrase": "power in decline",
+      "annotation_text": "The sorcerers' village is a remnant, its arts diminished from whatever they were. Like the guild, the Pelerines, and the Commonwealth itself, it preserves forms whose original force has leaked away, Urth's universal condition. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    }
+  ]
+}

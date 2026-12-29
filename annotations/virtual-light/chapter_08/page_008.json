@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.01-vl043",
+      "line_number": 1,
+      "target_phrase": "Morning after",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chevette wakes to the consequences of the theft, with Sammy Sal DuPree as her first resort. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, hardboiled noir intertext, colours everything that follows in the chapter.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "008.19-vl044",
+      "line_number": 19,
+      "target_phrase": "Sammy Sal DuPree",
+      "annotation_text": "Sammy, Chevette's friend, is Bridge-born competence, a young man who knows the settlement's systems and dangers. His loyalty will cost him a fall from the Bridge itself. Street technology in Gibson is bricolage, tools repurposed by people the official economy has priced out of the future.",
+      "categories": [
+        "street-tech-and-slang",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "008.37-vl045",
+      "line_number": 37,
+      "target_phrase": "the morning after",
+      "annotation_text": "Hangover realism keeps Gibson's future embodied: sleep, hunger and embarrassment persist amid virtual light. The near-future is the present with its discomforts intact. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "008.55-vl046",
+      "line_number": 55,
+      "target_phrase": "what the glasses do",
+      "annotation_text": "Sammy helps reveal that the glasses project imagery onto the optic nerve, a display with no screen. The technology literalises augmented reality a decade before the term was common. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible.",
+      "categories": [
+        "pattern-and-data",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "008.73-vl047",
+      "line_number": 73,
+      "target_phrase": "pursuit begins",
+      "annotation_text": "The morning after is when the theft's price becomes visible, strangers asking questions. Gibson paces the noir pursuit against domestic Bridge routine to make the threat legible. Gibson keeps the hardboiled operative's code, competence and loyalty, and tests it against employers who deserve neither. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "008.91-vl048",
+      "line_number": 91,
+      "target_phrase": "Bridge domesticity",
+      "annotation_text": "Kitchens, stalls and neighbours on the span insist the Bridge is a home, not a picturesque ruin. That insistence is what redevelopment would destroy, and why it matters. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "idoru:026.01"
+      ]
+    }
+  ]
+}

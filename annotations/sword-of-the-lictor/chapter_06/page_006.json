@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-sotl031",
+      "line_number": 1,
+      "target_phrase": "the Citadel library",
+      "annotation_text": "Severian's recollection of the library beneath the Matachin Tower, with its librarian Master Ultan and chained books, answers Cyriaca's legend. The boy who read romances there became the man who writes this memoir; his whole narrative is a library product. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "006.16-sotl032",
+      "line_number": 16,
+      "target_phrase": "Master Ultan",
+      "annotation_text": "Ultan, the blind librarian of Severian's boyhood, embodies preserved knowledge without sight, an emblem for Urth itself. Severian's memories of him are affectionate and exact, and they credential the narrator's learning even as his judgment remains suspect. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "006.31-sotl033",
+      "line_number": 31,
+      "target_phrase": "books within the book",
+      "annotation_text": "The tetralogy is crowded with texts: the brown book, Dr. Talos's play, Cyriaca's legend, this memoir. Wolfe makes reading a plot mechanism, since Severian repeatedly acts on stories whose truth he cannot verify, and asks us to do the same. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "006.46-sotl034",
+      "line_number": 46,
+      "target_phrase": "the tale of the automated city",
+      "annotation_text": "The story Cyriaca relates, of a city that rebuilds and repopulates itself, is a myth of resurrection without persons. It foreshadows both the alzabo's borrowed lives and the Autarch's accumulated minds: continuity of pattern, discontinuity of soul. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "006.61-sotl035",
+      "line_number": 61,
+      "target_phrase": "memory as archive",
+      "annotation_text": "Severian claims perfect recall, and the library chapter shows memory functioning as his private archive, catalogued and retrievable. Yet archives preserve what was deposited; his omissions and emphases are the librarian's choices, invisible to the reader who trusts the catalogue. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "006.76-sotl036",
+      "line_number": 76,
+      "target_phrase": "Thecla in the library",
+      "annotation_text": "Thecla, whose memories Severian carries through the alzabo rite, was a reader and a prisoner; her presence in his mind colours his recollections of books and women alike. Separating his nostalgia from hers becomes progressively impossible, which is the point. Identity in Wolfe is transferable, edible, and survivable, and this episode is one station in that unsettling argument about the self.",
+      "categories": [
+        "alzabo-and-identity",
+        "women-of-urth"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    }
+  ]
+}

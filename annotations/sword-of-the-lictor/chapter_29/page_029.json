@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 29,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-sotl169",
+      "line_number": 1,
+      "target_phrase": "The Hetman's Boat",
+      "annotation_text": "Boats govern the lake country as paths governed the mountains, and Severian's movements now depend on islanders' craft. Wolfe's transport is always social: who rows, who commands, and who is cargo states the politics plainly. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "029.16-sotl170",
+      "line_number": 16,
+      "target_phrase": "the islanders",
+      "annotation_text": "The lake islanders, enslaved by the castle for labour and worse, rescue and recruit Severian. Their cause gives him a war in miniature before the real war, and a people to defend as he failed to defend Casdoe's household. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "029.31-sotl171",
+      "line_number": 31,
+      "target_phrase": "enslavement on the lake",
+      "annotation_text": "The castle's exactions from the islanders mirror the guild's and the archon's, power feeding on the powerless. Severian's opposition is personal before it is principled, aimed at masters he is about to recognize. The Seekers for Truth and Penitence cast their shadow here, as they do over every act of mercy Severian performs against orders.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "029.46-sotl172",
+      "line_number": 46,
+      "target_phrase": "Severian as leader",
+      "annotation_text": "Islanders follow Severian because of his sword, his cloak, and his bearing, the lictor's authority repurposed as command. Wolfe tracks how institutions' charisma survives their loss, and how readily men obey a man who looks like order. Severian's perfect memory preserves the scene entire, which is precisely why his arrangement of it must be questioned by the reader.",
+      "categories": [
+        "severian-and-memory",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "029.61-sotl173",
+      "line_number": 61,
+      "target_phrase": "crossing to the castle",
+      "annotation_text": "The crossing to the castle is the volume's last threshold, water again between Severian and a revelation. He goes to recover the Claw and finds instead the truth about Dr. Talos, Baldanders, and the beings who visit them. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "029.76-sotl174",
+      "line_number": 76,
+      "target_phrase": "what the islanders fear",
+      "annotation_text": "The islanders' dread of the castle's masters, the giant and the little man, is folklore accurate in outline and wrong in detail, like Cyriaca's archives. Wolfe's common people consistently know the shape of the truth before Severian does. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ]
+}

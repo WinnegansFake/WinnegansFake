@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 15,
+  "page_number": 15,
+  "annotations": [
+    {
+      "id": "015.01-vl085",
+      "line_number": 1,
+      "target_phrase": "In 1015",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Rydell, Warbaby and Freddie examine the glasses' technology; virtual light is explained, and a Currier and Ives print is noticed. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, pattern and data, colours everything that follows in the chapter.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "015.19-vl086",
+      "line_number": 19,
+      "target_phrase": "virtual light display",
+      "annotation_text": "Freddie explains that the glasses write photons' equivalent directly to the optic nerve, originally for the blind. Gibson's exposition is delivered as street talk, technology demystified by its users. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "015.37-vl087",
+      "line_number": 37,
+      "target_phrase": "built for the blind",
+      "annotation_text": "A prosthesis for blind people becomes a corporate secret-keeper, assistive technology repurposed by power. The origin rebukes the use, quietly. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "015.55-vl088",
+      "line_number": 55,
+      "target_phrase": "room 1015",
+      "annotation_text": "Hotel rooms are the trilogy's non-places, rented anonymity where plots are briefed. Rydell will end Idoru in another hotel, the Chateau, equally between lives. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "015.73-vl089",
+      "line_number": 73,
+      "target_phrase": "Currier and Ives",
+      "annotation_text": "The faded print of a horse-drawn wagon is Americana as décor, nostalgia framed in gilt. Rydell's noticing it marks his eye for the folk past inside the corporate present. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "015.91-vl090",
+      "line_number": 91,
+      "target_phrase": "anything can be digitized",
+      "annotation_text": "The glasses can display any digitised thing, plans, cities, futures. Whoever wears them sees the redevelopment before it exists, a preview as property deed. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01",
+        "count-zero:001.01"
+      ]
+    }
+  ]
+}

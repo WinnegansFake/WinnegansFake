@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 35,
+  "page_number": 35,
+  "annotations": [
+    {
+      "id": "035.01-vl205",
+      "line_number": 1,
+      "target_phrase": "The republic of desire",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The Republic of Desire, hacker collective in eyephone-space, agrees to help; the Walled City's Californian cousin. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech and redevelopment, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "035.19-vl206",
+      "line_number": 19,
+      "target_phrase": "Republic of Desire",
+      "annotation_text": "The hacker collective, encountered as giant figures in eyephone-space, prefigures Idoru's Walled City: a distributed community in the network's interstices. Gibson's hackers are a polity, not a tool. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing.",
+      "categories": [
+        "pattern-and-data",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "035.37-vl207",
+      "line_number": 37,
+      "target_phrase": "eyephone-space",
+      "annotation_text": "The Republic's virtual plain, dinosaurs and dreadlocked mountains, is cyberspace as folk art. Against corporate rendering, Gibson sets hacker surrealism. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "media-and-celebrity",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "035.55-vl208",
+      "line_number": 55,
+      "target_phrase": "hacking the Death Star",
+      "annotation_text": "Rydell's plan, to make the LAPD surveillance network see his enemies as terrorists, turns the state's eyes against its clients. It is the novel's thesis as tactic. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "035.73-vl209",
+      "line_number": 73,
+      "target_phrase": "hacker ethics",
+      "annotation_text": "The Republic helps for its own reasons, amusement, solidarity, hatred of the scheme. Gibson's dissidents cannot be hired, only allied with. Street technology in Gibson is bricolage, tools repurposed by people the official economy has priced out of the future. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "street-tech-and-slang",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "035.91-vl210",
+      "line_number": 91,
+      "target_phrase": "Tokyo warning",
+      "annotation_text": "Told the plan will remake San Francisco as Tokyo was remade, the hackers recognise the threat: a city with no slack, no interstices. Idoru's Tokyo tests that warning. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.01-sotl157",
+      "line_number": 1,
+      "target_phrase": "On High Paths",
+      "annotation_text": "The high paths between mountain and lake are Severian's route out of the imperial past into Urth's present conflicts. Wolfe's chapter titles chart altitude as narrative state: cataract, cliff, summit, and now the long descent to water. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "027.16-sotl158",
+      "line_number": 16,
+      "target_phrase": "the boy buried",
+      "annotation_text": "Severian disposes of little Severian's body with what rites he can improvise, a torturer performing a father's funeral. The scene answers the necropolis of the first volume, where he played among the dead as an apprentice. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "027.31-sotl159",
+      "line_number": 31,
+      "target_phrase": "grief and memory",
+      "annotation_text": "Perfect memory makes grief permanent: Severian will recall the boy's face and death with undiminished clarity forever. His gift is a sentence, and the memoir is partly an attempt to set the burden down in words. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "027.46-sotl160",
+      "line_number": 46,
+      "target_phrase": "the Claw questioned",
+      "annotation_text": "After the boy's death Severian's faith in the Claw, never doctrinal, becomes interrogative. He carries it still, from duty or hope, and Wolfe lets the relic's silence accumulate until the lake shore answers it strangely. The Conciliator's faith, and the Pelerines who guard its relics, supply the sacred frame Severian inhabits without ever fully professing it.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "027.61-sotl161",
+      "line_number": 61,
+      "target_phrase": "signs of the lake country",
+      "annotation_text": "Descending, Severian enters a inhabited landscape of villages and boats after the mountain's emptiness. The return to society is also a return to politics: the lake has a castle, and the castle has masters he knows. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "027.76-sotl162",
+      "line_number": 76,
+      "target_phrase": "a man without office",
+      "annotation_text": "No longer lictor, not yet anything else, Severian travels as a private man with a public sword. The interregnum of identity between Thrax and the war is where Wolfe does his deepest work on what Severian is. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ]
+}

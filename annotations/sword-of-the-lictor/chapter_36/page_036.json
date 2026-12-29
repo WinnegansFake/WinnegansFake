@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 36,
+  "page_number": 36,
+  "annotations": [
+    {
+      "id": "036.01-sotl211",
+      "line_number": 1,
+      "target_phrase": "bailey",
+      "annotation_text": "The bailey, a castle's outer court, is another rescued fortification term, and the fight there is the assault's public phase. Wolfe's archaic military vocabulary keeps Urth's wars feudal in form whatever their hidden technologies. The term rewards dictionary work, as Wolfe intended, since his archaisms are precise rather than merely atmospheric in their application.",
+      "categories": [
+        "archaic-lexicon",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "036.16-sotl212",
+      "line_number": 16,
+      "target_phrase": "the islanders prevail",
+      "annotation_text": "The lake people take the castle's courts at cost, their rising succeeding as Severian's private hunt continues above. Wolfe distributes heroism: the community wins its freedom, the hero wins only his duel and his losses. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "036.31-sotl213",
+      "line_number": 31,
+      "target_phrase": "Baldanders cornered",
+      "annotation_text": "Baldanders climbs the sheer outer wall rather than surrender, the giant's body itself an engineered instrument. His refusal to be taken mirrors Severian's refusals, and Wolfe makes the antagonist a dark brother in will. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "036.46-sotl214",
+      "line_number": 46,
+      "target_phrase": "the energy mace",
+      "annotation_text": "Baldanders's glowing mace is old technology in a giant's hand, weapon and sceptre. Against Terminus Est, a merely excellent sword, it represents the age of power Severian's world has lost and fears to regain. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "036.61-sotl215",
+      "line_number": 61,
+      "target_phrase": "Severian pursues",
+      "annotation_text": "Severian hunts Baldanders through his own castle as once he was hunted by Agia's creatures. The reversal completes the volume's arc from prey to pursuer, though Wolfe denies it any simple triumph. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "036.76-sotl216",
+      "line_number": 76,
+      "target_phrase": "the castle taken",
+      "annotation_text": "The castle's fall frees the islanders and ends Baldanders's local tyranny, yet Severian's errand, the Claw, remains unsettled on the wall above. Public victory and private quest diverge, as they will again at the war. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    }
+  ]
+}

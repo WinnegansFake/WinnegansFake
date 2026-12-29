@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.01-vl079",
+      "line_number": 1,
+      "target_phrase": "Loveless",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The enforcer Loveless takes centre stage: violence as a profession, and the scheme's human face. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "014.19-vl080",
+      "line_number": 19,
+      "target_phrase": "Loveless",
+      "annotation_text": "Loveless is named for his deficit, a killer without attachment, the anti-Rydell. Gibson's villains are often professionals whose competence has eaten their humanity. The noir machinery, pursuit, frame-up and double-cross, is run at near-future speed, but the moral geometry is Chandler's: follow the money. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "014.37-vl081",
+      "line_number": 37,
+      "target_phrase": "the enforcer",
+      "annotation_text": "Corporations outsource their violence to men like Loveless, keeping principals clean. The chain of deniability is the real organisational chart of power. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "014.55-vl082",
+      "line_number": 55,
+      "target_phrase": "scarred professionalism",
+      "annotation_text": "The enforcer's body is a tool maintained for work, like Turner's rebuilt frame in Count Zero. Gibson's labouring bodies are all, in some sense, equipment. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "idoru:005.01"
+      ]
+    },
+    {
+      "id": "014.73-vl083",
+      "line_number": 73,
+      "target_phrase": "killing the courier",
+      "annotation_text": "Loveless killed Blix when the glasses were lost, converting a data problem into a murder investigation. Violence is how the scheme edits its own mistakes. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "014.91-vl084",
+      "line_number": 91,
+      "target_phrase": "off-Bridge menace",
+      "annotation_text": "Loveless operates in official space, hotels and streets, where his employers' writ runs. The Bridge, unmapped and communal, is harder for him to work. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "nanotech-and-redevelopment"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "idoru:026.01"
+      ]
+    }
+  ]
+}

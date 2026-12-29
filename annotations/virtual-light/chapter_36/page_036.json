@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "virtual-light",
+  "chapter": 36,
+  "page_number": 36,
+  "annotations": [
+    {
+      "id": "036.01-vl211",
+      "line_number": 1,
+      "target_phrase": "Notebook (z)",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. A second notebook fragment, its title's exact form varying by source: Yamazaki's record resumes. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "idoru:025.01"
+      ]
+    },
+    {
+      "id": "036.19-vl212",
+      "line_number": 19,
+      "target_phrase": "notebook again",
+      "annotation_text": "The returning notebook marks time and deepening attachment; the observer's record becomes a diary. Its uncertain title in sources is a reminder to verify against an edition. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible.",
+      "categories": [
+        "pattern-and-data",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "idoru:026.01"
+      ]
+    },
+    {
+      "id": "036.37-vl213",
+      "line_number": 37,
+      "target_phrase": "Bridge attachment",
+      "annotation_text": "Yamazaki's notes register the shift from studying the Bridge to belonging to it. Gibson's ethnographer is converted by residence, as readers are meant to be. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)",
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "count-zero:001.01"
+      ]
+    },
+    {
+      "id": "036.55-vl214",
+      "line_number": 55,
+      "target_phrase": "slow media",
+      "annotation_text": "Against eyephone-space and news tape, the notebook's slowness preserves what speed discards. Gibson values obsolete media for their resistances. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "media-and-celebrity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Leaver, interstitial spaces in Gibson's Virtual Light, UWA repository, cited in slice research",
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "036.73-vl215",
+      "line_number": 73,
+      "target_phrase": "aging Skinner",
+      "annotation_text": "Skinner's decline in the notebook's frame gives the Bridge a mortal founder. Communities, like bodies, are maintained against entropy by care. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Virtual Light: plot, themes and Bridge scholarship (en.wikipedia.org/wiki/Virtual_Light)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "036.91-vl216",
+      "line_number": 91,
+      "target_phrase": "record against erasure",
+      "annotation_text": "A written record of the Bridge is evidence it existed as a community, not a blight. Documentation is a defence against redevelopment's amnesia. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Virtual Light chapter index and summaries (bookey.app/book/virtual-light)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "idoru:005.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "sword-of-the-lictor",
+  "chapter": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-sotl001",
+      "line_number": 1,
+      "target_phrase": "Master of the House of Chains",
+      "annotation_text": "The chapter title names Severian's new office at Thrax: lictor, rendered through the translation conceit as master of chains. Exile has become promotion, yet the post is the guild's work exported to a provincial city, and Severian's pride in it should be read against the mercy that expelled him from Nessus.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "001.16-sotl002",
+      "line_number": 16,
+      "target_phrase": "lictor",
+      "annotation_text": "A lictor in Rome carried the fasces before a magistrate and executed sentences; Wolfe revives the obsolete word for a torturer-executioner seconded to a city. The archaism is the point: Urth's institutions are survivals, their titles older than their present functions, and Severian inhabits the title more fully than the place.",
+      "categories": [
+        "archaic-lexicon",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "WolfeWiki, The Sword of the Lictor (wolfewiki.com/pmwiki/pmwiki.php?n=WolfeWiki.TheSwordOfTheLictor)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "001.31-sotl003",
+      "line_number": 31,
+      "target_phrase": "Thrax",
+      "annotation_text": "Thrax, a city carved into cliffs above a cataract, is Severian's assigned destination from the first volume finally reached. Its vertical, defensible geography makes it a smaller, harsher Citadel, and its distance from Nessus measures how far the guild's discipline can project a single journeyman.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Alzabo Soup, The Sword of the Lictor chapter episodes (alzabosoup.com/categories/the-sword-of-the-lictor/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "001.46-sotl004",
+      "line_number": 46,
+      "target_phrase": "Dorcas in Thrax",
+      "annotation_text": "Dorcas, who followed Severian from the Botanic Gardens lake, is diminished by life as the lictor's woman in a strange city. Her depression and hunger for her own past run counter to his professional settling, quietly preparing the separation that his next act of mercy will force.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "001.61-sotl005",
+      "line_number": 61,
+      "target_phrase": "the Vincula",
+      "annotation_text": "The Vincula, Thrax's prison, gives Severian a domain of cells, prisoners, and routine cruelty. Wolfe dwells on administration rather than spectacle: chains, keys, and schedules. The horror of the guild is bureaucratic, and Severian's competence at it is both his qualification and his indictment.",
+      "categories": [
+        "torturers-and-guilds",
+        "archaic-lexicon"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "001.76-sotl006",
+      "line_number": 76,
+      "target_phrase": "a settled torturer",
+      "annotation_text": "Severian presents Thrax as arrival and even contentment, but the memoir is written by a man who knows it lasted only months. His retrospective calm is a narrative pose; the reader should distrust any plateau in a life whose pattern is mercy, flight, and reinvention.",
+      "categories": [
+        "severian-and-memory",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ]
+}
