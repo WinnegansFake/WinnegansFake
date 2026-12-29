@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 54,
+  "title": "Line 376 — poem",
+  "canto": 2,
+  "page_number": 54,
+  "annotations": [
+    {
+      "id": "054.376-pf01",
+      "line_number": 376,
+      "target_phrase": "poem",
+      "annotation_text": "Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. Shade's clues point to Eliot's Four Quartets, which Hazel quotes and argues with. The governing motif is unnamed poem identified. Unreliability is the point to keep visible: variants, dates and conversations reach us through Kinbote, whose need for significance edits every fact he touches.",
+      "categories": [
+        "shade-and-poem",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Chupin, 'The Poetics of re-reading in Nabokov's Pale Fire and Barthes' S/Z', Postgraduate English 8 (2003)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "054.376-pf02",
+      "line_number": 376,
+      "target_phrase": "mountain cave",
+      "annotation_text": "Shade's clues point to Eliot's Four Quartets, which Hazel quotes and argues with. Kinbote's handling is revealing: Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. Wordplay is Nabokov's signature and trap, delighting in names and reversals while asking whether verbal coincidence can bear metaphysical weight.",
+      "categories": [
+        "doubles-and-mirrors",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "054.376-pf03",
+      "line_number": 376,
+      "target_phrase": "Four Quartets",
+      "annotation_text": "The motif of unnamed poem identified organises this note. Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. That expansion should not eclipse Shade's line, where Shade's clues point to Eliot's Four Quartets, which Hazel quotes and argues with. Read as commentary, it shows Kinbote converting a local detail into the Zemblan romance he needed Shade to write, whether or not the poem cooperates.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "054.376-pf04",
+      "line_number": 376,
+      "target_phrase": "distinguished poets",
+      "annotation_text": "A reader coming from the poem meets a swerve: Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. Yet the swerve is the novel's method, and unnamed poem identified links the two texts. Read against the poem, the note clarifies by contrast: Shade's concern stays human and particular, while the gloss keeps escaping toward exile, kingship and pursuit.",
+      "categories": [
+        "botany-and-nature",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "054.376-pf05",
+      "line_number": 376,
+      "target_phrase": "missing books",
+      "annotation_text": "Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. Set beside it, Shade's purpose looks plainer and sadder: Shade's clues point to Eliot's Four Quartets, which Hazel quotes and argues with. Nabokov lets both accounts stand, neither quite cancelling the other. The mirror structure matters here, because doubles, reflections and impersonators let Nabokov test which self is original and which is only a surface that answers back.",
+      "categories": [
+        "chess-and-games",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "054.376-pf06",
+      "line_number": 376,
+      "target_phrase": "Hazel argument",
+      "annotation_text": "For orientation: Shade's clues point to Eliot's Four Quartets, which Hazel quotes and argues with. Kinbote answers with a story of his own, since Kinbote guesses at the unnamed poem without books in his mountain cave and disapproves of Shade criticising distinguished poets. The friction around unnamed poem identified is where Pale Fire lives. Death is the pressure under the detail, since Shade writes after Hazel's loss and before his own murder, while Kinbote keeps translating mortality into plot.",
+      "categories": [
+        "death-and-afterlife",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire Commentary: Lines 367-434' (litcharts.com/lit/pale-fire/commentary-lines-367-434)",
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

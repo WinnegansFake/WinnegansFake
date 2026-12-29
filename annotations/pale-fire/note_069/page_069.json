@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 69,
+  "page_number": 69,
+  "title": "Line 501 — L'if: yew and willow",
+  "canto": 3,
+  "poem_line": "501",
+  "annotations": [
+    {
+      "id": "069.501-pf01",
+      "line_number": 501,
+      "target_phrase": "yew and willow",
+      "annotation_text": "French and Zemblan tree names coincide by pun, opening Canto Three with language's treacherous resemblances. The cross-references around line 501 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "botany-and-nature",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "069.501-pf02",
+      "line_number": 501,
+      "target_phrase": "graveyard yew",
+      "annotation_text": "The yew's funereal associations suit a canto interrogating death, whether Shade intended the omen or not. What looks like a digression from line 501 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "069.501-pf03",
+      "line_number": 501,
+      "target_phrase": "weeping willow",
+      "annotation_text": "The willow doubles the mourning image, nature seeming to grieve in a pattern Shade both seeks and distrusts. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 501 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "doubles-and-mirrors",
+        "botany-and-nature"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "069.501-pf04",
+      "line_number": 501,
+      "target_phrase": "Rabelais pronunciation",
+      "annotation_text": "Kinbote's aside on French names shows his pedantry, scholarship as performance rather than illumination. Placed against line 501, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "069.501-pf05",
+      "line_number": 501,
+      "target_phrase": "if as condition",
+      "annotation_text": "The little word if governs the canto: if the soul survives, if signs mean, if Hazel persists somewhere. For readers tracking line 501, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "069.501-pf06",
+      "line_number": 501,
+      "target_phrase": "botanical precision",
+      "annotation_text": "Shade loved naming plants exactly, and Kinbote's tree lore accidentally honours that precision while chasing puns. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 501.",
+      "categories": [
+        "botany-and-nature",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

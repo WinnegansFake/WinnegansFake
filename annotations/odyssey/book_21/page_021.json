@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-od121",
+      "line_number": 1,
+      "target_phrase": "the bow",
+      "annotation_text": "Penelope fetches Ulysses' great bow and sets the contest: string it and shoot through twelve axe-heads, and she will marry the winner. Whether she suspects the beggar or has surrendered hope, the test is hers — the queen designs the instrument of the suitors' doom.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "021.03-od122",
+      "line_number": 3,
+      "target_phrase": "twelve axes",
+      "annotation_text": "Telemachus sets the twelve axes in a trench, trued with a line, and nearly strings the bow before his father's shake of the head stops him. The son is almost the father's equal — the gesture of restraint is the last lesson in timing.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "021.03-od124",
+      "line_number": 3,
+      "target_phrase": "send his arrow through each one of twelve axes",
+      "annotation_text": "Suitor after suitor fails with the bow, warming and greasing it, while Antinous postpones the beggar's turn. Their soft hands are the verdict: men who lived off another's house cannot draw its master's weapon. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "man-of-many-turns",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "021.03-od126",
+      "line_number": 3,
+      "target_phrase": "through each one of twelve axes",
+      "annotation_text": "Seated, he shoots through all twelve axe-heads. The impossible shot is the recognition no disguise can survive; thunder answers from Zeus, and the beggar's rags are about to come off in the hall he has reclaimed. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "021.19-od123",
+      "line_number": 19,
+      "target_phrase": "Eumaeus prayed to all the gods",
+      "annotation_text": "Outside, Ulysses reveals himself to the two herdsmen by the scar and promises them wives, houses and standing as Telemachus's brothers. Loyalty is rewarded with kinship; the household being rebuilt will be founded on faithfulness, not birth alone. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "man-of-many-turns",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "021.39-od125",
+      "line_number": 39,
+      "target_phrase": "strung it as easily",
+      "annotation_text": "Ulysses strings the bow 'as a bard strings a lyre' and plucks it; it sings like a swallow. The simile fuses hero and singer — the man of deeds and the maker of the tale are one, and the string's note is the plot's held breath released.",
+      "categories": [
+        "man-of-many-turns",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.07-od102",
+      "line_number": 7,
+      "target_phrase": "Theoclymenus",
+      "annotation_text": "Theoclymenus prophesies to Penelope that Ulysses is already in Ithaca, sowing death for the suitors. She rewards him politely and believes nothing — hope has been taxed too often. The audience, knowing, savours the dramatic irony. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "017.18-od098",
+      "line_number": 18,
+      "target_phrase": "Melanthius",
+      "annotation_text": "The goatherd Melanthius kicks the beggar on the road and mocks him. Disloyal servants are the suitors' creatures; the kick is remembered, and the poem's revenge will be as precisely itemised as its hospitality. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "hospitality-xenia",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "017.19-od099",
+      "line_number": 19,
+      "target_phrase": "begging, not for swords and cauldrons",
+      "annotation_text": "In his own hall Ulysses begs from table to table, testing each suitor. The ritual humiliation is reconnaissance: who gives, who insults, who throws. Antinous hurls a footstool — the gesture that marks him first for death. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "hospitality-xenia",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "017.27-od097",
+      "line_number": 27,
+      "target_phrase": "Argos",
+      "annotation_text": "Argus, Ulysses' old hunting dog, recognises his master through the disguise, wags his tail, and dies. Twenty years of waiting end in a moment the beggar cannot acknowledge; he wipes a tear where Eumaeus cannot see. It is the poem's most famous small scene.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "017.46-od100",
+      "line_number": 46,
+      "target_phrase": "threw a footstool at him",
+      "annotation_text": "The footstool strikes the beggar's shoulder; he stands 'like a rock' and prophesies Antinous's death before his marriage. Even the suitors are unsettled — what if the stranger is a god in disguise? The old theology still flickers in them. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "017.52-od101",
+      "line_number": 52,
+      "target_phrase": "ask him some questions",
+      "annotation_text": "Penelope summons the beggar to question him about her husband. The interview is deferred to evening; the whole palace plot tightens around two people who must not yet recognise each other, though both are probing. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    }
+  ]
+}

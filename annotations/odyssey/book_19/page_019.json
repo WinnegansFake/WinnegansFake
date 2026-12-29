@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-od109",
+      "line_number": 1,
+      "target_phrase": "get the armour together",
+      "annotation_text": "By Athena's golden lamp, father and son carry the hall's weapons to the storeroom. The glow betrays divine presence; Telemachus marvels, Ulysses silences him. The palace is being disarmed under its occupiers' noses, the night before the killing. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "man-of-many-turns",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "019.02-od114",
+      "line_number": 2,
+      "target_phrase": "Euryclea",
+      "annotation_text": "Washing the beggar's feet, Euryclea feels the boar-scar and knows him; he grips her throat and swears her to silence. Recognition by touch, not sight: the body remembers what disguise hides, and the nurse's joy must be throttled into secrecy. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "019.08-od110",
+      "line_number": 8,
+      "target_phrase": "Penelope",
+      "annotation_text": "Penelope interviews the beggar by firelight, asking who he is; he begs her not to ask, lest he weep. The scene is a duel of two polytropoi, each testing the other with stories, neither yielding the recognition both half-sense. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "019.17-od111",
+      "line_number": 17,
+      "target_phrase": "gold brooch",
+      "annotation_text": "The beggar describes Ulysses' brooch — a hound holding a fawn — in exact detail, claiming to have hosted him in Crete. The invented memory is true in every particular that matters; Penelope weeps, convinced and deceived at once. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "storytelling",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "019.34-od112",
+      "line_number": 34,
+      "target_phrase": "I have twenty geese",
+      "annotation_text": "Penelope tells her dream: an eagle kills her twenty geese, then speaks with a man's voice — 'I am your husband.' She asks the beggar to interpret what the audience already knows; dreams in this poem are truth wearing feathers. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "019.36-od113",
+      "line_number": 36,
+      "target_phrase": "two gates",
+      "annotation_text": "Dreams come through gates of horn (true) or ivory (false), Penelope says, doubting hers. The distinction becomes a byword for the poem's own fictions — and for the beggar's tales, which are ivory gates opening on horn truth. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "gods-and-fate",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 68,
+  "page_number": 68,
+  "title": "Line 493 — She took her poor young life",
+  "canto": 2,
+  "poem_line": "493",
+  "annotations": [
+    {
+      "id": "068.493-pf01",
+      "line_number": 493,
+      "target_phrase": "Hazel's suicide",
+      "annotation_text": "Shade names his daughter's death plainly at last, and the plainness breaks through the canto's elaborate indirection. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 493.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "068.493-pf02",
+      "line_number": 493,
+      "target_phrase": "suicide debate",
+      "annotation_text": "Kinbote argues with himself about self-destruction, projecting his own despair onto Hazel's very different suffering. The cross-references around line 493 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "068.493-pf03",
+      "line_number": 493,
+      "target_phrase": "Kinbote's despair",
+      "annotation_text": "The commentator's suicidal thoughts surface here, foreshadowing the bleak futures he imagines in the final note. What looks like a digression from line 493 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "068.493-pf04",
+      "line_number": 493,
+      "target_phrase": "theology of suicide",
+      "annotation_text": "Zemblan doctrine and Kinbote's faith collide with Hazel's act, raising whether any system can judge such pain. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 493 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "068.493-pf05",
+      "line_number": 493,
+      "target_phrase": "Shade's restraint",
+      "annotation_text": "Shade refuses melodrama, letting a short line carry the weight that Kinbote's pages of commentary cannot. Placed against line 493, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "068.493-pf06",
+      "line_number": 493,
+      "target_phrase": "afterlife question",
+      "annotation_text": "Hazel's death drives Canto Three's inquiry into survival, so this note is the hinge of the whole poem. For readers tracking line 493, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

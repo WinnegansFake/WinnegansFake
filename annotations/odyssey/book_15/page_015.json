@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 15,
+  "page_number": 15,
+  "annotations": [
+    {
+      "id": "015.01-od085",
+      "line_number": 1,
+      "target_phrase": "Minerva went to the fair city of Lacedaemon",
+      "annotation_text": "Athena summons Telemachus home from Sparta, warning of the suitors' ambush. The Telemachy ends as it began, by divine prompting; the son returns with gifts, a seer, and a new hardness the palace will soon feel. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "015.02-od090",
+      "line_number": 2,
+      "target_phrase": "Penelope",
+      "annotation_text": "In the hut, the beggar asks after Penelope and Laertes, probing the household's state. Every question is reconnaissance; the disguised king is mapping loyalties before he reveals himself, and Eumaeus's answers draw the battle lines. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "015.08-od086",
+      "line_number": 8,
+      "target_phrase": "silver mixing bowl",
+      "annotation_text": "Menelaus loads Telemachus with parting gifts — a mixing bowl, Helen's woven robe for his future bride. Guest-gifts are memory made portable, binding houses across the sea; the robe silently assumes a marriage and a future for Ithaca. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "hospitality-xenia",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 3 (Proteus)"
+      ]
+    },
+    {
+      "id": "015.13-od088",
+      "line_number": 13,
+      "target_phrase": "an eagle",
+      "annotation_text": "An eagle snatches a goose at Sparta; Helen interprets it: Ulysses will swoop on the suitors. Omens in the Odyssey are a parallel narration, telling the audience — and the hopeful — that the story's end is already written in the sky.",
+      "categories": [
+        "gods-and-fate",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "015.21-od087",
+      "line_number": 21,
+      "target_phrase": "Theoclymenus",
+      "annotation_text": "The fugitive seer Theoclymenus begs passage and is taken aboard. His visions will punctuate the homecoming with blood-omens; the poem keeps a prophet on hand to say aloud what the suitors refuse to hear. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "gods-and-fate",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    },
+    {
+      "id": "015.41-od089",
+      "line_number": 41,
+      "target_phrase": "got out upon the sea shore",
+      "annotation_text": "Telemachus lands away from the harbour, sends the ship to town, and walks to Eumaeus's hut — avoiding the ambush by Athena's route. Father and son converge on the same humble door, each believing the other far away. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "sea-and-voyaging",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 16 (Eumaeus)"
+      ]
+    }
+  ]
+}
