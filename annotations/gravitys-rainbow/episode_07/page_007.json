@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 7,
+  "part": 1,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-gr037",
+      "line_number": 1,
+      "target_phrase": "dog hunt",
+      "annotation_text": "Dog hunt: Roger and Pointsman chase a dog through ruins for post-impact saliva studies. Control works here through files, staging and deniable orders rather than open force, which is why resistance must learn to read paperwork. Against the backdrop of a bombed building and Pointsman's experiment, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-gr038",
+      "line_number": 19,
+      "target_phrase": "Pointsman in the toilet",
+      "annotation_text": "Pointsman in the toilet: the scientist wedged in a lavatory bowl is authority reduced to slapstick. The pop reference dates the scene precisely while also showing characters thinking in borrowed scripts. Set against a bombed building and Pointsman's experiment, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "songs-and-pop-culture"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-gr039",
+      "line_number": 37,
+      "target_phrase": "implanted tubes",
+      "annotation_text": "Implanted tubes: fistulas and measuring devices literalise science opening bodies to read them. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. Within a bombed building and Pointsman's experiment, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-gr040",
+      "line_number": 55,
+      "target_phrase": "The Book",
+      "annotation_text": "The Book: Pavlovian scripture guides Pointsman as dogma guides a priesthood. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. In the movement of a bombed building and Pointsman's experiment, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-gr041",
+      "line_number": 73,
+      "target_phrase": "bombed-out building",
+      "annotation_text": "Bombed-out building: ruins are both laboratory and home for London's displaced creatures. The episode measures how much order a system can keep before its own processes dissolve it. Against the backdrop of a bombed building and Pointsman's experiment, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-gr042",
+      "line_number": 91,
+      "target_phrase": "extinction",
+      "annotation_text": "Extinction: a conditioned response fading toward zero gives Part 1 its governing scientific metaphor. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. Set against a bombed building and Pointsman's experiment, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ]
+}

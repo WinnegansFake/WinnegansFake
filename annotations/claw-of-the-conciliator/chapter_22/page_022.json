@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-cotc127",
+      "line_number": 1,
+      "target_phrase": "Personifications",
+      "annotation_text": "Personifications, abstractions given bodies, populate Talos's play and Wolfe's method: Death, Innocence, Nod and Gabriel walk as actors. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.16-cotc128",
+      "line_number": 16,
+      "target_phrase": "roles assigned",
+      "annotation_text": "Talos casts companions as cosmic figures; Severian as Death is typecasting by a director who may know the script of Urth's history. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.31-cotc129",
+      "line_number": 31,
+      "target_phrase": "Meschia and Meschiane",
+      "annotation_text": "The play's first man and woman carry Persian names for Adam and Eve; Wolfe's scripture is syncretic, Earth's religions composted into Urth's. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.46-cotc130",
+      "line_number": 46,
+      "target_phrase": "Nod and the elementals",
+      "annotation_text": "Baldanders as Nod represents giants, beasts and children of Urth; the giant actor embodies deep time's creatures in one body. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.61-cotc131",
+      "line_number": 61,
+      "target_phrase": "Gabriel and wrong creation",
+      "annotation_text": "Gabriel tells Nod he has the wrong creation, fifty million years too late; the play compresses evolution and Genesis into one joke with teeth. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "022.76-cotc132",
+      "line_number": 76,
+      "target_phrase": "audience of cacogens",
+      "annotation_text": "Alien cacogens watch among the court audience; personifications on stage face real higher beings in the seats, theatre becoming contact. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

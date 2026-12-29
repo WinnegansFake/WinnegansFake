@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Book I · Chapter 19 — Jessica and Paul escape",
+  "annotations": [
+    {
+      "id": "019.01-dune109",
+      "line_number": 1,
+      "target_phrase": "Jessica bound before the Baron",
+      "annotation_text": "Jessica wakes bound before Baron and Piter, who gloat over the house's fall; captivity lets her measure the enemy her son must someday destroy. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.19-dune110",
+      "line_number": 19,
+      "target_phrase": "Piter given Arrakis",
+      "annotation_text": "The Baron promises Piter control of Arrakis, payment for the Mentat who designed the fall; spice governorship as a murderer's bonus. Spice dependence makes every institution a hostage of one desert. Whoever can interrupt melange can command emperors without an army.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.37-dune111",
+      "line_number": 37,
+      "target_phrase": "deaf guard",
+      "annotation_text": "A guard deafened against the Voice escorts Jessica and Paul to desert abandonment, Harkonnen countermeasures showing how seriously Bene Gesserit power is taken. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.55-dune112",
+      "line_number": 55,
+      "target_phrase": "Paul finds the Voice",
+      "annotation_text": "In the ornithopter Paul shapes the Voice precisely enough to command their captors, his mother's training completing itself under mortal pressure. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.73-dune113",
+      "line_number": 73,
+      "target_phrase": "desert abandonment intended",
+      "annotation_text": "The Harkonnens plan to let the desert kill mother and son deniably; Arrakis as executioner is the planet's oldest political use. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.91-dune114",
+      "line_number": 91,
+      "target_phrase": "survival kit recovered",
+      "annotation_text": "Paul and Jessica kill the guards and recover Yueh's hidden survival kit, the traitor's counterplot equipping the escape his betrayal made necessary. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 17,
+  "part": 1,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-gr097",
+      "line_number": 1,
+      "target_phrase": "dream of you",
+      "annotation_text": "Dream of you: an unnamed dreamer, perhaps Pointsman, is addressed in the second person. Paranoia in this episode is less a symptom than a method, and the question is whose method it serves. Within dreams, death and making sense, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-gr098",
+      "line_number": 19,
+      "target_phrase": "Spectro's death",
+      "annotation_text": "Spectro's death: the doctor's death removes a witness and tightens the circle around Slothrop. Eros and Thanatos are wired together here, desire routed through domination, conditioning and the nearness of violent death. In the movement of dreams, death and making sense, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-gr099",
+      "line_number": 37,
+      "target_phrase": "White Visitation at night",
+      "annotation_text": "White Visitation at night: the house after dark reveals the loneliness inside its official mission. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. Against the backdrop of dreams, death and making sense, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-gr100",
+      "line_number": 55,
+      "target_phrase": "Pointsman making sense",
+      "annotation_text": "Pointsman making sense: his need for pattern is shown as temperament before it is method. The episode measures how much order a system can keep before its own processes dissolve it. Set against dreams, death and making sense, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-gr101",
+      "line_number": 73,
+      "target_phrase": "Pavlovian priesthood",
+      "annotation_text": "Pavlovian priesthood: Pointsman tends his theory as others tend a faith. Seance, tarot and astrology compete with laboratory science as technologies for reading signs and managing uncertainty. Within dreams, death and making sense, it also forwards the search for the Schwarzgerät and Rocket 00000. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-gr102",
+      "line_number": 91,
+      "target_phrase": "death of a clinician",
+      "annotation_text": "Death of a clinician: medicine, like intelligence, consumes its own practitioners. Election language from Slothrop's Puritan ancestors is secularised here into bureaucracy, money and who gets used. In the movement of dreams, death and making sense, small details are made to bear the novel's largest questions. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "preterite-and-elect"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 28,
+  "page_number": 28,
+  "unit_title": "Book II · Chapter 6 — Gurney with the smugglers",
+  "annotations": [
+    {
+      "id": "028.01-dune163",
+      "line_number": 1,
+      "target_phrase": "Staban Tuek's smugglers",
+      "annotation_text": "Gurney and surviving Atreides are taken in by smuggler Staban Tuek, the unofficial spice economy sheltering the house the official one destroyed. Spice dependence makes every institution a hostage of one desert. Whoever can interrupt melange can command emperors without an army.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.19-dune164",
+      "line_number": 19,
+      "target_phrase": "Gurney refuses to leave",
+      "annotation_text": "Gurney will not leave Arrakis while Rabban rules, his scarred history with Harkonnens making revenge a residence permit. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.37-dune165",
+      "line_number": 37,
+      "target_phrase": "baliset for a dying comrade",
+      "annotation_text": "Gurney plays for a dying soldier, music as the household's last ceremony; Atreides culture survives in a song played underground. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.55-dune166",
+      "line_number": 55,
+      "target_phrase": "seventy-three survivors",
+      "annotation_text": "The company is reduced to seventy-three, a number that measures the fall more precisely than any speech; Herbert counts his dead. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.73-dune167",
+      "line_number": 73,
+      "target_phrase": "smuggler economics",
+      "annotation_text": "Smugglers move spice outside CHOAM and Guild accounting, the black market as Arrakis's true circulatory system. Spice dependence makes every institution a hostage of one desert. Whoever can interrupt melange can command emperors without an army. The detail rewards rereading once later chapters reveal its full weight in the design.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    },
+    {
+      "id": "028.91-dune168",
+      "line_number": 91,
+      "target_phrase": "loyalty in exile",
+      "annotation_text": "Gurney's service to Tuek is conditional and temporary, loyalty held in escrow for a duke he believes dead; the reunion is being prepared. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

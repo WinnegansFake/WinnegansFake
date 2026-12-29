@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-cotc121",
+      "line_number": 1,
+      "target_phrase": "Hydromancy",
+      "annotation_text": "Hydromancy is divination by water; on a world of Gyoll, lakes of the dead and Abaia's sea, water always prophesies. Wolfe's Note on the Translation explains the method: real archaic words replace undiscovered future concepts, suggestive rather than definitive, never merely invented. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.16-cotc122",
+      "line_number": 16,
+      "target_phrase": "water as oracle",
+      "annotation_text": "Severian seeks signs in water and Claw-light; divination names the desire to make miracles legible on demand, which Wolfe frustrates. Religion on Urth survives as orders, relics and awaited renewal; the New Sun is doctrine, astronomy and hope in one phrase. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.31-cotc123",
+      "line_number": 31,
+      "target_phrase": "the Claw's blue pool",
+      "annotation_text": "The gem seems a pool of blue water into which Severian might dive; relic as depth, falling upward into divinity, reverses drowning in Gyoll. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.46-cotc124",
+      "line_number": 46,
+      "target_phrase": "Autarch refuses the Claw",
+      "annotation_text": "The Autarch will not take the relic from Severian; power recognises a burden it cannot simply confiscate, succession's instrument choosing its bearer. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.61-cotc125",
+      "line_number": 61,
+      "target_phrase": "instructions to return the Claw",
+      "annotation_text": "Severian is directed to restore the Claw to the Pelerines and, in Vodalus's design, kill the Autarch at war; sacred errand and assassination intertwine. Religion on Urth survives as orders, relics and awaited renewal; the New Sun is doctrine, astronomy and hope in one phrase.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.76-cotc126",
+      "line_number": 76,
+      "target_phrase": "river and sea ahead",
+      "annotation_text": "Cephissus flows to Gyoll and the sea where Abaia waits; hydromancy's geography points north and down, toward undines and drowned continents. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

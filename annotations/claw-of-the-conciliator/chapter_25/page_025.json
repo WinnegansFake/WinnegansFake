@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 25,
+  "page_number": 25,
+  "annotations": [
+    {
+      "id": "025.01-cotc145",
+      "line_number": 1,
+      "target_phrase": "The Attack on the Hierodules",
+      "annotation_text": "Hierodules, sacred slaves or temple servants, are alien beings in masks; attacking them exposes the powers supervising Urth's history. Dying-earth setting is argument, not backdrop: scarcity, salvage and deep time govern choices that look like fantasy from a distance. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.16-cotc146",
+      "line_number": 16,
+      "target_phrase": "cacogens unmasked",
+      "annotation_text": "Masked audience members have horrific alien faces; identity in Wolfe is often a mask worn for human benefit, fear as protective colouring. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.31-cotc147",
+      "line_number": 31,
+      "target_phrase": "tyrian smoke",
+      "annotation_text": "Dreamlike purple smoke, tyrian from Tyre's dye, immobilises humans; archaic colour words carry trade history into alien weaponry. Wolfe's Note on the Translation explains the method: real archaic words replace undiscovered future concepts, suggestive rather than definitive, never merely invented. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.46-cotc148",
+      "line_number": 46,
+      "target_phrase": "Baldanders as monster",
+      "annotation_text": "Severian finally sees Baldanders as truly monstrous, not a slow fool; recognition revises every earlier scene with the giant. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.61-cotc149",
+      "line_number": 61,
+      "target_phrase": "fleeing the gardens",
+      "annotation_text": "Severian insists he did not flee from fear; protestation invites doubt, narrator managing his courage for posterity. Rereading is Wolfe's intended method: details planted casually return transformed, and the narrator's first account rarely survives them unchanged. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "025.76-cotc150",
+      "line_number": 76,
+      "target_phrase": "corridors to Nessus",
+      "annotation_text": "Passages may link House Absolute and Nessus; geography in Wolfe is folded by ancient engineering, distance a function of hidden doors. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

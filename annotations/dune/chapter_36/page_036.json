@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 36,
+  "page_number": 36,
+  "unit_title": "Book II · Chapter 14 — Sietch Tabr",
+  "annotations": [
+    {
+      "id": "036.01-dune211",
+      "line_number": 1,
+      "target_phrase": "journey to Sietch Tabr",
+      "annotation_text": "The Fremen travel to Sietch Tabr and learn Kynes is dead; leadership passes by circumstance toward Stilgar, Jessica, and the boy from the prophecy. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.19-dune212",
+      "line_number": 19,
+      "target_phrase": "Harah and her sons",
+      "annotation_text": "Paul assumes responsibility for Jamis's partner Harah and her sons, obligation created by the duel; Fremen law makes killing a form of adoption. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.37-dune213",
+      "line_number": 37,
+      "target_phrase": "sietch domestic systems",
+      "annotation_text": "Harah shows Paul the sietch's hidden cultivation and water systems, a city inside rock that offworld maps insist does not exist. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.55-dune214",
+      "line_number": 55,
+      "target_phrase": "community must move",
+      "annotation_text": "The sietch prepares to relocate against Sardaukar investigation, Fremen security as perpetual motion; even their cities are caravans in waiting. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.73-dune215",
+      "line_number": 73,
+      "target_phrase": "Paul learns the sietch",
+      "annotation_text": "Paul's education shifts from survival to belonging, customs of food, water, and obligation replacing the ducal curriculum Caladan gave him. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.91-dune216",
+      "line_number": 91,
+      "target_phrase": "Kynes's death absorbed",
+      "annotation_text": "The Fremen absorb Liet's death into expectation of Muad'Dib; a scientist's passing becomes a prophet's vacancy, exactly as his father warned. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

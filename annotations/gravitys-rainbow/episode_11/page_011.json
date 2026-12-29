@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "gravitys-rainbow",
+  "episode": 11,
+  "part": 1,
+  "page_number": 11,
+  "annotations": [
+    {
+      "id": "011.01-gr061",
+      "line_number": 1,
+      "target_phrase": "Scorpia Mossmoon",
+      "annotation_text": "Scorpia Mossmoon: Pirate's encounter may be with Scorpia, with fantasy, or with himself alone. Pynchon refuses to separate appetite from the systems that train, watch and spend it. Against the backdrop of fantasy, chemistry and uncertainty, the gloss should be read with the episode's other anchors. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-gr062",
+      "line_number": 19,
+      "target_phrase": "Kryptosam",
+      "annotation_text": "Kryptosam: Jamf's compound opens the episode, linking erotic uncertainty to chemical research. Read technically, the V-2 is a ballistic missile whose supersonic descent inverted warning and impact; read symbolically, it becomes the novel's rainbow, an arc joining engineering to sacrifice. Set against fantasy, chemistry and uncertainty, the moment gathers threads the reader has been carrying across episodes.",
+      "categories": [
+        "rocket-and-v2"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-gr063",
+      "line_number": 37,
+      "target_phrase": "Pirate's gift again",
+      "annotation_text": "Pirate's gift again: living another's fantasy erodes the boundary between empathy and occupation. The occult material is treated neither as fraud nor as proof, but as another institution with its own professionals. Within fantasy, chemistry and uncertainty, it also forwards the search for the Schwarzgerät and Rocket 00000.",
+      "categories": [
+        "occult-and-tarot"
+      ],
+      "sources": [
+        "Bell, Gravity's Rainbow guide, people.math.harvard.edu/~ctm/links/culture/rainbow.bell.html",
+        "Wikipedia, Gravity's Rainbow (structure, parts, themes)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-gr064",
+      "line_number": 55,
+      "target_phrase": "Mossmoon circle",
+      "annotation_text": "Mossmoon circle: the Mossmoons represent polished power moving comfortably through wartime London. Paranoia in this episode is less a symptom than a method, and the question is whose method it serves. In the movement of fantasy, chemistry and uncertainty, small details are made to bear the novel's largest questions.",
+      "categories": [
+        "paranoia-and-control"
+      ],
+      "sources": [
+        "Course Hero, Gravity's Rainbow plot summary",
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-gr065",
+      "line_number": 73,
+      "target_phrase": "uncertain lovemaking",
+      "annotation_text": "Uncertain lovemaking: the narration refuses to certify what happened, a model for the novel's evidence. Entropy names both a physical law and a narrative one: orders decay, messages degrade, and selves scatter toward equilibrium. Against the backdrop of fantasy, chemistry and uncertainty, the gloss should be read with the episode's other anchors.",
+      "categories": [
+        "entropy-and-thermodynamics"
+      ],
+      "sources": [
+        "Pynchon Wiki, Gravity's Rainbow page-by-page annotations (via slice research)",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-gr066",
+      "line_number": 91,
+      "target_phrase": "chemistry of desire",
+      "annotation_text": "Chemistry of desire: molecules and fantasies both promise control over other people's interiors. The body in this episode is evidence, instrument and casualty at once, never simply private. Set against fantasy, chemistry and uncertainty, the moment gathers threads the reader has been carrying across episodes. Readers should track how this thread reappears, altered, in later episodes.",
+      "categories": [
+        "sex-and-death"
+      ],
+      "sources": [
+        "McHoul, Gravity's Rainbow summary (G.R.A.M.S.), russillosm.com/grsummary.html",
+        "Weisenburger, A Gravity's Rainbow Companion (2nd ed. 2006), companion description via slice research"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ]
+}

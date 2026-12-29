@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 48,
+  "page_number": 48,
+  "unit_title": "Book III · Chapter 11 — Paul takes the throne",
+  "annotations": [
+    {
+      "id": "048.01-dune283",
+      "line_number": 1,
+      "target_phrase": "defeated court received",
+      "annotation_text": "Paul receives the Imperial court as victor, protocol inverted: the fugitive duke's son now grants audience to an emperor. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "048.19-dune284",
+      "line_number": 19,
+      "target_phrase": "Hawat's last choice",
+      "annotation_text": "Hawat, promised antidote only if he kills Paul, is offered Paul's life instead and turns the needle on himself; the Mentat's loyalty outlasts his poison. Every technology here creates the tactic that defeats it. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "048.37-dune285",
+      "line_number": 37,
+      "target_phrase": "Guild subordinated",
+      "annotation_text": "Paul threatens the spice and the Guild obeys, transport monopoly bowing to the man who can end its fuel; economics crowns him before law does. Spice dependence makes every institution a hostage of one desert. Whoever can interrupt melange can command emperors without an army.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "048.55-dune286",
+      "line_number": 55,
+      "target_phrase": "Feyd invokes kanly",
+      "annotation_text": "Feyd invokes kanly and duels Paul with a hidden poison weapon, the feud's legal form containing its final, personal violence. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "048.73-dune287",
+      "line_number": 73,
+      "target_phrase": "marriage to Irulan",
+      "annotation_text": "Count Fenring refuses Shaddam's order to assassinate Paul, and with no leverage left the Emperor accepts Paul's marriage to Irulan and surrender of the throne; the historian becomes the legitimising wife. Irulan writes after the fact, so each epigraph legitimises what the chapter has not yet done.",
+      "categories": [
+        "epigraphs-irulan-histories"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "048.91-dune288",
+      "line_number": 91,
+      "target_phrase": "Chani assured",
+      "annotation_text": "Jessica tells Chani history will remember women like them as the true wives, consolation and prophecy: legal marriage gets the name, love keeps the record. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    }
+  ],
+  "book": "Book III · The Prophet"
+}

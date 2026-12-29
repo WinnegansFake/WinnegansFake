@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 25,
+  "page_number": 25,
+  "unit_title": "Book II · Chapter 3 — Duncan and Kynes rescue",
+  "annotations": [
+    {
+      "id": "025.01-dune145",
+      "line_number": 1,
+      "target_phrase": "Duncan rescues",
+      "annotation_text": "Duncan and Kynes rescue Paul and Jessica with Fremen help, loyalty arriving through the desert network Leto built and died before using. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.19-dune146",
+      "line_number": 19,
+      "target_phrase": "shield as trap",
+      "annotation_text": "Duncan leaves an active shield where Harkonnen lasguns will strike it, the resulting explosion weaponising a safety device; Herbert's technology always cuts both ways. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.37-dune147",
+      "line_number": 37,
+      "target_phrase": "ecological station",
+      "annotation_text": "The hidden station reveals Fremen terraforming infrastructure, water and plants husbanded underground toward a green Arrakis generations away. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.55-dune148",
+      "line_number": 55,
+      "target_phrase": "Paul bargains with Kynes",
+      "annotation_text": "Paul offers Kynes a restored Atreides alliance and considers exposing Sardaukar to the Landsraad, politics conducted in a cave with a planetologist king. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.73-dune149",
+      "line_number": 73,
+      "target_phrase": "Duncan dies holding the door",
+      "annotation_text": "Duncan dies fighting Sardaukar to buy the escape, the swordmaster's loyalty completed in the act his whole character promised. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "025.91-dune150",
+      "line_number": 91,
+      "target_phrase": "storm flight",
+      "annotation_text": "Kynes sends Paul and Jessica into a coriolis storm no pilot should survive; Paul's skill and Bene Gesserit control turn weather into an escape route. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

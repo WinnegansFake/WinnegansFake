@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 38,
+  "page_number": 38,
+  "unit_title": "Book III · Chapter 1 — Feyd's assassination attempt",
+  "annotations": [
+    {
+      "id": "038.01-dune223",
+      "line_number": 1,
+      "target_phrase": "Count Fenring: A Profile",
+      "annotation_text": "Irulan's profile of Count Fenring opens the final book, the historian directing attention to the Emperor's friend, a failed Kwisatz Haderach who will matter at the end. Irulan writes after the fact, so each epigraph legitimises what the chapter has not yet done.",
+      "categories": [
+        "epigraphs-irulan-histories"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.19-dune224",
+      "line_number": 19,
+      "target_phrase": "Feyd tries to kill the Baron",
+      "annotation_text": "Nearly two years on, Feyd's assassination attempt through a slave boy is detected; Harkonnen succession proceeds by attempted murder as a form of correspondence. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.37-dune225",
+      "line_number": 37,
+      "target_phrase": "Baron's punishment",
+      "annotation_text": "The Baron forces Feyd to murder the women of the pleasure wing, discipline as atrocity, teaching the heir that appetite is a handle others can grip. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.55-dune226",
+      "line_number": 55,
+      "target_phrase": "bargain between monsters",
+      "annotation_text": "Baron and Feyd agree to stop trying to kill each other until power transfers, mutual need dressed as settlement; neither believes, both benefit. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.73-dune227",
+      "line_number": 73,
+      "target_phrase": "Hawat warns the Baron",
+      "annotation_text": "Hawat's warning saves the Baron, the poisoned Mentat's service indistinguishable from loyalty, which is the poison's design and his tragedy. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.91-dune228",
+      "line_number": 91,
+      "target_phrase": "two years of Rabban",
+      "annotation_text": "Rabban's two years of squeezing Arrakis have enriched Harkonnens and radicalised Fremen; extraction policy is manufacturing the revolt it fears. Whoever can interrupt melange can command emperors without an army. Spice dependence makes every institution a hostage of one desert.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    }
+  ],
+  "book": "Book III · The Prophet"
+}

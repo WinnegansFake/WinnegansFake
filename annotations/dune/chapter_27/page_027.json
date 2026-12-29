@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 27,
+  "page_number": 27,
+  "unit_title": "Book II · Chapter 5 — Sandslide and the buried pack",
+  "annotations": [
+    {
+      "id": "027.01-dune157",
+      "line_number": 1,
+      "target_phrase": "worm takes the thopter",
+      "annotation_text": "Paul lands the damaged ornithopter and races Jessica to rock before a worm consumes it, desert timing measured in heartbeats and sand ripples. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.19-dune158",
+      "line_number": 19,
+      "target_phrase": "sandslide traps Jessica",
+      "annotation_text": "A sandslide traps Jessica and buries their survival pack, the desert attacking through its own substance rather than any creature. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.37-dune159",
+      "line_number": 37,
+      "target_phrase": "spice and water improvisation",
+      "annotation_text": "Paul stabilises sand with spice, water, and the paracompass, improvising chemistry from cargo; melange here is tool before it is sacrament. Whoever can interrupt melange can command emperors without an army. Spice dependence makes every institution a hostage of one desert.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.55-dune160",
+      "line_number": 55,
+      "target_phrase": "paracompass",
+      "annotation_text": "A paracompass, useless near Arrakis's magnetic anomalies, becomes a chemical reagent in Paul's hands; Herbert loves instruments repurposed by knowledge. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.73-dune161",
+      "line_number": 73,
+      "target_phrase": "training continues",
+      "annotation_text": "In the stilltent Jessica insists Paul's training continue, mother and teacher refusing to let catastrophe excuse curriculum, even as he outgrows her. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer. The sisterhood plans in generations and pays in individual lives.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.91-dune162",
+      "line_number": 91,
+      "target_phrase": "abilities beyond hers",
+      "annotation_text": "Jessica recognises Paul's emerging powers exceed Bene Gesserit training; the order's product has left the order's map, which is what she both wanted and fears. The sisterhood plans in generations and pays in individual lives. Bene Gesserit power prefers counsel and marriage to armies, and lasts longer.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ],
+  "book": "Book II · Muad'Dib"
+}

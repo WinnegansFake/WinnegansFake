@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune",
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Book I · Chapter 18 — Yueh betrays Leto",
+  "annotations": [
+    {
+      "id": "018.01-dune103",
+      "line_number": 1,
+      "target_phrase": "Leto's regret",
+      "annotation_text": "Leto decides he should have trusted Jessica openly, arriving at the truth hours before the trap closes; Herbert times remorse to be useless and therefore honest. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)",
+        "Wikipedia, Dune (novel) and glossary of Dune terminology"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.19-dune104",
+      "line_number": 19,
+      "target_phrase": "Tuek and Mapes dead",
+      "annotation_text": "Leto finds Tuek murdered and Mapes dying, the smuggler and the housekeeper paying first for the night's work; the Fremen warning dies with her. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)",
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.37-dune105",
+      "line_number": 37,
+      "target_phrase": "paralytic dart",
+      "annotation_text": "Yueh shoots Leto with a paralytic dart and reveals himself, the trusted physician's hand performing the betrayal his conditioning was built to prevent. Banned thinking machines left trained minds and constrained weapons in their place. Every technology here creates the tactic that defeats it.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)",
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.55-dune106",
+      "line_number": 55,
+      "target_phrase": "poison tooth",
+      "annotation_text": "Yueh replaces Leto's tooth with a poison capsule to kill the Baron when bitten, revenge engineered into the Duke's own mouth. Every technology here creates the tactic that defeats it. Banned thinking machines left trained minds and constrained weapons in their place.",
+      "categories": [
+        "mentats-weapons-technology"
+      ],
+      "sources": [
+        "Wikipedia, Dune (novel) and glossary of Dune terminology",
+        "Miscellany of Fiction, Dune book-by-book chapter summary (miscellanyoffiction.com/summaries/dune/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.73-dune107",
+      "line_number": 73,
+      "target_phrase": "Yueh's bargain explained",
+      "annotation_text": "Yueh will save Paul and Jessica as his price for destroying Leto, a traitor's ledger in which two lives balance a house, or try to. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath. Every courtesy at court is a move in a game whose board is a planet.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "GradeSaver, Dune study guide (gradesaver.com/dune/study-guide)",
+        "CliffsNotes, Dune summary, Book/chapter grid (cliffsnotes.com/literature/dune/summary)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.91-dune108",
+      "line_number": 91,
+      "target_phrase": "attack on Arrakeen",
+      "annotation_text": "Harkonnen and disguised Sardaukar forces overwhelm the Atreides; the trap the whole book has described finally springs, and foreknowledge saves almost no one. Every courtesy at court is a move in a game whose board is a planet. Feudal forms contain industrial stakes: honour language, spice arithmetic underneath.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "Slice B research notes, Dune section (winnegansfake-allbooks/slice-b-sf.md)",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    }
+  ],
+  "book": "Book I · Dune"
+}
