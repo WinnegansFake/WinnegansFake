@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 128,
+  "page_number": 128,
+  "title": "Line 1000 — The missing line: Kinbote's last note",
+  "canto": 4,
+  "poem_line": "1000",
+  "annotations": [
+    {
+      "id": "128.1000-pf01",
+      "line_number": 1000,
+      "target_phrase": "line one thousand",
+      "annotation_text": "Kinbote asserts the missing line would repeat the first, waxwing slain, symmetry completed. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 1000.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "128.1000-pf02",
+      "line_number": 1000,
+      "target_phrase": "murder recounted",
+      "annotation_text": "He tells the shooting, hiding the poem before calling help, priorities damningly clear. The cross-references around line 1000 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "128.1000-pf03",
+      "line_number": 1000,
+      "target_phrase": "Jack Grey named",
+      "annotation_text": "The killer gives his name as Jack Grey, escaped lunatic, collapsing the Gradus romance. What looks like a digression from line 1000 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "nabokovian-wordplay",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "128.1000-pf04",
+      "line_number": 1000,
+      "target_phrase": "Sybil's signature",
+      "annotation_text": "The widow signs editing rights to Kinbote, believing he tried to save her husband. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 1000 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "128.1000-pf05",
+      "line_number": 1000,
+      "target_phrase": "sewn in clothes",
+      "annotation_text": "He sews the manuscript into his garments, plated with poetry, armour of another man's song. Placed against line 1000, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "128.1000-pf06",
+      "line_number": 1000,
+      "target_phrase": "future Gradus",
+      "annotation_text": "Somewhere a better assassin is setting out, Kinbote's paranoia outliving the book's last page. For readers tracking line 1000, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 80,
+  "page_number": 80,
+  "title": "Line 609-614 — The exile in a chance inn",
+  "canto": 3,
+  "poem_line": "609-614",
+  "annotations": [
+    {
+      "id": "080.609-pf01",
+      "line_number": 609,
+      "target_phrase": "chance inn",
+      "annotation_text": "The draft's exile dying in a motel room uncannily describes Kinbote writing commentary in Cedarn. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 609-614.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "080.609-pf02",
+      "line_number": 609,
+      "target_phrase": "draft variant",
+      "annotation_text": "Shade's cancelled lines fit Kinbote better than Shade, the strongest apparent evidence for his reading. The cross-references around line 609-614 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "080.609-pf03",
+      "line_number": 609,
+      "target_phrase": "Cedarn cabin",
+      "annotation_text": "Kinbote's rented cabin, with campers mistaken for a fairground, is exile reduced to tourist accommodation. What looks like a digression from line 609-614 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "080.609-pf04",
+      "line_number": 609,
+      "target_phrase": "coloured light",
+      "annotation_text": "Stripes through blinds turn a cheap room into a prison of light, Nabokov's visual signature. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 609-614 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "botany-and-nature",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "080.609-pf05",
+      "line_number": 609,
+      "target_phrase": "America humid night",
+      "annotation_text": "The adopted country remains foreign to Kinbote, its climate and customs a constant low-grade humiliation. Placed against line 609-614, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "080.609-pf06",
+      "line_number": 609,
+      "target_phrase": "life ebbing",
+      "annotation_text": "The variant's dying exile mirrors both Shade's approaching death and Kinbote's slow self-erasure. For readers tracking line 609-614, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 15,
+  "page_number": 15,
+  "annotations": [
+    {
+      "id": "015.13-pa01",
+      "line_number": 13,
+      "target_phrase": "As through the pure and tranquil evening air",
+      "annotation_text": "A light darts down the cross's right arm like fire behind alabaster, and Dante compares it to a falling star that seems to change place. Even in Mars, souls move with meteoric grace toward those they love. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "015.25-pa02",
+      "line_number": 25,
+      "target_phrase": "Thus piteous did Anchises’ shade reach forward",
+      "annotation_text": "Cacciaguida, Dante's great-great-grandfather, descends the cross like a shooting star to greet his descendant. Family, crusade and Florence's history converge in the poem's most personal encounter after Beatrice. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.34"
+      ]
+    },
+    {
+      "id": "015.28-pa03",
+      "line_number": 28,
+      "target_phrase": "O sanguis meus, O superinfusa",
+      "annotation_text": "Cacciaguida first speaks Latin, then condescends to Dante's tongue, as a father to a child. Language itself marks the generations; Dante's vernacular project is blessed by the ancestor who speaks the old tongue. The vernacular, once thought fit only for love songs, is here stretched to carry theology, politics and the whole cosmos.",
+      "categories": [
+        "vernacular-poetics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.142"
+      ]
+    },
+    {
+      "id": "015.97-pa04",
+      "line_number": 97,
+      "target_phrase": "Florence, within the ancient boundary",
+      "annotation_text": "Cacciaguida recalls a sober, modest Florence within its ancient walls, women unadorned, houses small, citizens content. The nostalgic portrait indicts Dante's luxurious, factional city by contrast with its disciplined past. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.85"
+      ]
+    },
+    {
+      "id": "015.103-pa05",
+      "line_number": 103,
+      "target_phrase": "Not yet the daughter at her birth struck fear",
+      "annotation_text": "In old Florence daughters' births did not frighten fathers with dowry costs, and no houses stood empty of families. Cacciaguida's social history measures decline in domestic detail, not only in battles and parties. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.61"
+      ]
+    },
+    {
+      "id": "015.139-pa06",
+      "line_number": 139,
+      "target_phrase": "I followed afterward the Emperor Conrad",
+      "annotation_text": "Cacciaguida died on crusade under Emperor Conrad, fighting for the faith in the Holy Land. His martyrdom places Dante's ancestry inside sacred history; the poet's blood, like his verse, is enlisted for Christendom. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.106"
+      ]
+    }
+  ]
+}

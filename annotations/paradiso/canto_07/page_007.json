@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-pa01",
+      "line_number": 1,
+      "target_phrase": "Osanna sanctus Deus Sabaoth",
+      "annotation_text": "The Mercury souls sing 'Hosanna, holy God of hosts' and vanish like sparks, leaving Dante with a theological doubt. Heaven's music punctuates doctrine; each sphere's lesson ends in liturgy before the next begins. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.65"
+      ]
+    },
+    {
+      "id": "007.10-pa02",
+      "line_number": 10,
+      "target_phrase": "Doubting was I, and saying, “Tell her, tell her",
+      "annotation_text": "Dante hesitates to ask how a just vengeance could be justly avenged, fearing to trouble Beatrice. She reads the unspoken question; in heaven, reverence and inquiry are not enemies but partners. The guide's authority is real but limited, and knowing that limit is part of what the guide is there to teach.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.44"
+      ]
+    },
+    {
+      "id": "007.25-pa03",
+      "line_number": 25,
+      "target_phrase": "By not enduring on the power that wills",
+      "annotation_text": "Beatrice explains why God redeemed mankind through the Incarnation and Cross rather than simple pardon: justice and mercy both had to be satisfied. Dante's soteriology is Anselmian, dramatised as a dialogue of fittingness. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.94"
+      ]
+    },
+    {
+      "id": "007.30-pa04",
+      "line_number": 30,
+      "target_phrase": "Till to descend it pleased the Word of God",
+      "annotation_text": "Human nature, united to its Maker in Christ, was raised as never before; the Cross was just punishment of that nature and unjust violence against the Person. Beatrice holds the paradox steadily for Dante's questioning mind. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.91"
+      ]
+    },
+    {
+      "id": "007.133-pa05",
+      "line_number": 133,
+      "target_phrase": "But all the elements which thou hast named",
+      "annotation_text": "Angels, heavens and prime matter were created directly, Beatrice teaches, while other things arise through secondary causes. The cosmology underwrites the ascent: Dante climbs through created order toward its uncreated source. Dante's astronomy is exact by his century's lights, and he expects the reader to follow the spheres as real places.",
+      "categories": [
+        "celestial-spheres",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.121"
+      ]
+    },
+    {
+      "id": "007.145-pa06",
+      "line_number": 145,
+      "target_phrase": "And thou from this mayst argue furthermore",
+      "annotation_text": "The elements and mixed bodies perish, Beatrice says, but human flesh, directly created by God, will rise. Dante's heaven is not escape from the body; the resurrection completes the person, as the blessed themselves long for it. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.82"
+      ]
+    }
+  ]
+}

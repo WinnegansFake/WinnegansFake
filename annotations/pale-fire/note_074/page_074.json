@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 74,
+  "page_number": 74,
+  "title": "Line 557-558 — Peripheral debris",
+  "canto": 3,
+  "poem_line": "557-558",
+  "annotations": [
+    {
+      "id": "074.557-pf01",
+      "line_number": 557,
+      "target_phrase": "peripheral debris",
+      "annotation_text": "The institute borrows fragments of other faiths, a collage Shade finds both comic and faintly touching. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 557-558.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "074.557-pf02",
+      "line_number": 557,
+      "target_phrase": "borrowed doctrines",
+      "annotation_text": "Syncretism here is desperation dressed as system, humanity shopping among eternities. The cross-references around line 557-558 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "074.557-pf03",
+      "line_number": 557,
+      "target_phrase": "Shade's scepticism",
+      "annotation_text": "Shade lists afterlife theories to test them, and each collapses into metaphor or wish. What looks like a digression from line 557-558 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "074.557-pf04",
+      "line_number": 557,
+      "target_phrase": "Kinbote's gloss",
+      "annotation_text": "Kinbote adds little understanding, preferring autobiography, so the poem's argument must be recovered against him. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 557-558 reveals the commentator more clearly than it reveals the poem itself.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "074.557-pf05",
+      "line_number": 557,
+      "target_phrase": "pattern hunger",
+      "annotation_text": "Debris at the periphery hints at Shade's later theme: meaning may hide in margins and coincidences. Placed against line 557-558, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "chess-and-games",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "074.557-pf06",
+      "line_number": 557,
+      "target_phrase": "canto structure",
+      "annotation_text": "Canto Three moves from institutions to personal experience, narrowing from public systems to one man's faint. For readers tracking line 557-558, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "chess-and-games"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

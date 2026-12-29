@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.43-pa01",
+      "line_number": 43,
+      "target_phrase": "When, glorious and sanctified, our flesh",
+      "annotation_text": "Solomon explains the blessed will shine brighter when reunited with their bodies, and their joy in seeing God will increase. Heaven is not complete without the flesh; Dante's souls await resurrection as fulfilment, not release. Behind the local question stands the poem's whole architecture, in which intellect and love are finally one activity.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.81"
+      ]
+    },
+    {
+      "id": "014.73-pa02",
+      "line_number": 73,
+      "target_phrase": "It seemed to me that new subsistences",
+      "annotation_text": "A third crown appears beyond the two, so bright Dante's eyes cannot follow, and Beatrice smiles him upward. The Sun's lesson ends in excess of light; each heaven's capacity is outgrown in turn. What shines here does so by participation; every lesser light confesses a greater source beyond itself.",
+      "categories": [
+        "light-and-glory",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.88"
+      ]
+    },
+    {
+      "id": "014.79-pa03",
+      "line_number": 79,
+      "target_phrase": "But Beatrice so beautiful and smiling",
+      "annotation_text": "Beatrice's smile, had it been fully shown, would have overwhelmed Dante, so she restrains it. Her measured radiance is pastoral care; the guide rations glory to what the pilgrim can survive. The guide's authority is real but limited, and knowing that limit is part of what the guide is there to teach.",
+      "categories": [
+        "virgil-and-guidance",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.123"
+      ]
+    },
+    {
+      "id": "014.86-pa04",
+      "line_number": 86,
+      "target_phrase": "By the enkindled smiling of the star",
+      "annotation_text": "They rise to Mars, fifth heaven, where martyrs and crusaders form a cross of lights, red as the planet's ruddy glow. The heaven of warriors is arranged as the instrument of Christ's death, redefining victory. The heavens are a pedagogy for embodied sight; the blessed themselves dwell beyond them in the Empyrean.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.16"
+      ]
+    },
+    {
+      "id": "014.97-pa05",
+      "line_number": 97,
+      "target_phrase": "Even as distinct with less and greater lights",
+      "annotation_text": "The souls move along the cross's arms like sparks in alabaster, singing a hymn Dante cannot grasp. Military glory is cruciform here; those who died for the faith shine in the shape of their Lord's defeat. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.82"
+      ]
+    },
+    {
+      "id": "014.118-pa06",
+      "line_number": 118,
+      "target_phrase": "And as a lute and harp, accordant strung",
+      "annotation_text": "Dante catches only 'Arise' and 'Conquer' from the cross's hymn, the rest beyond his hearing. Paradiso's ineffability is honest: he reports fragments, not a transcript, and the fragments suffice. Other poets populate Dante's afterlife because poetry, for him, is a way of knowing and not merely of ornamenting.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.133"
+      ]
+    }
+  ]
+}

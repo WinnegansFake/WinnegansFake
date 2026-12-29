@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 12,
+  "page_number": 12,
+  "annotations": [
+    {
+      "id": "012.13-pa01",
+      "line_number": 13,
+      "target_phrase": "(The one without born of the one within",
+      "annotation_text": "A second crown of lights wheels around the first, counter-rotating like double rainbows. The Sun's heaven keeps expanding; wisdom is not a single school but concentric choirs in perfect counterpoint. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.79"
+      ]
+    },
+    {
+      "id": "012.28-pa02",
+      "line_number": 28,
+      "target_phrase": "Out of the heart of one of the new lights",
+      "annotation_text": "Bonaventure, a Franciscan, praises Saint Dominic, returning Thomas's courtesy across the orders. The paired eulogies model heaven's charity: rivals on earth become each other's heralds in glory. The meeting is brief, as all meetings here are, but Dante carries the name away with him, and carrying names is part of his task.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.16"
+      ]
+    },
+    {
+      "id": "012.55-pa03",
+      "line_number": 55,
+      "target_phrase": "Therein was born the amorous paramour",
+      "annotation_text": "Dominic, named for the Lord, was a champion of faith who begged leave to fight heresy rather than hold office. Dante's Dominic is a warrior for doctrine, his learning wielded like a sword in the Church's garden. Personal history matters in this poem because salvation is personal; no soul is an allegory only, however much it signifies.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.25"
+      ]
+    },
+    {
+      "id": "012.106-pa04",
+      "line_number": 106,
+      "target_phrase": "If such the one wheel of the Biga was",
+      "annotation_text": "Francis and Dominic are the two wheels of the Church's chariot, turning together to keep it on course. The image answers Purgatorio's battered chariot: rightly led, the Church moves as one vehicle. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.121"
+      ]
+    },
+    {
+      "id": "012.112-pa05",
+      "line_number": 112,
+      "target_phrase": "But still the orbit, which the highest part",
+      "annotation_text": "Bonaventure laments his Franciscans, whose cord now girds men who split the order into lax and strict. As Thomas blamed Dominicans, Bonaventure blames his own; Dante's reforming anger spares neither founder's sons. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.110"
+      ]
+    },
+    {
+      "id": "012.140-pa06",
+      "line_number": 140,
+      "target_phrase": "Shines the Calabrian Abbot Joachim",
+      "annotation_text": "Joachim of Fiore, the Calabrian abbot of prophetic spirit, shines in the second crown. Dante honours the controversial prophet of a coming age of the Spirit, whose ideas haunted Franciscan radicals. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.115"
+      ]
+    }
+  ]
+}

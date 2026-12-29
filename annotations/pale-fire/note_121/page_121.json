@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 121,
+  "page_number": 121,
+  "title": "Line 949 — And all the time: Gradus arrives",
+  "canto": 4,
+  "poem_line": "949",
+  "annotations": [
+    {
+      "id": "121.949-pf01",
+      "line_number": 949,
+      "target_phrase": "Gradus in New York",
+      "annotation_text": "The assassin lands in a thunderstorm, eats, sleeps and flies on to New Wye. For readers tracking line 949, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "121.949-pf02",
+      "line_number": 949,
+      "target_phrase": "hotel and sandwich",
+      "annotation_text": "Banal travel details make Gradus real, evil with indigestion and luggage. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 949. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "121.949-pf03",
+      "line_number": 949,
+      "target_phrase": "library search",
+      "annotation_text": "He hunts Charles in the library and gets a ride from Professor Emerald to Kinbote's house. The cross-references around line 949 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "121.949-pf04",
+      "line_number": 949,
+      "target_phrase": "Jack Grey",
+      "annotation_text": "The killer's other name waits in the final note, identity doubling to the end. What looks like a digression from line 949 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "nabokovian-wordplay",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "121.949-pf05",
+      "line_number": 949,
+      "target_phrase": "synchronised clocks",
+      "annotation_text": "Kinbote merges poet and thug in one time zone, his plot's masterstroke. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 949 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "121.949-pf06",
+      "line_number": 949,
+      "target_phrase": "interview claim",
+      "annotation_text": "Kinbote claims jailhouse interviews supplied these details, provenance as dubious as everything. Placed against line 949, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 102,
+  "page_number": 102,
+  "title": "Line 803 — A misprint: mountain, fountain",
+  "canto": 3,
+  "poem_line": "803",
+  "annotations": [
+    {
+      "id": "102.803-pf01",
+      "line_number": 803,
+      "target_phrase": "fountain misprint",
+      "annotation_text": "Shade's white fountain matched a dying woman's vision until her mountain proved a misprint. Placed against line 803, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "death-and-afterlife",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "102.803-pf02",
+      "line_number": 803,
+      "target_phrase": "one letter",
+      "annotation_text": "A single letter destroys the proof of afterlife, typography as metaphysical catastrophe. For readers tracking line 803, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "102.803-pf03",
+      "line_number": 803,
+      "target_phrase": "translation trouble",
+      "annotation_text": "Other languages cannot swap mountain and fountain so neatly, the miracle untranslatable. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 803. That doubleness is exactly the point here.",
+      "categories": [
+        "nabokovian-wordplay",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "102.803-pf04",
+      "line_number": 803,
+      "target_phrase": "crown and crow",
+      "annotation_text": "Kinbote recalls Russian misprints turning crown to crow to cow, coincidence he cannot resist. The cross-references around line 803 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "102.803-pf05",
+      "line_number": 803,
+      "target_phrase": "korona vorona",
+      "annotation_text": "The Russian wordplay betrays Botkin beneath Kinbote, his native language surfacing. What looks like a digression from line 803 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "chess-and-games"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "102.803-pf06",
+      "line_number": 803,
+      "target_phrase": "meaning from error",
+      "annotation_text": "Shade concludes meaning must be made, not found, the poem's hard-won consolation. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 803 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.14-pa01",
+      "line_number": 14,
+      "target_phrase": "that a pearl on forehead white",
+      "annotation_text": "The spirits seem pearls on a white forehead, faint against the Moon's brightness. Dante's similes strain for visibility itself; in heaven, seeing is the central act and the central difficulty. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.145"
+      ]
+    },
+    {
+      "id": "003.34-pa02",
+      "line_number": 34,
+      "target_phrase": "And I unto the shade that seemed most wishful",
+      "annotation_text": "Piccarda Donati, Dante's kinswoman, was dragged from her convent and forced into marriage, yet she shines in the Moon. Her story asks whether violence can diminish a vow, and her serenity answers before doctrine does. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.37"
+      ]
+    },
+    {
+      "id": "003.64-pa03",
+      "line_number": 64,
+      "target_phrase": "But tell me, ye who in this place are happy",
+      "annotation_text": "Piccarda explains charity makes the blessed desire only what they have, so no soul here thirsts for a higher place. Envy, purged on the second terrace, is structurally impossible in heaven's economy of love. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.121"
+      ]
+    },
+    {
+      "id": "003.85-pa04",
+      "line_number": 85,
+      "target_phrase": "And his will is our peace",
+      "annotation_text": "Piccarda's 'in His will is our peace' is Paradiso's most quoted sentence. The blessed do not envy higher spheres because charity aligns each will with God's; contentment, not rank, defines heaven's happiness. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.79"
+      ]
+    },
+    {
+      "id": "003.118-pa05",
+      "line_number": 118,
+      "target_phrase": "Of great Costanza this is the effulgence",
+      "annotation_text": "Empress Constance, mother of Frederick II, was likewise taken from a convent and married for dynastic ends. Dante pairs a Florentine nun with an empress: forced vows cross every estate, and heaven judges the heart, not the outcome. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.112"
+      ]
+    },
+    {
+      "id": "003.121-pa06",
+      "line_number": 121,
+      "target_phrase": "Thus unto me she spake, and then began",
+      "annotation_text": "Piccarda vanishes singing 'Ave Maria', sinking like a weight in deep water. The souls' departures are musical and gradual; Dante's interviews end not with dismissal but with song absorbing the speaker. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.139"
+      ]
+    }
+  ]
+}

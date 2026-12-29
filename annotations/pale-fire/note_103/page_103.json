@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 103,
+  "page_number": 103,
+  "title": "Line 810 — A web of sense",
+  "canto": 3,
+  "poem_line": "810",
+  "annotations": [
+    {
+      "id": "103.810-pf01",
+      "line_number": 810,
+      "target_phrase": "Franklin Lane",
+      "annotation_text": "The motel owner lends Kinbote a book of letters whose deathbed thoughts echo Canto Three. For readers tracking line 810, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "103.810-pf02",
+      "line_number": 810,
+      "target_phrase": "Aristotle sought",
+      "annotation_text": "Lane hoped to ask Aristotle in the afterlife, philosophy as unfinished conversation. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 810. That doubleness is exactly the point here.",
+      "categories": [
+        "death-and-afterlife",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "103.810-pf03",
+      "line_number": 810,
+      "target_phrase": "straight line",
+      "annotation_text": "Making life one beautiful straight line is the opposite of Shade's web of coincidences. The cross-references around line 810 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "103.810-pf04",
+      "line_number": 810,
+      "target_phrase": "motel owner",
+      "annotation_text": "The kind owner resembles Shade, raising the possibility Kinbote invents consoling doubles. What looks like a digression from line 810 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "103.810-pf05",
+      "line_number": 810,
+      "target_phrase": "web image",
+      "annotation_text": "A web of sense catches accidents and possibilities, Shade's final model of meaning. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 810 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "doubles-and-mirrors"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "103.810-pf06",
+      "line_number": 810,
+      "target_phrase": "borrowed book",
+      "annotation_text": "Even Kinbote's reading is borrowed, his commentary a web spun from other men's threads. Placed against line 810, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.04-pa01",
+      "line_number": 4,
+      "target_phrase": "Wherefore not only unto her paid honour",
+      "annotation_text": "The ancients worshipped Venus and offered to Cupid and Dione, Dante notes, naming the planet from her. Pagan error is remembered without contempt; the heaven of lovers keeps its classical name in Christian order. Classical antiquity is neither discarded nor worshipped in Dante; it is judged, honoured and set in its place.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.53"
+      ]
+    },
+    {
+      "id": "008.11-pa02",
+      "line_number": 11,
+      "target_phrase": "Took the denomination of the star",
+      "annotation_text": "In Venus, third heaven, lovers who once burned with earthly desire now move as lights in a dance. Dante does not damn love's intensity; rightly ordered, the same fire that ruined Francesca here becomes glory. Altitude in Paradiso is measured by speed, brightness and love together, never by distance alone.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "008.31-pa03",
+      "line_number": 31,
+      "target_phrase": "Then unto us more nearly one approached",
+      "annotation_text": "Charles Martel, the Angevin prince who died young and might have ruled well, greets Dante as a friend from his Florentine visit. Lost political hope is mourned in heaven; Dante's Italy might have been otherwise. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.25"
+      ]
+    },
+    {
+      "id": "008.55-pa04",
+      "line_number": 55,
+      "target_phrase": "Much didst thou love me, and thou hadst good reason",
+      "annotation_text": "Charles's discourse implies the folly of those who believe earthly love's heaven determines character. Astrology inclines, providence orders, free will decides: the three causes are held in balance throughout Paradiso. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.98"
+      ]
+    },
+    {
+      "id": "008.97-pa05",
+      "line_number": 97,
+      "target_phrase": "The Good which all the realm thou art ascending",
+      "annotation_text": "Charles explains why children differ from parents: providence distributes natures for the city's varied offices, and forcing a nature against its bent ruins both person and polity. Vocation, not birth alone, should assign roles. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "celestial-spheres"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.91"
+      ]
+    },
+    {
+      "id": "008.130-pa06",
+      "line_number": 130,
+      "target_phrase": "Thence happens it that Esau differeth",
+      "annotation_text": "Charles Martel notes Esau differed in seed from Jacob, and Romulus sprang from a base father, so nature's gifts are not simply inherited. Providence distributes differing natures within one family, frustrating any theory that birth alone determines worth or office. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.115",
+        "008.118"
+      ]
+    }
+  ]
+}

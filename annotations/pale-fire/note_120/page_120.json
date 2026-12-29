@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 120,
+  "page_number": 120,
+  "title": "Line 949 — And all the time: Shade's last day",
+  "canto": 4,
+  "poem_line": "949",
+  "annotations": [
+    {
+      "id": "120.949-pf01",
+      "line_number": 949,
+      "target_phrase": "final day composing",
+      "annotation_text": "Shade begins the last section on July twenty-first, unaware it is his final day. Placed against line 949, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.949-pf02",
+      "line_number": 949,
+      "target_phrase": "corrected draft",
+      "annotation_text": "The last lines survive as rough draft, erasures Kinbote must interpret and may invent. For readers tracking line 949, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.949-pf03",
+      "line_number": 949,
+      "target_phrase": "wake tomorrow",
+      "annotation_text": "Shade expects to wake on July twenty-second, dramatic irony the reader cannot escape. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 949.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.949-pf04",
+      "line_number": 949,
+      "target_phrase": "butterfly approaching",
+      "annotation_text": "The Vanessa butterfly will attend his death, nature's indifferent witness. The cross-references around line 949 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here. That doubleness is exactly the point here.",
+      "categories": [
+        "botany-and-nature",
+        "death-and-afterlife"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.949-pf05",
+      "line_number": 949,
+      "target_phrase": "cards completed",
+      "annotation_text": "The eighty cards near completion, the poem almost whole as its author becomes fragment. What looks like a digression from line 949 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.949-pf06",
+      "line_number": 949,
+      "target_phrase": "time running",
+      "annotation_text": "All the time, the assassin approaches, Shade's phrase holding both clocks. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 949 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "nabokovian-wordplay"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

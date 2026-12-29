@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-pa01",
+      "line_number": 1,
+      "target_phrase": "O Ye, who in some pretty little boat",
+      "annotation_text": "Dante warns readers in little boats to turn back, following his wake only if they have long hungered for the bread of angels. Paradiso demands preparation; he writes for the few who can follow, not the crowd. Other poets populate Dante's afterlife because poetry, for him, is a way of knowing and not merely of ornamenting.",
+      "categories": [
+        "vernacular-poetics",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.122"
+      ]
+    },
+    {
+      "id": "002.30-pa02",
+      "line_number": 30,
+      "target_phrase": "On God, who unto the first star has brought us",
+      "annotation_text": "Dante enters the Moon, first and slowest heaven, and finds himself inside its substance as light enters water. Matter in heaven does not resist; the physics of glory permits interpenetration earthly bodies cannot imagine. Altitude in Paradiso is measured by speed, brightness and love together, never by distance alone.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.31"
+      ]
+    },
+    {
+      "id": "002.34-pa03",
+      "line_number": 34,
+      "target_phrase": "Into itself did the eternal pearl",
+      "annotation_text": "The Moon's spirits appear as faint faces, like reflections in glass or water, so dim Dante turns thinking them images. In the lowest heaven blessedness shows least; visibility itself is graded by degree of glory. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.112"
+      ]
+    },
+    {
+      "id": "002.49-pa04",
+      "line_number": 49,
+      "target_phrase": "But tell me what the dusky spots may be",
+      "annotation_text": "Dante asks about the moon's dark spots, which folk legend blamed on Cain carrying thorns. Beatrice refutes his optical theory and explains the spots by varying density and the heaven's formative virtue, a lesson in reasoning. Dante climbs through the very order Beatrice described, testing doctrine against experience sphere by sphere.",
+      "categories": [
+        "celestial-spheres",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.46"
+      ]
+    },
+    {
+      "id": "002.97-pa05",
+      "line_number": 97,
+      "target_phrase": "Three mirrors shalt thou take",
+      "annotation_text": "Beatrice proposes an experiment with three mirrors and a candle to test how light behaves. Dante's heaven is not anti-scientific; it corrects his physics by demonstration before revealing the deeper metaphysical cause. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.76"
+      ]
+    },
+    {
+      "id": "002.122-pa06",
+      "line_number": 122,
+      "target_phrase": "As thou perceivest now, from grade to grade",
+      "annotation_text": "Beatrice explains that the spheres proceed from grade to grade, taking virtue from above and acting below, as a hammer's craft proceeds from the artisan. Dante's cosmos is a hierarchy of mediation; nothing in heaven acts alone, and every light is received before it is given.",
+      "categories": [
+        "celestial-spheres",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.57",
+        "002.121"
+      ]
+    }
+  ]
+}

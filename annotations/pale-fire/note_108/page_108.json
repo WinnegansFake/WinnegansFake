@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pale-fire",
+  "note": 108,
+  "page_number": 108,
+  "title": "Line 841-872 — Two methods of composing",
+  "canto": 4,
+  "poem_line": "841-872",
+  "annotations": [
+    {
+      "id": "108.841-pf01",
+      "line_number": 841,
+      "target_phrase": "two methods",
+      "annotation_text": "Shade composes at his desk or while walking, the second risking loss of lines held in memory. Placed against line 841-872, it shows how Kinbote's note both illuminates Shade's design and bends it toward Zembla, leaving readers to separate evidence from longing.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "108.841-pf02",
+      "line_number": 841,
+      "target_phrase": "third method",
+      "annotation_text": "Kinbote adds subconscious inspiration, the mute command, claiming insight into Shade's process. For readers tracking line 841-872, the point is double: Shade's couplet means one thing, Kinbote's gloss another, and Nabokov's novel lives in the gap. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "108.841-pf03",
+      "line_number": 841,
+      "target_phrase": "index cards",
+      "annotation_text": "The poem was written on cards, eighty of them, a mosaic Kinbote will rearrange in commentary. Boyd's reading helps here, provided his Hazel-as-ghost thesis is treated as interpretation rather than settled fact; the safer fact is the tension between poem and commentary at line 841-872.",
+      "categories": [
+        "unreliable-commentary",
+        "shade-and-poem"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "108.841-pf04",
+      "line_number": 841,
+      "target_phrase": "memory burden",
+      "annotation_text": "Carrying metre, rhyme and plan while shaving is Shade's athletic feat of attention. The cross-references around line 841-872 reward rereading, because Nabokov plants each motif early and lets Kinbote's later notes change its colour for attentive readers. That doubleness is exactly the point here.",
+      "categories": [
+        "shade-and-poem",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)",
+        "NovelGuide, 'Pale Fire' summaries (novelguide.com/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "108.841-pf05",
+      "line_number": 841,
+      "target_phrase": "Gradus reminder",
+      "annotation_text": "Kinbote interrupts composition talk with the assassin's progress, plot invading poetics. What looks like a digression from line 841-872 is the novel's method: a small anchor opens onto grief, exile or wordplay, never merely onto neutral information for its own sake. That doubleness is exactly the point here.",
+      "categories": [
+        "kinbote-and-zembla",
+        "unreliable-commentary"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Boyd, Brian, Nabokov's Pale Fire: The Magic of Artistic Discovery (Princeton UP, 1999)",
+        "Nabokov Online Journal, Pale Fire studies (nabokovonline.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "108.841-pf06",
+      "line_number": 841,
+      "target_phrase": "craft honoured",
+      "annotation_text": "This long note accidentally celebrates real work, the labour Kinbote's fantasy parasitises. Shade would likely have resisted this emphasis, which is precisely why it matters; commentary at line 841-872 reveals the commentator more clearly than it reveals the poem itself. That doubleness is exactly the point here.",
+      "categories": [
+        "unreliable-commentary",
+        "kinbote-and-zembla"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Zembla, 'Pale Fire' (zembla.com/wiki/pale-fire-novel/)",
+        "LitCharts, 'Pale Fire' commentary summaries (litcharts.com/lit/pale-fire)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}
