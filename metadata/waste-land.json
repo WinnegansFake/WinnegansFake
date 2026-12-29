@@ -1,0 +1,65 @@
+{
+  "id": "waste-land",
+  "title": "The Waste Land",
+  "author": "T. S. Eliot",
+  "year": 1922,
+  "pagination": {
+    "totalPages": 5,
+    "startPage": 1,
+    "endPage": 5,
+    "citationFormat": "WL {page}.{line}",
+    "note": "section.global-line: page_number = section (1-5), line_number = global poem line (printed lines 1-434), matching Eliot's own note citations."
+  },
+  "copyright": {
+    "status": "Public domain in the US; in copyright in UK/EU/AU until end-2035",
+    "notice": "T. S. Eliot (1922): public domain in the United States (and Canada/New Zealand), but IN COPYRIGHT in the UK, EU and Australia (life+70; Eliot d. 4 Jan 1965) until the end of 2035, entering the public domain there on 1 Jan 2036. Verbatim anchors follow the US public-domain Gutenberg #1321 text; UK/EU/AU readers should treat the text layer as jurisdiction-restricted until 2036. Scholarly annotations distributed under CC BY-SA 4.0.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 112,
+    "verbatim": 112,
+    "anchors": 0,
+    "units": 5,
+    "unitType": "section"
+  },
+  "registers": [
+    "allusion-and-quotation",
+    "myth-and-ritual",
+    "london-and-the-unreal-city",
+    "voices-and-speakers",
+    "water-and-drought",
+    "sex-marriage-and-nerves",
+    "east-and-west",
+    "composition-and-pound"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "I. The Burial of the Dead"
+    },
+    {
+      "unit": 2,
+      "title": "II. A Game of Chess"
+    },
+    {
+      "unit": 3,
+      "title": "III. The Fire Sermon"
+    },
+    {
+      "unit": 4,
+      "title": "IV. Death by Water"
+    },
+    {
+      "unit": 5,
+      "title": "V. What the Thunder Said"
+    }
+  ],
+  "notes": "COPYRIGHT: The Waste Land (1922) is public domain in the United States, and in Canada/New Zealand, but remains IN COPYRIGHT in the UK, EU and Australia (life+70; Eliot d. 4 Jan 1965) until the end of 2035, entering the public domain there on 1 Jan 2036. Verbatim target phrases and any full-text display are therefore a jurisdiction risk for UK/EU/AU readers until 2036; ship with a jurisdiction notice or geo-gate the text layer. Base text Project Gutenberg #1321. section.global-line indexing: page_number=section 1-5, line_number=global poem line counting printed lines 1-434 (section lengths 76/96/139/10/113; Eliot's own notes number to 433 owing to the 1922 book's line-counting error in section V, so citations after that point run one ahead of Eliot's note numbers). Epigraph, dedication and Eliot's Notes are not annotated as poem lines. Annotations seed glosses from Eliot's 52 Notes on The Waste Land, rewritten in the editor's own words and cited as source where used. All target_phrases verbatim in the claimed line of #1321 (embedded line numerals and italics underscores stripped). EPUB sha256 pinned at download 2026-12-28.",
+  "epub": {
+    "filename": "pg1321.epub",
+    "url": "https://www.gutenberg.org/cache/epub/1321/pg1321.epub",
+    "sha256": "1b805389ac80ebf7eb7a5d13afdefb9f5cd5eb01925da4b9170fb5fd845a9628",
+    "size_bytes": 82684,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

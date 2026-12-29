@@ -16,7 +16,7 @@ import {
   AlertCircle,
   Activity,
 } from 'lucide-react';
-import { PageLine } from '@winnegans/core';
+import { PageLine, getWork } from '@winnegans/core';
 
 export interface AcousticPlayerProps {
   pageNumber: number;
@@ -226,16 +226,7 @@ export function AcousticPlayer({
     pageNumber <= 216;
 
   // Format friendly work title
-  const getWorkTitle = (id: string): string => {
-    const clean = id.toLowerCase().replace(/[-_]/g, '');
-    if (clean.includes('finnegan')) return 'Finnegans Wake';
-    if (clean.includes('ulysses')) return 'Ulysses';
-    if (clean.includes('neuromancer') || clean === 'nm') return 'Neuromancer';
-    if (clean.includes('inferno') || clean === 'inf' || clean === 'dante') return "Dante's Inferno";
-    if (clean.includes('countzero') || clean === 'cz') return 'Count Zero';
-    if (clean.includes('monalisaoverdrive') || clean === 'mlo') return 'Mona Lisa Overdrive';
-    return id;
-  };
+  const getWorkTitle = (id: string): string => getWork(id).title;
 
   // Safe voice loader
   const loadVoices = useCallback(() => {

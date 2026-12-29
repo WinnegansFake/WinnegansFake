@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0.0",
+  "work": "waste-land",
+  "section": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.312-wl080",
+      "line_number": 312,
+      "target_phrase": "Phlebas the Phoenician",
+      "annotation_text": "Phlebas, a fortnight dead, forgot the cry of gulls, the deep sea swell, and the profit and loss. The tarot card is fulfilled; the merchant's ledger closes in water, and the poem's shortest section is an epitaph. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, the drowned Phoenician Sailor"
+      ]
+    },
+    {
+      "id": "004.313-wl081",
+      "line_number": 313,
+      "target_phrase": "Forgot the cry of gulls",
+      "annotation_text": "What death erases is listed tenderly — gulls, swell, profit and loss. No pearls for eyes here; the sea-change is forgetting, and the ten lines' calm is the poem's only stillness. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "water-and-drought",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Shakespeare, The Tempest"
+      ]
+    },
+    {
+      "id": "004.315-wl082",
+      "line_number": 315,
+      "target_phrase": "A current under sea",
+      "annotation_text": "A current under sea picked his bones in whispers; rising and falling, he passed the stages of his age and youth entering the whirlpool. The drowned god of the fertility rites is reduced to bones and current — renewal, if it comes, is not his.",
+      "categories": [
+        "water-and-drought",
+        "myth-and-ritual"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Frazer, the drowned god"
+      ]
+    },
+    {
+      "id": "004.319-wl083",
+      "line_number": 319,
+      "target_phrase": "Gentile or Jew",
+      "annotation_text": "The address widens to everyone: Gentile or Jew, O you who turn the wheel and look to windward. Sosostris's Wheel returns; the reader, steering by fortune, is told to consider Phlebas, once handsome and tall as you. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "myth-and-ritual",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land V, the thunder"
+      ]
+    },
+    {
+      "id": "004.321-wl084",
+      "line_number": 321,
+      "target_phrase": "Consider Phlebas",
+      "annotation_text": "The imperative is the section's sermon: consider Phlebas. In a poem of fragments the ten-line Death by Water is the still centre, a memento mori that Pound's cuts left standing while longer sailor material was removed. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "water-and-drought",
+        "allusion-and-quotation"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ecclesiastes; memento mori"
+      ]
+    },
+    {
+      "id": "004.321-wl085",
+      "line_number": 321,
+      "target_phrase": "once handsome and tall as you",
+      "annotation_text": "The closing comparison levels reader and corpse. Fear death by water, Sosostris warned; the warning is now an epitaph, and the water that the drought craves has shown its other face. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "water-and-drought",
+        "voices-and-speakers"
+      ],
+      "sources": [
+        "T. S. Eliot, The Waste Land (1922), Project Gutenberg #1321"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "The Waste Land I, Fear death by water"
+      ]
+    }
+  ]
+}

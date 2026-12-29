@@ -1,0 +1,162 @@
+{
+  "id": "canticle-for-leibowitz",
+  "title": "A Canticle for Leibowitz",
+  "author": "Walter M. Miller Jr.",
+  "year": 1959,
+  "pagination": {
+    "totalPages": 30,
+    "startPage": 1,
+    "endPage": 30,
+    "citationFormat": "CFL {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-30 continuous across Fiat Homo / Fiat Lux / Fiat Voluntas Tua), line_number = synthetic coordinate. Chapters are numbered (spelled out in many editions) and untitled."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1959 Walter M. Miller Jr.. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 180,
+    "verbatim": 9,
+    "anchors": 171,
+    "units": 30,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "abbey-and-order",
+    "memorabilia-and-texts",
+    "latin-and-liturgy",
+    "science-and-faith",
+    "cycles-of-history",
+    "nuclear-war-and-fallout",
+    "wandering-jew-figure",
+    "mutation-and-pope-children"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Fiat Homo · Chapter 1"
+    },
+    {
+      "unit": 2,
+      "title": "Fiat Homo · Chapter 2"
+    },
+    {
+      "unit": 3,
+      "title": "Fiat Homo · Chapter 3"
+    },
+    {
+      "unit": 4,
+      "title": "Fiat Homo · Chapter 4"
+    },
+    {
+      "unit": 5,
+      "title": "Fiat Homo · Chapter 5"
+    },
+    {
+      "unit": 6,
+      "title": "Fiat Homo · Chapter 6"
+    },
+    {
+      "unit": 7,
+      "title": "Fiat Homo · Chapter 7"
+    },
+    {
+      "unit": 8,
+      "title": "Fiat Homo · Chapter 8"
+    },
+    {
+      "unit": 9,
+      "title": "Fiat Homo · Chapter 9"
+    },
+    {
+      "unit": 10,
+      "title": "Fiat Homo · Chapter 10"
+    },
+    {
+      "unit": 11,
+      "title": "Fiat Homo · Chapter 11"
+    },
+    {
+      "unit": 12,
+      "title": "Fiat Lux · Chapter 12"
+    },
+    {
+      "unit": 13,
+      "title": "Fiat Lux · Chapter 13"
+    },
+    {
+      "unit": 14,
+      "title": "Fiat Lux · Chapter 14"
+    },
+    {
+      "unit": 15,
+      "title": "Fiat Lux · Chapter 15"
+    },
+    {
+      "unit": 16,
+      "title": "Fiat Lux · Chapter 16"
+    },
+    {
+      "unit": 17,
+      "title": "Fiat Lux · Chapter 17"
+    },
+    {
+      "unit": 18,
+      "title": "Fiat Lux · Chapter 18"
+    },
+    {
+      "unit": 19,
+      "title": "Fiat Lux · Chapter 19"
+    },
+    {
+      "unit": 20,
+      "title": "Fiat Lux · Chapter 20"
+    },
+    {
+      "unit": 21,
+      "title": "Fiat Lux · Chapter 21"
+    },
+    {
+      "unit": 22,
+      "title": "Fiat Lux · Chapter 22"
+    },
+    {
+      "unit": 23,
+      "title": "Fiat Lux · Chapter 23"
+    },
+    {
+      "unit": 24,
+      "title": "Fiat Voluntas Tua · Chapter 24"
+    },
+    {
+      "unit": 25,
+      "title": "Fiat Voluntas Tua · Chapter 25"
+    },
+    {
+      "unit": 26,
+      "title": "Fiat Voluntas Tua · Chapter 26"
+    },
+    {
+      "unit": 27,
+      "title": "Fiat Voluntas Tua · Chapter 27"
+    },
+    {
+      "unit": 28,
+      "title": "Fiat Voluntas Tua · Chapter 28"
+    },
+    {
+      "unit": 29,
+      "title": "Fiat Voluntas Tua · Chapter 29"
+    },
+    {
+      "unit": 30,
+      "title": "Fiat Voluntas Tua · Chapter 30"
+    }
+  ],
+  "notes": "In copyright (Miller, J. B. Lippincott 1959; fix-up of 1955/1956/1957 Magazine of Fantasy and Science Fiction novellas): no reproduced novel text; original glosses from Paul Brians' WSU study guide, SuperSummary/Course Hero/Shmoop/EBSCO summaries as cited per annotation. 30 chapters, numbered and untitled, in three parts: Fiat Homo ch.1-11, Fiat Lux ch.12-23, Fiat Voluntas Tua ch.24-30; page_number = chapter 1-30 continuous, dir annotations/canticle-for-leibowitz/chapter_XX/page_0XX.json, field chapter plus part name in each synthetic unitTitle. 6 annotations/chapter = 180, lines 1/16/31/46/61/76. Verbatim = 9 short Latin/liturgical target phrases as quoted in Brians' guide (Fiat Homo, Apage Satanas, Beate Leibowitz ora pro me, Benedicamus Domino, Mandatum novum do vobis, Ecce Inquisitor Curiae, Ecce Petrus Pontifex Maximus, Fiat Lux, Fiat Voluntas Tua); source texts public domain. All other 171 target phrases are topic anchors (names, objects, episodes), not quotations. Cross-references give CFL chapter.line coordinates; gloss text cross-refs Dante (Inferno 3 gate inscription at CFL 028.61, Inferno 34 Vexilla regis parody at CFL 014.76, Purgatorio/Paradiso ascent-and-light pairing). epub null: no canonical EPUB or hash pin; commercial editions DRM-protected, reader-supplied copy would map by part headings plus spelled-out/numeral chapter headings, validating 11/12/7.",
+  "epub": {
+    "filename": "canticle-for-leibowitz.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

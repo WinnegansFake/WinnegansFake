@@ -1,0 +1,177 @@
+{
+  "id": "paradiso",
+  "title": "Dante's Paradiso",
+  "author": "Dante Alighieri",
+  "year": 1321,
+  "pagination": {
+    "totalPages": 33,
+    "startPage": 1,
+    "endPage": 33,
+    "citationFormat": "PAR {page}.{line}",
+    "note": "canto.line: page_number = canto (1-33), line_number = verse line within the canto (Longfellow lineation; 4,758 lines). Verbatim target phrases at exact lines."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "notice": "Dante Alighieri (1265-1321); Longfellow translation (1867) and Project Gutenberg #1003 text are in the public domain. Scholarly annotations distributed under CC BY-SA 4.0.",
+    "isPublicDomain": true
+  },
+  "annotations": {
+    "total": 198,
+    "verbatim": 198,
+    "anchors": 0,
+    "units": 33,
+    "unitType": "canto"
+  },
+  "registers": [
+    "beatific-vision",
+    "celestial-spheres",
+    "light-and-glory",
+    "theology-scholastic",
+    "sinners-and-encounters",
+    "virgil-and-guidance",
+    "florentine-politics",
+    "vernacular-poetics"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "The Ascent to the First Heaven. The Sphere of Fire."
+    },
+    {
+      "unit": 2,
+      "title": "The First Heaven, the Moon: Spirits who, having taken Sacred Vows, were forced to violate them. The Lunar Spots."
+    },
+    {
+      "unit": 3,
+      "title": "Piccarda Donati and the Empress Constance."
+    },
+    {
+      "unit": 4,
+      "title": "Questionings of the Soul and of Broken Vows."
+    },
+    {
+      "unit": 5,
+      "title": "Discourse of Beatrice on Vows and Compensations. Ascent to the Second Heaven, Mercury: Spirits who for the Love of Fame achieved great Deeds."
+    },
+    {
+      "unit": 6,
+      "title": "Justinian. The Roman Eagle. The Empire. Romeo."
+    },
+    {
+      "unit": 7,
+      "title": "Beatrice’s Discourse of the Crucifixion, the Incarnation, the Immortality of the Soul, and the Resurrection of the Body."
+    },
+    {
+      "unit": 8,
+      "title": "Ascent to the Third Heaven, Venus: Lovers. Charles Martel. Discourse on diverse Natures."
+    },
+    {
+      "unit": 9,
+      "title": "Cunizza da Romano, Folco of Marseilles, and Rahab. Neglect of the Holy Land."
+    },
+    {
+      "unit": 10,
+      "title": "The Fourth Heaven, the Sun: Theologians and Fathers of the Church. The First Circle. St. Thomas of Aquinas."
+    },
+    {
+      "unit": 11,
+      "title": "St. Thomas recounts the Life of St. Francis. Lament over the State of the Dominican Order."
+    },
+    {
+      "unit": 12,
+      "title": "St. Buonaventura recounts the Life of St. Dominic. Lament over the State of the Franciscan Order. The Second Circle."
+    },
+    {
+      "unit": 13,
+      "title": "Of the Wisdom of Solomon. St. Thomas reproaches Dante’s Judgement."
+    },
+    {
+      "unit": 14,
+      "title": "The Third Circle. Discourse on the Resurrection of the Flesh. The Fifth Heaven, Mars: Martyrs and Crusaders who died fighting for the true Faith. The Celestial Cross."
+    },
+    {
+      "unit": 15,
+      "title": "Cacciaguida. Florence in the Olden Time."
+    },
+    {
+      "unit": 16,
+      "title": "Dante’s Noble Ancestry. Cacciaguida’s Discourse of the Great Florentines."
+    },
+    {
+      "unit": 17,
+      "title": "Cacciaguida’s Prophecy of Dante’s Banishment."
+    },
+    {
+      "unit": 18,
+      "title": "The Sixth Heaven, Jupiter: Righteous Kings and Rulers. The Celestial Eagle. Dante’s Invectives against ecclesiastical Avarice."
+    },
+    {
+      "unit": 19,
+      "title": "The Eagle discourses of Salvation, Faith, and Virtue. Condemnation of the vile Kings of A.D. 1300."
+    },
+    {
+      "unit": 20,
+      "title": "The Eagle praises the Righteous Kings of old. Benevolence of the Divine Will."
+    },
+    {
+      "unit": 21,
+      "title": "The Seventh Heaven, Saturn: The Contemplative. The Celestial Stairway. St. Peter Damiano. His Invectives against the Luxury of the Prelates."
+    },
+    {
+      "unit": 22,
+      "title": "St. Benedict. His Lamentation over the Corruption of Monks. The Eighth Heaven, the Fixed Stars."
+    },
+    {
+      "unit": 23,
+      "title": "The Triumph of Christ. The Virgin Mary. The Apostles. Gabriel."
+    },
+    {
+      "unit": 24,
+      "title": "The Radiant Wheel. St. Peter examines Dante on Faith."
+    },
+    {
+      "unit": 25,
+      "title": "The Laurel Crown. St. James examines Dante on Hope. Dante’s Blindness."
+    },
+    {
+      "unit": 26,
+      "title": "St. John examines Dante on Charity. Dante’s Sight. Adam."
+    },
+    {
+      "unit": 27,
+      "title": "St. Peter’s reproof of bad Popes. The Ascent to the Ninth Heaven, the ‘Primum Mobile.’"
+    },
+    {
+      "unit": 28,
+      "title": "God and the Angelic Hierarchies."
+    },
+    {
+      "unit": 29,
+      "title": "Beatrice’s Discourse of the Creation of the Angels, and of the Fall of Lucifer. Her Reproof of Foolish and Avaricious Preachers."
+    },
+    {
+      "unit": 30,
+      "title": "The Tenth Heaven, or Empyrean. The River of Light. The Two Courts of Heaven. The White Rose of Paradise. The great Throne."
+    },
+    {
+      "unit": 31,
+      "title": "The Glory of Paradise. Departure of Beatrice. St. Bernard."
+    },
+    {
+      "unit": 32,
+      "title": "St. Bernard points out the Saints in the White Rose."
+    },
+    {
+      "unit": 33,
+      "title": "Prayer to the Virgin. The Threefold Circle of the Trinity. Mystery of the Divine and Human Nature."
+    }
+  ],
+  "notes": "Longfellow translation (1867), Project Gutenberg #1003, public domain. 33 cantos, 4,758 verse lines counted from the Gutenberg text. 6 annotations per canto, 198 total; target_phrase is verbatim Longfellow at the stated line_number. Cross-references use canto.line form and may point to the parallel canto of Purgatorio or to Inferno. EPUB pin is the no-images Gutenberg EPUB (pg1003.epub) as downloaded 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed.",
+  "epub": {
+    "filename": "pg1003.epub",
+    "url": "https://www.gutenberg.org/ebooks/1003.epub.noimages",
+    "sha256": "865bd2f08687f2a3d696ba5285364726611b8b19070ad62d869a0327d478e13e",
+    "size_bytes": 206686,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

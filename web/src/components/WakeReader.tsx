@@ -114,7 +114,7 @@ export function UniversalReader({
     return initialWorkId;
   });
 
-  const defaultPage = initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(initialWorkId) ? 1 : 3);
+  const defaultPage = initialPage || (initialWorkId === 'finnegans-wake' ? 3 : getWork(initialWorkId).startPage);
   const [currentPage, setCurrentPage] = useState<number>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
@@ -122,10 +122,10 @@ export function UniversalReader({
       const targetWork = getWork(workParam);
       const maxP = targetWork.totalPages || 628;
       const p = parseInt(params.get('page') || '', 10);
-      if (!isNaN(p) && p >= 1 && p <= maxP) {
+      if (!isNaN(p) && p >= targetWork.startPage && p <= maxP) {
         return p;
       }
-      return initialPage || (['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(workParam) ? 1 : 3);
+      return initialPage || (workParam === 'finnegans-wake' ? 3 : targetWork.startPage);
     }
     return defaultPage;
   });
@@ -419,7 +419,7 @@ export function UniversalReader({
     if (newWorkId === currentWorkId) return;
     setCurrentWorkId(newWorkId);
     const targetWork = getWork(newWorkId);
-    const startP = ['ulysses', 'inferno', 'count-zero', 'mona-lisa-overdrive'].includes(newWorkId) ? 1 : 3;
+    const startP = newWorkId === 'finnegans-wake' ? 3 : targetWork.startPage;
     setCurrentPage(startP);
     setPageInput(String(startP));
     setAnnotationsData(null); // Clear previous annotations immediately
@@ -471,7 +471,7 @@ export function UniversalReader({
       switchWork(targetWorkId);
     }
     const maxP = getWork(effectiveWorkId).totalPages || 628;
-    const valid = Math.max(1, Math.min(maxP, p));
+    const valid = Math.max(getWork(effectiveWorkId).startPage, Math.min(maxP, p));
     setCurrentPage(valid);
     setPageInput(String(valid));
     if (typeof window !== 'undefined' && window.history.replaceState) {
@@ -514,7 +514,7 @@ export function UniversalReader({
 
   const handlePageChange = (p: number) => {
     const maxP = getWork(currentWorkId).totalPages || 628;
-    if (p >= 1 && p <= maxP) {
+    if (p >= getWork(currentWorkId).startPage && p <= maxP) {
       goToPage(p);
     }
   };
@@ -523,7 +523,7 @@ export function UniversalReader({
     e.preventDefault();
     const maxP = getWork(currentWorkId).totalPages || 628;
     const parsed = parseInt(pageInput, 10);
-    if (!isNaN(parsed) && parsed >= 1 && parsed <= maxP) {
+    if (!isNaN(parsed) && parsed >= getWork(currentWorkId).startPage && parsed <= maxP) {
       goToPage(parsed);
     } else {
       setPageInput(String(currentPage));
@@ -1229,7 +1229,7 @@ export function UniversalReader({
 
               <div className="flex items-center space-x-2">
                 <span className="font-serif font-bold text-sm sm:text-base text-emerald-400">
-                  {currentWorkId === 'ulysses' || currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' || currentWorkId === 'inferno'
+                  {currentWorkId !== 'finnegans-wake' && currentWorkId !== 'neuromancer' && currentWorkId !== 'nm'
                     ? bookInfo.chapterTitle
                     : (currentWorkId === 'neuromancer' || currentWorkId === 'nm')
                     ? `Part ${bookInfo.bookRoman}, Chapter ${bookInfo.chapter}`
@@ -1277,14 +1277,14 @@ export function UniversalReader({
                     <span>Matrix Dossier</span>
                   </Link>
                 )}
-                {(currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive') && (
+                {currentWorkId !== 'finnegans-wake' && currentWorkId !== 'ulysses' && currentWorkId !== 'neuromancer' && (
                   <Link
                     href={`/schemas/${currentWorkId}`}
                     className="hidden lg:inline-flex items-center space-x-1 px-1.5 py-0.5 rounded bg-fuchsia-950/60 hover:bg-fuchsia-900/60 text-fuchsia-300 border border-fuchsia-500/40 text-[10px] font-mono transition-colors ml-2"
                     title={`Open ${activeWork?.title} Dossier & Schemata`}
                   >
                     <Terminal className="w-3 h-3 text-fuchsia-400" />
-                    <span>Sprawl Dossier</span>
+                    <span>Dossier</span>
                   </Link>
                 )}
                 {currentWorkId === 'ulysses' && (
@@ -1666,11 +1666,11 @@ export function UniversalReader({
                 <div className="flex items-center space-x-2 text-amber-400 font-semibold text-sm">
                   <ShieldCheck className="w-4 h-4" />
                   <span>
-                    {currentWorkId === 'ulysses' || currentWorkId === 'inferno'
+                    {activeWork?.isPublicDomain
                       ? 'Public Domain Text Notice'
-                      : currentWorkId === 'neuromancer' || currentWorkId === 'nm' || currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive'
-                      ? 'International Copyright Protection Notice'
-                      : 'U.S. Copyright Protection Notice (Title 17 U.S.C. § 107)'}
+                      : currentWorkId === 'finnegans-wake'
+                      ? 'U.S. Copyright Protection Notice (Title 17 U.S.C. § 107)'
+                      : 'Copyright & Rights Notice'}
                   </span>
                 </div>
                 <p className="text-slate-300 leading-relaxed">
@@ -1686,9 +1686,9 @@ export function UniversalReader({
                     <>
                       <em>Neuromancer</em> (1984) is protected under international copyright law (&copy; William Gibson). To ensure complete legal compliance, this static website does not host or distribute the copyrighted book text.
                     </>
-                  ) : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? (
+                  ) : currentWorkId !== 'finnegans-wake' ? (
                     <>
-                      <em>{activeWork?.title}</em> ({activeWork?.year}) is protected under international copyright law (&copy; William Gibson). Annotations are indexed by chapter and synthetic line ({activeWork?.shortTitle} chapter.line). This site does not host or distribute the book text, and no canonical EPUB or checksum pin is registered — load your own EPUB file and its titled chapters will be mapped automatically.
+                      {activeWork?.copyrightNotice} Annotations are indexed as {activeWork?.citationFormat?.replace('{page}', activeWork?.divisionType || 'unit').replace('{line}', 'line')}. {activeWork?.epubSha256 ? 'Load the canonical EPUB; its SHA-256 checksum is verified against the pin.' : 'This site does not host or distribute the book text, and no canonical EPUB or checksum pin is registered — load your own EPUB file and its units will be mapped automatically.'}
                     </>
                   ) : (
                     <>
@@ -1774,9 +1774,9 @@ export function UniversalReader({
                   <div className={`p-3 rounded-lg border space-y-2 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'bg-slate-900/90 border-cyan-500/40' : 'bg-slate-900 border-slate-800'}`}>
                     <div className="font-semibold text-white text-xs flex items-center space-x-1.5">
                       <ExternalLink className={`w-3.5 h-3.5 ${currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'text-cyan-400' : 'text-indigo-400'}`} />
-                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? '3: Bring Your Own EPUB' : '3: Download Scan'}</span>
+                      <span>{currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? '3: Get Neuromancer EPUB' : !activeWork?.defaultEpubUrl ? '3: Bring Your Own EPUB' : '3: Download Scan'}</span>
                     </div>
-                    {currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? (
+                    {!activeWork?.defaultEpubUrl ? (
                       <div className="space-y-2">
                         <p className="text-[11px] text-slate-300 leading-normal">
                           No download is offered here: use an EPUB of <em>{activeWork?.title}</em> that you already own, from your usual ebook store or library.
@@ -1784,7 +1784,7 @@ export function UniversalReader({
                         <ol className="list-decimal list-inside text-[10px] text-slate-400 space-y-1 bg-slate-950/70 p-2.5 rounded-lg border border-slate-800">
                           <li>Obtain the EPUB from your own source</li>
                           <li>Click <strong className="text-slate-200">&ldquo;1: Load Local File&rdquo;</strong> and select it</li>
-                          <li>Titled chapters map to {activeWork?.shortTitle} chapter.line automatically — no checksum pin, any edition loads</li>
+                          <li>Units map to {activeWork?.shortTitle} {activeWork?.divisionType}.line automatically — no checksum pin, any edition loads</li>
                         </ol>
                       </div>
                     ) : currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? (
@@ -1809,8 +1809,8 @@ export function UniversalReader({
                     ) : (
                       <>
                         <p className="text-[11px] text-slate-400">
-                          {currentWorkId === 'inferno'
-                            ? 'Get the public-domain Longfellow EPUB from Project Gutenberg (#1001), then load the downloaded file:'
+                          {activeWork?.defaultEpubUrl?.includes('gutenberg.org')
+                            ? 'Get the canonical public-domain EPUB from Project Gutenberg, then load the downloaded file:'
                             : currentWorkId === 'ulysses'
                             ? 'Grab the 2.0MB 1922 first edition scan directly from Internet Archive:'
                             : 'Grab the 41.8MB 1939 first edition scan directly from Internet Archive:'}
@@ -1821,7 +1821,7 @@ export function UniversalReader({
                           rel="noopener noreferrer"
                           className="block text-center w-full py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition-all cursor-pointer"
                         >
-                          {currentWorkId === 'inferno' ? 'Project Gutenberg #1001 (Longfellow Inferno)' : `Archive.org Scan (${activeWork?.epubFilename || (currentWorkId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub')})`}
+                          {activeWork?.defaultEpubUrl?.includes('gutenberg.org') ? `Project Gutenberg (${activeWork?.epubFilename})` : `Archive.org Scan (${activeWork?.epubFilename || (currentWorkId === 'ulysses' ? 'ulysses00joyc_1.epub' : 'finneganswake00joycuoft.epub')})`}
                         </a>
                       </>
                     )}
@@ -2343,7 +2343,7 @@ export function UniversalReader({
               <div>
                 <h1 className="font-serif font-bold text-sm sm:text-base leading-tight">
                   {activeWork?.title || (currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? 'Neuromancer' : currentWorkId === 'ulysses' ? 'Ulysses' : 'Finnegans Wake')} &bull;{' '}
-                  {currentWorkId === 'ulysses' || currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' || currentWorkId === 'inferno'
+                  {currentWorkId !== 'finnegans-wake' && currentWorkId !== 'neuromancer' && currentWorkId !== 'nm'
                     ? bookInfo.chapterTitle
                     : (currentWorkId === 'neuromancer' || currentWorkId === 'nm')
                     ? `Part ${bookInfo.bookRoman}, Chapter ${bookInfo.chapter}`
@@ -2551,8 +2551,8 @@ export function UniversalReader({
                       <h2 className="text-base font-serif font-bold">
                         {currentWorkId === 'neuromancer' || currentWorkId === 'nm'
                           ? 'Read William Gibson’s Neuromancer in Fullscreen'
-                          : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive'
-                          ? `Read William Gibson’s ${activeWork?.title} in Fullscreen`
+                          : currentWorkId !== 'finnegans-wake'
+                          ? `Read ${activeWork?.title} in Fullscreen`
                           : 'Read the Original Text in Fullscreen'}
                       </h2>
                       {currentWorkId === 'neuromancer' || currentWorkId === 'nm' ? (
@@ -2569,9 +2569,9 @@ export function UniversalReader({
                             </li>
                           </ol>
                         </div>
-                      ) : currentWorkId === 'count-zero' || currentWorkId === 'mona-lisa-overdrive' ? (
+                      ) : !activeWork?.epubSha256 && currentWorkId !== 'finnegans-wake' && currentWorkId !== 'ulysses' ? (
                         <p className="text-xs leading-relaxed opacity-80">
-                          Source book text is never hosted here, and no canonical EPUB or checksum pin is registered for <em>{activeWork?.title}</em>. Select your own EPUB file below (or drag and drop it into this window); its titled chapters map to {activeWork?.shortTitle} chapter.line automatically.
+                          Source book text is never hosted here, and no canonical EPUB or checksum pin is registered for <em>{activeWork?.title}</em>. Select your own EPUB file below (or drag and drop it into this window); its units map to {activeWork?.shortTitle} {activeWork?.divisionType}.line automatically.
                         </p>
                       ) : (
                         <p className="text-xs leading-relaxed opacity-80">

@@ -75,6 +75,12 @@ export interface PageAnnotations {
   chapter?: number | string;
   part?: number | string;
   episode?: number | string;
+  canto?: number | string;
+  section?: number | string;
+  note?: number | string;
+  title?: string;
+  unit_title?: string;
+  poem_line?: number;
   page_number: number;
   annotations: Annotation[];
 }

@@ -1,0 +1,177 @@
+{
+  "id": "purgatorio",
+  "title": "Dante's Purgatorio",
+  "author": "Dante Alighieri",
+  "year": 1315,
+  "pagination": {
+    "totalPages": 33,
+    "startPage": 1,
+    "endPage": 33,
+    "citationFormat": "PURG {page}.{line}",
+    "note": "canto.line: page_number = canto (1-33), line_number = verse line within the canto (Longfellow lineation; 4,755 lines). Verbatim target phrases at exact lines."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "notice": "Dante Alighieri (1265-1321); Longfellow translation (1867) and Project Gutenberg #1002 text are in the public domain. Scholarly annotations distributed under CC BY-SA 4.0.",
+    "isPublicDomain": true
+  },
+  "annotations": {
+    "total": 198,
+    "verbatim": 198,
+    "anchors": 0,
+    "units": 33,
+    "unitType": "canto"
+  },
+  "registers": [
+    "penance-and-purgation",
+    "sinners-and-encounters",
+    "theology-scholastic",
+    "florentine-politics",
+    "virgil-and-guidance",
+    "classical-mythology",
+    "vernacular-poetics",
+    "light-and-glory"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "The Shores of Purgatory. The Four Stars. Cato of Utica. The Rush."
+    },
+    {
+      "unit": 2,
+      "title": "The Celestial Pilot. Casella. The Departure."
+    },
+    {
+      "unit": 3,
+      "title": "Discourse on the Limits of Reason. The Foot of the Mountain. Those who died in Contumacy of Holy Church. Manfredi."
+    },
+    {
+      "unit": 4,
+      "title": "Farther Ascent. Nature of the Mountain. The Negligent, who postponed Repentance till the last Hour. Belacqua."
+    },
+    {
+      "unit": 5,
+      "title": "Those who died by Violence, but repentant. Buonconte di Monfeltro. La Pia."
+    },
+    {
+      "unit": 6,
+      "title": "Dante’s Inquiry on Prayers for the Dead. Sordello. Italy."
+    },
+    {
+      "unit": 7,
+      "title": "The Valley of Flowers. Negligent Princes."
+    },
+    {
+      "unit": 8,
+      "title": "The Guardian Angels and the Serpent. Nino di Gallura. The Three Stars. Currado Malaspina."
+    },
+    {
+      "unit": 9,
+      "title": "Dante’s Dream of the Eagle. The Gate of Purgatory and the Angel. Seven P’s. The Keys."
+    },
+    {
+      "unit": 10,
+      "title": "The Needle’s Eye. The First Circle: The Proud. The Sculptures on the Wall."
+    },
+    {
+      "unit": 11,
+      "title": "The Humble Prayer. Omberto di Santafiore. Oderisi d’ Agobbio. Provenzan Salvani."
+    },
+    {
+      "unit": 12,
+      "title": "The Sculptures on the Pavement. Ascent to the Second Circle."
+    },
+    {
+      "unit": 13,
+      "title": "The Second Circle: The Envious. Sapia of Siena."
+    },
+    {
+      "unit": 14,
+      "title": "Guido del Duca and Renier da Calboli. Cities of the Arno Valley. Denunciation of Stubbornness."
+    },
+    {
+      "unit": 15,
+      "title": "The Third Circle: The Irascible. Dante’s Visions. The Smoke."
+    },
+    {
+      "unit": 16,
+      "title": "Marco Lombardo. Lament over the State of the World."
+    },
+    {
+      "unit": 17,
+      "title": "Dante’s Dream of Anger. The Fourth Circle: The Slothful. Virgil’s Discourse of Love."
+    },
+    {
+      "unit": 18,
+      "title": "Virgil further discourses of Love and Free Will. The Abbot of San Zeno."
+    },
+    {
+      "unit": 19,
+      "title": "Dante’s Dream of the Siren. The Fifth Circle: The Avaricious and Prodigal. Pope Adrian V."
+    },
+    {
+      "unit": 20,
+      "title": "Hugh Capet. Corruption of the French Crown. Prophecy of the Abduction of Pope Boniface VIII and the Sacrilege of Philip the Fair. The Earthquake."
+    },
+    {
+      "unit": 21,
+      "title": "The Poet Statius. Praise of Virgil."
+    },
+    {
+      "unit": 22,
+      "title": "Statius’ Denunciation of Avarice. The Sixth Circle: The Gluttonous. The Mystic Tree."
+    },
+    {
+      "unit": 23,
+      "title": "Forese. Reproof of immodest Florentine Women."
+    },
+    {
+      "unit": 24,
+      "title": "Buonagiunta da Lucca. Pope Martin IV, and others. Inquiry into the State of Poetry."
+    },
+    {
+      "unit": 25,
+      "title": "Discourse of Statius on Generation. The Seventh Circle: The Wanton."
+    },
+    {
+      "unit": 26,
+      "title": "Sodomites. Guido Guinicelli and Arnaldo Daniello."
+    },
+    {
+      "unit": 27,
+      "title": "The Wall of Fire and the Angel of God. Dante’s Sleep upon the Stairway, and his Dream of Leah and Rachel. Arrival at the Terrestrial Paradise."
+    },
+    {
+      "unit": 28,
+      "title": "The River Lethe. Matilda. The Nature of the Terrestrial Paradise."
+    },
+    {
+      "unit": 29,
+      "title": "The Triumph of the Church."
+    },
+    {
+      "unit": 30,
+      "title": "Virgil’s Departure. Beatrice. Dante’s Shame."
+    },
+    {
+      "unit": 31,
+      "title": "Reproaches of Beatrice and Confession of Dante. The Passage of Lethe. The Seven Virtues. The Griffon."
+    },
+    {
+      "unit": 32,
+      "title": "The Tree of Knowledge. Allegory of the Chariot."
+    },
+    {
+      "unit": 33,
+      "title": "Lament over the State of the Church. Final Reproaches of Beatrice. The River Eunoe."
+    }
+  ],
+  "notes": "Longfellow translation (1867), Project Gutenberg #1002, public domain. 33 cantos, 4,755 verse lines counted from the Gutenberg text (the 8-line footnote translation of Arnaut Daniel's Provençal at the end of Canto XXVI is excluded from line numbering). 6 annotations per canto, 198 total; target_phrase is verbatim Longfellow at the stated line_number. Cross-references use canto.line form and may point to the parallel canto of Paradiso or to Inferno. EPUB pin is the no-images Gutenberg EPUB (pg1002.epub) as downloaded 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed.",
+  "epub": {
+    "filename": "pg1002.epub",
+    "url": "https://www.gutenberg.org/ebooks/1002.epub.noimages",
+    "sha256": "9a72c252cd77006a518754b40f43264315994dd572be6b7e6c698dcdf0f09652",
+    "size_bytes": 202957,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

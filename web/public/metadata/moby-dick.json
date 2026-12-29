@@ -1,0 +1,593 @@
+{
+  "id": "moby-dick",
+  "title": "Moby-Dick; or, The Whale",
+  "author": "Herman Melville",
+  "year": 1851,
+  "pagination": {
+    "totalPages": 137,
+    "startPage": 0,
+    "endPage": 136,
+    "citationFormat": "MD {page}.{line}",
+    "note": "chapter.paragraph: page_number = unit (0 = Etymology/Extracts front matter, 1-135 chapters, 136 = Epilogue), line_number = paragraph within the unit in Gutenberg #2701. Length-scaled density."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "notice": "Herman Melville (1851); Project Gutenberg #2701 text is in the public domain. Scholarly annotations distributed under CC BY-SA 4.0.",
+    "isPublicDomain": true
+  },
+  "annotations": {
+    "total": 832,
+    "verbatim": 832,
+    "anchors": 0,
+    "units": 137,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "ishmael-narration",
+    "ahab-quarter-deck",
+    "the-crew",
+    "the-whale",
+    "whaling-craft",
+    "scripture-sermon",
+    "ships-met",
+    "fate-omens-sea"
+  ],
+  "units": [
+    {
+      "unit": 0,
+      "title": "Etymology and Extracts"
+    },
+    {
+      "unit": 1,
+      "title": "Loomings"
+    },
+    {
+      "unit": 2,
+      "title": "The Carpet-Bag"
+    },
+    {
+      "unit": 3,
+      "title": "The Spouter-Inn"
+    },
+    {
+      "unit": 4,
+      "title": "The Counterpane"
+    },
+    {
+      "unit": 5,
+      "title": "Breakfast"
+    },
+    {
+      "unit": 6,
+      "title": "The Street"
+    },
+    {
+      "unit": 7,
+      "title": "The Chapel"
+    },
+    {
+      "unit": 8,
+      "title": "The Pulpit"
+    },
+    {
+      "unit": 9,
+      "title": "The Sermon"
+    },
+    {
+      "unit": 10,
+      "title": "A Bosom Friend"
+    },
+    {
+      "unit": 11,
+      "title": "Nightgown"
+    },
+    {
+      "unit": 12,
+      "title": "Biographical"
+    },
+    {
+      "unit": 13,
+      "title": "Wheelbarrow"
+    },
+    {
+      "unit": 14,
+      "title": "Nantucket"
+    },
+    {
+      "unit": 15,
+      "title": "Chowder"
+    },
+    {
+      "unit": 16,
+      "title": "The Ship"
+    },
+    {
+      "unit": 17,
+      "title": "The Ramadan"
+    },
+    {
+      "unit": 18,
+      "title": "His Mark"
+    },
+    {
+      "unit": 19,
+      "title": "The Prophet"
+    },
+    {
+      "unit": 20,
+      "title": "All Astir"
+    },
+    {
+      "unit": 21,
+      "title": "Going Aboard"
+    },
+    {
+      "unit": 22,
+      "title": "Merry Christmas"
+    },
+    {
+      "unit": 23,
+      "title": "The Lee Shore"
+    },
+    {
+      "unit": 24,
+      "title": "The Advocate"
+    },
+    {
+      "unit": 25,
+      "title": "Postscript"
+    },
+    {
+      "unit": 26,
+      "title": "Knights and Squires"
+    },
+    {
+      "unit": 27,
+      "title": "Knights and Squires"
+    },
+    {
+      "unit": 28,
+      "title": "Ahab"
+    },
+    {
+      "unit": 29,
+      "title": "Enter Ahab; to Him, Stubb"
+    },
+    {
+      "unit": 30,
+      "title": "The Pipe"
+    },
+    {
+      "unit": 31,
+      "title": "Queen Mab"
+    },
+    {
+      "unit": 32,
+      "title": "Cetology"
+    },
+    {
+      "unit": 33,
+      "title": "The Specksnyder"
+    },
+    {
+      "unit": 34,
+      "title": "The Cabin-Table"
+    },
+    {
+      "unit": 35,
+      "title": "The Mast-Head"
+    },
+    {
+      "unit": 36,
+      "title": "The Quarter-Deck"
+    },
+    {
+      "unit": 37,
+      "title": "Sunset"
+    },
+    {
+      "unit": 38,
+      "title": "Dusk"
+    },
+    {
+      "unit": 39,
+      "title": "First Night-Watch"
+    },
+    {
+      "unit": 40,
+      "title": "Midnight, Forecastle"
+    },
+    {
+      "unit": 41,
+      "title": "Moby Dick"
+    },
+    {
+      "unit": 42,
+      "title": "The Whiteness of the Whale"
+    },
+    {
+      "unit": 43,
+      "title": "Hark!"
+    },
+    {
+      "unit": 44,
+      "title": "The Chart"
+    },
+    {
+      "unit": 45,
+      "title": "The Affidavit"
+    },
+    {
+      "unit": 46,
+      "title": "Surmises"
+    },
+    {
+      "unit": 47,
+      "title": "The Mat-Maker"
+    },
+    {
+      "unit": 48,
+      "title": "The First Lowering"
+    },
+    {
+      "unit": 49,
+      "title": "The Hyena"
+    },
+    {
+      "unit": 50,
+      "title": "Ahab’s Boat and Crew. Fedallah"
+    },
+    {
+      "unit": 51,
+      "title": "The Spirit-Spout"
+    },
+    {
+      "unit": 52,
+      "title": "The Albatross"
+    },
+    {
+      "unit": 53,
+      "title": "The Gam"
+    },
+    {
+      "unit": 54,
+      "title": "The Town-Ho’s Story"
+    },
+    {
+      "unit": 55,
+      "title": "Of the Monstrous Pictures of Whales"
+    },
+    {
+      "unit": 56,
+      "title": "Of the Less Erroneous Pictures of Whales, and the True"
+    },
+    {
+      "unit": 57,
+      "title": "Of Whales in Paint; in Teeth; in Wood; in Sheet-Iron; in"
+    },
+    {
+      "unit": 58,
+      "title": "Brit"
+    },
+    {
+      "unit": 59,
+      "title": "Squid"
+    },
+    {
+      "unit": 60,
+      "title": "The Line"
+    },
+    {
+      "unit": 61,
+      "title": "Stubb Kills a Whale"
+    },
+    {
+      "unit": 62,
+      "title": "The Dart"
+    },
+    {
+      "unit": 63,
+      "title": "The Crotch"
+    },
+    {
+      "unit": 64,
+      "title": "Stubb’s Supper"
+    },
+    {
+      "unit": 65,
+      "title": "The Whale as a Dish"
+    },
+    {
+      "unit": 66,
+      "title": "The Shark Massacre"
+    },
+    {
+      "unit": 67,
+      "title": "Cutting In"
+    },
+    {
+      "unit": 68,
+      "title": "The Blanket"
+    },
+    {
+      "unit": 69,
+      "title": "The Funeral"
+    },
+    {
+      "unit": 70,
+      "title": "The Sphynx"
+    },
+    {
+      "unit": 71,
+      "title": "The Jeroboam’s Story"
+    },
+    {
+      "unit": 72,
+      "title": "The Monkey-Rope"
+    },
+    {
+      "unit": 73,
+      "title": "Stubb and Flask kill a Right Whale; and Then Have a Talk"
+    },
+    {
+      "unit": 74,
+      "title": "The Sperm Whale’s Head—Contrasted View"
+    },
+    {
+      "unit": 75,
+      "title": "The Right Whale’s Head—Contrasted View"
+    },
+    {
+      "unit": 76,
+      "title": "The Battering-Ram"
+    },
+    {
+      "unit": 77,
+      "title": "The Great Heidelburgh Tun"
+    },
+    {
+      "unit": 78,
+      "title": "Cistern and Buckets"
+    },
+    {
+      "unit": 79,
+      "title": "The Prairie"
+    },
+    {
+      "unit": 80,
+      "title": "The Nut"
+    },
+    {
+      "unit": 81,
+      "title": "The Pequod Meets The Virgin"
+    },
+    {
+      "unit": 82,
+      "title": "The Honor and Glory of Whaling"
+    },
+    {
+      "unit": 83,
+      "title": "Jonah Historically Regarded"
+    },
+    {
+      "unit": 84,
+      "title": "Pitchpoling"
+    },
+    {
+      "unit": 85,
+      "title": "The Fountain"
+    },
+    {
+      "unit": 86,
+      "title": "The Tail"
+    },
+    {
+      "unit": 87,
+      "title": "The Grand Armada"
+    },
+    {
+      "unit": 88,
+      "title": "Schools and Schoolmasters"
+    },
+    {
+      "unit": 89,
+      "title": "Fast-Fish and Loose-Fish"
+    },
+    {
+      "unit": 90,
+      "title": "Heads or Tails"
+    },
+    {
+      "unit": 91,
+      "title": "The Pequod Meets The Rose-Bud"
+    },
+    {
+      "unit": 92,
+      "title": "Ambergris"
+    },
+    {
+      "unit": 93,
+      "title": "The Castaway"
+    },
+    {
+      "unit": 94,
+      "title": "A Squeeze of the Hand"
+    },
+    {
+      "unit": 95,
+      "title": "The Cassock"
+    },
+    {
+      "unit": 96,
+      "title": "The Try-Works"
+    },
+    {
+      "unit": 97,
+      "title": "The Lamp"
+    },
+    {
+      "unit": 98,
+      "title": "Stowing Down and Clearing Up"
+    },
+    {
+      "unit": 99,
+      "title": "The Doubloon"
+    },
+    {
+      "unit": 100,
+      "title": "Leg and Arm"
+    },
+    {
+      "unit": 101,
+      "title": "The Decanter"
+    },
+    {
+      "unit": 102,
+      "title": "A Bower in the Arsacides"
+    },
+    {
+      "unit": 103,
+      "title": "Measurement of The Whale’s Skeleton"
+    },
+    {
+      "unit": 104,
+      "title": "The Fossil Whale"
+    },
+    {
+      "unit": 105,
+      "title": "Does the Whale’s Magnitude Diminish?—Will He Perish?"
+    },
+    {
+      "unit": 106,
+      "title": "Ahab’s Leg"
+    },
+    {
+      "unit": 107,
+      "title": "The Carpenter"
+    },
+    {
+      "unit": 108,
+      "title": "Ahab and the Carpenter"
+    },
+    {
+      "unit": 109,
+      "title": "Ahab and Starbuck in the Cabin"
+    },
+    {
+      "unit": 110,
+      "title": "Queequeg in His Coffin"
+    },
+    {
+      "unit": 111,
+      "title": "The Pacific"
+    },
+    {
+      "unit": 112,
+      "title": "The Blacksmith"
+    },
+    {
+      "unit": 113,
+      "title": "The Forge"
+    },
+    {
+      "unit": 114,
+      "title": "The Gilder"
+    },
+    {
+      "unit": 115,
+      "title": "The Pequod Meets The Bachelor"
+    },
+    {
+      "unit": 116,
+      "title": "The Dying Whale"
+    },
+    {
+      "unit": 117,
+      "title": "The Whale Watch"
+    },
+    {
+      "unit": 118,
+      "title": "The Quadrant"
+    },
+    {
+      "unit": 119,
+      "title": "The Candles"
+    },
+    {
+      "unit": 120,
+      "title": "The Deck Towards the End of the First Night Watch"
+    },
+    {
+      "unit": 121,
+      "title": "Midnight.—The Forecastle Bulwarks"
+    },
+    {
+      "unit": 122,
+      "title": "Midnight Aloft.—Thunder and Lightning"
+    },
+    {
+      "unit": 123,
+      "title": "The Musket"
+    },
+    {
+      "unit": 124,
+      "title": "The Needle"
+    },
+    {
+      "unit": 125,
+      "title": "The Log and Line"
+    },
+    {
+      "unit": 126,
+      "title": "The Life-Buoy"
+    },
+    {
+      "unit": 127,
+      "title": "The Deck"
+    },
+    {
+      "unit": 128,
+      "title": "The Pequod Meets The Rachel"
+    },
+    {
+      "unit": 129,
+      "title": "The Cabin"
+    },
+    {
+      "unit": 130,
+      "title": "The Hat"
+    },
+    {
+      "unit": 131,
+      "title": "The Pequod Meets The Delight"
+    },
+    {
+      "unit": 132,
+      "title": "The Symphony"
+    },
+    {
+      "unit": 133,
+      "title": "The Chase—First Day"
+    },
+    {
+      "unit": 134,
+      "title": "The Chase—Second Day"
+    },
+    {
+      "unit": 135,
+      "title": "The Chase.—Third Day"
+    },
+    {
+      "unit": 136,
+      "title": "Epilogue"
+    }
+  ],
+  "notes": "Public domain (Melville, 1851); base text Project Gutenberg #2701. chapter.paragraph indexing: page_number=unit (0=Etymology/Extracts front matter, 1-135 chapters, 136=Epilogue), line_number=paragraph within unit (blank-line-separated blocks in #2701 plain text, heading excluded). Length-scaled density averaging ~6/unit: short chapters 2-4, long chapters 10-14, total 832. All target_phrases verbatim in the claimed paragraph of #2701 (italics underscores stripped). totalUnits=137 counts units 0-136 inclusive. EPUB sha256 pinned at download 2026-12-28.",
+  "epub": {
+    "filename": "pg2701.epub",
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.epub",
+    "sha256": "7d985ed9126b58766bbf1f43816a4ef79e65f80b815384020e153f1995d47074",
+    "size_bytes": 722877,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

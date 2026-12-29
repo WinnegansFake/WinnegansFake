@@ -106,6 +106,30 @@ export const CHAPTER_UNIT_WORKS: Record<string, { title: string; chapters: numbe
 };
 export const CHAPTER_UNIT_MAX_LINE = 200;
 
+// v4.0.0 unit works (mirrors validate.js UNIT_WORKS): page_number = unit,
+// line bound per work (Pale Fire <=1000, Waste Land <=434, Moby-Dick/
+// Odyssey paragraph generous, Dante exact canto lines, others <=200).
+export const UNIT_WORKS: Record<string, { title: string; unit: string; min: number; max: number; maxLine: number }> = {
+  purgatorio: { title: "Dante's Purgatorio", unit: 'canto', min: 1, max: 33, maxLine: 160 },
+  paradiso: { title: "Dante's Paradiso", unit: 'canto', min: 1, max: 33, maxLine: 154 },
+  virtuallight: { title: "Virtual Light", unit: 'chapter', min: 1, max: 39, maxLine: 200 },
+  idoru: { title: "Idoru", unit: 'chapter', min: 1, max: 46, maxLine: 200 },
+  alltomorrowsparties: { title: "All Tomorrow's Parties", unit: 'chapter', min: 1, max: 73, maxLine: 200 },
+  odyssey: { title: "The Odyssey", unit: 'book', min: 1, max: 24, maxLine: 1000 },
+  mobydick: { title: "Moby-Dick; or, The Whale", unit: 'chapter', min: 0, max: 136, maxLine: 1000 },
+  wasteland: { title: "The Waste Land", unit: 'section', min: 1, max: 5, maxLine: 434 },
+  gravitysrainbow: { title: "Gravity's Rainbow", unit: 'episode', min: 1, max: 73, maxLine: 200 },
+  infinitejest: { title: "Infinite Jest", unit: 'section', min: 1, max: 192, maxLine: 200 },
+  palefire: { title: "Pale Fire", unit: 'note', min: 1, max: 129, maxLine: 1000 },
+  houseofleaves: { title: "House of Leaves", unit: 'chapter', min: 1, max: 39, maxLine: 200 },
+  dune: { title: "Dune", unit: 'chapter', min: 1, max: 48, maxLine: 200 },
+  shadowofthetorturer: { title: "The Shadow of the Torturer", unit: 'chapter', min: 1, max: 35, maxLine: 200 },
+  clawoftheconciliator: { title: "The Claw of the Conciliator", unit: 'chapter', min: 1, max: 31, maxLine: 200 },
+  swordofthelictor: { title: "The Sword of the Lictor", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
+  citadeloftheautarch: { title: "The Citadel of the Autarch", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
+  canticleforleibowitz: { title: "A Canticle for Leibowitz", unit: 'chapter', min: 1, max: 30, maxLine: 200 },
+};
+
 export function validatePageBoundaries(data: any): string[] {
   const errors: string[] = [];
   const norm = (w: string | undefined) => (w || '').replace(/[-_]/g, '').toLowerCase();
@@ -145,6 +169,22 @@ export function validatePageBoundaries(data: any): string[] {
         if (typeof ann?.line_number === 'number' &&
             (ann.line_number < 1 || ann.line_number > CHAPTER_UNIT_MAX_LINE)) {
           errors.push(`Line ${ann.line_number} is outside ${spec.title} Chapter ${data.chapter} (1-${CHAPTER_UNIT_MAX_LINE}).`);
+        }
+      }
+    }
+  } else if (UNIT_WORKS[work]) {
+    const spec = UNIT_WORKS[work];
+    // Infinite Jest sections 97-192 carry Carlisle circle-chapter in
+    // 'chapter' and no 'section' field; the section_XXX folder (checked
+    // above in validate.js) is then the unit authority.
+    const unitVal = data[spec.unit] !== undefined ? data[spec.unit] : data.page_number;
+    if (unitVal === undefined || pageNum !== unitVal || unitVal < spec.min || unitVal > spec.max) {
+      errors.push(`${spec.title} page_number (${pageNum}) must equal ${spec.unit} (${unitVal}), ${spec.min}-${spec.max}.`);
+    } else if (Array.isArray(data.annotations)) {
+      for (const ann of data.annotations) {
+        if (typeof ann?.line_number === 'number' &&
+            (ann.line_number < 1 || ann.line_number > spec.maxLine)) {
+          errors.push(`Line ${ann.line_number} is outside ${spec.title} (1-${spec.maxLine}).`);
         }
       }
     }
@@ -228,7 +268,7 @@ export class AnnotationValidator {
     const maxTargetPhraseLength = options.maxTargetPhraseLength ?? 150;
     const minAnnotationTextLength = options.minAnnotationTextLength ?? 10;
     const maxAnnotationTextLength = options.maxAnnotationTextLength ?? 2000;
-    const maxLinesPerPage = options.maxLinesPerPage ?? 200;
+    const maxLinesPerPage = options.maxLinesPerPage ?? 1000; // Pale Fire poem lines run to 1000; per-work bounds in UNIT_WORKS
 
     const schema = options.schema ?? getPageAnnotationJsonSchema({
       maxTargetPhraseLength,
@@ -321,7 +361,8 @@ export class AnnotationValidator {
       // Coordinate prefix check
       if (this.options.requireCoordinatePrefix && typeof data.page_number === 'number') {
         const expectedPrefix = `${String(data.page_number).padStart(3, '0')}.${String(lineNum).padStart(2, '0')}`;
-        if (!annId.startsWith(expectedPrefix)) {
+        const expectedPrefix3 = `${String(data.page_number).padStart(3, '0')}.${String(lineNum).padStart(3, '0')}`;
+        if (!annId.startsWith(expectedPrefix) && !annId.startsWith(expectedPrefix3)) {
           issues.push({
             filePath,
             id: annId,

@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [4.0.0] - 2026-12-28
+
+### Added
+- **18 new works (6,350 annotations; 24 works / 9,745 annotations total)**, each with 8 analytical registers, a schemas dossier with hero art, library/home cards, search/coverage wiring, and unit.line indexing:
+  - Dante completed: *Purgatorio* and *Paradiso* (33 cantos each, 198 annotations each, verbatim Longfellow lines).
+  - Gibson's Bridge trilogy: *Virtual Light* (39 chapters, 234), *Idoru* (46, 276), *All Tomorrow's Parties* (73, 438), titled-chapter mapping.
+  - *The Odyssey* (24 books, 144; Butler prose, book.paragraph), *Moby-Dick* (units 0-136 incl. Etymology/Extracts and Epilogue, 832; chapter.paragraph), *The Waste Land* (5 sections, 112; section.global-line 1-434).
+  - *Gravity's Rainbow* (73 episodes, 438), *Infinite Jest* (192 sections, 1,152 — section numbering credited to Greg Carlisle, *Elegant Complexity* (2007); not printed in the novel), *Pale Fire* (129 Kinbote notes, 774; line_number = poem line, at most one short verbatim heading anchor of four words or fewer per note so the poem cannot be reconstructed), *House of Leaves* (39 units, 234), *Dune* (48 epigraph chapters 22/15/11, 288).
+  - Wolfe's *Book of the New Sun*: *The Shadow of the Torturer* (35, 210), *The Claw of the Conciliator* (31, 186), *The Sword of the Lictor* (38, 228), *The Citadel of the Autarch* (38, 228), titled chapters.
+  - *A Canticle for Leibowitz* (30 spelled-number chapters, 180).
+- **EPUB mappers** for every new work in `@winnegans/epub-reader` (shared by web and React readers): titled-heading reuse (Bridge, New Sun), Dune epigraph-sequential with part resets, Infinite Jest section-sequential (endnotes dropped after 192), House of Leaves sequential, Pale Fire note sequence, Gravity's Rainbow episodes with part resets, Canticle spelled-number chapters, and Gutenberg splits (Dante cantos, Odyssey books, Moby-Dick chapters, Waste Land sections).
+- **Public-domain checksum pins** (SHA-256) for the canonical Project Gutenberg EPUBs of *Purgatorio* (#1002), *Paradiso* (#1003), *Odyssey* (#1727), *Moby-Dick* (#2701), and *The Waste Land* (#1321). *The Waste Land* is public domain in the US but remains in copyright in the UK/EU/Australia until the end of 2035 (public domain there from 1 January 2036); it is registered accordingly.
+- **In-copyright works carry no canonical EPUB and no checksum pin**: the reader supplies their own file and any edition loads without a hash refusal.
+- Hero art: public-domain Doré engravings (Purgatorio/Paradiso), Waterhouse's *Ulysses and the Sirens* (1891, Odyssey), Rockwell Kent's *The Whale* (1930, Moby-Dick; life+70 jurisdictions until end-2041); original generated art for the other fourteen works. Credits on each dossier.
+- Data-driven search modal/page, coverage heatmap (all 24 works), reader, EPUB source presets, and acoustic player; `tests/allbooks.test.ts` (per-spec counts, synthetic Dune/Infinite Jest/House of Leaves/Pale Fire/Canticle mapper tests).
+
+### Changed
+- Version 4.0.0 in lockstep across root, web, and all packages (8 package.json files).
+- Validator/schema bounds per work (Pale Fire line <= 1000, Waste Land <= 434, generous paragraph bounds for Moby-Dick/Odyssey, <= 200 elsewhere); division types extended with `section` and `note`.
+
+---
+
 ## [3.0.0] - 2026-12-27
 
 ### Added

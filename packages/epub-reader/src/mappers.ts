@@ -523,7 +523,12 @@ export class NeuromancerPageMapper implements EpubPageMapper {
  * when present, else map substantial spine items sequentially.
  */
 export class InfernoCantoMapper implements EpubPageMapper {
-  public readonly name = 'inferno-canto';
+  public readonly name: string;
+  private readonly cantos: number;
+  constructor(cantos = 34, name = 'inferno-canto') {
+    this.cantos = cantos;
+    this.name = name;
+  }
 
   public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
     const pageMap = new Map<number, { href: string; text: string }>();
@@ -545,22 +550,22 @@ export class InfernoCantoMapper implements EpubPageMapper {
       try {
         const rawHtml = await archive.getText(href);
         const canto = cantoNumberFromHeadings(rawHtml);
-        if (!(canto >= 1 && canto <= 34)) continue;
+        if (!(canto >= 1 && canto <= this.cantos)) continue;
         const verseLines = extractVerseLines(rawHtml);
         if (verseLines.length >= 50) {
           pageMap.set(canto, { href, text: verseLines.join('\n') });
         }
       } catch { continue; }
     }
-    if (pageMap.size >= 30) return pageMap;
+    if (pageMap.size >= Math.ceil(this.cantos * 0.85)) return pageMap;
     pageMap.clear();
     const combined = items.map((i) => i.text).join(' ');
     const parts = combined.split(/\bCanto\s+(?:I{1,3}|IV|V|VI{1,3}|IX|X{1,3}(?:I{1,3}|IV|V|VI{1,3}|IX)?)\b/i)
       .map((t) => t.trim()).filter((t) => t.length > 200);
-    if (parts.length >= 30) {
-      parts.slice(0, 34).forEach((text, idx) => pageMap.set(idx + 1, { href: items[0]?.href || '', text }));
+    if (parts.length >= Math.ceil(this.cantos * 0.85)) {
+      parts.slice(0, this.cantos).forEach((text, idx) => pageMap.set(idx + 1, { href: items[0]?.href || '', text }));
     } else {
-      items.slice(0, 34).forEach((item, idx) => pageMap.set(idx + 1, { href: item.href, text: item.text }));
+      items.slice(0, this.cantos).forEach((item, idx) => pageMap.set(idx + 1, { href: item.href, text: item.text }));
     }
     return pageMap;
   }
@@ -610,7 +615,9 @@ export function normalizeChapterHeading(text: string): string {
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/&amp;/g, '&')
-    .replace(/^(?:chapter\s+)?\d{1,2}\s*[.:\-\u2013\u2014]?\s+/, '')
+    .replace(/^(?:chapter\s+)?\d{1,3}\s*[.:\-\u2013\u2014]?\s+/, '')
+    .replace(/^chapter\s+[ivxl]+\s*[.:\-\u2013\u2014]?\s+/, '')
+    .replace(/^[ivxl]+\s*[.:\-\u2013\u2014·]\s+/, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 }
@@ -744,6 +751,601 @@ export class MonaLisaOverdriveChapterMapper extends TitledChapterMapper {
   }
 }
 
+
+/**
+ * Titled unit lists for the v4.0.0 titled-chapter works (Bridge trilogy,
+ * Book of the New Sun). Mirror the core registry divisions; a test
+ * asserts agreement. Roman-numeral prefixes are stripped here and by
+ * normalizeChapterHeading, so "XIII · The Claw of the Conciliator" and
+ * "The Claw of the Conciliator" both match.
+ */
+export const WORK_UNIT_TITLES: Record<string, string[]> = {
+  "virtual-light": [
+    "The luminous flesh of giants",
+    "Cruising with gunhead",
+    "Not a nice party",
+    "Career opportunities",
+    "Hay problemas",
+    "The bridge",
+    "See you do okay",
+    "Morning after",
+    "When diplomacy fails",
+    "The modern dance",
+    "Pulling tags",
+    "Eye movement",
+    "Tweaking",
+    "Loveless",
+    "In 1015",
+    "Sunflower",
+    "The trap",
+    "Capacitor",
+    "Superball",
+    "The big empty",
+    "Cognitive dissidents",
+    "Rub-a-dub",
+    "Gone and done it",
+    "Song of the central pier",
+    "Without a paddle",
+    "Colored people",
+    "After the storm",
+    "RV",
+    "Dead mall",
+    "Carnival of souls",
+    "Driver side",
+    "Fallonville",
+    "Notebook",
+    "Punching out of paradise",
+    "The republic of desire",
+    "Notebook (z)",
+    "Century city",
+    "Miracle mile",
+    "Celebration on a gray day"
+  ],
+  "idoru": [
+    "Death Cube K",
+    "Lo Rez Skyline",
+    "Almost a civilian",
+    "Venice Decompressed",
+    "Nodal Points",
+    "DESH",
+    "The Wet, Warm Life in Alison Shires",
+    "Narita",
+    "Out of Control",
+    "Whiskey Clone",
+    "Collapse of New Buildings",
+    "Mitsuko",
+    "Character Recognition",
+    "Tokyo Chapter",
+    "Akihabara",
+    "Zona",
+    "The Walls of Fame",
+    "The Otaku",
+    "Arleigh",
+    "Monkey Boxing",
+    "Standover Man",
+    "Gomi Boy",
+    "Here at the Western World",
+    "Hotel Di",
+    "The Idoru",
+    "Hak Nam",
+    "That Physical Thing",
+    "A Matter of Credit",
+    "Her Bad Side",
+    "The Etruscan",
+    "The Way Things Work",
+    "The Uninvited",
+    "Topology",
+    "Casino",
+    "The Testbed of Futurity",
+    "Maryalice",
+    "Work Experience",
+    "Star",
+    "Trans",
+    "The Business",
+    "Candlelight and Tears",
+    "Checking Out",
+    "Toecutter's Breakfast",
+    "La Purissima",
+    "Lucky",
+    "Fables of the Reconstruction"
+  ],
+  "all-tomorrows-parties": [
+    "CARDBOARD CITY",
+    "LUCKY DRAGON",
+    "DEEP IN",
+    "FORMAL ABSENCES OF PRECIOUS THINGS",
+    "MARIACHI STATIC",
+    "SILENCIO",
+    "SHAREHOUSE",
+    "THE HOLE",
+    "SWEEP SECOND",
+    "AMERICAN ACROPOLIS",
+    "OTHER GUY",
+    "EL PRIMERO",
+    "SECONDHAND DAYLIGHT",
+    "BREAKFAST, COOKING",
+    "BACK UP HERE",
+    "SUB-ROUTINES",
+    "ZODIAC",
+    "SELWYN TONG",
+    "INTERSTITIAL",
+    "BOOMZILLA",
+    "PARAGON ASIA",
+    "VEXED",
+    "RUSSIAN HILL",
+    "TWO LIGHTS ON BEHIND",
+    "SUIT",
+    "BAD SECTOR",
+    "BED-AND-BREAKFAST",
+    "FOLSOM STREET",
+    "VICIOUS CYCLE",
+    "ANOTHER ONE",
+    "VIEW FROM A HELLWARD STANCHION",
+    "LOWER COMPANIONS",
+    "DURIUS",
+    "MARKET DISCONTINUITIES",
+    "ON AUTOMATIC",
+    "FAMOUS ASPECT",
+    "A LITTLE SHIT MONEY",
+    "VINCENT BLACK LIGHTNING",
+    "PANOPTICON",
+    "YELLOW RIBBON",
+    "TRANSAM",
+    "RED GHOSTS OF EUROPEAN TIME",
+    "LIBIA & PACO",
+    "JUST WHEN YOU THINK",
+    "JACK MOVE",
+    "PINE BOX",
+    "SAI SHING ROAD",
+    "IN THE MOMENT",
+    "RADON SHADOW",
+    "'MORE TROUBLE'",
+    "THE REASON OF LIFE",
+    "MY BOYFRIEND'S BACK",
+    "(YOU KNOW I CAN'T LET YOU) SLIDE THROUGH MY HANDS",
+    "SOME THINGS NEVER HAPPEN",
+    "BRIGHT YOUNG THINGS",
+    "KOMBINAT PIECE",
+    "EYE",
+    "SMALL BLUE ABSENCE",
+    "THE BIRDS ARE ON FIRE",
+    "RATS KNOW",
+    "FUTUREMATIC",
+    "LOS PROJECTOS",
+    "FUNICULAR",
+    "TAG",
+    "OPEN AIR",
+    "BULKLIFT",
+    "SILVER CASTLE",
+    "THE ABSOLUTE AT LARGE",
+    "EVERYTHING TAKES FOREVER",
+    "COURTESY CALL",
+    "YAMAZAKI",
+    "FONTAINE",
+    "SILENCIO"
+  ],
+  "shadow-of-the-torturer": [
+    "Resurrection and Death",
+    "Severian",
+    "The Autarch's Face",
+    "Triskele",
+    "The Picture-Cleaner and Others",
+    "The Master of the Curators",
+    "The Traitress",
+    "The Conversationalist",
+    "The House Azure",
+    "The Last Year",
+    "The Feast",
+    "The Traitor",
+    "The Lictor of Thrax",
+    "Terminus Est",
+    "Baldanders",
+    "The Rag Shop",
+    "The Challenge",
+    "The Destruction of the Altar",
+    "The Botanic Gardens",
+    "Father Inire's Mirrors",
+    "The Hut in the Jungle",
+    "Dorcas",
+    "Hildegrin",
+    "The Flower of Dissolution",
+    "The Inn of Lost Loves",
+    "Sennet",
+    "Is He Dead?",
+    "Carnifex",
+    "Agilus",
+    "Night",
+    "The Shadow of the Torturer",
+    "The Play",
+    "Five Legs",
+    "Morning",
+    "Hethor"
+  ],
+  "claw-of-the-conciliator": [
+    "The Village of Saltus",
+    "The Man in the Dark",
+    "The Showman's Tent",
+    "The Bouquet",
+    "The Bourne",
+    "Blue Light",
+    "The Assassins",
+    "The Cultellarii",
+    "The Liege of Leaves",
+    "Thea",
+    "Thecla",
+    "The Notules",
+    "The Claw of the Conciliator",
+    "The Antechamber",
+    "Fool's Fire",
+    "Jonas",
+    "The Tale of the Student and His Son",
+    "Mirrors",
+    "Closets",
+    "Pictures",
+    "Hydromancy",
+    "Personifications",
+    "Jolenta",
+    "Dr. Talos's Play: Eschatology and Genesis",
+    "The Attack on the Hierodules",
+    "Parting",
+    "Toward Thrax",
+    "The Odalisque of Abaia",
+    "The Herdsmen",
+    "The Badger Again",
+    "The Cleansing"
+  ],
+  "sword-of-the-lictor": [
+    "Master of the House of Chains",
+    "Upon the Cataract",
+    "Outside the Jacal",
+    "In the Bartizan of the Vincula",
+    "Cyriaca",
+    "The Library of the Citadel",
+    "Attractions",
+    "Upon the Cliff",
+    "The Salamander",
+    "Lead",
+    "The Hand of the Past",
+    "Following the Flood",
+    "Into the Mountains",
+    "The Widow's House",
+    "He Is Ahead of You!",
+    "The Alzabo",
+    "The Sword of the Lictor",
+    "Severian and Severian",
+    "The Tale of the Boy Called Frog",
+    "The Circle of the Sorcerers",
+    "The Duel of Magic",
+    "The Skirts of the Mountain",
+    "The Cursed Town",
+    "The Corpse",
+    "Typhon and Piaton",
+    "The Eyes of the World",
+    "On High Paths",
+    "The Hetman's Dinner",
+    "The Hetman's Boat",
+    "Natrium",
+    "The People of the Lake",
+    "To the Castle",
+    "Ossipago, Barbatus, and Famulimus",
+    "Masks",
+    "The Signal",
+    "The Fight in the Bailey",
+    "Terminus Est",
+    "The Claw"
+  ],
+  "citadel-of-the-autarch": [
+    "The Dead Soldier",
+    "The Living Soldier",
+    "Through Dust",
+    "Fever",
+    "The Lazaret",
+    "Miles, Foila, Melito, and Hallvard",
+    "Hallvard's Story—The Two Sealers",
+    "The Pelerine",
+    "Melito's Story—The Cock, the Angel, and the Eagle",
+    "Ava",
+    "Loyal to the Group of Seventeen's Story—The Just Man",
+    "Winnoc",
+    "Foila's Story—The Armiger's Daughter",
+    "Mannea",
+    "The Last House",
+    "The Anchorite",
+    "Ragnarok—The Final Winter",
+    "Foila's Request",
+    "Guasacht",
+    "Patrol",
+    "Deployment",
+    "Battle",
+    "The Pelagic Argosy Sights Land",
+    "The Flier",
+    "The Mercy of Agia",
+    "Above the Jungle",
+    "Before Vodalus",
+    "On the March",
+    "Autarch of the Commonwealth",
+    "The Corridors of Time",
+    "The Sand Garden",
+    "The Samru",
+    "The Citadel of the Autarch",
+    "The Key to the Universe",
+    "Father Inire's Letter",
+    "Of Bad Gold and Burning",
+    "Across the River Again",
+    "Resurrection"
+  ]
+};
+
+/** Split a spine document into heading/hr-delimited segments. */
+function splitSegments(html: string): Array<{ heading: string; html: string; text: string }> {
+  const parts = html.split(/(?=<h[1-3]\b)|<hr\b[^>]*\/?>/i);
+  return parts.map((part) => {
+    const headings = headingTexts(part);
+    const lines = extractParagraphLines(part);
+    return {
+      heading: headings[0] || '',
+      html: part,
+      text: lines.length > 0 ? lines.join('\n') : extractPageText(part),
+    };
+  }).filter((s) => s.text.length > 0 || s.heading.length > 0);
+}
+
+const FRONT_MATTER_HEADING = /^(contents|table of contents|copyright|title page|dedication|acknowledg|about the author|also by|preface to|introduction to the|list of|colophon)/i;
+
+export interface SequentialUnitMapperOptions {
+  name: string;
+  total: number;
+  start?: number;
+  minChars?: number;
+  /** Only segments whose heading matches start a new unit; others append. */
+  headingPattern?: RegExp;
+  /** Part headings that reset the counter (validates part sizes). */
+  partResets?: Array<{ pattern: RegExp; unit: number }>;
+  /** Segment must carry an epigraph fingerprint (blockquote/cite) or be long. */
+  epigraph?: boolean;
+}
+
+/**
+ * Sequential unit mapper for works whose units are unnumbered/untitled
+ * in the EPUB: Dune (48 epigraph chapters, part resets validate
+ * 22/15/11), Infinite Jest (192 Carlisle sections separated by breaks;
+ * endnotes after unit 192 are dropped), House of Leaves (39 units),
+ * Gravity's Rainbow (73 episodes; part resets validate 21/8/32/12 —
+ * episode separator squares may vanish in conversion, so hr/heading
+ * segments plus part resets carry the count), Pale Fire (129 Kinbote
+ * note segments headed by poem-line references).
+ */
+export class SequentialUnitMapper implements EpubPageMapper {
+  public readonly name: string;
+  private readonly opts: Required<Omit<SequentialUnitMapperOptions, 'headingPattern' | 'partResets'>> &
+    Pick<SequentialUnitMapperOptions, 'headingPattern' | 'partResets'>;
+
+  constructor(opts: SequentialUnitMapperOptions) {
+    this.name = opts.name;
+    this.opts = { start: 1, minChars: 50, epigraph: false, ...opts };
+  }
+
+  public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
+    const pageMap = new Map<number, { href: string; text: string }>();
+    const { total, start, minChars, headingPattern, partResets, epigraph } = this.opts;
+    let counter = start;
+    let started = false;
+
+    for (const href of archive.getSpine()) {
+      if (/toc|colophon|cover|nav|titlepage|title-page/i.test(href)) continue;
+      let rawHtml: string;
+      try { rawHtml = await archive.getText(href); } catch { continue; }
+      if (!rawHtml) continue;
+
+      for (const seg of splitSegments(rawHtml)) {
+        if (counter > start + total - 1) return pageMap;
+        const heading = seg.heading.trim();
+
+        const reset = partResets?.find((r) => r.pattern.test(heading));
+        if (reset && heading.length < 80) {
+          // Part heading: jump the counter (only forward, small slack).
+          if (reset.unit >= counter - 2 && reset.unit > start) counter = reset.unit;
+          started = true;
+          if (seg.text.length < minChars) continue;
+        }
+
+        if (!started) {
+          if (FRONT_MATTER_HEADING.test(heading)) continue;
+          if (headingPattern && !headingPattern.test(heading)) continue;
+          if (seg.text.length < minChars) continue;
+          started = true;
+        } else if (headingPattern && !headingPattern.test(heading)) {
+          // Continuation of the previous unit.
+          const prev = pageMap.get(counter - 1);
+          if (prev && seg.text.length >= 20) prev.text += '\n' + seg.text;
+          continue;
+        }
+
+        if (seg.text.length < minChars && !headingPattern) continue;
+        if (epigraph && seg.text.length < 400 &&
+            !/<blockquote|<cite|epigraph/i.test(seg.html) && pageMap.size > 0) {
+          const prev = pageMap.get(counter - 1);
+          if (prev) { prev.text += '\n' + seg.text; continue; }
+        }
+        pageMap.set(counter, { href, text: seg.text });
+        counter++;
+      }
+    }
+    return pageMap;
+  }
+}
+
+const SPELLED: Record<string, number> = {
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8,
+  nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14,
+  fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19,
+  twenty: 20, thirty: 30,
+};
+
+/** Parse "Chapter Twenty-One" / "CHAPTER 21" / "Twenty-One" to a number. */
+export function parseSpelledChapter(heading: string): number {
+  const h = heading.toLowerCase().replace(/[^a-z0-9\s-]/g, ' ').trim();
+  const digit = h.match(/^(?:chapter\s+)?(\d{1,3})$/);
+  if (digit) return parseInt(digit[1], 10);
+  const m = h.match(/^(?:chapter\s+)?([a-z]+)(?:[\s-]([a-z]+))?$/);
+  if (!m) return NaN;
+  const tens = SPELLED[m[1]];
+  if (tens === undefined) return NaN;
+  if (m[2]) {
+    const ones = SPELLED[m[2]];
+    if (ones === undefined || ones >= 10 || tens < 20) return NaN;
+    return tens + ones;
+  }
+  return tens;
+}
+
+export interface NumberedUnitMapperOptions {
+  name: string;
+  min: number;
+  max: number;
+  verse?: boolean;
+  parseHeading: (heading: string) => number;
+}
+
+/**
+ * Numbered-heading mapper for Gutenberg splits and spelled-number
+ * chapters: Odyssey (BOOK I-XXIV, paragraph lines), Moby-Dick
+ * (ETYMOLOGY = unit 0, CHAPTER 1-135, EPILOGUE = 136), Waste Land
+ * (sections I-V, verse lines), Canticle (spelled-number chapters
+ * 1-30 across Fiat Homo/Lux/Voluntas Tua). Segments whose heading
+ * parses to a unit start that unit; others append to the current one.
+ * Falls back to sequential substantial segments if headings identify
+ * fewer than 60% of units.
+ */
+export class NumberedUnitMapper implements EpubPageMapper {
+  public readonly name: string;
+  private readonly opts: NumberedUnitMapperOptions;
+  constructor(opts: NumberedUnitMapperOptions) {
+    this.name = opts.name;
+    this.opts = opts;
+  }
+
+  public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
+    const pageMap = new Map<number, { href: string; text: string }>();
+    const items: Array<{ href: string; text: string }> = [];
+    let current = NaN;
+
+    for (const href of archive.getSpine()) {
+      if (/toc|colophon|cover|nav|titlepage|title-page/i.test(href)) continue;
+      let rawHtml: string;
+      try { rawHtml = await archive.getText(href); } catch { continue; }
+      if (!rawHtml) continue;
+      const docText = extractPageText(rawHtml);
+      if (docText.length > 200) items.push({ href, text: docText });
+
+      for (const seg of splitSegments(rawHtml)) {
+        const unit = this.opts.parseHeading(seg.heading.trim());
+        const lines = this.opts.verse ? extractVerseLines(seg.html) : extractParagraphLines(seg.html);
+        const text = lines.length > 0 ? lines.join('\n') : seg.text;
+        if (unit >= this.opts.min && unit <= this.opts.max && !pageMap.has(unit)) {
+          current = unit;
+          pageMap.set(unit, { href, text });
+        } else if (!Number.isNaN(current) && text.length >= 20) {
+          const prev = pageMap.get(current);
+          if (prev) prev.text += '\n' + text;
+        }
+      }
+    }
+
+    const total = this.opts.max - this.opts.min + 1;
+    if (pageMap.size >= Math.ceil(total * 0.6)) return pageMap;
+    pageMap.clear();
+    items.slice(0, total).forEach((item, idx) => {
+      pageMap.set(this.opts.min + idx, { href: item.href, text: item.text });
+    });
+    return pageMap;
+  }
+}
+
+export function canticleMapper(): NumberedUnitMapper {
+  return new NumberedUnitMapper({
+    name: 'canticle-spelled-chapter', min: 1, max: 30,
+    parseHeading: (h) => parseSpelledChapter(h),
+  });
+}
+
+export function odysseyMapper(): NumberedUnitMapper {
+  return new NumberedUnitMapper({
+    name: 'odyssey-book', min: 1, max: 24,
+    parseHeading: (h) => {
+      const m = h.match(/\bbook\s+([IVXL]+)\b/i);
+      return m ? romanToInt(m[1].toUpperCase()) : NaN;
+    },
+  });
+}
+
+export function mobyDickMapper(): NumberedUnitMapper {
+  return new NumberedUnitMapper({
+    name: 'moby-dick-chapter', min: 0, max: 136,
+    parseHeading: (h) => {
+      if (/^etymology\b/i.test(h) || /^extracts\b/i.test(h)) return 0;
+      if (/^epilogue\b/i.test(h)) return 136;
+      const m = h.match(/\bchapter\s+(\d{1,3})\b/i);
+      return m ? parseInt(m[1], 10) : NaN;
+    },
+  });
+}
+
+export function wasteLandMapper(): NumberedUnitMapper {
+  const titles = ['the burial of the dead', 'a game of chess', 'the fire sermon', 'death by water', 'what the thunder said'];
+  return new NumberedUnitMapper({
+    name: 'waste-land-section', min: 1, max: 5, verse: true,
+    parseHeading: (h) => {
+      const norm = normalizeChapterHeading(h);
+      const byTitle = titles.findIndex((t) => norm === t || norm.endsWith(' ' + t));
+      if (byTitle >= 0) return byTitle + 1;
+      const m = h.match(/^\s*(I{1,3}|IV|V)\s*[.\u2014-]/);
+      return m ? romanToInt(m[1]) : NaN;
+    },
+  });
+}
+
+export function duneMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({
+    name: 'dune-epigraph-sequential', total: 48, epigraph: true,
+    partResets: [
+      { pattern: /^(book\s+(one|i|1)\b|dune)$/i, unit: 1 },
+      { pattern: /^(book\s+(two|ii|2)\b|muad'?dib)$/i, unit: 23 },
+      { pattern: /^(book\s+(three|iii|3)\b|the prophet)$/i, unit: 38 },
+    ],
+  });
+}
+
+export function infiniteJestMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({ name: 'infinite-jest-section-sequential', total: 192 });
+}
+
+export function houseOfLeavesMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({
+    name: 'house-of-leaves-sequential', total: 39,
+    headingPattern: /^(foreword|introduction|chapter\b|exhibits?\b|appendix\b)/i,
+  });
+}
+
+export function paleFireMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({
+    name: 'pale-fire-note-sequence', total: 129,
+    headingPattern: /^lines?\s+\d/i,
+  });
+}
+
+export function gravitysRainbowMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({
+    name: 'gravitys-rainbow-episode', total: 73,
+    partResets: [
+      { pattern: /beyond the zero/i, unit: 1 },
+      { pattern: /casino hermann goering/i, unit: 22 },
+      { pattern: /^in the zone$/i, unit: 30 },
+      { pattern: /the counterforce/i, unit: 62 },
+    ],
+  });
+}
+
 /** Runtime registry for work-specific page mappers */
 const WORK_MAPPERS = new Map<string, EpubPageMapper>();
 
@@ -772,6 +1374,20 @@ export function getMapperForWork(workId?: string): EpubPageMapper {
   if (normalized === 'mona-lisa-overdrive' || normalized === 'monalisaoverdrive' || normalized === 'mlo') {
     return new MonaLisaOverdriveChapterMapper();
   }
+  if (normalized === 'purgatorio') return new InfernoCantoMapper(33, 'purgatorio-canto');
+  if (normalized === 'paradiso') return new InfernoCantoMapper(33, 'paradiso-canto');
+  if (WORK_UNIT_TITLES[normalized]) {
+    return new TitledChapterMapper(WORK_UNIT_TITLES[normalized], `${normalized}-chapter`);
+  }
+  if (normalized === 'dune') return duneMapper();
+  if (normalized === 'infinite-jest') return infiniteJestMapper();
+  if (normalized === 'house-of-leaves') return houseOfLeavesMapper();
+  if (normalized === 'pale-fire') return paleFireMapper();
+  if (normalized === 'gravitys-rainbow') return gravitysRainbowMapper();
+  if (normalized === 'canticle-for-leibowitz') return canticleMapper();
+  if (normalized === 'odyssey') return odysseyMapper();
+  if (normalized === 'moby-dick') return mobyDickMapper();
+  if (normalized === 'waste-land') return wasteLandMapper();
   if (normalized === 'neuromancer' || normalized === 'nm') {
     return new NeuromancerPageMapper();
   }

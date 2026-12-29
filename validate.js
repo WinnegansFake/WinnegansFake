@@ -104,6 +104,31 @@ const CHAPTER_UNIT_WORKS = {
 };
 const CHAPTER_UNIT_MAX_LINE = 200;
 
+// v4.0.0 unit works: page_number = unit (canto/chapter/book/section/
+// episode/note), line_number bounded per work — Pale Fire poem line
+// <=1000, Waste Land global line <=434, Moby-Dick/Odyssey paragraph
+// generous (<=1000), Dante canto verse lines exact, others <=200.
+const UNIT_WORKS = {
+  purgatorio: { title: "Dante's Purgatorio", unit: 'canto', min: 1, max: 33, maxLine: 160 },
+  paradiso: { title: "Dante's Paradiso", unit: 'canto', min: 1, max: 33, maxLine: 154 },
+  virtuallight: { title: "Virtual Light", unit: 'chapter', min: 1, max: 39, maxLine: 200 },
+  idoru: { title: "Idoru", unit: 'chapter', min: 1, max: 46, maxLine: 200 },
+  alltomorrowsparties: { title: "All Tomorrow's Parties", unit: 'chapter', min: 1, max: 73, maxLine: 200 },
+  odyssey: { title: "The Odyssey", unit: 'book', min: 1, max: 24, maxLine: 1000 },
+  mobydick: { title: "Moby-Dick; or, The Whale", unit: 'chapter', min: 0, max: 136, maxLine: 1000 },
+  wasteland: { title: "The Waste Land", unit: 'section', min: 1, max: 5, maxLine: 434 },
+  gravitysrainbow: { title: "Gravity's Rainbow", unit: 'episode', min: 1, max: 73, maxLine: 200 },
+  infinitejest: { title: "Infinite Jest", unit: 'section', min: 1, max: 192, maxLine: 200 },
+  palefire: { title: "Pale Fire", unit: 'note', min: 1, max: 129, maxLine: 1000 },
+  houseofleaves: { title: "House of Leaves", unit: 'chapter', min: 1, max: 39, maxLine: 200 },
+  dune: { title: "Dune", unit: 'chapter', min: 1, max: 48, maxLine: 200 },
+  shadowofthetorturer: { title: "The Shadow of the Torturer", unit: 'chapter', min: 1, max: 35, maxLine: 200 },
+  clawoftheconciliator: { title: "The Claw of the Conciliator", unit: 'chapter', min: 1, max: 31, maxLine: 200 },
+  swordofthelictor: { title: "The Sword of the Lictor", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
+  citadeloftheautarch: { title: "The Citadel of the Autarch", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
+  canticleforleibowitz: { title: "A Canticle for Leibowitz", unit: 'chapter', min: 1, max: 30, maxLine: 200 },
+};
+
 const NEUROMANCER_CHAPTER_PAGE_RANGES = {
   1: [1, 29],
   2: [30, 45],
@@ -171,6 +196,8 @@ function validateFile(filePath, validator, schema) {
   let expectedPart = null;
   let expectedEpisode = null;
   let expectedCanto = null;
+  let expectedSection = null;
+  let expectedNote = null;
   let expectedPage = null;
 
   const isLegacyFW = DIR_BOOK_PATTERN.test(parts[1]);
@@ -219,11 +246,15 @@ function validateFile(filePath, validator, schema) {
       const bookM = /^book_(\d+)$/.exec(seg);
       const chapM = /^chapter_(\d+)$/.exec(seg);
       const cantoM = /^canto_(\d+)$/.exec(seg);
+      const sectionM = /^section_(\d+)$/.exec(seg);
+      const noteM = /^note_(\d+)$/.exec(seg);
       if (partM) expectedPart = parseInt(partM[1], 10);
       else if (epM) expectedEpisode = parseInt(epM[1], 10);
       else if (bookM) expectedBook = parseInt(bookM[1], 10);
       else if (chapM) expectedChap = parseInt(chapM[1], 10);
       else if (cantoM) expectedCanto = parseInt(cantoM[1], 10);
+      else if (sectionM) expectedSection = parseInt(sectionM[1], 10);
+      else if (noteM) expectedNote = parseInt(noteM[1], 10);
     }
   }
 
@@ -273,14 +304,20 @@ function validateFile(filePath, validator, schema) {
     if (expectedEpisode !== null && data.episode !== undefined && data.episode !== expectedEpisode) {
       errors.push(`Mismatch in '${relPath}': episode folder is ${expectedEpisode} but JSON 'episode' is ${data.episode}.`);
     }
-    if (expectedBook !== null && data.book !== undefined && data.book !== expectedBook) {
+    if (expectedBook !== null && typeof data.book === 'number' && data.book !== expectedBook) {
       errors.push(`Mismatch in '${relPath}': book folder is ${expectedBook} but JSON 'book' is ${data.book}.`);
     }
     if (expectedChap !== null && data.chapter !== undefined && data.chapter !== expectedChap) {
       errors.push(`Mismatch in '${relPath}': chapter folder is ${expectedChap} but JSON 'chapter' is ${data.chapter}.`);
     }
-    if (expectedCanto !== null && data.canto !== undefined && data.canto !== expectedCanto) {
+    if (expectedCanto !== null && data.canto !== undefined && data.canto !== expectedCanto && norm(expectedWork) !== 'palefire') {
       errors.push(`Mismatch in '${relPath}': canto folder is ${expectedCanto} but JSON 'canto' is ${data.canto}.`);
+    }
+    if (expectedSection !== null && data.section !== undefined && data.section !== expectedSection) {
+      errors.push(`Mismatch in '${relPath}': section folder is ${expectedSection} but JSON 'section' is ${data.section}.`);
+    }
+    if (expectedNote !== null && data.note !== undefined && data.note !== expectedNote) {
+      errors.push(`Mismatch in '${relPath}': note folder is ${expectedNote} but JSON 'note' is ${data.note}.`);
     }
   }
 
@@ -321,6 +358,17 @@ function validateFile(filePath, validator, schema) {
         `Boundary violation in '${relPath}': ${spec.title} page_number (${data.page_number}) must equal chapter (${data.chapter}), 1-${spec.chapters}.`
       );
     }
+  } else if (UNIT_WORKS[workNormalized]) {
+    const spec = UNIT_WORKS[workNormalized];
+    // Infinite Jest sections 97-192 carry Carlisle circle-chapter in
+    // 'chapter' and no 'section' field; the section_XXX folder (checked
+    // above in validate.js) is then the unit authority.
+    const unitVal = data[spec.unit] !== undefined ? data[spec.unit] : data.page_number;
+    if (unitVal === undefined || data.page_number !== unitVal || unitVal < spec.min || unitVal > spec.max) {
+      errors.push(
+        `Boundary violation in '${relPath}': ${spec.title} page_number (${data.page_number}) must equal ${spec.unit} (${unitVal}), ${spec.min}-${spec.max}.`
+      );
+    }
   } else if (workNormalized === 'neuromancer' && data.chapter) {
     const range = NEUROMANCER_CHAPTER_PAGE_RANGES[data.chapter];
     if (range && (data.page_number < range[0] || data.page_number > range[1])) {
@@ -349,7 +397,8 @@ function validateFile(filePath, validator, schema) {
 
     // ID prefix consistency: ID should start with PPP.LL
     const expectedPrefix = `${String(data.page_number).padStart(3, '0')}.${String(lineNum).padStart(2, '0')}`;
-    if (!annId.startsWith(expectedPrefix)) {
+    const expectedPrefix3 = `${String(data.page_number).padStart(3, '0')}.${String(lineNum).padStart(3, '0')}`;
+    if (!annId.startsWith(expectedPrefix) && !annId.startsWith(expectedPrefix3)) {
       errors.push(
         `Annotation id '${annId}' in '${relPath}' does not start with expected page/line prefix '${expectedPrefix}'.`
       );
@@ -376,6 +425,13 @@ function validateFile(filePath, validator, schema) {
     if (CHAPTER_UNIT_WORKS[workNormalized] && (lineNum < 1 || lineNum > CHAPTER_UNIT_MAX_LINE)) {
       errors.push(
         `Boundary violation in '${relPath}': line ${lineNum} is outside ${CHAPTER_UNIT_WORKS[workNormalized].title} chapter ${data.chapter} (1-${CHAPTER_UNIT_MAX_LINE}).`
+      );
+    }
+
+    // Unit works: per-work line bound (see UNIT_WORKS)
+    if (UNIT_WORKS[workNormalized] && (lineNum < 1 || lineNum > UNIT_WORKS[workNormalized].maxLine)) {
+      errors.push(
+        `Boundary violation in '${relPath}': line ${lineNum} is outside ${UNIT_WORKS[workNormalized].title} (1-${UNIT_WORKS[workNormalized].maxLine}).`
       );
     }
 
@@ -516,4 +572,5 @@ module.exports = {
   validateFile,
   getJsonFiles,
   MAX_TARGET_PHRASE_LEN,
+  UNIT_WORKS,
 };

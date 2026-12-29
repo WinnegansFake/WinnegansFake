@@ -1,0 +1,558 @@
+{
+  "id": "pale-fire",
+  "title": "Pale Fire",
+  "author": "Vladimir Nabokov",
+  "year": 1962,
+  "pagination": {
+    "totalPages": 129,
+    "startPage": 1,
+    "endPage": 129,
+    "citationFormat": "PF {page}.{line}",
+    "note": "note.line: page_number = Kinbote commentary note-fragment (1-129), line_number = canonical poem line the note addresses (1-1000; canto ranges 1-166/167-500/501-834/835-999). Anchor cap: at most one short verbatim heading anchor (<=4 words) per note unit, so target phrases cannot reconstruct the poem."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1962 Vladimir Nabokov. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 774,
+    "verbatim": 65,
+    "anchors": 709,
+    "units": 129,
+    "unitType": "note"
+  },
+  "registers": [
+    "kinbote-and-zembla",
+    "shade-and-poem",
+    "doubles-and-mirrors",
+    "death-and-afterlife",
+    "botany-and-nature",
+    "chess-and-games",
+    "unreliable-commentary",
+    "nabokovian-wordplay"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Lines 1-4 — waxwing and window"
+    },
+    {
+      "unit": 2,
+      "title": "Line 12 — crystal land"
+    },
+    {
+      "unit": 3,
+      "title": "Line 17 and Line 29 — gradual, gray"
+    },
+    {
+      "unit": 4,
+      "title": "Line 27 — Sherlock Holmes"
+    },
+    {
+      "unit": 5,
+      "title": "Lines 34-35 — frozen stillicide"
+    },
+    {
+      "unit": 6,
+      "title": "Lines 39-40 — closing the eyes"
+    },
+    {
+      "unit": 7,
+      "title": "Line 42 — lake and vista"
+    },
+    {
+      "unit": 8,
+      "title": "Lines 47-48 — frame house"
+    },
+    {
+      "unit": 9,
+      "title": "Line 49 — shagbark"
+    },
+    {
+      "unit": 10,
+      "title": "Line 57 — daughter's swing"
+    },
+    {
+      "unit": 11,
+      "title": "Line 61 — television aerial"
+    },
+    {
+      "unit": 12,
+      "title": "Line 62 — often"
+    },
+    {
+      "unit": 13,
+      "title": "Line 70 — new television"
+    },
+    {
+      "unit": 14,
+      "title": "Line 71 — parents"
+    },
+    {
+      "unit": 15,
+      "title": "Line 80 — bedroom"
+    },
+    {
+      "unit": 16,
+      "title": "Lines 86-90 — Aunt Maud"
+    },
+    {
+      "unit": 17,
+      "title": "Lines 90-93 — her room"
+    },
+    {
+      "unit": 18,
+      "title": "Line 91 — trivia"
+    },
+    {
+      "unit": 19,
+      "title": "Line 98 — Chapman's Homer"
+    },
+    {
+      "unit": 20,
+      "title": "Line 101 — free man and God"
+    },
+    {
+      "unit": 21,
+      "title": "Line 109 — iridule"
+    },
+    {
+      "unit": 22,
+      "title": "Line 119 — Dr Sutton"
+    },
+    {
+      "unit": 23,
+      "title": "Lines 120-121 — five minutes"
+    },
+    {
+      "unit": 24,
+      "title": "Line 130 — ball and bat"
+    },
+    {
+      "unit": 25,
+      "title": "Lines 131-132 — waxwing repeated"
+    },
+    {
+      "unit": 26,
+      "title": "Line 137 — lemniscate"
+    },
+    {
+      "unit": 27,
+      "title": "Line 143 — clockwork toy"
+    },
+    {
+      "unit": 28,
+      "title": "Line 149 — mountain"
+    },
+    {
+      "unit": 29,
+      "title": "Line 162 — pure tongue"
+    },
+    {
+      "unit": 30,
+      "title": "Line 167 — there was a time"
+    },
+    {
+      "unit": 31,
+      "title": "Line 169 — survival after death"
+    },
+    {
+      "unit": 32,
+      "title": "Line 171 — great conspiracy"
+    },
+    {
+      "unit": 33,
+      "title": "Line 172 — books and people"
+    },
+    {
+      "unit": 34,
+      "title": "Line 181 — today"
+    },
+    {
+      "unit": 35,
+      "title": "Lines 181-182 — waxwings, cicadas"
+    },
+    {
+      "unit": 36,
+      "title": "Line 189 — Starover Blue"
+    },
+    {
+      "unit": 37,
+      "title": "Line 209 — gradual decay"
+    },
+    {
+      "unit": 38,
+      "title": "Lines 213-214 — syllogism"
+    },
+    {
+      "unit": 39,
+      "title": "Line 230 — domestic ghost"
+    },
+    {
+      "unit": 40,
+      "title": "Line 231 — how ludicrous"
+    },
+    {
+      "unit": 41,
+      "title": "Line 238 — emerald case"
+    },
+    {
+      "unit": 42,
+      "title": "Line 246 — my dear"
+    },
+    {
+      "unit": 43,
+      "title": "Line 247 — Sybil"
+    },
+    {
+      "unit": 44,
+      "title": "Line 270 — dark Vanessa"
+    },
+    {
+      "unit": 45,
+      "title": "Line 275 — married forty years"
+    },
+    {
+      "unit": 46,
+      "title": "Line 286 — jet's pink trail"
+    },
+    {
+      "unit": 47,
+      "title": "Line 287 — humming as you pack"
+    },
+    {
+      "unit": 48,
+      "title": "Line 316 — Toothwort White"
+    },
+    {
+      "unit": 49,
+      "title": "Line 319 — wood duck"
+    },
+    {
+      "unit": 50,
+      "title": "Line 334 — would never come"
+    },
+    {
+      "unit": 51,
+      "title": "Line 347 — old barn"
+    },
+    {
+      "unit": 52,
+      "title": "Lines 347-348 — twisted words"
+    },
+    {
+      "unit": 53,
+      "title": "Lines 367-370 — then, pen, again"
+    },
+    {
+      "unit": 54,
+      "title": "Line 376 — poem"
+    },
+    {
+      "unit": 55,
+      "title": "Lines 376-377 — English Lit"
+    },
+    {
+      "unit": 56,
+      "title": "Line 384 — book on Pope"
+    },
+    {
+      "unit": 57,
+      "title": "Lines 385-386 — Jane and Pete Dean"
+    },
+    {
+      "unit": 58,
+      "title": "Lines 403-404 — eight fifteen"
+    },
+    {
+      "unit": 59,
+      "title": "Line 408 — male hand"
+    },
+    {
+      "unit": 60,
+      "title": "Line 413 — nymph pirouetting"
+    },
+    {
+      "unit": 61,
+      "title": "Lines 417-421 — went upstairs"
+    },
+    {
+      "unit": 62,
+      "title": "Line 426 — oozy footstep, Frost"
+    },
+    {
+      "unit": 63,
+      "title": "Line 431 — March night"
+    },
+    {
+      "unit": 64,
+      "title": "Lines 433-434 — sea in thirty-three"
+    },
+    {
+      "unit": 65,
+      "title": "Line 469 — his gun"
+    },
+    {
+      "unit": 66,
+      "title": "Note 66 (line 470): Prejudice debated"
+    },
+    {
+      "unit": 67,
+      "title": "Note 67 (line 490): Exeunt: Hazel's last scene"
+    },
+    {
+      "unit": 68,
+      "title": "Note 68 (line 493): She took her poor young life"
+    },
+    {
+      "unit": 69,
+      "title": "Note 69 (line 501): L'if: yew and willow"
+    },
+    {
+      "unit": 70,
+      "title": "Note 70 (line 502): The grand potato"
+    },
+    {
+      "unit": 71,
+      "title": "Note 71 (line 502): IPH: preparing for hereafter"
+    },
+    {
+      "unit": 72,
+      "title": "Note 72 (line 549): Snubbing gods: the religion debate"
+    },
+    {
+      "unit": 73,
+      "title": "Note 73 (line 550): Debris: Kinbote confesses a falsification"
+    },
+    {
+      "unit": 74,
+      "title": "Note 74 (line 557-558): Peripheral debris"
+    },
+    {
+      "unit": 75,
+      "title": "Note 75 (line 579): The other: gossip and meals"
+    },
+    {
+      "unit": 76,
+      "title": "Note 76 (line 584): The mother and the child"
+    },
+    {
+      "unit": 77,
+      "title": "Note 77 (line 596): Puddle in the basement: Tanagra dust"
+    },
+    {
+      "unit": 78,
+      "title": "Note 78 (line 597-608): Roll-call of thoughts: facing execution"
+    },
+    {
+      "unit": 79,
+      "title": "Note 79 (line 603): Distant cocks crow"
+    },
+    {
+      "unit": 80,
+      "title": "Note 80 (line 609-614): The exile in a chance inn"
+    },
+    {
+      "unit": 81,
+      "title": "Note 81 (line 615): Two tongues"
+    },
+    {
+      "unit": 82,
+      "title": "Note 82 (line 619): Tuber's eye"
+    },
+    {
+      "unit": 83,
+      "title": "Note 83 (line 627): The great Starover Blue"
+    },
+    {
+      "unit": 84,
+      "title": "Note 84 (line 629): The fate of beasts"
+    },
+    {
+      "unit": 85,
+      "title": "Note 85 (line 662): Who rides so late: the Erlking"
+    },
+    {
+      "unit": 86,
+      "title": "Note 86 (line 671-672): The Untamed Seahorse: borrowed titles"
+    },
+    {
+      "unit": 87,
+      "title": "Note 87 (line 678): Into French: Sybil's translations"
+    },
+    {
+      "unit": 88,
+      "title": "Note 88 (line 680): Lolita: the hurricane"
+    },
+    {
+      "unit": 89,
+      "title": "Note 89 (line 681): Gloomy Russians: the crown jewels"
+    },
+    {
+      "unit": 90,
+      "title": "Note 90 (line 681): Gloomy Russians: hidden chamber"
+    },
+    {
+      "unit": 91,
+      "title": "Note 91 (line 682): Sybil's portrait"
+    },
+    {
+      "unit": 92,
+      "title": "Note 92 (line 691): The attack: Charles arrives"
+    },
+    {
+      "unit": 93,
+      "title": "Note 93 (line 697): Conclusive destination: Gradus pauses"
+    },
+    {
+      "unit": 94,
+      "title": "Note 94 (line 704-707): A system: cells interlinked"
+    },
+    {
+      "unit": 95,
+      "title": "Note 95 (line 727-728): Just half a shade"
+    },
+    {
+      "unit": 96,
+      "title": "Note 96 (line 734-735): Wobble: the unstable game"
+    },
+    {
+      "unit": 97,
+      "title": "Note 97 (line 741): The outer glare: the letter found"
+    },
+    {
+      "unit": 98,
+      "title": "Note 98 (line 747-748): A story about Mrs Z"
+    },
+    {
+      "unit": 99,
+      "title": "Note 99 (line 768): Address: the letter to Disa"
+    },
+    {
+      "unit": 100,
+      "title": "Note 100 (line 782): The letter's aftermath"
+    },
+    {
+      "unit": 101,
+      "title": "Note 101 (line 802): Mountain: a voice on the walk"
+    },
+    {
+      "unit": 102,
+      "title": "Note 102 (line 803): A misprint: mountain, fountain"
+    },
+    {
+      "unit": 103,
+      "title": "Note 103 (line 810): A web of sense"
+    },
+    {
+      "unit": 104,
+      "title": "Note 104 (line 819): Playing a game of worlds"
+    },
+    {
+      "unit": 105,
+      "title": "Note 105 (line 822): Killing a Balkan king"
+    },
+    {
+      "unit": 106,
+      "title": "Note 106 (line 830): Sybil, it is: accidents and possibilities"
+    },
+    {
+      "unit": 107,
+      "title": "Note 107 (line 835-838): Now I shall spy: Canto Four opens"
+    },
+    {
+      "unit": 108,
+      "title": "Note 108 (line 841-872): Two methods of composing"
+    },
+    {
+      "unit": 109,
+      "title": "Note 109 (line 857-872): Composing: memory and the muse"
+    },
+    {
+      "unit": 110,
+      "title": "Note 110 (line 873): My best time"
+    },
+    {
+      "unit": 111,
+      "title": "Note 111 (line 887-888): The biographer and the razor"
+    },
+    {
+      "unit": 112,
+      "title": "Note 112 (line 894): A king: the resemblance"
+    },
+    {
+      "unit": 113,
+      "title": "Note 113 (line 895-899): Resemblance pressed further"
+    },
+    {
+      "unit": 114,
+      "title": "Note 114 (line 920): Little hairs stand on end"
+    },
+    {
+      "unit": 115,
+      "title": "Note 115 (line 922): Held up by Our Cream"
+    },
+    {
+      "unit": 116,
+      "title": "Note 116 (line 929): Freud"
+    },
+    {
+      "unit": 117,
+      "title": "Note 117 (line 934): Neglecting Zembla"
+    },
+    {
+      "unit": 118,
+      "title": "Note 118 (line 937): Old Zembla: Pope's Greenland"
+    },
+    {
+      "unit": 119,
+      "title": "Note 119 (line 939-940): Man's life as footnotes"
+    },
+    {
+      "unit": 120,
+      "title": "Note 120 (line 949): And all the time: Shade's last day"
+    },
+    {
+      "unit": 121,
+      "title": "Note 121 (line 949): And all the time: Gradus arrives"
+    },
+    {
+      "unit": 122,
+      "title": "Note 122 (line 957): Night Rote"
+    },
+    {
+      "unit": 123,
+      "title": "Note 123 (line 962): Help me, Will: the title"
+    },
+    {
+      "unit": 124,
+      "title": "Note 124 (line 991): Horseshoes: July twenty-first"
+    },
+    {
+      "unit": 125,
+      "title": "Note 125 (line 991): Horseshoes: reading the poem"
+    },
+    {
+      "unit": 126,
+      "title": "Note 126 (line 993-995): The walk across the lane"
+    },
+    {
+      "unit": 127,
+      "title": "Note 127 (line 998): The gardener"
+    },
+    {
+      "unit": 128,
+      "title": "Note 128 (line 1000): The missing line: Kinbote's last note"
+    },
+    {
+      "unit": 129,
+      "title": "Note 129 (line 1000): The missing line: after the murder"
+    }
+  ],
+  "notes": "129 Kinbote note-fragments verified as the unit count (incl. line-1000 note; double notes at lines 502, 681 and 949); this slice writes notes 66-129 (line 470 to line 1000, following sibling part 1 notes 1-65 ending at line 469), 64 units x 6 = 384 annotations. Guide headings after line 469 enumerate 61 incl. double notes at 502, 681 and 949; three long notes (841-872, 991, 1000) are split into paired units to reach the 129-fragment total and sibling remaining count of 64 - flagged for edition check. Sibling part 1 unit titles merged. page_number = note unit (66-129), line_number = poem line addressed. Nabokov in copyright: original glosses only, sources Boyd/scholarship/wikis.",
+  "epub": {
+    "filename": "pale-fire.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

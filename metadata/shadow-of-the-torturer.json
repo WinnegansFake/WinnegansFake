@@ -1,0 +1,182 @@
+{
+  "id": "shadow-of-the-torturer",
+  "title": "The Shadow of the Torturer",
+  "author": "Gene Wolfe",
+  "year": 1980,
+  "pagination": {
+    "totalPages": 35,
+    "startPage": 1,
+    "endPage": 35,
+    "citationFormat": "SOTT {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-35), line_number = synthetic coordinate spread through the chapter."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1980 Gene Wolfe. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 210,
+    "verbatim": 35,
+    "anchors": 175,
+    "units": 35,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "severian-and-memory",
+    "torturers-and-guilds",
+    "urth-and-dying-sun",
+    "archaic-lexicon",
+    "religion-and-conciliator",
+    "alzabo-and-identity",
+    "women-of-urth",
+    "unreliable-narration"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "I · Resurrection and Death"
+    },
+    {
+      "unit": 2,
+      "title": "II · Severian"
+    },
+    {
+      "unit": 3,
+      "title": "III · The Autarch's Face"
+    },
+    {
+      "unit": 4,
+      "title": "IV · Triskele"
+    },
+    {
+      "unit": 5,
+      "title": "V · The Picture-Cleaner and Others"
+    },
+    {
+      "unit": 6,
+      "title": "VI · The Master of the Curators"
+    },
+    {
+      "unit": 7,
+      "title": "VII · The Traitress"
+    },
+    {
+      "unit": 8,
+      "title": "VIII · The Conversationalist"
+    },
+    {
+      "unit": 9,
+      "title": "IX · The House Azure"
+    },
+    {
+      "unit": 10,
+      "title": "X · The Last Year"
+    },
+    {
+      "unit": 11,
+      "title": "XI · The Feast"
+    },
+    {
+      "unit": 12,
+      "title": "XII · The Traitor"
+    },
+    {
+      "unit": 13,
+      "title": "XIII · The Lictor of Thrax"
+    },
+    {
+      "unit": 14,
+      "title": "XIV · Terminus Est"
+    },
+    {
+      "unit": 15,
+      "title": "XV · Baldanders"
+    },
+    {
+      "unit": 16,
+      "title": "XVI · The Rag Shop"
+    },
+    {
+      "unit": 17,
+      "title": "XVII · The Challenge"
+    },
+    {
+      "unit": 18,
+      "title": "XVIII · The Destruction of the Altar"
+    },
+    {
+      "unit": 19,
+      "title": "XIX · The Botanic Gardens"
+    },
+    {
+      "unit": 20,
+      "title": "XX · Father Inire's Mirrors"
+    },
+    {
+      "unit": 21,
+      "title": "XXI · The Hut in the Jungle"
+    },
+    {
+      "unit": 22,
+      "title": "XXII · Dorcas"
+    },
+    {
+      "unit": 23,
+      "title": "XXIII · Hildegrin"
+    },
+    {
+      "unit": 24,
+      "title": "XXIV · The Flower of Dissolution"
+    },
+    {
+      "unit": 25,
+      "title": "XXV · The Inn of Lost Loves"
+    },
+    {
+      "unit": 26,
+      "title": "XXVI · Sennet"
+    },
+    {
+      "unit": 27,
+      "title": "XXVII · Is He Dead?"
+    },
+    {
+      "unit": 28,
+      "title": "XXVIII · Carnifex"
+    },
+    {
+      "unit": 29,
+      "title": "XXIX · Agilus"
+    },
+    {
+      "unit": 30,
+      "title": "XXX · Night"
+    },
+    {
+      "unit": 31,
+      "title": "XXXI · The Shadow of the Torturer"
+    },
+    {
+      "unit": 32,
+      "title": "XXXII · The Play"
+    },
+    {
+      "unit": 33,
+      "title": "XXXIII · Five Legs"
+    },
+    {
+      "unit": 34,
+      "title": "XXXIV · Morning"
+    },
+    {
+      "unit": 35,
+      "title": "XXXV · Hethor"
+    }
+  ],
+  "notes": "In copyright (Wolfe 1980, Book of the New Sun): no reproduced novel text and no pirated text consulted; original glosses from WolfeWiki detailed summaries, Guide of the New Sun, Alzabo Soup chapter discussions, Urth.net archive and Lexicon Urthus as cited per annotation (paraphrase only). 35 Roman-numeral titled chapters I Resurrection and Death to XXXV Hethor, plus A Note on the Translation (not a chapter, not annotated); guild upbringing, Thecla, exile from Nessus. Chapter titles verified against jehlp.net contents listing and Open Library Shadow & Claw table of contents. page_number = chapter within volume, dir annotations/shadow-of-the-torturer/chapter_XX/page_0XX.json, chapter.line indexing, 6 annotations/chapter = 210, lines 1/16/31/46/61/76. Verbatim = 35 chapter-title target phrases only; all other 175 target phrases are topic anchors (names, terms, episodes), not quotations. Registers are the eight shared across all four New Sun volumes. epub null: no canonical EPUB or hash pin; Tor/Orb ebooks are DRM-free omnibus editions (Shadow & Claw vols.1-2 ISBN 9781429966276; Complete Book of the New Sun ISBN 9781250179111), so a reader-supplied omnibus would need volume-boundary splitting first, then Roman-numeral titled-heading split validating sequence within the volume.",
+  "epub": {
+    "filename": "shadow-of-the-torturer.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

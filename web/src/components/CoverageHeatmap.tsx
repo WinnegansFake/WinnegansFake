@@ -19,6 +19,7 @@ import {
   Library,
   Compass,
 } from 'lucide-react';
+import { getAllWorks } from '@winnegans/core';
 
 export interface PageCoverage {
   page: number;
@@ -52,7 +53,7 @@ export function CoverageHeatmap() {
   const [data, setData] = useState<CoverageMatrixData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [selectedWork, setSelectedWork] = useState<'finneganswake' | 'ulysses' | 'neuromancer' | 'inferno' | 'count-zero' | 'mona-lisa-overdrive'>('finneganswake');
+  const [selectedWork, setSelectedWork] = useState<string>('finneganswake');
   const [densityFilter, setDensityFilter] = useState<'all' | 'rich' | 'standard' | 'sparse' | 'empty'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedPage, setSelectedPage] = useState<PageCoverage | null>(null);
@@ -205,91 +206,28 @@ export function CoverageHeatmap() {
             Annotation Coverage Heatmap
           </h1>
           <p className="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
-            Live diagnostic visualization across every canonical page boundary in the Joyce corpus.
+            Live diagnostic visualization across every canonical page/unit boundary in all 24 works.
             Inspect gloss density, locate unannotated gaps, and contribute missing glosses.
           </p>
         </div>
 
-        {/* Work Selector */}
-        <div className="flex items-center gap-2 p-1.5 rounded-xl bg-slate-900 border border-slate-800 shadow-inner">
-          <button
-            onClick={() => {
-              setSelectedWork('finneganswake');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'finneganswake'
-                ? 'bg-amber-600 text-white shadow-lg shadow-amber-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Finnegans Wake (628 pp)
-          </button>
-          <button
-            onClick={() => {
-              setSelectedWork('ulysses');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'ulysses'
-                ? 'bg-sky-600 text-white shadow-lg shadow-sky-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Ulysses (732 pp)
-          </button>
-          <button
-            onClick={() => {
-              setSelectedWork('neuromancer');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'neuromancer'
-                ? 'bg-cyan-600 text-white shadow-lg shadow-cyan-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Neuromancer (290 pp)
-          </button>
-          <button
-            onClick={() => {
-              setSelectedWork('inferno');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'inferno'
-                ? 'bg-red-600 text-white shadow-lg shadow-red-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Inferno (34 cantos)
-          </button>
-          <button
-            onClick={() => {
-              setSelectedWork('count-zero');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'count-zero'
-                ? 'bg-fuchsia-600 text-white shadow-lg shadow-fuchsia-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Count Zero (36 chapters)
-          </button>
-          <button
-            onClick={() => {
-              setSelectedWork('mona-lisa-overdrive');
-              setSelectedPage(null);
-            }}
-            className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-              selectedWork === 'mona-lisa-overdrive'
-                ? 'bg-violet-600 text-white shadow-lg shadow-violet-600/20'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            Mona Lisa Overdrive (45 chapters)
-          </button>
+        {/* Work Selector — all 24 registered works */}
+        <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-xl bg-slate-900 border border-slate-800 shadow-inner max-w-3xl">
+          {getAllWorks().map((w) => {
+            const key = w.id === 'finnegans-wake' ? 'finneganswake' : w.id;
+            const units = w.id === 'moby-dick' ? 137 : w.totalPages;
+            return (
+              <button
+                key={w.id}
+                onClick={() => { setSelectedWork(key); setSelectedPage(null); }}
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+                  selectedWork === key ? 'bg-amber-600 text-white shadow-lg shadow-amber-600/20' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                {w.title} ({units} {w.divisionType}s)
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -299,7 +237,7 @@ export function CoverageHeatmap() {
           <span className="text-xs text-slate-400 uppercase tracking-wider font-semibold">Total Pages</span>
           <div className="text-2xl font-mono font-bold text-white mt-1">{stats.totalPages}</div>
           <div className="text-xs text-slate-500 mt-1">
-            {selectedWork === 'finneganswake' ? '1939 Viking / Faber' : selectedWork === 'ulysses' ? '1922 Shakespeare & Co.' : selectedWork === 'neuromancer' ? '1984 Ace Science Fiction' : selectedWork === 'count-zero' ? '1986, CZ chapter.line' : selectedWork === 'mona-lisa-overdrive' ? '1988, MLO chapter.line' : 'Longfellow 1867, canto.line'}
+            {(getAllWorks().find((w) => (w.id === 'finnegans-wake' ? 'finneganswake' : w.id) === selectedWork)?.citationFormat) || ''}
           </div>
         </div>
 
