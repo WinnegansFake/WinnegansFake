@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.49-pu01",
+      "line_number": 49,
+      "target_phrase": "And know that the transgression which rebuts",
+      "annotation_text": "Statius clarifies he was prodigal, not avaricious, punished on the same terrace as opposite excess of the same love. Dante's moral geometry pairs contraries: too much and too little of one desire share a cure. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.28"
+      ]
+    },
+    {
+      "id": "022.70-pu02",
+      "line_number": 70,
+      "target_phrase": "When thou didst say: ‘The age renews itself",
+      "annotation_text": "Statius recounts how Virgil's fourth Eclogue, read as prophecy of Christ, and contact with Christians converted him in secret. Pagan poetry becomes an unwitting evangelist, a daring claim for literature's power to save. Dante is always aware that he is making a poem, and the making itself is part of his subject and his penance.",
+      "categories": [
+        "vernacular-poetics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.37"
+      ]
+    },
+    {
+      "id": "022.88-pu03",
+      "line_number": 88,
+      "target_phrase": "And ere I led the Greeks unto the rivers",
+      "annotation_text": "Statius was baptised but hid his faith from fear, so he spent centuries for sloth in professing it. Dante saves a poet the historical record never called Christian, boldly rewriting literary history for theological ends. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "022.101-pu04",
+      "line_number": 101,
+      "target_phrase": "Replied my Leader, “with that Grecian are",
+      "annotation_text": "Statius asks after Virgil's companions in Limbo, Homer, Horace, Ovid and Lucan, and Virgil answers they dwell with the virtuous pagans. The roll-call honours classical poetry while marking its boundary at heaven's door. Virgil's presence keeps Rome and its poets inside the poem's argument, not outside it as decoration.",
+      "categories": [
+        "classical-mythology",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.151"
+      ]
+    },
+    {
+      "id": "022.130-pu05",
+      "line_number": 130,
+      "target_phrase": "But soon their sweet discourses interrupted",
+      "annotation_text": "The gluttonous terrace holds a tree laden with fragrant fruit and a spring, but a voice forbids eating, citing examples of temperance. Desire is sharpened by nearness and denied, retraining appetite through abstinence. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.61"
+      ]
+    },
+    {
+      "id": "022.131-pu06",
+      "line_number": 131,
+      "target_phrase": "A tree which midway in the road we found",
+      "annotation_text": "The tree narrows downward like an inverted pine, so no one can climb it, a shape commentators link to the Tree of Knowledge. Eden's forbidden fruit is replayed as therapy: this time the soul must learn not to take. The teaching is offered to be used, not merely admired: Dante must carry it back to a world that has forgotten it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.110"
+      ]
+    }
+  ]
+}

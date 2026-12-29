@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 9,
+  "page_number": 9,
+  "annotations": [
+    {
+      "id": "009.01-sott049",
+      "line_number": 1,
+      "target_phrase": "The House Azure",
+      "annotation_text": "A brothel selling likenesses of court beauties turns women into images of other women; Severian chooses a false Thecla, preferring a manageable copy to reality. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.16-sott050",
+      "line_number": 16,
+      "target_phrase": "the yellow-robed host",
+      "annotation_text": "The beardless host's unsettling smoothness hints at the Autarch's circle and disguise; identity at House Azure is costume, chemistry and performance layered over bodies. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.31-sott051",
+      "line_number": 31,
+      "target_phrase": "beauties of the court",
+      "annotation_text": "Barbea, Gracia and Thecla are offered as types; the scene critiques a court culture where chatelaines circulate as reputations and fantasies beyond their control. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.46-sott052",
+      "line_number": 46,
+      "target_phrase": "the false Thecla",
+      "annotation_text": "The impersonator argues that Severian's mental Thecla is no more real than she is, a philosophical seduction that anticipates alzabo memories and copied persons. Identity in the tetralogy is copied, eaten, masked and mirrored; alzabo memories make personhood a substance that can be transferred.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.61-sott053",
+      "line_number": 61,
+      "target_phrase": "mastering reality",
+      "annotation_text": "Her claim that strong people force belief into reality describes Autarch, narrator and reader alike; Severian's memoir may be such an act of willed belief. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.76-sott054",
+      "line_number": 76,
+      "target_phrase": "theocenter",
+      "annotation_text": "Severian's talk of being drawn to the theocenter imports theology into a brothel; Wolfe's Catholic imagination keeps finding the sacred centre inside profane rooms. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

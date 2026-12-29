@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 21,
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-sott121",
+      "line_number": 1,
+      "target_phrase": "The Hut in the Jungle",
+      "annotation_text": "A stilt hut inside the bioscape holds inhabitants who believe they live in their own era; preserved worlds require preserved minds. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.16-sott122",
+      "line_number": 16,
+      "target_phrase": "Robert, Marie and Isangoma",
+      "annotation_text": "The hut's occupants see Severian and Agia as spirits of the future, tokoloshe made by their own actions; visitors and natives haunt each other reciprocally. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.31-sott123",
+      "line_number": 31,
+      "target_phrase": "Numen and tokoloshe",
+      "annotation_text": "Isangoma's vocabulary of spirits imports South African folklore terms; Wolfe's translation conceit lets Earth's whole lexicon surface in Urth's far future. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.46-sott124",
+      "line_number": 46,
+      "target_phrase": "the mail plane",
+      "annotation_text": "Marie expects an aircraft Severian sees as an impossible flier; perception conforms to each era's technology, questioning what any witness in the gardens truly saw. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.61-sott125",
+      "line_number": 61,
+      "target_phrase": "Death and the Lady",
+      "annotation_text": "Robert names the intruders Death and the Lady, casting Severian and Agia as archetypes; Wolfe's characters keep stepping into tarot-like roles assigned by others. Thecla, Dorcas, Agia and Jolenta each expose a different failure in Severian's seeing, and a different form of agency under constraint.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "021.76-sott126",
+      "line_number": 76,
+      "target_phrase": "bioscape awareness",
+      "annotation_text": "Agia explains inhabitants partly perceive visitors because their minds are warped to fit; unreliable perception is built into the setting, not only the narrator. Rereading is Wolfe's intended method: details planted casually return transformed, and the narrator's first account rarely survives them unchanged. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

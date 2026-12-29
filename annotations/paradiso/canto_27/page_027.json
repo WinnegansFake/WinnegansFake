@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.22-pa01",
+      "line_number": 22,
+      "target_phrase": "He who usurps upon the earth my place",
+      "annotation_text": "Peter, reddening like Mars, denounces Boniface VIII and his successors who have made his tomb a sewer of blood and stench. Heaven's anger at papal corruption is the fiercest speech in Paradiso. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.49"
+      ]
+    },
+    {
+      "id": "027.25-pa02",
+      "line_number": 25,
+      "target_phrase": "Has of my cemetery made a sewer",
+      "annotation_text": "Peter's burial place, Rome, has become a cloaca of corruption, he says, while heaven blushes. Dante's reforming rage reaches its peak in the apostle's own voice; no earthly court could say this safely. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.36"
+      ]
+    },
+    {
+      "id": "027.88-pa03",
+      "line_number": 88,
+      "target_phrase": "My mind enamoured, which is dallying",
+      "annotation_text": "Beatrice's beauty now exceeds any Dante has seen, and he feels himself lifted by her smile alone. The guide's radiance is the engine of ascent; love, not effort, carries him the last stages. Each guide prepares the handover to the next, so that dependence itself is gradually educated into freedom.",
+      "categories": [
+        "virgil-and-guidance",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.88"
+      ]
+    },
+    {
+      "id": "027.106-pa04",
+      "line_number": 106,
+      "target_phrase": "The nature of that motion, which keeps quiet",
+      "annotation_text": "They ascend to the Primum Mobile, the swiftest sphere, whose motion drives all below and which has no place but God's mind. Dante's cosmology ends in a heaven that is pure motion and desire. Dante's astronomy is exact by his century's lights, and he expects the reader to follow the spheres as real places.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.06"
+      ]
+    },
+    {
+      "id": "027.118-pa05",
+      "line_number": 118,
+      "target_phrase": "And in what manner time in such a pot",
+      "annotation_text": "In the Primum Mobile time has its roots in this sphere and its leaves in the others, Beatrice explains. Dante's physics of time is poetic and precise; eternity is approached through the fastest motion. Each heaven signifies a mode of blessedness, so cosmology and moral psychology describe the same ascent twice.",
+      "categories": [
+        "celestial-spheres",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.100"
+      ]
+    },
+    {
+      "id": "027.121-pa06",
+      "line_number": 121,
+      "target_phrase": "O Covetousness, that mortals dost ingulf",
+      "annotation_text": "Beatrice laments earthly greed that makes men wolves, while the heavens call them upward unheeded. From the highest sphere, earth's refusal looks wilful; the poem's moral urgency survives its cosmology. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.139"
+      ]
+    }
+  ]
+}

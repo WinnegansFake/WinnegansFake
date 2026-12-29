@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.28-pu01",
+      "line_number": 28,
+      "target_phrase": "The first voice that passed onward in its flight",
+      "annotation_text": "Unseen voices cry examples of generosity, Mary at Cana, Orestes and Pylades, Christ's 'love your enemies', as the terrace's teaching. The envious, blinded, learn by ear: the mountain instructs each sense it has taken away. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.37"
+      ]
+    },
+    {
+      "id": "013.50-pu02",
+      "line_number": 50,
+      "target_phrase": "I heard a cry of, “Mary, pray for us",
+      "annotation_text": "The envious chant a litany, calling on Mary and the saints to pray for them, voices flying like spirits through the air. Where envy once isolated, prayer now binds them into a single choir of mutual need. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.52"
+      ]
+    },
+    {
+      "id": "013.67-pu03",
+      "line_number": 67,
+      "target_phrase": "And as unto the blind the sun comes not",
+      "annotation_text": "The envious sit in coarse haircloth, leaning on one another like blind beggars, their eyelids sewn shut with iron wire. They who looked askance at others' good now cannot look at all, and must learn charity by dependence. Nothing on the terraces is wasted; even delay, weight and hunger are instruments tuned to a particular disorder of love.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.94"
+      ]
+    },
+    {
+      "id": "013.70-pu04",
+      "line_number": 70,
+      "target_phrase": "For all their lids an iron wire transpierces",
+      "annotation_text": "The iron wire stitching the eyelids is a hawk-training image, sealing the eyes as falconers sew a hawk's lids to tame it. Dante's punishments often borrow craft imagery; here the taming of a wild, envious gaze is literal. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "013.86-pu05",
+      "line_number": 86,
+      "target_phrase": "Began I, “of beholding the high light",
+      "annotation_text": "Sapia's sin was rejoicing in others' harm, the precise opposite of charity's joy in others' good. Dante defines envy by its perverse gladness, making the terrace a school for learning to celebrate what one does not possess. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.26"
+      ]
+    },
+    {
+      "id": "013.109-pu06",
+      "line_number": 109,
+      "target_phrase": "Sapient I was not, although I Sapia",
+      "annotation_text": "Sapia of Siena confesses she rejoiced at her own city's defeat, envying her neighbours' fortune more than loving her home. Her honesty is bracing; she asks Dante's prayers and warns him of the road's difficulty ahead. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.112"
+      ]
+    }
+  ]
+}

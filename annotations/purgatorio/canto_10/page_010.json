@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 10,
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.16-pu01",
+      "line_number": 16,
+      "target_phrase": "Than we were forth from out that needle’s eye",
+      "annotation_text": "The path up is so narrow Dante must squeeze through a cleft like a needle's eye, recalling Christ's saying about the rich and heaven. Pride, the first terrace's sin, cannot pass this way; the body itself must become small. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.28"
+      ]
+    },
+    {
+      "id": "010.32-pu02",
+      "line_number": 32,
+      "target_phrase": "With sculptures, that not only Polycletus",
+      "annotation_text": "The terrace wall bears sculptures of humility so lifelike they seem to speak: the Annunciation, David dancing, Trajan and the widow. God is the artist here, and art becomes moral instruction more vivid than any sermon. Dante is always aware that he is making a poem, and the making itself is part of his subject and his penance.",
+      "categories": [
+        "vernacular-poetics",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.99"
+      ]
+    },
+    {
+      "id": "010.34-pu03",
+      "line_number": 34,
+      "target_phrase": "The Angel, who came down to earth with tidings",
+      "annotation_text": "Mary's 'Ecce ancilla Dei' in the carving is the supreme image of humility, the opposite of the pride punished here. Dante begins the terraces with her consent, setting the pattern every proud soul must learn. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.133"
+      ]
+    },
+    {
+      "id": "010.73-pu04",
+      "line_number": 73,
+      "target_phrase": "There the high glory of the Roman Prince",
+      "annotation_text": "The emperor Trajan stops his army to give justice to a poor widow, an exemplum of humility in power. A pagan emperor teaches Christian rulers, as Cato taught at the shore: Dante's heaven is wider than his century's expectations. Myth supplies Dante a second vocabulary, older than the Church's, for experiences doctrine also names.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.109"
+      ]
+    },
+    {
+      "id": "010.121-pu05",
+      "line_number": 121,
+      "target_phrase": "O ye proud Christians! wretched",
+      "annotation_text": "The proud crawl bent double under great stones, their necks forced down. The contrapasso is exact: those who held their heads high now study the ground, and the pavement carvings beneath them preach the same lesson. The souls consent to their cure, and that consent distinguishes Purgatory's suffering from Hell's, where no one would choose the pain.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.76"
+      ]
+    },
+    {
+      "id": "010.139-pu06",
+      "line_number": 139,
+      "target_phrase": "Weeping did seem to say, “I can no more",
+      "annotation_text": "The proudest soul, bent like a corbel figure sustaining a roof, weeps as if to say 'I can no more'. Dante's architectural simile makes the body a load-bearing structure of pride; the terrace's stones preach by turning men into the supports they once imagined themselves to be.",
+      "categories": [
+        "penance-and-purgation",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01",
+        "010.07"
+      ]
+    }
+  ]
+}

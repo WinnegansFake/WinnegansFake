@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.54-pu01",
+      "line_number": 54,
+      "target_phrase": "For all men are delighted to look back",
+      "annotation_text": "Dante marvels that the sun stands to his left, since they are in the southern hemisphere, antipodal to Jerusalem. The astronomy is exact and theological at once: Purgatory's geography is the earth's other side, Eden's mountain rising from the sea. Brightness increases by degrees because glory, unmediated, would destroy the very sight it exists to bless.",
+      "categories": [
+        "light-and-glory",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.98"
+      ]
+    },
+    {
+      "id": "004.61-pu02",
+      "line_number": 61,
+      "target_phrase": "If Castor and Pollux",
+      "annotation_text": "Virgil's explanation of the sun's path between the hemispheres turns cosmology into a lesson in perspective. What looks wrong from Florence is right from here; Dante must learn that his local frame is not the universe's frame. Virgil's presence keeps Rome and its poets inside the poem's argument, not outside it as decoration.",
+      "categories": [
+        "classical-mythology",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.139"
+      ]
+    },
+    {
+      "id": "004.88-pu03",
+      "line_number": 88,
+      "target_phrase": "And he to me: “This mount is such, that ever",
+      "annotation_text": "Virgil explains the mountain grows easier the higher one climbs, unlike earthly hills. The paradox describes moral habituation: virtue, once begun, lightens effort, whereas sin in Hell only ever deepened and grew heavier downward. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.73"
+      ]
+    },
+    {
+      "id": "004.98-pu04",
+      "line_number": 98,
+      "target_phrase": "A voice close by us sounded: “Peradventure",
+      "annotation_text": "Virgil permits a rest and answers Dante's question about the mountain's height, which reaches beyond sight. Even rest here is purposeful: the pilgrim's body, uniquely solid among shades, tires, and guidance includes knowing when to pause. Rebuke and comfort alternate in the guidance Dante receives, as they do in any serious formation of a soul.",
+      "categories": [
+        "virgil-and-guidance",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.124"
+      ]
+    },
+    {
+      "id": "004.111-pu05",
+      "line_number": 111,
+      "target_phrase": "Then even Sloth herself his sister were",
+      "annotation_text": "The negligent postponed repentance until death and must now wait as long as they lived, unless prayed for. Their punishment is delay answering delay: the contrapasso here is temporal, a mirror held up to a wasted lifetime. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.22"
+      ]
+    },
+    {
+      "id": "004.123-pu06",
+      "line_number": 123,
+      "target_phrase": "Then I began: “Belacqua, I grieve not",
+      "annotation_text": "Belacqua, the famously lazy lute-maker, sits hugging his knees in the shade, too indolent even to climb. Dante's affectionate teasing shows Ante-Purgatory's negligent souls are recognisably themselves, their ruling habit still legible in their posture. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ]
+}

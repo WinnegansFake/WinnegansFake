@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.01-sott043",
+      "line_number": 1,
+      "target_phrase": "The Conversationalist",
+      "annotation_text": "Nightly talk becomes Severian's real education; Thecla's conversation, remembered verbatim by his gift, will later literally inhabit him through the alzabo rite in Claw. Wolfe lets recollection carry plot and guilt together, so remembering becomes an act with moral consequences, not a neutral gift.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "008.16-sott044",
+      "line_number": 16,
+      "target_phrase": "Thecla expects release",
+      "annotation_text": "Thecla speaks as if freedom is imminent and imagines founding a religion; aristocratic confidence and genuine intelligence make her misjudgment of the Autarch tragic. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "008.31-sott045",
+      "line_number": 31,
+      "target_phrase": "founding a new religion",
+      "annotation_text": "Her speculative faith anticipates Conciliator lore: on Urth, religions are founded, decay and are refounded around relics, while the Increate remains beyond institutional capture. Religion on Urth survives as orders, relics and awaited renewal; the New Sun is doctrine, astronomy and hope in one phrase.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "008.46-sott046",
+      "line_number": 46,
+      "target_phrase": "Roche takes Severian out",
+      "annotation_text": "New journeyman Roche escorts Severian to the Echopraxia, a senior's duty; guild brotherhood includes initiation into pleasures as carefully staged as initiation into pain. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "008.61-sott047",
+      "line_number": 61,
+      "target_phrase": "the Echopraxia",
+      "annotation_text": "Echopraxia, mimicry of another's actions, names a brothel district where imitation is the commodity; Wolfe's lexicon often encodes the theme inside the place-name. Wolfe's Note on the Translation explains the method: real archaic words replace undiscovered future concepts, suggestive rather than definitive, never merely invented.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "008.76-sott048",
+      "line_number": 76,
+      "target_phrase": "philosophy in a cell",
+      "annotation_text": "Thecla's afterlife speculations are filtered through a lover-narrator who may improve them; Wolfe warns that remembered dialogue is also composed dialogue. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

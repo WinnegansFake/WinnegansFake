@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 33,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.01-pa01",
+      "line_number": 1,
+      "target_phrase": "Thou Virgin Mother",
+      "annotation_text": "Bernard's prayer to the Virgin, 'Virgin Mother, daughter of your Son', is the poem's last great speech, a tissue of paradoxes. Theology becomes poetry at the threshold; Mary is addressed in oxymorons reason cannot flatten. Dante's theology is never abstract for long; it keeps returning to will, consent and the concrete choices of a life.",
+      "categories": [
+        "theology-scholastic",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.43"
+      ]
+    },
+    {
+      "id": "033.64-pa02",
+      "line_number": 64,
+      "target_phrase": "Even thus the snow is in the sun unsealed",
+      "annotation_text": "Dante's vision dissolves like snow unsealed by sun, or Sibyl's leaves scattered by wind, yet its sweetness remains. Memory cannot hold heaven, but the will it reordered stays turned toward God. The verse keeps confessing its limits, and those confessions are among its most truthful moments.",
+      "categories": [
+        "vernacular-poetics",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.118"
+      ]
+    },
+    {
+      "id": "033.115-pa03",
+      "line_number": 115,
+      "target_phrase": "Within the deep and luminous subsistence",
+      "annotation_text": "Dante sees three circles of three colours, the Trinity, and within one, our human likeness painted. The Incarnation is glimpsed inside the Godhead; how the image fits the circle he cannot understand, and does not need to. The vision reorders desire rather than extinguishing it, turning the will like a wheel in its proper orbit.",
+      "categories": [
+        "beatific-vision",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.127"
+      ]
+    },
+    {
+      "id": "033.121-pa04",
+      "line_number": 121,
+      "target_phrase": "O how all speech is feeble and falls short",
+      "annotation_text": "Dante's speech falls shorter than an infant's at the breast before the final vision. The poem that began with a lost man ends with language surrendering; what he saw exceeds every word he has spent. Dante is always aware that he is making a poem, and the making itself is part of his subject and his penance.",
+      "categories": [
+        "vernacular-poetics",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.145"
+      ]
+    },
+    {
+      "id": "033.133-pa05",
+      "line_number": 133,
+      "target_phrase": "As the geometrician, who endeavours",
+      "annotation_text": "Like a geometer squaring the circle, Dante longs to understand how humanity fits the divine circle, until a flash of grace grants the vision. Reason's last problem is solved not by proof but by gift. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.64"
+      ]
+    },
+    {
+      "id": "033.145-pa06",
+      "line_number": 145,
+      "target_phrase": "The Love which moves the sun and the other stars",
+      "annotation_text": "The poem ends with Dante's desire and will turned like a wheel by 'the Love that moves the sun and the other stars'. Every cantica ends on stars; here love itself is the mover, and Dante is finally in orbit. Dante insists the blessed see God directly, yet through capacities that differ; equality of object, diversity of reception.",
+      "categories": [
+        "beatific-vision",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.85"
+      ]
+    }
+  ]
+}

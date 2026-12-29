@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.22-pu01",
+      "line_number": 22,
+      "target_phrase": "Each in his eyes was dark and cavernous",
+      "annotation_text": "The gluttonous are skeletal, eyes sunk like rings without gems, skin clinging to bone. Hunger answers gluttony exactly: those who fed the body beyond need now wear starvation as their visible form. Dante keeps returning to this pattern, in which the punishment resembles the sin so exactly that resemblance itself becomes the remedy.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.88"
+      ]
+    },
+    {
+      "id": "023.40-pu02",
+      "line_number": 40,
+      "target_phrase": "And lo! from out the hollow of his head",
+      "annotation_text": "Forese Donati, Dante's friend and brother-in-law, appears emaciated among the gluttonous, his face so wasted Dante knows him by his voice. Their earthly exchange of insulting sonnets is transfigured into affectionate, serious conversation. Dante's encounters are never merely informational; each soul becomes a mirror in which the pilgrim recognises some part of himself.",
+      "categories": [
+        "sinners-and-encounters",
+        "florentine-politics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.28"
+      ]
+    },
+    {
+      "id": "023.67-pu03",
+      "line_number": 67,
+      "target_phrase": "Desire to eat and drink enkindles in us",
+      "annotation_text": "Forese explains the fruit and water renew the souls' hunger and thirst by their fragrance alone. The torment is olfactory and perpetual, desire kept alive precisely so it can be mastered rather than fed. Purgation is slow because character is slow; Dante refuses any shortcut between forgiveness and fitness for heaven.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.71"
+      ]
+    },
+    {
+      "id": "023.76-pu04",
+      "line_number": 76,
+      "target_phrase": "And I to him: “Forese, from that day",
+      "annotation_text": "Forese died less than five years ago yet is already high on the mountain, astonishing Dante. Prayer, again, is the explanation: the mountain's timetable bends where love on earth refuses to let go. What looks like torment from outside is, from inside, the loosening of a habit the soul now longs to be rid of.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.46"
+      ]
+    },
+    {
+      "id": "023.85-pu05",
+      "line_number": 85,
+      "target_phrase": "And he to me: “Thus speedily has led me",
+      "annotation_text": "Forese credits his widow Nella's tears and prayers for his swift arrival on this terrace. A wife's intercession, not his own merit, shortened his waiting, reinforcing the cantica's economy of love between living and dead. Affection survives death in Dante's world, though it is being purified of possessiveness, envy and the wish to detain.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.138"
+      ]
+    },
+    {
+      "id": "023.94-pu06",
+      "line_number": 94,
+      "target_phrase": "For the Barbagia of Sardinia",
+      "annotation_text": "Forese prophesies against Florentine women's immodest dress, foreseeing a ban from the pulpit. Dante's moralising about fashion is also civic: a city that displays luxury, he thinks, has forgotten shame and measure. The local detail is deliberate, since Dante believes universal judgement falls on particular streets, families and magistrates.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.94"
+      ]
+    }
+  ]
+}

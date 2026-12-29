@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.19-pu01",
+      "line_number": 19,
+      "target_phrase": "I am the Siren sweet",
+      "annotation_text": "Dante dreams of the Siren, a stammering, squinting woman whom his gaze makes beautiful, singing of Ulysses. She embodies earthly goods that seem lovely only because desire gilds them; a holy lady and Virgil expose her stench. Other poets populate Dante's afterlife because poetry, for him, is a way of knowing and not merely of ornamenting.",
+      "categories": [
+        "vernacular-poetics",
+        "classical-mythology"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "019.43-pu02",
+      "line_number": 43,
+      "target_phrase": "When I heard say, “Come, here the passage is",
+      "annotation_text": "Virgil tears the Siren's garments to show Dante her belly and its stench, waking him from the dream. Reason unmasks seductive illusion, though the deeper cure for disordered desire will need Beatrice's reproaches later. The guide's authority is real but limited, and knowing that limit is part of what the guide is there to teach.",
+      "categories": [
+        "virgil-and-guidance",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.112"
+      ]
+    },
+    {
+      "id": "019.99-pu03",
+      "line_number": 99,
+      "target_phrase": "‘Scias quod ego fui successor Petri.’",
+      "annotation_text": "Pope Adrian V, who reigned barely a month, confesses that only the papacy taught him life's vanity. He refuses Dante's reverence: 'I am a fellow-servant', since death levels pope and pilgrim on this terrace. The soul speaks plainly about itself, a candour impossible in Hell, where self-justification never ends.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.58"
+      ]
+    },
+    {
+      "id": "019.115-pu04",
+      "line_number": 115,
+      "target_phrase": "What avarice does is here made manifest",
+      "annotation_text": "The avaricious and prodigal lie face-down, bound hand and foot, weeping into the dust they once coveted. Eyes that never looked up from earthly goods now cannot look up at all; the contrapasso is posture made permanent. The souls consent to their cure, and that consent distinguishes Purgatory's suffering from Hell's, where no one would choose the pain.",
+      "categories": [
+        "penance-and-purgation",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.70"
+      ]
+    },
+    {
+      "id": "019.120-pu05",
+      "line_number": 120,
+      "target_phrase": "So justice here has merged it in the earth",
+      "annotation_text": "The souls' cry 'My soul cleaves to the dust', from Psalm 119, gives the terrace its liturgy. Avarice is named as adhesion to earth; purgation loosens the grip until the soul can rise. The mountain's discipline is medicinal throughout: pain here is measured by what it cures, never by what it avenges.",
+      "categories": [
+        "penance-and-purgation",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.103"
+      ]
+    },
+    {
+      "id": "019.133-pu06",
+      "line_number": 133,
+      "target_phrase": "Straighten thy legs, and upward raise thee, brother",
+      "annotation_text": "Adrian forbids Dante to kneel, citing the angel in Revelation who refused John's worship. A pope correcting reverence for popes is Dante's ideal of office: authority humbled by the very doctrine it serves. Reason and revelation are partners in this cantica, each correcting the other's characteristic blindness.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.115"
+      ]
+    }
+  ]
+}

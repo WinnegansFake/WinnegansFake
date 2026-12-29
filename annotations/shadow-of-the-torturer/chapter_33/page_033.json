@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 33,
+  "page_number": 33,
+  "annotations": [
+    {
+      "id": "033.01-sott193",
+      "line_number": 1,
+      "target_phrase": "Five Legs",
+      "annotation_text": "The title counts Triskele's three legs with Severian's two; companionship across death makes a single creature of boy and dog in dream. Identity in the tetralogy is copied, eaten, masked and mirrored; alzabo memories make personhood a substance that can be transferred. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.16-sott194",
+      "line_number": 16,
+      "target_phrase": "watching Talos's face",
+      "annotation_text": "Emotions flicker across Talos's vulpine mask while he thinks himself unseen; the director's humanity, or its simulation, is Severian's quiet study. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.31-sott195",
+      "line_number": 31,
+      "target_phrase": "writing as execution",
+      "annotation_text": "Severian compares memoir to guildwork satisfying spectators, authority, payers and artist; narration is an execution staged for readers, with one unrepeatable flourish. Rereading is Wolfe's intended method: details planted casually return transformed, and the narrator's first account rarely survives them unchanged. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.46-sott196",
+      "line_number": 46,
+      "target_phrase": "Triskele returns in dream",
+      "annotation_text": "The dog lays warm against Severian in a vision that may be waking; memory's dead return with bodily warmth, refusing purely mental status. Severian's claimed perfect recall makes every such moment evidence, yet the older narrator's selection of it is itself an interpretation readers must test.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.61-sott197",
+      "line_number": 61,
+      "target_phrase": "seven principles of governance",
+      "annotation_text": "Malrubius examines Severian on attachments from monarch to abstraction; political theory from a dead master prepares the future Autarch inside the torturer. Institutions in Wolfe preserve forms with great fidelity and meanings hardly at all, a tension Severian embodies in his fuligin cloak. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.76-sott198",
+      "line_number": 76,
+      "target_phrase": "attachment to the Divine Entity",
+      "annotation_text": "Severian ranks loyalty to God first because there is no succession; theology quietly outranks every constitutional principle the guild and Commonwealth teach. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

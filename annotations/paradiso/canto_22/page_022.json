@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "paradiso",
+  "canto": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-pa01",
+      "line_number": 1,
+      "target_phrase": "Oppressed with stupor, I unto my guide",
+      "annotation_text": "Beatrice comforts Dante after the thunder, explaining heaven's shout was zeal, not wrath against him. Her smile returns in measure; the guide calibrates terror and consolation as carefully as light. Rebuke and comfort alternate in the guidance Dante receives, as they do in any serious formation of a soul.",
+      "categories": [
+        "virgil-and-guidance",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.88"
+      ]
+    },
+    {
+      "id": "022.28-pa02",
+      "line_number": 28,
+      "target_phrase": "And now the largest and most luculent",
+      "annotation_text": "Saint Benedict, founder of Western monasticism, greets Dante and laments his order's corruption, monasteries become dens, cowls sacks of bad flour. The father of monks judges his sons as Thomas and Bonaventure judged theirs. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.49"
+      ]
+    },
+    {
+      "id": "022.37-pa03",
+      "line_number": 37,
+      "target_phrase": "That mountain on whose slope Cassino stands",
+      "annotation_text": "Benedict recalls converting Monte Cassino from Apollo's worship, where pagans still sacrificed. Monasticism began as mission; Dante honours the founder who planted prayer where idolatry stood. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.70"
+      ]
+    },
+    {
+      "id": "022.61-pa04",
+      "line_number": 61,
+      "target_phrase": "He thereupon: “Brother, thy high desire",
+      "annotation_text": "Benedict says the ladder's summit is in the Empyrean, where every desire is fulfilled and perfect. The contemplative path ends beyond the spheres; Dante will climb it when his sight is ready. Each heaven signifies a mode of blessedness, so cosmology and moral psychology describe the same ascent twice.",
+      "categories": [
+        "celestial-spheres",
+        "beatific-vision"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.130"
+      ]
+    },
+    {
+      "id": "022.110-pa05",
+      "line_number": 110,
+      "target_phrase": "And drawn it out again, before I saw",
+      "annotation_text": "Dante enters the Fixed Stars through Gemini, his natal sign, and thanks it for his genius. Astrology is acknowledged and transcended: the stars inclined his gifts, grace directs their use. The spheres' motions are driven by angelic intelligences, joining physics to worship in a single system.",
+      "categories": [
+        "celestial-spheres",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.131"
+      ]
+    },
+    {
+      "id": "022.151-pa06",
+      "line_number": 151,
+      "target_phrase": "The threshing-floor that maketh us so proud",
+      "annotation_text": "Looking down, Dante sees earth as a little threshing floor that makes men so fierce, and smiles at its smallness. The cosmic perspective rebukes worldly ambition; from Saturn's height, empires are a patch of ground. Altitude in Paradiso is measured by speed, brightness and love together, never by distance alone.",
+      "categories": [
+        "celestial-spheres",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1003 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.101"
+      ]
+    }
+  ]
+}

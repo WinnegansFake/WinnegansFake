@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 34,
+  "page_number": 34,
+  "annotations": [
+    {
+      "id": "034.01-sott199",
+      "line_number": 1,
+      "target_phrase": "Morning",
+      "annotation_text": "Morning after the play sorts dreams from witnesses; Talos denies Malrubius and Triskele were present, leaving Severian's warm side as evidence only he can feel. Memory here is not storage but authorship: what Severian retains, repeats or withholds shapes the man he presents to posterity.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28.",
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.16-sott200",
+      "line_number": 16,
+      "target_phrase": "Jolenta's perfect beauty",
+      "annotation_text": "Jolenta's beauty makes Thecla seem coarse and Dorcas childlike, yet Severian desires her as a painting; Wolfe distinguishes wanting an image from loving a person. Reading against Severian's gaze is essential: the women he loves, uses or mourns keep purposes his account only partly reaches.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.31-sott201",
+      "line_number": 31,
+      "target_phrase": "Jolenta asks if remembered",
+      "annotation_text": "Jolenta knows Severian should recognise her and is unsurprised he does not; the waitress inside the manufactured actress keeps a ledger of being overlooked. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.46-sott202",
+      "line_number": 46,
+      "target_phrase": "Baldanders never dreams",
+      "annotation_text": "The giant claims dreamlessness and fails to know Dorcas; beings made or altered by Talos have edited inner lives, identity maintained by another's craft. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.61-sott203",
+      "line_number": 61,
+      "target_phrase": "dividing the takings",
+      "annotation_text": "Talos shares money equally and takes none, pleasure in directing being his reward; the troupe's economy exposes his nonhuman relation to appetite. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "034.76-sott204",
+      "line_number": 76,
+      "target_phrase": "plan to find the Pelerines",
+      "annotation_text": "Severian means to return the Claw to its order; intention to restore a relic becomes the journey's moral compass, repeatedly deferred by events. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

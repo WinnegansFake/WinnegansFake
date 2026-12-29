@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "shadow-of-the-torturer",
+  "chapter": 11,
+  "page_number": 11,
+  "annotations": [
+    {
+      "id": "011.01-sott061",
+      "line_number": 1,
+      "target_phrase": "The Feast",
+      "annotation_text": "The Feast of Holy Katherine, patroness of torturers, sacralises the guild; Wolfe shows a church calendar surviving into a world that has forgotten much doctrine. Wolfe keeps miracle and mechanism in unresolved tension, inviting faith while refusing to let the Claw become a simple device.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "011.16-sott062",
+      "line_number": 16,
+      "target_phrase": "Holy Katherine",
+      "annotation_text": "Katherine, martyred on a wheel in tradition, aptly patronises torturers; saintly suffering and inflicted suffering mirror each other uncomfortably in the ceremony. Conciliator lore, Pelerines and the Increate frame a Catholic imagination in which relics, prophecy and grace operate without institutional control. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "011.31-sott063",
+      "line_number": 31,
+      "target_phrase": "elevation to journeyman",
+      "annotation_text": "Severian's symbolic torture and beheading of a hired maid with a wax head marks rank passage; ritual violence rehearses real violence until it feels like craft. Institutions in Wolfe preserve forms with great fidelity and meanings hardly at all, a tension Severian embodies in his fuligin cloak.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "011.46-sott064",
+      "line_number": 46,
+      "target_phrase": "the spiked wheel",
+      "annotation_text": "The wheel is instrument, emblem and altar; archaic technology persists because guilds preserve forms, even when their original meanings have thinned to ceremony. Such vocabulary slows reading deliberately; glossaries like Lexicon Urthus exist because Wolfe expects words to be earned, not skimmed. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "SF Encyclopedia, 'Wolfe, Gene' entry (sf-encyclopedia.com/entry/wolfe_gene), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "011.61-sott065",
+      "line_number": 61,
+      "target_phrase": "perfume in the cell",
+      "annotation_text": "Waking smelling Thecla's perfume, Severian imagines the false Thecla visited; desire, drink and dream make the women's identities bleed into one another. Women in Severian's memoir are seen through desire, guilt and imperfect understanding; Wolfe lets their actions exceed the roles his narration assigns.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, Book of the New Sun chapter discussions (alzabosoup.com), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "011.76-sott066",
+      "line_number": 76,
+      "target_phrase": "Master Malrubius at the door",
+      "annotation_text": "The dead master checking on Severian after the feast repeats the river vision; guardianship from beyond death may be memory, haunting or hierodule intervention. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'Summary: The Shadow of the Torturer' detailed chapter summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

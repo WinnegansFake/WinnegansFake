@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 28,
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.07-pu01",
+      "line_number": 7,
+      "target_phrase": "A softly-breathing air, that no mutation",
+      "annotation_text": "A gentle, constant breeze bends the branches toward the west, caused by the turning heavens, not weather. In Eden nature is ordered and painless; even the air moves in obedience to a harmonious cosmos. Brightness increases by degrees because glory, unmediated, would destroy the very sight it exists to bless.",
+      "categories": [
+        "light-and-glory",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.04"
+      ]
+    },
+    {
+      "id": "028.14-pu02",
+      "line_number": 14,
+      "target_phrase": "So that the little birds upon their tops",
+      "annotation_text": "Birds sing among the leaves, their melody answering the breeze, in a scene of unfallen delight. Dante lingers over sensory beauty here because this garden is what purgation was for: the world as it was meant to be. The verse keeps confessing its limits, and those confessions are among its most truthful moments.",
+      "categories": [
+        "vernacular-poetics",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.89"
+      ]
+    },
+    {
+      "id": "028.25-pu03",
+      "line_number": 25,
+      "target_phrase": "And lo! my further course a stream cut off",
+      "annotation_text": "The stream Lethe flows through the garden, its water dark under perpetual shade yet perfectly clear. It will wash away memory of sin; its twin Eunoe will restore memory of good deeds, completing the soul's healing. Dante trusts doctrine to bear poetic weight; the argument is part of the vision, not an interruption of it.",
+      "categories": [
+        "theology-scholastic",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.98"
+      ]
+    },
+    {
+      "id": "028.40-pu04",
+      "line_number": 40,
+      "target_phrase": "A lady all alone, who went along",
+      "annotation_text": "Matelda, a lady gathering flowers across the stream Lethe, sings and smiles like a lover. She embodies the Earthly Paradise's innocence, active virtue in a garden where nature needs no cultivation and spring is perpetual. Dante listens more than he speaks in such encounters, learning the posture of a man being taught by the dead.",
+      "categories": [
+        "sinners-and-encounters",
+        "light-and-glory"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.16"
+      ]
+    },
+    {
+      "id": "028.49-pu05",
+      "line_number": 49,
+      "target_phrase": "Thou makest me remember where and what",
+      "annotation_text": "Dante compares Matelda to Proserpine gathering flowers before Pluto seized her, and to Venus wounded by Cupid. Mythological similes crowd the garden, yet here they signify innocence preserved rather than lost. Dante reads classical stories as a Christian humanist: literally beautiful, morally instructive, theologically incomplete.",
+      "categories": [
+        "classical-mythology",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.109"
+      ]
+    },
+    {
+      "id": "028.139-pu06",
+      "line_number": 139,
+      "target_phrase": "Those who in ancient times have feigned in song",
+      "annotation_text": "Matelda explains the garden is Eden, where mankind was meant to live, and that poets who sang a golden age perhaps dreamed of this place. Classical myth and Genesis converge in Dante's geography of innocence. Pagan examples carry real moral weight for Dante, which is why their placement in his afterlife is so carefully argued.",
+      "categories": [
+        "classical-mythology",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.130"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.30-pu01",
+      "line_number": 30,
+      "target_phrase": "That orison can bend decree of Heaven",
+      "annotation_text": "Dante asks whether prayers can bend heaven's decree, citing Virgil's own Aeneid against it. Virgil distinguishes prayers of the saved from pagan fate: intercession works because love, not necessity, governs the mountain's economy of grace. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.145",
+        "006.10"
+      ]
+    },
+    {
+      "id": "006.74-pu02",
+      "line_number": 74,
+      "target_phrase": "Saying: “O Mantuan, I am Sordello",
+      "annotation_text": "Sordello, the Mantuan troubadour, springs up at the mere name of Mantua and embraces Virgil as a fellow citizen. The warmth of two exiles from the same town triggers Dante's fiercest political invective against a divided Italy. Personal history matters in this poem because salvation is personal; no soul is an allegory only, however much it signifies.",
+      "categories": [
+        "sinners-and-encounters",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "006.76-pu03",
+      "line_number": 76,
+      "target_phrase": "Ah! servile Italy, grief’s hostelry",
+      "annotation_text": "'Ah, servile Italy, hostel of grief' begins a denunciation of a country without a helmsman, torn by faction. Dante, exiled from Florence, speaks as prophet: political disorder is a spiritual disease, and the mountain overlooks a sick peninsula. Empire and Church, rightly ordered, are for Dante the two remedies God provided for human greed and faction.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.127"
+      ]
+    },
+    {
+      "id": "006.88-pu04",
+      "line_number": 88,
+      "target_phrase": "that for thee Justinian",
+      "annotation_text": "Dante blames the Church for grasping the reins of government and the Empire for neglecting Italy. The two-swords doctrine, pope and emperor each in his sphere, is his lifelong political theology, stated here at white heat. Prophecy in this poem is political analysis raised to certainty, spoken from a vantage earth cannot supply.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.97"
+      ]
+    },
+    {
+      "id": "006.127-pu05",
+      "line_number": 127,
+      "target_phrase": "My Florence! well mayst thou contented be",
+      "annotation_text": "The sarcastic praise of Florence, whose citizens are so eager for office and change, is personal as well as political. Dante's exile wounds every canto it touches; here irony barely covers the anger of a man locked out of home. What Dante mourns is not power but measure: a commonwealth in which each office serves the whole rather than itself.",
+      "categories": [
+        "florentine-politics",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.113"
+      ]
+    },
+    {
+      "id": "006.139-pu06",
+      "line_number": 139,
+      "target_phrase": "Athens and Lacedaemon, they who made",
+      "annotation_text": "Florence makes laws in October that do not last to mid-November, a gibe at constitutional churn. Against such instability Dante sets the mountain's slow, ordered ascent: true polity, like purgation, requires constancy over time. Dante's politics are inseparable from his theology: a disordered city is a soul writ large, and its cure resembles purgation.",
+      "categories": [
+        "florentine-politics",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.12"
+      ]
+    }
+  ]
+}

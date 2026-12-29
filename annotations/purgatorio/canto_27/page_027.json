@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "purgatorio",
+  "canto": 27,
+  "page_number": 27,
+  "annotations": [
+    {
+      "id": "027.06-pu01",
+      "line_number": 6,
+      "target_phrase": "When the glad Angel of God appeared to us",
+      "annotation_text": "The angel of chastity sings 'Blessed are the pure in heart' from within the flame, erasing the final P. Dante's forehead is now clean; what remains is not purgation but the confrontation with Beatrice herself. Light in Dante is never mere scenery; it is knowledge, joy and being itself made visible to the eye.",
+      "categories": [
+        "light-and-glory",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.106"
+      ]
+    },
+    {
+      "id": "027.36-pu02",
+      "line_number": 36,
+      "target_phrase": "’Twixt Beatrice and thee there is this wall",
+      "annotation_text": "Virgil coaxes Dante through the fire by promising Beatrice's eyes on the other side, guiding him as one guides a child with an apple. Reason's last stratagem is to point at love and let love pull. To follow well is the pilgrim's whole art; understanding follows obedience more often than it precedes it.",
+      "categories": [
+        "virgil-and-guidance",
+        "sinners-and-encounters"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.25"
+      ]
+    },
+    {
+      "id": "027.49-pu03",
+      "line_number": 49,
+      "target_phrase": "When I was in it, into molten glass",
+      "annotation_text": "Dante must pass through the wall of flame to reach the Earthly Paradise, and terror stops him until Virgil names Beatrice beyond it. The last purgation is voluntary and frightening: desire for Beatrice accomplishes what duty could not. What looks like torment from outside is, from inside, the loosening of a habit the soul now longs to be rid of.",
+      "categories": [
+        "penance-and-purgation",
+        "virgil-and-guidance"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.22"
+      ]
+    },
+    {
+      "id": "027.88-pu04",
+      "line_number": 88,
+      "target_phrase": "Little could there be seen of things without",
+      "annotation_text": "Sleeping on the stair, Dante sees the stars larger and brighter than usual, as if heaven were nearer. The mountain's summit is close; even his dreams now move in clearer air. Dante's similes for light multiply as literal description fails, and the multiplication is itself a kind of accuracy.",
+      "categories": [
+        "light-and-glory",
+        "penance-and-purgation"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.88"
+      ]
+    },
+    {
+      "id": "027.100-pu05",
+      "line_number": 100,
+      "target_phrase": "Know whosoever may my name demand",
+      "annotation_text": "Dante dreams of Leah gathering flowers and Rachel gazing in her mirror, active and contemplative life. The dream, true like the others, prepares him for Matelda and Beatrice, the two modes of blessedness he is about to meet. Scholastic distinctions, so dry in summary, become dramatic here because a soul's fate turns on getting them right.",
+      "categories": [
+        "theology-scholastic",
+        "vernacular-poetics"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "Digital Dante, Columbia University, Divine Comedy commentary"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.118"
+      ]
+    },
+    {
+      "id": "027.139-pu06",
+      "line_number": 139,
+      "target_phrase": "Expect no more or word or sign from me",
+      "annotation_text": "Virgil crowns and mitres Dante over himself, declaring his will now free, upright and whole. Reason's work is done; the pilgrim who needed a guide through Hell and Purgatory is entrusted to his own healed judgement. Dante the pilgrim is often slower, frightened or distracted, and the poem never pretends otherwise; grace works with a reluctant pupil.",
+      "categories": [
+        "virgil-and-guidance",
+        "theology-scholastic"
+      ],
+      "sources": [
+        "Longfellow translation, Project Gutenberg eBook #1002 (1867)",
+        "UT Austin Dante Worlds, canto summaries"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.121"
+      ]
+    }
+  ]
+}
