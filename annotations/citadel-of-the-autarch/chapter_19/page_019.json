@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-cota109",
+      "line_number": 1,
+      "target_phrase": "Guasacht",
+      "annotation_text": "Guasacht, a name from Wolfe's hoard, attaches to the irregular cavalry Severian joins, or its leader and horses. The memoir's war begins at troop level, with mounts, rations, and the fellowship of riders. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.16-cota110",
+      "line_number": 16,
+      "target_phrase": "irregular cavalry",
+      "annotation_text": "Severian joins a ragged unit of mounted irregulars, the Commonwealth's war at its least formal. The lictor becomes a trooper, another office assumed by circumstance, and Wolfe shows armies as societies before showing them as battles. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.31-cota111",
+      "line_number": 31,
+      "target_phrase": "horses and riders",
+      "annotation_text": "Cavalry life, grooming, marching, waiting, fills the chapter's foreground. Wolfe's attention to animal care, like his attention to food and shelter, grounds the coming battle in bodies that must be fed before they can be spent. Wolfe's far-future earth makes every local event an instance of a planetary condition, entropy working through custom, stone, and weather.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.46-cota112",
+      "line_number": 46,
+      "target_phrase": "Severian as soldier",
+      "annotation_text": "Severian's guild training, endurance, anatomy, obedience, transfers to soldiering without making him a warrior by conviction. He fights as he tortured, professionally, and the memoir's detachment about killing is the torturer's eye at war. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.61-cota113",
+      "line_number": 61,
+      "target_phrase": "the Commonwealth's army",
+      "annotation_text": "The army Severian joins is the Autarch's instrument against Ascia, vast, strained, and human. Wolfe avoids both glorification and contempt: the war is necessary, wasteful, and administered by men who will soon be Severian's subjects. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.76-cota114",
+      "line_number": 76,
+      "target_phrase": "comradeship",
+      "annotation_text": "Troop fellowship offers Severian a male community unlike the guild, chosen by danger rather than initiation. His reserve within it, Thecla's presence, his secrets, marks the distance his accumulated dead impose on every belonging. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ]
+}

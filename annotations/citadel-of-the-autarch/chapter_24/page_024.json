@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-cota139",
+      "line_number": 1,
+      "target_phrase": "flier",
+      "annotation_text": "A flier is one of Urth's surviving aircraft, old technology maintained past understanding. Severian and the Autarch travel by flier over the war zone, the Commonwealth's ruler moving by relic machine above his armies. The term rewards dictionary work, as Wolfe intended, since his archaisms are precise rather than merely atmospheric in their application.",
+      "categories": [
+        "archaic-lexicon",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "024.16-cota140",
+      "line_number": 16,
+      "target_phrase": "flight over the war",
+      "annotation_text": "From the air the battlefield becomes pattern, the general's view Severian lacked in the line. Wolfe grants the perspective only to take it away: the flier is shot down, and pattern collapses into jungle and captivity. Urth itself, cooling under its failing sun, is the silent party to the scene, its decline conditioning every human choice within it.",
+      "categories": [
+        "urth-and-dying-sun",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "024.31-cota141",
+      "line_number": 31,
+      "target_phrase": "the Autarch's purpose",
+      "annotation_text": "The Autarch has sought Severian as successor, the one who may pass the test he failed. Their flight is an abdication in motion, though Severian understands it only when the dying ruler instructs him in the rite. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "024.46-cota142",
+      "line_number": 46,
+      "target_phrase": "shot down",
+      "annotation_text": "The flier's fall repeats the volume's descents, cliff, cataract, mountain, in mechanical form. Severian survives falls as he survives refuges' destructions, by being the man the story is not finished with. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "024.61-cota143",
+      "line_number": 61,
+      "target_phrase": "the dying Autarch",
+      "annotation_text": "Mortally wounded, the Autarch instructs Severian to drink the alzabo vial at his neck and eat his flesh, transferring hundreds of accumulated minds. Succession on Urth is communion and cannibalism, the tetralogy's rite at imperial scale. Who a person is, once memories can be inherited, eaten, or imposed, is the question this volume asks in every register available.",
+      "categories": [
+        "alzabo-and-identity",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "024.76-cota144",
+      "line_number": 76,
+      "target_phrase": "Vodalus summoned",
+      "annotation_text": "The Autarch has sent Vodalus word of their location, arranging rescue by the rebellion he ostensibly opposes. Wolfe's politics are a hall of mirrors: ruler and rebel are collaborators in the succession neither can perform alone. The guilds of Nessus and the offices of the Commonwealth frame the episode, as they frame every stage of Severian's formation and exile.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    }
+  ]
+}

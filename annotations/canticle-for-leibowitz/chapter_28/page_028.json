@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 28,
+  "part": "Fiat Voluntas Tua",
+  "page_number": 28,
+  "annotations": [
+    {
+      "id": "028.01-cfl163",
+      "line_number": 1,
+      "target_phrase": "refugees at the abbey",
+      "annotation_text": "Fallout victims stream to the abbey as they once streamed to monasteries in every war Miller's readers knew. The abbey becomes hospital, morgue, and courtroom for the euthanasia dispute. Custody of books has become custody of bodies, and Zerchi discovers the second charge is the harder one.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "028.16-cfl164",
+      "line_number": 16,
+      "target_phrase": "the girl and her baby",
+      "annotation_text": "A young mother with a radiation-burned child wants the Green Star's mercy, and Zerchi argues, pleads, and finally drives her himself rather than surrender her to Cors. She leaves the car to walk to Camp 18 anyway. Miller refuses his abbot a victory; free will, the doctrine at stake, includes the freedom to refuse him.",
+      "categories": [
+        "mutation-and-pope-children",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.31"
+      ]
+    },
+    {
+      "id": "028.31-cfl165",
+      "line_number": 31,
+      "target_phrase": "Camp 18",
+      "annotation_text": "The relief camp's number evokes every numbered camp of the twentieth century, a resonance Miller's first readers could not miss. Bureaucratic numbering of the dying is the Simplification's mirror: then mobs destroyed knowledge, now the state processes its victims. The abbey's named, prayed-for dead stand against the numbered ones.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.61"
+      ]
+    },
+    {
+      "id": "028.46-cfl166",
+      "line_number": 46,
+      "target_phrase": "abandon every hope",
+      "annotation_text": "A sign echoing Dante's gate of Hell, 'abandon every hope, ye who enter here,' marks the camp or the age itself. Miller's Dante cross-reference is explicit: Inferno 3's inscription now hangs over a relief station. The difference is that Dante's hell is just, and this one is administered as mercy.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.76"
+      ]
+    },
+    {
+      "id": "028.61-cfl167",
+      "line_number": 61,
+      "target_phrase": "buzzards over the abbey",
+      "annotation_text": "The buzzards return for the third part's dying, as they circled Francis and Paulo's war. Their patience is the novel's most consistent prophecy, fulfilled every time. Against them Miller sets only small acts: a burial, a seminar, a starship, a wafer given by an impossible hand.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.31"
+      ]
+    },
+    {
+      "id": "028.76-cfl168",
+      "line_number": 76,
+      "target_phrase": "who wins the argument",
+      "annotation_text": "Brians's study question, who wins Zerchi's argument with the girl, has no clean answer, which is Miller's point. She chooses death for herself and her child; he chooses to honour her personhood by failing to override her. The scene is the novel's hardest because both mercies are real and only one can be acted on.",
+      "categories": [
+        "science-and-faith",
+        "mutation-and-pope-children"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.46"
+      ]
+    }
+  ]
+}

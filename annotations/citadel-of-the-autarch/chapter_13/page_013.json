@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.01-cota073",
+      "line_number": 1,
+      "target_phrase": "The Armiger's Daughter",
+      "annotation_text": "Foila tells her own tale, of an armiger's daughter, a squire's child in a world of ranks, and the contest's prize becomes a teller. Wolfe grants his women the narrative initiative his hero so often lacks. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "013.16-cota074",
+      "line_number": 16,
+      "target_phrase": "armiger",
+      "annotation_text": "An armiger bears arms or a coat of arms, another heraldic archaism from Wolfe's hoard. The word's dignity and obsolescence suit Urth, where rank survives the world that justified it. Such vocabulary is the Note on the Translation in action: equivalents chosen by a translator who never existed, for things that do not yet.",
+      "categories": [
+        "archaic-lexicon",
+        "torturers-and-guilds"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "013.31-cota075",
+      "line_number": 31,
+      "target_phrase": "Foila as author",
+      "annotation_text": "Foila's story, shaped and pointed, reveals her judgment of the suitors and of Severian more than any confession could. Wolfe's women author themselves; the memoir that contains them is, in part, their anthology. She is not an episode in Severian's journey but a judge of it, as Wolfe's women invariably prove to be on rereading.",
+      "categories": [
+        "women-of-urth",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "013.46-cota076",
+      "line_number": 46,
+      "target_phrase": "love and rank",
+      "annotation_text": "The armiger's daughter's tale of love across rank mirrors Foila's own choice among wounded men and Severian's crossings of caste. Urth's hierarchies, guild, order, throne, are perpetually breached by desire. Wolfe's women direct the moral education of his hero, and this encounter is one lesson in a curriculum Severian never enrolled in.",
+      "categories": [
+        "women-of-urth",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "013.61-cota077",
+      "line_number": 61,
+      "target_phrase": "the judge judged",
+      "annotation_text": "Foila's tale turns the contest's scrutiny on Severian, who must decide a winner while his own story goes untold in the ward. Wolfe makes the reader Severian's Foila, judging the teller by the tale. The reader must triangulate: what happened, what Severian says happened, and what the older Autarch writing this memoir needs believed.",
+      "categories": [
+        "unreliable-narration",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "013.76-cota078",
+      "line_number": 76,
+      "target_phrase": "stories as dowry",
+      "annotation_text": "In the contest, stories are bride-price and self-portrait at once. What a man tells is what he is, the ward believes; Severian's memoir stakes the same claim at tetralogy length, and the reader is its Foila. Desire, kinship, and judgment meet in Severian's dealings with women, and the memoir's proportions betray more than its statements do.",
+      "categories": [
+        "women-of-urth",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 37,
+  "page_number": 37,
+  "annotations": [
+    {
+      "id": "037.01-cota217",
+      "line_number": 1,
+      "target_phrase": "Across the River Again",
+      "annotation_text": "Severian crosses the Gyoll again, the river of his apprenticeship's swim and the necropolis raid, now as Autarch. Wolfe's geography rhymes: the same water, a changed man, and the reader measures the distance. The dying earth setting is never decorative in Wolfe; landscape, climate, and ruin argue alongside the characters in every chapter.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "037.16-cota218",
+      "line_number": 16,
+      "target_phrase": "the waiter",
+      "annotation_text": "Severian seeks the waiter who slipped him a note at the inn in Nessus, warning that one of the women had been there before. The note was meant for Dorcas, who reminded the waiter of his mother, and his locket holds her picture. Memory in this memoir is both evidence and advocacy, and the two functions are never separated for the reader's convenience.",
+      "categories": [
+        "severian-and-memory",
+        "women-of-urth"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "037.31-cota219",
+      "line_number": 31,
+      "target_phrase": "Dorcas's identity",
+      "annotation_text": "The locket confirms what Wolfe has prepared: Dorcas is the waiter's mother, dead long ago and raised by the Claw in the lake, and the waiter resembles Severian strongly. Dorcas is Severian's grandmother; the tetralogy's love was kinship unrecognized. She is not an episode in Severian's journey but a judge of it, as Wolfe's women invariably prove to be on rereading.",
+      "categories": [
+        "women-of-urth",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "037.46-cota220",
+      "line_number": 46,
+      "target_phrase": "Severian's father",
+      "annotation_text": "The waiter is implied to be Severian's father, a man who served his son unknowing and warned him for his mother's sake. Wolfe's family romance is buried in service and resemblance, revealed only when Severian has become a father of hundreds. Identity in Wolfe is transferable, edible, and survivable, and this episode is one station in that unsettling argument about the self.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "037.61-cota221",
+      "line_number": 61,
+      "target_phrase": "protecting Dorcas",
+      "annotation_text": "Severian tasks the waiter to protect Dorcas and takes him to her, reuniting mother and son across death. The Autarch's mercy here is domestic and exact, arranging care for the woman he cannot himself approach again. The women of Urth, priestesses, widows, rebels, and the resurrected, consistently see Severian more clearly than he sees himself in narration.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "037.76-cota222",
+      "line_number": 76,
+      "target_phrase": "the river of the dead",
+      "annotation_text": "The Gyoll, like the lake in the gardens, is a water of the dead that gave Severian back his life and his grandmother. Wolfe's rivers carry corpses and resurrections in one current, and crossing them is always a small death. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    }
+  ]
+}

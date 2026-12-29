@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 19,
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-cotc109",
+      "line_number": 1,
+      "target_phrase": "Closets",
+      "annotation_text": "Closets, small rooms and hidden stores, name House Absolute's secret architecture; power keeps its instruments, clothes and people in cupboards. Institutions in Wolfe preserve forms with great fidelity and meanings hardly at all, a tension Severian embodies in his fuligin cloak. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.16-cotc110",
+      "line_number": 16,
+      "target_phrase": "the Autarch's portal",
+      "annotation_text": "A doorway to another universe shown by the Autarch proves Commonwealth rule rests on cosmic knowledge; sovereignty is partly stagecraft with real machinery. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.31-cotc111",
+      "line_number": 31,
+      "target_phrase": "swearing service",
+      "annotation_text": "Severian's oath to the Autarch layers over guild, Vodalus and Pelerine obligations; his life is a palimpsest of loyalties no single master owns. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.46-cotc112",
+      "line_number": 46,
+      "target_phrase": "highly placed servant",
+      "annotation_text": "Vodalus's contact may be the Autarch himself; Severian's retrospective suspicion turns rebellion into a managed instrument of the throne. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.61-cotc113",
+      "line_number": 61,
+      "target_phrase": "Father Inire absent",
+      "annotation_text": "Inire haunts House Absolute without appearing; the archimage's mirrors, gardens and letters act for him, identity dispersed into devices. Wolfe's copied and composite selves challenge Severian's single voice, even as that voice claims to contain them all. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.76-cotc114",
+      "line_number": 76,
+      "target_phrase": "gardens of House Absolute",
+      "annotation_text": "Severian emerges into gardens where a play is being prepared; palace, park and theatre merge, court life as performance for unseen watchers. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

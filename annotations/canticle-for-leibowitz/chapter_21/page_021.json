@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 21,
+  "part": "Fiat Lux",
+  "page_number": 21,
+  "annotations": [
+    {
+      "id": "021.01-cfl121",
+      "line_number": 1,
+      "target_phrase": "Regnans in Excelsis",
+      "annotation_text": "The title echoes Pius V's 1570 bull excommunicating Elizabeth I, and Hannegan's counter-church manoeuvre invites the parallel: a prince defying Rome and founding a national obedience. Miller's history rhymes through documents. Bulls, proclamations, and interdicts are weapons in an age when armies still need legitimacy to march.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.31"
+      ]
+    },
+    {
+      "id": "021.16-cfl122",
+      "line_number": 16,
+      "target_phrase": "Hannegan declares the Pope heretic",
+      "annotation_text": "Hannegan proclaims the Pope a heretic and himself the Church's true head, converting religion into an instrument of Texarkana expansion. The move is cynical and effective, since distant Rome cannot answer with force. Paulo's abbey is caught between a pope it obeys and a prince who can burn it.",
+      "categories": [
+        "cycles-of-history",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.31"
+      ]
+    },
+    {
+      "id": "021.31-cfl123",
+      "line_number": 31,
+      "target_phrase": "Marcus Apollo murdered",
+      "annotation_text": "Apollo, the nuncio who warned Rome, is executed by Hannegan, the part's clearest crime against the old order. Diplomacy's failure is measured in a diplomat's body. Miller keeps the killing mostly offstage, as princes prefer, and lets its consequences, interdict and war, fill the following chapters.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.31"
+      ]
+    },
+    {
+      "id": "021.46-cfl124",
+      "line_number": 46,
+      "target_phrase": "Taddeo departs",
+      "annotation_text": "Taddeo leaves the abbey for Hannegan's court, carrying authenticated knowledge and Paulo's unheeded warning. His departure is not villainy but vocation misdirected: he chooses the patron who funds the work. Miller's scientists rarely choose evil; they choose the laboratory, and let others choose the targets.",
+      "categories": [
+        "science-and-faith",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.76"
+      ]
+    },
+    {
+      "id": "021.61-cfl125",
+      "line_number": 61,
+      "target_phrase": "Paulo's open door",
+      "annotation_text": "Paulo offers Taddeo, and any scholar, permanent sanctuary at the abbey, proposing a republic of letters under monastic protection. It is the road not taken, a university that might have joined custody to conscience. Taddeo declines, and the offer stands as Miller's measure of what the renaissance refused.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.61"
+      ]
+    },
+    {
+      "id": "021.76-cfl126",
+      "line_number": 76,
+      "target_phrase": "war gathering",
+      "annotation_text": "Alliances collapse, nomads raid, and Texarkana moves against its neighbours as the part closes toward open war. The recovered light of Fiat Lux now illuminates mobilization. Miller's cycle is not mechanical fate but accumulated choices, each defensible, whose sum is catastrophe, which is why the novel reads as warning rather than determinism.",
+      "categories": [
+        "cycles-of-history",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ]
+}

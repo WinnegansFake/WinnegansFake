@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 19,
+  "part": "Fiat Lux",
+  "page_number": 19,
+  "annotations": [
+    {
+      "id": "019.01-cfl109",
+      "line_number": 1,
+      "target_phrase": "measuring the refectory stones",
+      "annotation_text": "Taddeo measures wear on the threshold stones to date the abbey objectively, distrusting its records. The method is sound and the insult real: he will believe the building before he believes the brothers. Miller shows empiricism's virtue and its social cost in a single gesture, since the records, this time, were honest.",
+      "categories": [
+        "science-and-faith",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "019.16-cfl110",
+      "line_number": 16,
+      "target_phrase": "soldiers sketch the fortifications",
+      "annotation_text": "While Taddeo measures stones, his escort maps walls, gates, and fields of fire. Paulo notices and must protest without expelling the guest he invited. The parallel measurements, scholarly and military, are Miller's visual thesis: in a prince's retinue, knowledge and targeting are the same activity at different desks.",
+      "categories": [
+        "cycles-of-history",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.61"
+      ]
+    },
+    {
+      "id": "019.31-cfl111",
+      "line_number": 31,
+      "target_phrase": "physics fragments",
+      "annotation_text": "On the fifth day Taddeo finds twentieth-century physics he can partly follow, and his excitement authenticates the archive beyond argument. The Memorabilia are real, and therefore dangerous in a new way. Francis's unread blueprint has found its reader, twelve centuries on, and the reader works for Hannegan.",
+      "categories": [
+        "memorabilia-and-texts",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.61"
+      ]
+    },
+    {
+      "id": "019.46-cfl112",
+      "line_number": 46,
+      "target_phrase": "Kornhoer cannot follow",
+      "annotation_text": "Kornhoer, who rebuilt the lamp, cannot follow the physicist's mathematics Taddeo explicates, marking the gap between craft recovery and theoretical science. The abbey preserved both but can regenerate only one unaided. Miller's division of labour is historical: monasteries kept the texts, universities and courts would do the rest, for good and ill.",
+      "categories": [
+        "science-and-faith",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "EBSCO Research Starters, A Canticle for Leibowitz by Walter M. Miller (ebsco.com/research-starters/literature-and-writing/canticle-leibowitz-walter-m-miller/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.31"
+      ]
+    },
+    {
+      "id": "019.61-cfl113",
+      "line_number": 61,
+      "target_phrase": "seminar invitation",
+      "annotation_text": "Paulo asks Taddeo to lecture the community in plain language, wagering that communication can domesticate suspicion. Taddeo doubts he can simplify and fears offending doctrine; Paulo assures him he will not. The exchange is the part's hopeful centre, two institutions attempting translation before the princes make translation irrelevant.",
+      "categories": [
+        "science-and-faith",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.61"
+      ]
+    },
+    {
+      "id": "019.76-cfl114",
+      "line_number": 76,
+      "target_phrase": "communication as therapy",
+      "annotation_text": "Paulo's belief that more contact eases tension is tested immediately by Gault's reminder of the fortification sketches. Miller does not refute the belief; he prices it. Openness remains right and remains exploitable, a combination his century, and Zerchi's, finds almost impossible to hold in one policy.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.46"
+      ]
+    }
+  ]
+}

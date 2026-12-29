@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 18,
+  "part": "Fiat Lux",
+  "page_number": 18,
+  "annotations": [
+    {
+      "id": "018.01-cfl103",
+      "line_number": 1,
+      "target_phrase": "refectory reading of the Deluge",
+      "annotation_text": "At dinner a monk reads the abbey's sacred history of the Flame Deluge, woven from Job, Revelation, and Sodom. Scripture has become the template into which nuclear war is poured to make it narratable. Taddeo hears myth where the monks hear memory, and both are partly right, which is the part's whole argument in one meal.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "018.16-cfl104",
+      "line_number": 16,
+      "target_phrase": "Pik-a-don",
+      "annotation_text": "The reading preserves the Japanese name for the Hiroshima flash-boom, a victim's word inside a Latin chronicle. Miller, who flew bombing missions over Italy and saw Monte Cassino destroyed, knew what air war did to abbeys. The borrowed word keeps the Deluge from becoming pure allegory; it had a first city and first witnesses.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.46"
+      ]
+    },
+    {
+      "id": "018.31-cfl105",
+      "line_number": 31,
+      "target_phrase": "the Name withheld",
+      "annotation_text": "The chronicle withholds the war-starter's name as Jewish tradition withholds the divine Name, substituting a title. The parallel is blasphemous and exact: the ruler who loosed the fire claimed a godlike power of uncreation. Miller's theodicy never lets human agency hide behind providence, however the monks phrase it.",
+      "categories": [
+        "latin-and-liturgy",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.46"
+      ]
+    },
+    {
+      "id": "018.46-cfl106",
+      "line_number": 46,
+      "target_phrase": "lectio divina",
+      "annotation_text": "Divine reading, slow meditative study of scripture, is the abbey's native way of knowing, set against Taddeo's measurement and experiment. Neither method is mocked. But they produce different truths at different speeds, and the tragedy is that the faster method arrives attached to an army.",
+      "categories": [
+        "latin-and-liturgy",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.46"
+      ]
+    },
+    {
+      "id": "018.61-cfl107",
+      "line_number": 61,
+      "target_phrase": "In principio Deus",
+      "annotation_text": "As the arc lamp flares, monks chant Genesis in Latin: in the beginning God created heaven and earth. The timing is Miller's boldest stroke, creation liturgy for an electrical demonstration. Whether the light is gift or theft, Prometheus or Pentecost, the chant refuses to let it be merely technical.",
+      "categories": [
+        "latin-and-liturgy",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "018.76-cfl108",
+      "line_number": 76,
+      "target_phrase": "Fiat lux at the lamp",
+      "annotation_text": "'And God said, let there be light' coincides with Kornhoer's lamp blazing over Taddeo, who had thought the monks were hiding an ancient relic. The scholar's humiliation is instructive: the custodians were also creators. Light has returned, and with it, as the Genesis chant implies, the possibility of a second fall.",
+      "categories": [
+        "latin-and-liturgy",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ]
+}

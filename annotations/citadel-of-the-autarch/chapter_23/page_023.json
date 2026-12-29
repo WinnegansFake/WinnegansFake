@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-cota133",
+      "line_number": 1,
+      "target_phrase": "pelagic argosy",
+      "annotation_text": "A pelagic argosy is a great ship of the open sea, and the chapter title's nautical archaism frames Severian's rescue as a voyage sighting land. Wolfe's titles keep translating his hero's states into the old world's grand vocabulary. Wolfe's lexicon raids Earth's whole history, so that a single rescued word carries a vanished culture into Urth's far future.",
+      "categories": [
+        "archaic-lexicon",
+        "urth-and-dying-sun"
+      ],
+      "sources": [
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.16-cota134",
+      "line_number": 16,
+      "target_phrase": "the Autarch revealed",
+      "annotation_text": "The spy from the House Absolute is the Autarch, ruler of the Commonwealth, who has observed Severian across volumes. Revelation in Wolfe is reclassification: past scenes change meaning without changing facts, and the memoir must be reread. Wolfe's orders and offices are never mere background; they are the machinery by which Urth reproduces its cruelties and its mercies alike.",
+      "categories": [
+        "torturers-and-guilds",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.31-cota135",
+      "line_number": 31,
+      "target_phrase": "the Autarch's androgyny",
+      "annotation_text": "The Autarch's androgynous appearance, once read as decadence, will prove the mark of a failed cosmic test. Wolfe plants the explanation chapters ahead, trusting the reader to carry the question through the flier's fall. Who a person is, once memories can be inherited, eaten, or imposed, is the question this volume asks in every register available.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.46-cota136",
+      "line_number": 46,
+      "target_phrase": "Severian nursed",
+      "annotation_text": "The Autarch tends Severian's recovery as the Pelerines did, ruler as nurse. Wolfe's authorities keep performing mercy in person, Abdiesus excepted, and Severian's education is a series of being cared for by powers. Severian's perfect memory preserves the scene entire, which is precisely why his arrangement of it must be questioned by the reader.",
+      "categories": [
+        "severian-and-memory",
+        "religion-and-conciliator"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.61-cota137",
+      "line_number": 61,
+      "target_phrase": "conversation with the ruler",
+      "annotation_text": "Severian and the Autarch discuss rule, the Commonwealth, and Severian's fitness, in dialogue whose full import the narrator withholds or misses. The reader hears a succession being arranged in the grammar of casual talk. Institutional discipline, learned in the Matachin Tower, keeps supplying Severian's reflexes long after he has left the institution behind him.",
+      "categories": [
+        "torturers-and-guilds",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.76-cota138",
+      "line_number": 76,
+      "target_phrase": "land sighted",
+      "annotation_text": "The argosy's landfall is Severian's approaching destiny, throne and test, sighted but not reached. Wolfe's nautical title promises arrival and delivers, instead, a crash: the voyage to power goes through wreckage. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    }
+  ]
+}

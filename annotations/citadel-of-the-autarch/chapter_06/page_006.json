@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "citadel-of-the-autarch",
+  "chapter": 6,
+  "page_number": 6,
+  "annotations": [
+    {
+      "id": "006.01-cota031",
+      "line_number": 1,
+      "target_phrase": "Miles, Foila, Melito, and Hallvard",
+      "annotation_text": "The chapter title lists the ward's company like a dramatis personae, saint's names and star names from Wolfe's hoard. The storytelling contest frames these four as tellers and judge, a small court of narrative within the war. The term rewards dictionary work, as Wolfe intended, since his archaisms are precise rather than merely atmospheric in their application.",
+      "categories": [
+        "archaic-lexicon",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "006.16-cota032",
+      "line_number": 16,
+      "target_phrase": "the contest proposed",
+      "annotation_text": "Foila's contest, best story wins her hand, makes narrative a currency of love and survival. Severian, whose memoir is the largest story of all, judges others' tales while his own fitness as teller goes unexamined, until the reader examines it. Wolfe's women direct the moral education of his hero, and this encounter is one lesson in a curriculum Severian never enrolled in.",
+      "categories": [
+        "women-of-urth",
+        "unreliable-narration"
+      ],
+      "sources": [
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)",
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "006.31-cota033",
+      "line_number": 31,
+      "target_phrase": "judging stories",
+      "annotation_text": "Severian the judge weighs tales for truth, craft, and feeling, criteria his own memoir invites. Wolfe builds the reader's task into the scene: we too must decide which stories deserve belief, and what belief is for. The reader must triangulate: what happened, what Severian says happened, and what the older Autarch writing this memoir needs believed.",
+      "categories": [
+        "unreliable-narration",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "Guide of the New Sun, chapter-by-chapter companion (newsun.guide)",
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "006.46-cota034",
+      "line_number": 46,
+      "target_phrase": "ward society",
+      "annotation_text": "The lazaret's society, patients, sisters, suitors, is a microcosm of the Commonwealth at war, held together by routine and story. Wolfe's large structures always resolve into rooms where people talk; the talk is the structure. Behind the episode stands the long decay of Urth, a world whose past was richer and whose future is ice without intervention.",
+      "categories": [
+        "urth-and-dying-sun",
+        "women-of-urth"
+      ],
+      "sources": [
+        "WolfeWiki, The Citadel of the Autarch (wolfewiki.com)",
+        "Michael Andre-Driussi, Lexicon Urthus (2nd ed. 2008), term and name entries consulted as reference",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "006.61-cota035",
+      "line_number": 61,
+      "target_phrase": "Melito and Hallvard",
+      "annotation_text": "The suitors' names and histories, a soldier, a man of the north, preview their tales' matter: war, ice, and the futures pressing on Urth. Each teller is his story's first exhibit, as Severian is his memoir's. What Severian remembers perfectly he may still understand imperfectly, a distinction the tetralogy insists on at every stage of his journey.",
+      "categories": [
+        "severian-and-memory",
+        "alzabo-and-identity"
+      ],
+      "sources": [
+        "Alzabo Soup, The Citadel of the Autarch chapter episodes (alzabosoup.com/categories/the-citadel-of-the-autarch/)",
+        "Urth mailing-list archive, gloss discussion (urth.net)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "006.76-cota036",
+      "line_number": 76,
+      "target_phrase": "love as prize",
+      "annotation_text": "Foila offers herself as the contest's prize with an agency Wolfe's women consistently claim, setting terms men must meet. Severian's history with women, Thecla, Dorcas, Cyriaca, is silently the contest's fifth, untold story. Wolfe's women direct the moral education of his hero, and this encounter is one lesson in a curriculum Severian never enrolled in.",
+      "categories": [
+        "women-of-urth",
+        "severian-and-memory"
+      ],
+      "sources": [
+        "SuperSummary, Sword & Citadel summary (supersummary.com/sword-citadel/summary/)",
+        "SF Encyclopedia, Gene Wolfe entry, bibliography and publication dates (sf-encyclopedia.com/entry/wolfe_gene)",
+        "Contents listing for The Book of the New Sun, chapter titles and sequence (jehlp.net/readers/book-of-the-new-sun/contents.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 16,
+  "part": "Fiat Lux",
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-cfl091",
+      "line_number": 1,
+      "target_phrase": "Benjamin Eleazar",
+      "annotation_text": "Paulo visits the ancient Jewish hermit Benjamin, who claims to have known Francis and to be thousands of years old. He is the pilgrim grown into a named neighbour, tent-mender and critic of Christian doctrine. Miller gives the Wandering Jew interiority and wit, refusing the antisemitic caricature the legend often carried.",
+      "categories": [
+        "wandering-jew-figure",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.16"
+      ]
+    },
+    {
+      "id": "016.16-cfl092",
+      "line_number": 16,
+      "target_phrase": "the Shema",
+      "annotation_text": "Benjamin's door bears the Shema, 'Hear, O Israel: the Lord our God is one,' Judaism's central confession. Against Christian Trinity and incarnation, Benjamin presses the scandal of a God who suffers and dies. The debate is affectionate and unresolved, two old men whose traditions have both outlived empires.",
+      "categories": [
+        "wandering-jew-figure",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.16"
+      ]
+    },
+    {
+      "id": "016.31-cfl093",
+      "line_number": 31,
+      "target_phrase": "goats and scapegoats",
+      "annotation_text": "Benjamin's goat speech braids Leviticus, Matthew, and Revelation: scapegoat, damned goats, the beast of Babylon. He reads the coming age as a new scapegoating, in which Leibowitz or the Church will be blamed for knowledge's return. The Poet will echo him, fool and prophet converging on the same diagnosis.",
+      "categories": [
+        "wandering-jew-figure",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.16"
+      ]
+    },
+    {
+      "id": "016.46-cfl094",
+      "line_number": 46,
+      "target_phrase": "Come forth",
+      "annotation_text": "Benjamin alludes to Lazarus, called from the tomb in John 11, hinting at his own identity and at the resurrection Christians proclaim and he cannot accept. 'Life in death' is for him not gospel but sentence. Miller keeps the identification suggestive rather than proved, as he does with every miracle in the book.",
+      "categories": [
+        "wandering-jew-figure",
+        "latin-and-liturgy"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.46"
+      ]
+    },
+    {
+      "id": "016.61-cfl095",
+      "line_number": 61,
+      "target_phrase": "Torquemada remembered",
+      "annotation_text": "Benjamin's memory reaches back to the Spanish Inquisition, a rebuke Paulo must hear: the Church that preserved books also burned people. Miller does not let preservation absolve persecution. Benjamin's long witness is the novel's external conscience, older than the abbey and unimpressed by its self-image.",
+      "categories": [
+        "wandering-jew-figure",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.16"
+      ]
+    },
+    {
+      "id": "016.76-cfl096",
+      "line_number": 76,
+      "target_phrase": "anchorite's warning",
+      "annotation_text": "Benjamin warns that reemerging science, wedded to princes, will rebuild the machinery of destruction, and asks what Paulo hopes to save by opening the archive. It is the Wandering Jew as historian: he has seen this renaissance before. Paulo listens, loves him, and proceeds anyway, which is Miller's definition of a tragic choice.",
+      "categories": [
+        "wandering-jew-figure",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 2 chapter summaries (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.16"
+      ]
+    }
+  ]
+}

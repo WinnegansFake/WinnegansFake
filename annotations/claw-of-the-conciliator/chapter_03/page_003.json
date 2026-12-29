@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "claw-of-the-conciliator",
+  "chapter": 3,
+  "page_number": 3,
+  "annotations": [
+    {
+      "id": "003.01-cotc013",
+      "line_number": 1,
+      "target_phrase": "The Showman's Tent",
+      "annotation_text": "A fairground tent displays wonders for coins in a world where real wonders, mirrors and starships, hide in palaces; showmanship is Urth's degraded science. Urth is a far-future Earth under a cooling sun, its ruins, relics and engineered life recording ages Severian only partly understands.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28.",
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.16-cotc014",
+      "line_number": 16,
+      "target_phrase": "the green man exhibited",
+      "annotation_text": "A green-skinned man is held as a slave who can answer questions; his colour marks photosynthesis and a future humanity adapted to a changed sun. Doubles and altered bodies ask where a person resides: flesh, memory, name or the recognition of others who knew them before.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.31-cotc015",
+      "line_number": 31,
+      "target_phrase": "man from the future",
+      "annotation_text": "The green man claims to come from Severian's future, reversing prophecy; time travellers in Wolfe are prisoners, not masters, of the eras they visit. Wolfe's world layers starfaring past over feudal present, so every road north crosses earlier civilisations still exerting force. The detail rewards rereading in sequence with the whole tetralogy.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Urth mailing-list archive discussion (urth.net, mirrored urth.darkrealm.vip), consulted 2026-12-28.",
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.46-cotc016",
+      "line_number": 46,
+      "target_phrase": "whetstone given",
+      "annotation_text": "Severian gives half his whetstone so the prisoner can grind through chains; a torturer's tool of maintenance becomes an instrument of liberation. Guilds, castes and offices order Urth long after their purposes decay, and Severian's rank both protects and imprisons him within that order.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "'The Claw of the Conciliator', Wikipedia plot summary, consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), chapter titles consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.61-cotc017",
+      "line_number": 61,
+      "target_phrase": "questions without answers",
+      "annotation_text": "The oracle cannot say where Agia is; Wolfe frustrates the desire for exposition, making even future knowledge partial and self-interested. The memoir is written by a man with reasons to justify himself, so every confession should be weighed as advocacy as well as evidence.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Alzabo Soup podcast, The Claw of the Conciliator chapter episodes (alzabosoup.com/categories/the-claw-of-the-conciliator/), consulted 2026-12-28.",
+        "Open Library, Shadow & Claw edition record and table of contents (openlibrary.org/books/OL24198397M/Shadow_Claw), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.76-cotc018",
+      "line_number": 76,
+      "target_phrase": "slavery at the fair",
+      "annotation_text": "A human exhibit sold by a showman mirrors guild clients and court hostages; Commonwealth freedom is graded by caste, usefulness and who can pay. The Commonwealth runs on inherited offices; Severian's journey tests whether a man formed by one guild can serve any larger whole.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "WolfeWiki, 'The Claw of the Conciliator' detailed summary (wolfewiki.com), consulted 2026-12-28.",
+        "Guide of the New Sun, chapter companion (newsun.guide), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

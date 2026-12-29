@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 24,
+  "part": "Fiat Voluntas Tua",
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-cfl139",
+      "line_number": 1,
+      "target_phrase": "Fiat Voluntas Tua",
+      "annotation_text": "'Thy will be done,' from Christ's prayer in Gethsemane, titles the final part. The tone is surrender without passivity: Zerchi will act, argue, and prepare an exodus while accepting that Earth may not be saved. Dante's Paradiso ends in the will aligned with divine love; Miller's ending tests that alignment under fallout.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.61"
+      ]
+    },
+    {
+      "id": "024.16-cfl140",
+      "line_number": 16,
+      "target_phrase": "the year 3781",
+      "annotation_text": "Another six centuries bring starships, colonies, computers, and nuclear arsenals under two superpowers, Asian Coalition and Atlantic Confederacy. The recovery is complete and therefore the danger is complete. Miller's arithmetic is pitiless: twelve centuries from Francis's blueprint to a second, better-armed Flame Deluge.",
+      "categories": [
+        "cycles-of-history",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.16"
+      ]
+    },
+    {
+      "id": "024.31-cfl141",
+      "line_number": 31,
+      "target_phrase": "Dom Jethrah Zerchi",
+      "annotation_text": "Zerchi, the Z to Arkos's A, is the last abbot, a man of the space age who still keeps the old rule. He must send the archive off-world and defend the dying against state euthanasia in the same week. Miller gives him Paulo's dilemma at extinction scale and Francis's obedience without Francis's innocence.",
+      "categories": [
+        "abbey-and-order",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "024.46-cfl142",
+      "line_number": 46,
+      "target_phrase": "the Abominable Autoscribe",
+      "annotation_text": "Zerchi dictates to a voice-writing machine he distrusts, joking that a computer emulating a soul could also fall like Adam. The gag is serious: the order that preserved circuit diagrams now argues with their descendant. Technology in Miller is never neutral furniture; it always raises the question of what a person is.",
+      "categories": [
+        "science-and-faith",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.61"
+      ]
+    },
+    {
+      "id": "024.61-cfl143",
+      "line_number": 61,
+      "target_phrase": "Lucifer has fallen",
+      "annotation_text": "A code phrase from the order's canticle signals a successful weapons test, Lucifer's fall repurposed as military confirmation. The light-bringer who flared over Kornhoer's lamp now names a bomb. Miller's verbal rhymes do the work of argument: the same light, the same fall, better instruments.",
+      "categories": [
+        "latin-and-liturgy",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.76"
+      ]
+    },
+    {
+      "id": "024.76-cfl144",
+      "line_number": 76,
+      "target_phrase": "Mrs Grales and Rachel",
+      "annotation_text": "The tomato seller Mrs Grales bears a second, dormant head she calls Rachel, and wants her baptized. Zerchi hesitates over whether Rachel is a person with a soul. The Pope's children doctrine, abstract in Francis's century, becomes a face, or two faces, at the abbey door in the last days.",
+      "categories": [
+        "mutation-and-pope-children",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    }
+  ]
+}

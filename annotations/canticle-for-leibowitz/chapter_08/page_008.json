@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 8,
+  "part": "Fiat Homo",
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.01-cfl043",
+      "line_number": 1,
+      "target_phrase": "eleven years on",
+      "annotation_text": "Eleven further years pass with Francis copying in relative peace, the discovery half-forgotten by Arkos. Miller's pacing makes decades feel like weather, which is how institutions experience time. Individual lives are spent inside processes, canonization, illumination, decay, that no single person will see completed, a scale Dante's single journey deliberately compresses.",
+      "categories": [
+        "cycles-of-history",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.76"
+      ]
+    },
+    {
+      "id": "008.16-cfl044",
+      "line_number": 16,
+      "target_phrase": "Fingo's statue of Leibowitz",
+      "annotation_text": "Fingo carves the founder's wooden statue using Francis's sketches of the desert pilgrim, so Leibowitz acquires the wanderer's face. Whether this is error, intuition, or Miller's hint that the figures are one, the statue embodies how images fill documentary gaps. Later ages will venerate a likeness whose sitter nobody can identify.",
+      "categories": [
+        "memorabilia-and-texts",
+        "wandering-jew-figure"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.46"
+      ]
+    },
+    {
+      "id": "008.31-cfl045",
+      "line_number": 31,
+      "target_phrase": "Brother Jeris and lampshades",
+      "annotation_text": "When Horner dies, copy-master Jeris orders Francis to abandon the illumination for useful lampshades. The philistinism is practical and therefore dangerous: every age has a Jeris asking what preservation is for. Francis obeys and waits, trusting time to outlast his superior, a strategy the order itself has made into doctrine.",
+      "categories": [
+        "abbey-and-order",
+        "memorabilia-and-texts"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.61"
+      ]
+    },
+    {
+      "id": "008.46-cfl046",
+      "line_number": 46,
+      "target_phrase": "Monsignor Aguerra, postulator",
+      "annotation_text": "Aguerra arrives from New Rome to advocate the cause, reopen the shelter, and weigh the relics. His courtesy and intelligence complicate any simple church-versus-truth reading; the process has honest officers on both sides. He also overrules Jeris, restoring the illumination, so bureaucracy here rescues art from local utility.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.31"
+      ]
+    },
+    {
+      "id": "008.61-cfl047",
+      "line_number": 61,
+      "target_phrase": "the embroidered account",
+      "annotation_text": "Aguerra shows Francis a compiled account of the pilgrim encounter already sprouting pious inventions, such as roses springing where the old man trod. Francis rejects the embroidery and holds to his plain story. Miller's point is sharp: hagiography corrupts evidence fastest when it loves its subject most.",
+      "categories": [
+        "memorabilia-and-texts",
+        "wandering-jew-figure"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.61"
+      ]
+    },
+    {
+      "id": "008.76-cfl048",
+      "line_number": 76,
+      "target_phrase": "extreme unction and witnesses",
+      "annotation_text": "Deathbed rites and the recording of testimony belong to the same curial machinery, preparing souls and files alike for judgement. The postulator and prothonotary titles show a church rebuilding Roman administration from memory. Miller treats this not as decadence but as continuity, the paperwork of eternity kept by fallible clerks.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 26,
+  "part": "Fiat Voluntas Tua",
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.01-cfl151",
+      "line_number": 1,
+      "target_phrase": "war begins again",
+      "annotation_text": "The exchange Zerchi feared begins, a city destroyed and retaliation debated in the language of limits. Miller keeps the strategy talk chillingly reasonable, since reasonable men built both arsenals. The cycle's horror is not madness but competence: every step was planned, funded, and explained as preventing this day.",
+      "categories": [
+        "nuclear-war-and-fallout",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.61"
+      ]
+    },
+    {
+      "id": "026.16-cfl152",
+      "line_number": 16,
+      "target_phrase": "Cain and the flock",
+      "annotation_text": "Cain, the first murderer, stands behind the chapter's reckoning with a species that kills its brother at industrial scale. Against him Miller sets the pilgrim flock, the Church ordered to wander. The novel's two humanities, Cain's city and Abel's flock, have traded places many times since Francis.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.16"
+      ]
+    },
+    {
+      "id": "026.31-cfl153",
+      "line_number": 31,
+      "target_phrase": "Grex peregrinus erit",
+      "annotation_text": "'The flock will be a pilgrim one' is Rome's order activating the exodus plan, Latin bureaucracy at the end of the world. The formula's calm is not absurdity but discipline: institutions that have survived one deluge know how to write the memorandum for the next. Zerchi obeys with relief and grief.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.31"
+      ]
+    },
+    {
+      "id": "026.46-cfl154",
+      "line_number": 46,
+      "target_phrase": "burden or honour",
+      "annotation_text": "Zerchi asks Joshua whether he will accept the office as burden, onus, and Joshua hears honour, honos, answering that he accepts. The pun is the novel's vocational theology in miniature: Francis, Paulo, and Joshua all receive callings that are both. Miller trusts wordplay to carry doctrine because his characters live inside language.",
+      "categories": [
+        "latin-and-liturgy",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.61"
+      ]
+    },
+    {
+      "id": "026.61-cfl155",
+      "line_number": 61,
+      "target_phrase": "principle of epikeia",
+      "annotation_text": "Epikeia allows acting against a law's letter when the lawgiver would presumably permit it, here authorizing a separated Church to consecrate its own bishops and preserve succession. It is Miller's most technical doctrine and his most hopeful: the rules contain, at their heart, permission to survive their own impossibility.",
+      "categories": [
+        "abbey-and-order",
+        "science-and-faith"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "026.76-cfl156",
+      "line_number": 76,
+      "target_phrase": "Egrediamur tellure",
+      "annotation_text": "'Let us leave Earth' condenses the exodus into three words, a new Genesis command for a species that has exhausted one planet's patience. The phrase is triumphant and shaming at once. Dante's pilgrim ascends through spheres toward God; Miller's monks ascend through atmosphere away from men.",
+      "categories": [
+        "latin-and-liturgy",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "Course Hero, A Canticle for Leibowitz Part 3 / plot summary (coursehero.com/lit/A-Canticle-for-Leibowitz/plot-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.16"
+      ]
+    }
+  ]
+}

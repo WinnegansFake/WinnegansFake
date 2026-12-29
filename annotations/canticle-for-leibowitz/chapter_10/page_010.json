@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "canticle-for-leibowitz",
+  "chapter": 10,
+  "part": "Fiat Homo",
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.01-cfl055",
+      "line_number": 1,
+      "target_phrase": "the road to New Rome",
+      "annotation_text": "Francis travels three months by donkey toward a New Rome near ruined St Louis, through clan country where robbery is a tax on movement. The pilgrimage geography reverses Dante's: instead of descending through ordered circles, Francis crosses a disordered continent toward a centre whose authority is mostly ceremonial.",
+      "categories": [
+        "cycles-of-history",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.16"
+      ]
+    },
+    {
+      "id": "010.16-cfl056",
+      "line_number": 16,
+      "target_phrase": "Valley of the Misborn",
+      "annotation_text": "The mutant colony Francis passes is the Deluge's longest legacy, bodies still recording radiation centuries later. Miller refuses to make the Misborn merely grotesque; they are a society, with chiefs, customs, and grievances. The Church's doctrine that they are fully human will be tested here and again, supremely, with Rachel.",
+      "categories": [
+        "mutation-and-pope-children",
+        "nuclear-war-and-fallout"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.61"
+      ]
+    },
+    {
+      "id": "010.31-cfl057",
+      "line_number": 31,
+      "target_phrase": "Dei imago",
+      "annotation_text": "'Image of God' is the theological claim that mutant offspring, however altered, bear the divine likeness. Against a world that calls them monsters, the doctrine is radical and fragile. Miller grounds his ethics in it: personhood is not earned by normality, a principle Zerchi will need when Rachel wakes.",
+      "categories": [
+        "latin-and-liturgy",
+        "mutation-and-pope-children"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "029.76"
+      ]
+    },
+    {
+      "id": "010.46-cfl058",
+      "line_number": 46,
+      "target_phrase": "the Pope's children",
+      "annotation_text": "Mutants are called the Pope's children because the Church forbids their killing and claims them under its protection. The name is part slur, part acknowledgement that only Rome's doctrine stands between them and extermination. It also foreshadows Rachel, the child of that protection who returns the sacrament to a dying abbot.",
+      "categories": [
+        "mutation-and-pope-children",
+        "abbey-and-order"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)",
+        "Shmoop, A Canticle for Leibowitz summary (shmoop.com/study-guides/a-canticle-for-leibowitz/summary.html)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.31"
+      ]
+    },
+    {
+      "id": "010.61-cfl059",
+      "line_number": 61,
+      "target_phrase": "the robber takes the illumination",
+      "annotation_text": "A highwayman wrestles Francis and seizes the illuminated copy, mistaking splendour for the original, and demands gold for its return. Fifteen years of labour become ransom bait in minutes. Miller's irony is exact: the copy's beauty endangers it, while the drab original, the thing itself, travels on unnoticed and safe.",
+      "categories": [
+        "memorabilia-and-texts",
+        "cycles-of-history"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.46"
+      ]
+    },
+    {
+      "id": "010.76-cfl060",
+      "line_number": 76,
+      "target_phrase": "Jacob wrestles the angel",
+      "annotation_text": "The wrestling match inverts Genesis 32, where Jacob grapples with a divine messenger and wins a blessing and a limp. Francis grapples with a thief and loses his life's work. Miller's biblical parallels usually work by such inversion, measuring the distance between sacred story and a world where blessings arrive disguised as losses.",
+      "categories": [
+        "latin-and-liturgy",
+        "wandering-jew-figure"
+      ],
+      "sources": [
+        "Paul Brians, Study Guide for Walter M. Miller Jr., A Canticle for Leibowitz (1959), Washington State University (brians.wsu.edu/2016/10/12/study-guide-for-walter-m-miller-jr-a-canticle-for-leibowitz-1959/)",
+        "SuperSummary, A Canticle for Leibowitz Part 1 summary and analysis (supersummary.com/a-canticle-for-leibowitz/part-1-summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.31"
+      ]
+    }
+  ]
+}
