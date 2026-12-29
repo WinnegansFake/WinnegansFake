@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 8,
+  "page_number": 8,
+  "annotations": [
+    {
+      "id": "008.01-ido043",
+      "line_number": 1,
+      "target_phrase": "Narita",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chia arrives at Narita, meets Maryalice, and is tricked into carrying a package through customs. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "008.19-ido044",
+      "line_number": 19,
+      "target_phrase": "Narita",
+      "annotation_text": "Tokyo's airport is Chia's threshold, signage, crowds and systems at overwhelming scale. Gibson writes arrival as sensory overload managed by a teenager's stubbornness. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "008.37-ido045",
+      "line_number": 37,
+      "target_phrase": "Maryalice",
+      "annotation_text": "Maryalice, unstable and manipulative, uses Chia as a mule for the assembler module. She is the plot's chaos agent, neither corporate nor fan, pure damage. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "008.55-ido046",
+      "line_number": 55,
+      "target_phrase": "the package",
+      "annotation_text": "The package Chia carries is no drug but an illegal nanotech assembler, matter's programmable seed. Like Virtual Light's glasses, it is contraband whose carrier does not know its value. Nanotech moves Gibson's contest from cyberspace into matter: buildings, bodies and cities become programmable, and therefore contestable.",
+      "categories": [
+        "nanotech",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "008.73-ido047",
+      "line_number": 73,
+      "target_phrase": "the mule",
+      "annotation_text": "Chia's innocent body is her smuggling technology; customs reads faces, and hers reads harmless. Gibson's couriers are always bodies first. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "008.91-ido048",
+      "line_number": 91,
+      "target_phrase": "alone in Tokyo",
+      "annotation_text": "The fan mission meets the real city without chapter protection. Chia's competence will have to become local, fast, through Mitsuko and Masahiko. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01",
+        "virtual-light:035.01"
+      ]
+    }
+  ]
+}

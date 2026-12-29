@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 14,
+  "page_number": 14,
+  "annotations": [
+    {
+      "id": "014.01-ido079",
+      "line_number": 1,
+      "target_phrase": "Tokyo Chapter",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The Tokyo fan chapter as institution: its people, protocols and intelligence about Rez. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, pattern and data, colours everything that follows in the chapter.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "014.19-ido080",
+      "line_number": 19,
+      "target_phrase": "Tokyo chapter",
+      "annotation_text": "The chapter is fandom organised as a small state, with officers, archives and foreign relations. Gibson's distributed institutions, fans, hackers, Bridge, are his political hope. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "014.37-ido081",
+      "line_number": 37,
+      "target_phrase": "fan intelligence",
+      "annotation_text": "What fans know about Rez, schedules, sightings, rumours, rivals Blackwell's security apparatus. Attention at scale is a surveillance system with love as its motive. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "014.55-ido082",
+      "line_number": 55,
+      "target_phrase": "chapter territory",
+      "annotation_text": "The chapter's Tokyo is restaurants, bedrooms and network nodes, a city within the city. Chia learns to move in it as Chevette moved on the Bridge. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "014.73-ido083",
+      "line_number": 73,
+      "target_phrase": "girls' network",
+      "annotation_text": "The chapter runs on teenage girls' labour and loyalty, invisible to corporate Tokyo. Gibson makes that invisibility a tactical advantage. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "014.91-ido084",
+      "line_number": 91,
+      "target_phrase": "idol and fans",
+      "annotation_text": "Rei Toei's fans and Rez's fans regard each other across the marriage rumour, two congregations negotiating a merger. Celebrity religion has denominations. Rei Toei descends from Neuromancer's constructs and Mona Lisa Overdrive's simstim stars, but she is native to the network, not copied from a person.",
+      "categories": [
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01",
+        "virtual-light:035.01"
+      ]
+    }
+  ]
+}

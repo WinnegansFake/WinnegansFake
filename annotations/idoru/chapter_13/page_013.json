@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 13,
+  "page_number": 13,
+  "annotations": [
+    {
+      "id": "013.01-ido073",
+      "line_number": 1,
+      "target_phrase": "Character Recognition",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney and Yamazaki discuss Rei Toei: a personality-construct, a congeries of software agents. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "013.19-ido074",
+      "line_number": 19,
+      "target_phrase": "personality-construct",
+      "annotation_text": "Yamazaki defines Rei Toei as a congeries of software agents, a synthespian, no single author or original. Character recognition, the title puns, is what Laney does and what she defeats. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "013.37-ido075",
+      "line_number": 37,
+      "target_phrase": "recognising character",
+      "annotation_text": "Laney recognises patterns of personhood in data; Rei is pattern all the way down. Meeting her will trigger his gift as narrative, not analysis. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "013.55-ido076",
+      "line_number": 55,
+      "target_phrase": "synthespian",
+      "annotation_text": "The Hollywood term for synthetic actors links Rei to film's digital resurrection of stars. Gibson extrapolates from 1990s virtual idols like Kyoko Date, the novel's acknowledged inspiration. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "013.73-ido077",
+      "line_number": 73,
+      "target_phrase": "how can he marry her",
+      "annotation_text": "Laney's question is the novel's, and Gibson refuses to answer it away. Marriage to a construct tests law, desire and personhood at once. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "013.91-ido078",
+      "line_number": 91,
+      "target_phrase": "Famous Aspect",
+      "annotation_text": "Rei's corporate entity, Famous Aspect, owns the idoru as intellectual property. Her personhood, if any, is a subsidiary's asset, the trilogy's sharpest corporate joke. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}

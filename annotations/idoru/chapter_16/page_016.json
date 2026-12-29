@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-ido091",
+      "line_number": 1,
+      "target_phrase": "Zona",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Zona Rosa in Mexico City, Chia's online friend, intervenes from the network; distance abolished, loyalty intact. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "016.19-ido092",
+      "line_number": 19,
+      "target_phrase": "Zona Rosa",
+      "annotation_text": "Zona, fierce and distant in Mexico City, is Chia's friend entirely through the network, and entirely real in effect. She prefigures the Walled City's distributed citizenship. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "016.37-ido093",
+      "line_number": 37,
+      "target_phrase": "Mexico City again",
+      "annotation_text": "Zona's Mexico echoes Virtual Light's opening, the trilogy's Latin American pole. Gibson's Pacific Rim includes Mexico City as network node and street reality. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "016.55-ido094",
+      "line_number": 55,
+      "target_phrase": "online friendship",
+      "annotation_text": "Chia and Zona's friendship, formed in fan space, will save Chia's life at the Hotel Di. Gibson treats networked intimacy as friendship without asterisk. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "016.73-ido095",
+      "line_number": 73,
+      "target_phrase": "hacking as rescue",
+      "annotation_text": "Zona's intervention, a false death announcement, weaponises fandom's information system against criminals. It is the Republic of Desire's Death Star hack, replayed by a girl in Mexico. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "016.91-ido096",
+      "line_number": 91,
+      "target_phrase": "the absent body",
+      "annotation_text": "Zona never appears in person; her body is elsewhere, her agency here. Rei Toei's condition, presence without body, is Zona's too, at human scale. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01",
+        "neuromancer:001.01"
+      ]
+    }
+  ]
+}

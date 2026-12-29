@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 42,
+  "page_number": 42,
+  "annotations": [
+    {
+      "id": "042.01-ido247",
+      "line_number": 1,
+      "target_phrase": "Checking Out",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Hotel checkout, accounts settled, Laney freed from Slitscan by Blackwell's intervention. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, media and celebrity, colours everything that follows in the chapter.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "042.19-ido248",
+      "line_number": 19,
+      "target_phrase": "Blackwell settles Kathy",
+      "annotation_text": "Blackwell deals with Kathy's blackmail, freeing Laney from Slitscan's hold. Security power, used once for protection, redeems its practitioner a little. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "042.37-ido249",
+      "line_number": 37,
+      "target_phrase": "checking out",
+      "annotation_text": "Hotels end stays; the Hotel Di convergence disperses into negotiation and departure. Gibson's rented spaces always return their occupants to the street. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "nanotech"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "042.55-ido250",
+      "line_number": 55,
+      "target_phrase": "accounts in data",
+      "annotation_text": "Checking out is also settling data accounts, who knows what, who owes whom. Laney's ledger with Slitscan closes. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "042.73-ido251",
+      "line_number": 73,
+      "target_phrase": "leaving bodies",
+      "annotation_text": "Departures separate bodies that convergence pressed together, Chia from Masahiko, Laney from Tokyo's intensity. Gibson's endings are dispersals. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "042.91-ido252",
+      "line_number": 91,
+      "target_phrase": "Chia sent home",
+      "annotation_text": "Chia is sent home first class, the chapter's agent returned with honours and trauma. Fandom's mission ends in an airline seat. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01",
+        "virtual-light:015.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 24,
+  "page_number": 24,
+  "annotations": [
+    {
+      "id": "024.01-ido139",
+      "line_number": 1,
+      "target_phrase": "Hotel Di",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chia and Masahiko take refuge in a love hotel to access the network privately; Suite 17 holds the module's secret. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bodies and identity, colours everything that follows in the chapter.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "024.19-ido140",
+      "line_number": 19,
+      "target_phrase": "love hotel",
+      "annotation_text": "The Hotel Di, rooms by the hour, round pink bed, is privacy as a purchasable commodity. Chia's refuge literalises the trilogy's theme: seclusion must be rented. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "024.37-ido141",
+      "line_number": 37,
+      "target_phrase": "reposting service",
+      "annotation_text": "The hotel offers untraceable network access, privacy infrastructure for lovers and fugitives alike. Gibson's Tokyo sells anonymity by the hour. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "024.55-ido142",
+      "line_number": 55,
+      "target_phrase": "round pink bed",
+      "annotation_text": "The bed embarrasses Chia and amuses the reader; adolescent innocence inside sex's architecture. Gibson keeps her age in view amid adult systems. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "024.73-ido143",
+      "line_number": 73,
+      "target_phrase": "Suite 17",
+      "annotation_text": "Rei Toei will identify a nanotech module in Suite 17 as the convergence point of patterns. The love hotel becomes the plot's nodal address. The assembler is the Bridge trilogy's equivalent of a Sprawl icebreaker, a small device whose possession rearranges every power around it.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "024.91-ido144",
+      "line_number": 91,
+      "target_phrase": "porting from refuge",
+      "annotation_text": "Chia and Masahiko enter Hak Nam from the hotel, bodies in a rented room, selves in the Walled City. The trilogy's two interstitial spaces connect. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01",
+        "virtual-light:015.01"
+      ]
+    }
+  ]
+}

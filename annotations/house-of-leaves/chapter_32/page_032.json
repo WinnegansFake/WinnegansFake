@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 32,
+  "page_number": 32,
+  "unit_title": "Appendix I-F — Poems",
+  "annotations": [
+    {
+      "id": "032.01-hol187",
+      "line_number": 1,
+      "target_phrase": "Zampano's poems",
+      "annotation_text": "The poems reveal the scholar as a lyric writer, compressing the house's darkness into images his footnotes could only circle. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting. Citation, real or invented, is how this book builds walls it then walks through.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.19-hol188",
+      "line_number": 19,
+      "target_phrase": "verse and the hallway",
+      "annotation_text": "Line breaks are typography's oldest corridor, short passages with white walls; Zampano's verse uses them to stage breath and hesitation. Colour, font, and placement carry meaning that reflow silently drops. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.37-hol189",
+      "line_number": 37,
+      "target_phrase": "blind poet's images",
+      "annotation_text": "Visual imagery from a blind poet is never innocent in this book: every picture is testimony about a world received secondhand. Dread here works by postponement: the corridor withholds its creature and supplies the fear. Echo is the house's native speech, every voice returned altered.",
+      "categories": [
+        "horror-echo-minotaur"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.55-hol190",
+      "line_number": 55,
+      "target_phrase": "love and loss in verse",
+      "annotation_text": "The poems' emotional directness contrasts the monograph's armour of citation, suggesting what the scholarship was built to avoid saying plainly. Citation, real or invented, is how this book builds walls it then walks through. Zampano's apparatus turns uncertainty into bibliography, which is its own kind of haunting.",
+      "categories": [
+        "zampano-faux-scholarship"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.73-hol191",
+      "line_number": 73,
+      "target_phrase": "Editors include the poems",
+      "annotation_text": "Including juvenilia and verse in a scholarly edition is an editorial argument that the author, not only the argument, is the subject. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses. What the Editors keep, and what they refuse to explain, is itself interpretation.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.91-hol192",
+      "line_number": 91,
+      "target_phrase": "poems as exhibits",
+      "annotation_text": "Set as poems, these pages are the book's smallest rooms, and readers feel the walls closer here than in any chapter. Colour, font, and placement carry meaning that reflow silently drops. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    }
+  ]
+}

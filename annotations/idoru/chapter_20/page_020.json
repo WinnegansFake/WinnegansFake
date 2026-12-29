@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-ido115",
+      "line_number": 1,
+      "target_phrase": "Monkey Boxing",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Street Tokyo, a California Reich franchise, and Chia learning the city's codes with Masahiko. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "020.19-ido116",
+      "line_number": 19,
+      "target_phrase": "California Reich",
+      "annotation_text": "The fast-food franchise with its twisted-cross palm tree is Gibson's satire of franchised extremism, hate as branding. Tokyo imports California's worst exports along with its best. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "020.37-ido117",
+      "line_number": 37,
+      "target_phrase": "stunguns and school",
+      "annotation_text": "Chia's memory of classmates fighting over the logo's meaning, one stunning another, grounds the satire in American schoolyard violence. The future's hatreds are franchised early. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "020.55-ido118",
+      "line_number": 55,
+      "target_phrase": "Masahiko as guide",
+      "annotation_text": "Out of his room, Masahiko guides Chia through street Tokyo, his network knowledge translating to geography. The otaku outdoors is Gibson's gentle comedy. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "020.73-ido119",
+      "line_number": 73,
+      "target_phrase": "street codes",
+      "annotation_text": "Monkey boxing, franchise signs, slang: the city is a text Chia must learn to read at speed. Street literacy is survival, here as on the Bridge. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "020.91-ido120",
+      "line_number": 91,
+      "target_phrase": "franchise power",
+      "annotation_text": "Franchising is corporate power's folk form, identical outlets, local owners, global brand. Gibson's corporations rule by replication as much as by force. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "virtual-light:035.01"
+      ]
+    }
+  ]
+}

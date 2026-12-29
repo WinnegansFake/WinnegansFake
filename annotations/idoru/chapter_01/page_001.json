@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-ido001",
+      "line_number": 1,
+      "target_phrase": "Death Cube K",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney, ex-Slitscan researcher, is hired in a Kafka-themed Tokyo bar by Blackwell and Yamazaki. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "001.19-ido002",
+      "line_number": 19,
+      "target_phrase": "Death Cube K",
+      "annotation_text": "The Kafka theme bar, its rooms named for The Metamorphosis, The Penal Colony and The Trial, turns literature into nightlife décor. Gibson's Tokyo commodifies even dread, elegantly. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "001.37-ido003",
+      "line_number": 37,
+      "target_phrase": "Colin Laney",
+      "annotation_text": "Laney's gift, seeing nodal points in data, was formed by an experimental drug in childhood and exploited by Slitscan. He is the Sprawl console cowboy reimagined as analyst, pattern instead of intrusion. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible.",
+      "categories": [
+        "pattern-and-data",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "001.55-ido004",
+      "line_number": 55,
+      "target_phrase": "Blackwell",
+      "annotation_text": "Keith Alan Blackwell, Lo/Rez's scarred security chief, hires Laney to learn whether Rez is being manipulated. Security, as in Virtual Light, is where corporate power becomes a person. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "nanotech"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "001.73-ido005",
+      "line_number": 73,
+      "target_phrase": "Yamazaki again",
+      "annotation_text": "Shinya Yamazaki, the Bridge's ethnographer, now assists in Tokyo, linking the trilogy's California and Japan. His presence signals one world, two interstitial cities. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "001.91-ido006",
+      "line_number": 91,
+      "target_phrase": "Slitscan",
+      "annotation_text": "Slitscan, the celebrity-scandal programme Laney fled, manufactures ruin from data. It is Cops in Trouble grown predatory, media as blackmail industry. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}

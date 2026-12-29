@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 41,
+  "page_number": 41,
+  "annotations": [
+    {
+      "id": "041.01-ido241",
+      "line_number": 1,
+      "target_phrase": "Candlelight and Tears",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Sentiment, vigil and the fans gathering: emotion as political force. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "041.19-ido242",
+      "line_number": 19,
+      "target_phrase": "the vigil",
+      "annotation_text": "Fans gathering with candles outside the Hotel Di turn grief into a shield. Zona's false death report weaponises love, and Gibson honours the weapon. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "041.37-ido243",
+      "line_number": 37,
+      "target_phrase": "public tears",
+      "annotation_text": "Celebrity death, even false, produces public mourning as media event. The tears are real though the death is not, Gibson's point about mediated emotion. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "041.55-ido244",
+      "line_number": 55,
+      "target_phrase": "bodies in the street",
+      "annotation_text": "Thousands of fan bodies make violence impractical; the crowd is Chia's armour. Fandom's data becomes flesh at the decisive moment. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "041.73-ido245",
+      "line_number": 73,
+      "target_phrase": "crowd versus syndicate",
+      "annotation_text": "Criminals cannot operate under a vigil's cameras and witnesses. Publicity, Kathy's weapon, is turned to protection. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "041.91-ido246",
+      "line_number": 91,
+      "target_phrase": "tears for Rei",
+      "annotation_text": "Emotion for virtual persons is real emotion; the vigil proves it in advance for Rei. Gibson's idoru thesis rests on such tears. The idoru literalises celebrity: a personality with no original body, whose reality is measured by effects on those who desire her. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

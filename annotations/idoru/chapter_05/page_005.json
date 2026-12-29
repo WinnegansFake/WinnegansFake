@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 5,
+  "page_number": 5,
+  "annotations": [
+    {
+      "id": "005.01-ido025",
+      "line_number": 1,
+      "target_phrase": "Nodal Points",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney's gift explained through practice: nodal points, luck, and the rich and famous seldom being so by accident. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "005.19-ido026",
+      "line_number": 19,
+      "target_phrase": "nodal points",
+      "annotation_text": "Nodal points are where data's pattern tightens into significance, perceived by Laney as almost physical. Gibson connects the gift to his own habit of spotting the future in the present. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "005.37-ido027",
+      "line_number": 37,
+      "target_phrase": "rich and famous",
+      "annotation_text": "Kathy's dictum that the rich and famous are seldom so by accident, and rarely both, is celebrity theory as noir wisdom. Fame is a pattern with authors. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "005.55-ido028",
+      "line_number": 55,
+      "target_phrase": "the drug",
+      "annotation_text": "Laney's perception was shaped by 5-SB, an experimental drug given in a childhood study. His talent is an injury that became a profession, Gibson's usual bargain. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "005.73-ido029",
+      "line_number": 73,
+      "target_phrase": "being valuable",
+      "annotation_text": "A man who sees patterns is an asset every power wants to own, Slitscan, Blackwell, Kathy again. Laney's freedom problem is Rydell's, at higher resolution. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "005.91-ido030",
+      "line_number": 91,
+      "target_phrase": "fans as data",
+      "annotation_text": "The fans' accumulated data about Lo/Rez dwarfs what the band generates, a pattern Laney will later see whole. Celebrity's substance is audience labour. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

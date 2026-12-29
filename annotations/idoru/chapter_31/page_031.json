@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.01-ido181",
+      "line_number": 1,
+      "target_phrase": "The Way Things Work",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Systems explained: how the module, the marriage and the city actually function. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, fandom and otaku, colours everything that follows in the chapter.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "031.19-ido182",
+      "line_number": 19,
+      "target_phrase": "how assembly works",
+      "annotation_text": "The assembler's operation, matter organised by information, is the trilogy's core technology stated plainly. Understanding it is understanding what everyone is fighting over. The assembler is the Bridge trilogy's equivalent of a Sprawl icebreaker, a small device whose possession rearranges every power around it. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "nanotech",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "031.37-ido183",
+      "line_number": 37,
+      "target_phrase": "systems literacy",
+      "annotation_text": "Laney, Masahiko and Arleigh share systems literacy, the ability to see how things work. Gibson's heroes are all, in this sense, engineers of pattern. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "031.55-ido184",
+      "line_number": 55,
+      "target_phrase": "how power works",
+      "annotation_text": "Blackmail, security, syndicates and fan chapters each have operating principles the novel has now taught. The climax will run all of them at once. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "031.73-ido185",
+      "line_number": 73,
+      "target_phrase": "how Rei works",
+      "annotation_text": "Rei's functioning, agents, design, audience feedback, is explained without being explained away. Gibson's constructs keep a residue of mystery by design. Rei Toei descends from Neuromancer's constructs and Mona Lisa Overdrive's simstim stars, but she is native to the network, not copied from a person.",
+      "categories": [
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "031.91-ido186",
+      "line_number": 91,
+      "target_phrase": "how bodies work",
+      "annotation_text": "Against every system stands the body's own working, hunger, fear, desire. The way things work includes the meat. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "nanotech"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}

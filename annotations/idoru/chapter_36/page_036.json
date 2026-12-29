@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 36,
+  "page_number": 36,
+  "annotations": [
+    {
+      "id": "036.01-ido211",
+      "line_number": 1,
+      "target_phrase": "Maryalice",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Maryalice at the Hotel Di convergence: damage, desperation and the module's price. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "036.19-ido212",
+      "line_number": 19,
+      "target_phrase": "Maryalice's desperation",
+      "annotation_text": "Maryalice wants out, of Eddie, of the Russians, of her own damage, and the module is her imagined exit. Gibson grants even his chaos agent a legible desire. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen.",
+      "categories": [
+        "bodies-and-identity",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "036.37-ido213",
+      "line_number": 37,
+      "target_phrase": "the price of exit",
+      "annotation_text": "Every character prices an exit, Laney from Slitscan, Chia from danger, Maryalice from crime. The negotiation to come is a market in exits. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "036.55-ido214",
+      "line_number": 55,
+      "target_phrase": "Chia facing Maryalice",
+      "annotation_text": "The girl Maryalice used must face her again, now with Masahiko and Zona behind her. Fandom's network has become Chia's protection. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "036.73-ido215",
+      "line_number": 73,
+      "target_phrase": "chaos at convergence",
+      "annotation_text": "Maryalice's unpredictability threatens every pattern Laney has read. Convergence scenes in Gibson always include an element no one modelled. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "036.91-ido216",
+      "line_number": 91,
+      "target_phrase": "Hotel Di again",
+      "annotation_text": "The love hotel becomes the plot's stage, fugitives, criminals and fans converging on one address. Rented privacy turns into public spectacle. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01",
+        "virtual-light:015.01"
+      ]
+    }
+  ]
+}

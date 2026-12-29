@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "work": "house-of-leaves",
+  "chapter": 34,
+  "page_number": 34,
+  "unit_title": "Appendix II-B — The Pelican Poems",
+  "annotations": [
+    {
+      "id": "034.01-hol199",
+      "line_number": 1,
+      "target_phrase": "Pelican Poems",
+      "annotation_text": "Johnny's Pelican Poems, written across his travels, compress his obsessions, mother, women, roads, into verse that predates and predicts the manuscript. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity. The frame narrator is never outside the house he describes.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)",
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.19-hol200",
+      "line_number": 19,
+      "target_phrase": "pelican symbolism",
+      "annotation_text": "The pelican, fabled to wound its breast to feed its young, is Johnny's emblem for Pelafina and for himself: nourishment and injury from the same body. Maternal absence structures Johnny's reading as surely as any chapter title. Pelafina's shadow falls across pages she never appears on, which is the point of her.",
+      "categories": [
+        "pelafina-whalestoe"
+      ],
+      "sources": [
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)",
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.37-hol201",
+      "line_number": 37,
+      "target_phrase": "poems before the trunk",
+      "annotation_text": "Verse written before Zampano shows Johnny was already haunted in form, the manuscript finding a prepared instrument rather than creating one. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity. The frame narrator is never outside the house he describes.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)",
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.55-hol202",
+      "line_number": 55,
+      "target_phrase": "typography of Johnny's verse",
+      "annotation_text": "Johnny's poems in Courier keep his typeface even in lyric mode, the frame voice refusing to dress up for poetry. Colour, font, and placement carry meaning that reflow silently drops. In print this is typography before it is prose; a text reader must gloss what layout once enacted.",
+      "categories": [
+        "typography-colour-codes"
+      ],
+      "sources": [
+        "House of Leaves Wiki, Layout of House of Leaves (houseofleaves.miraheze.org/wiki/Layout_of_House_of_Leaves)",
+        "Online companion to House of Leaves, chapter and appendix walkthroughs (house.sveder.com)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.73-hol203",
+      "line_number": 73,
+      "target_phrase": "Editors date the poems",
+      "annotation_text": "Editorial dating of the poems builds Johnny a chronology his footnotes withhold, the apparatus quietly supplying the biography he cannot. The apparatus preserves gaps rather than filling them, an ethics the whole book endorses. What the Editors keep, and what they refuse to explain, is itself interpretation.",
+      "categories": [
+        "editors-exhibits-appendices"
+      ],
+      "sources": [
+        "Wikipedia, House of Leaves (structure, typography, colour, layers)",
+        "Slice C research notes, House of Leaves section (winnegansfake-allbooks/slice-c-hard.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.91-hol204",
+      "line_number": 91,
+      "target_phrase": "song against prose",
+      "annotation_text": "Where Johnny's prose rambles and confesses, the poems compress, proving the transcriber had an artist's discipline his life never showed. The frame narrator is never outside the house he describes. Johnny's layer insists that transcription is a life, with costs itemised in sleep and sanity.",
+      "categories": [
+        "johnny-truant"
+      ],
+      "sources": [
+        "GradeSaver, House of Leaves study guide analysis (gradesaver.com/house-of-leaves/study-guide/analysis)",
+        "SuperSummary, House of Leaves study guide, chapter summaries and analysis (supersummary.com/house-of-leaves/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    }
+  ]
+}

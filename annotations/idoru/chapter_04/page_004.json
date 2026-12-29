@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.01-ido019",
+      "line_number": 1,
+      "target_phrase": "Venice Decompressed",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Chia's journey begins; Venice, decompression and the fan's-eye view of travel. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, nanotech, colours everything that follows in the chapter.",
+      "categories": [
+        "nanotech"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "004.19-ido020",
+      "line_number": 19,
+      "target_phrase": "Venice decompressed",
+      "annotation_text": "The title's Venice, a city of tourists and sinking, figures travel as pressure change for a Seattle teenager. Gibson's place-names carry thematic weather. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "004.37-ido021",
+      "line_number": 37,
+      "target_phrase": "the mission",
+      "annotation_text": "Chia travels as her chapter's agent, carrying its questions and its money. Fandom's trust makes a child into a courier, as Chevette was made one by chance. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real.",
+      "categories": [
+        "fandom-and-otaku",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "004.55-ido022",
+      "line_number": 55,
+      "target_phrase": "adolescent traveller",
+      "annotation_text": "Chia's body, young, female, alone, is read by every adult system she passes. Gibson keeps her vulnerability and competence in the same frame. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "004.73-ido023",
+      "line_number": 73,
+      "target_phrase": "airports and customs",
+      "annotation_text": "Borders sort travellers by data before bodies arrive; Chia will be used to smuggle what she cannot identify. The courier plot of Virtual Light repeats with a child. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "categories": [
+        "corporate-and-state-power",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "004.91-ido024",
+      "line_number": 91,
+      "target_phrase": "fan knowledge",
+      "annotation_text": "What Chia knows of Tokyo comes from Lo/Rez media, a map made of songs and images. The novel tests fan knowledge against the city itself. As with simstim in Neuromancer and Count Zero, mediated experience is both commodity and environment, something people inhabit rather than merely watch.",
+      "categories": [
+        "media-and-celebrity",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01",
+        "neuromancer:001.01"
+      ]
+    }
+  ]
+}

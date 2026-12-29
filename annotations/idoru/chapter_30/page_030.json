@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-ido175",
+      "line_number": 1,
+      "target_phrase": "The Etruscan",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. The Etruscan of the Walled City explains its nature: no laws, only agreements. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, pattern and data, colours everything that follows in the chapter.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "030.19-ido176",
+      "line_number": 19,
+      "target_phrase": "the Etruscan",
+      "annotation_text": "The Etruscan, a Walled City elder with a dead civilisation's name, embodies Hak Nam's antiquarian self-image. The virtual city claims history, therefore legitimacy. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "030.37-ido177",
+      "line_number": 37,
+      "target_phrase": "no laws, only agreements",
+      "annotation_text": "Hak Nam's constitution is contractual and customary, Bridge ethics formalised in code. Gibson's anarchism is practical: agreements scale, laws enclose. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "030.55-ido178",
+      "line_number": 55,
+      "target_phrase": "citizenship of fans",
+      "annotation_text": "Masahiko and Chia move in Hak Nam as citizens and guests; fandom's network citizenship extends into the hacker city. The trilogy's polities interlock. Fandom here is infrastructure, chapters, archives and couriers, a distributed organisation rivalling the corporations it worships. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "030.73-ido179",
+      "line_number": 73,
+      "target_phrase": "state absence",
+      "annotation_text": "Hak Nam exists where state and corporate writ cannot follow, the killfile's blind spot. Its freedom is architectural, not granted. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "030.91-ido180",
+      "line_number": 91,
+      "target_phrase": "chosen forms",
+      "annotation_text": "The Etruscan's presented form is a chosen antiquity, identity as costume with intent. In Hak Nam everyone is self-designed, Rei Toei's condition democratised. Bodies carry the trilogy's class system on their surfaces, in clothes, scars, implants and the ease or danger of being seen. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01",
+        "virtual-light:015.01"
+      ]
+    }
+  ]
+}

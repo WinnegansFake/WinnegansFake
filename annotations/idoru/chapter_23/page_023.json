@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-ido133",
+      "line_number": 1,
+      "target_phrase": "Here at the Western World",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney dines with Rez, Lo and the idoru's representatives at an underground club; the marriage negotiated. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, fandom and otaku, colours everything that follows in the chapter.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "023.19-ido134",
+      "line_number": 19,
+      "target_phrase": "the Western World",
+      "annotation_text": "The underground club's name quotes Steely Dan and frames the dinner as the West negotiating with Japan's virtual future. Gibson's titles are a record collection. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "023.37-ido135",
+      "line_number": 37,
+      "target_phrase": "Kuwayama",
+      "annotation_text": "Michio Kuwayama, chief executive of Famous Aspect, represents Rei Toei as a corporation represents an asset. The marriage negotiation is a business meeting with a bride made of software. Rei Toei descends from Neuromancer's constructs and Mona Lisa Overdrive's simstim stars, but she is native to the network, not copied from a person.",
+      "categories": [
+        "idoru-and-virtual-idols",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "023.55-ido136",
+      "line_number": 55,
+      "target_phrase": "Rez in person",
+      "annotation_text": "Rez at dinner is a man, eating, talking, choosing; the fan image and the person diverge for Laney as for Chia. Celebrity's body is its least distributed part. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "023.73-ido137",
+      "line_number": 73,
+      "target_phrase": "negotiating marriage",
+      "annotation_text": "Contracts, rights and publicity surround the union before any ceremony. Gibson shows marriage to a construct as merger, sacrament and scandal simultaneously. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "023.91-ido138",
+      "line_number": 91,
+      "target_phrase": "Laney reading Rez",
+      "annotation_text": "Across the table Laney reads Rez's pattern at close range, the gift applied to a person who has hidden from data. What he finds is intention, not manipulation. Pattern-recognition replaces the Sprawl console cowboy's run: the skill is seeing which details in the flood are load-bearing.",
+      "categories": [
+        "pattern-and-data",
+        "nanotech"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

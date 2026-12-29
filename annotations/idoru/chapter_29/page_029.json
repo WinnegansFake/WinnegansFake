@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 29,
+  "page_number": 29,
+  "annotations": [
+    {
+      "id": "029.01-ido169",
+      "line_number": 1,
+      "target_phrase": "Her Bad Side",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Maryalice's damage and danger; the woman who used Chia returns to the plot. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, corporate and state power, colours everything that follows in the chapter.",
+      "categories": [
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "029.19-ido170",
+      "line_number": 19,
+      "target_phrase": "Maryalice",
+      "annotation_text": "Maryalice is Gibson's study in damage, unstable, manipulative, herself used by Eddie and the Russians. Her bad side is a survival adaptation that endangers children. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "virtual-light:006.01"
+      ]
+    },
+    {
+      "id": "029.37-ido171",
+      "line_number": 37,
+      "target_phrase": "used by criminals",
+      "annotation_text": "Maryalice is the syndicate's disposable layer, as Blix was the scheme's. Gibson's criminal organisations protect principals with expendable people. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "corporate-and-state-power",
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "029.55-ido172",
+      "line_number": 55,
+      "target_phrase": "Chia's judgement",
+      "annotation_text": "Chia must judge Maryalice without the fan archive's help; street ethics replace chapter protocol. Growing up, in Gibson, is learning whom not to trust. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "029.73-ido173",
+      "line_number": 73,
+      "target_phrase": "unpredictability",
+      "annotation_text": "Maryalice is the pattern that will not resolve, chaos in Laney's and Chia's calculations alike. Every Gibson plot keeps one such element. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "029.91-ido174",
+      "line_number": 91,
+      "target_phrase": "hotel corridors",
+      "annotation_text": "Maryalice reappears where fugitives hide, hotels being the trilogy's crossroads. Privacy rented by the hour admits anyone with cash. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bridge-and-sprawl-geography",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    }
+  ]
+}

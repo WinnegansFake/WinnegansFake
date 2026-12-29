@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "idoru",
+  "chapter": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-ido037",
+      "line_number": 1,
+      "target_phrase": "The Wet, Warm Life in Alison Shires",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Slitscan's methods and a celebrity's private life mined for scandal; Laney's past in detail. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, fandom and otaku, colours everything that follows in the chapter.",
+      "categories": [
+        "fandom-and-otaku"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "virtual-light:035.01"
+      ]
+    },
+    {
+      "id": "007.19-ido038",
+      "line_number": 19,
+      "target_phrase": "Alison Shires",
+      "annotation_text": "The celebrity whose private life Slitscan anatomised stands for all the anointed Kathy feeds on. Gibson shows the scandal industry from the researcher's desk. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "categories": [
+        "media-and-celebrity",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)",
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "count-zero:004.01"
+      ]
+    },
+    {
+      "id": "007.37-ido039",
+      "line_number": 37,
+      "target_phrase": "private data",
+      "annotation_text": "Laney's mining of a stranger's intimate records is pattern-work as violation. The novel never lets his gift be innocent, only redirectable. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "pattern-and-data",
+        "bridge-and-sprawl-geography"
+      ],
+      "sources": [
+        "Transpacific Cyberpunk, Arts 2018, citing Idoru ch. 46, cited in slice research (mdpi.com/2076-0752/7/1/9)",
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "neuromancer:001.01"
+      ]
+    },
+    {
+      "id": "007.55-ido040",
+      "line_number": 55,
+      "target_phrase": "wet, warm life",
+      "annotation_text": "The title insists on the body's reality against data's abstraction; a life is wet and warm, a file is neither. Rei Toei will invert the formula. Identity is repeatedly treated as an interface: something presented, read, forged or withheld, rather than a private essence. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "bodies-and-identity",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikipedia, Idoru: plot, themes and Hak Nam scholarship (en.wikipedia.org/wiki/Idoru)",
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "mona-lisa-overdrive:001.01"
+      ]
+    },
+    {
+      "id": "007.73-ido041",
+      "line_number": 73,
+      "target_phrase": "Slitscan as power",
+      "annotation_text": "A television programme that can ruin the famous is a state within the state, feared by the powerful. Media power in Gibson is coercive, not merely influential. Public authority has thinned into contracts: security firms, fixers and lawyers exercise the coercion once monopolised by the state.",
+      "categories": [
+        "corporate-and-state-power",
+        "idoru-and-virtual-idols"
+      ],
+      "sources": [
+        "Wikiquote, Bridge trilogy: chapter-tagged short quotations (en.wikiquote.org/wiki/Idoru)",
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "virtual-light:015.01"
+      ]
+    },
+    {
+      "id": "007.91-ido042",
+      "line_number": 91,
+      "target_phrase": "audience hunger",
+      "annotation_text": "Kathy's organism, the audience, eats what Laney finds. Chia's fandom is the same hunger with love in it, and Gibson refuses to simply separate them. The otaku's withdrawal is not simple escape; networked space is where competence, friendship and danger all become real. The point is developed across the trilogy, where California and Tokyo mirror one another.",
+      "categories": [
+        "fandom-and-otaku",
+        "nanotech"
+      ],
+      "sources": [
+        "Bookey, Idoru chapter index and summaries (bookey.app/book/idoru)",
+        "SuperSummary, Idoru summary (supersummary.com/idoru/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "virtual-light:006.01"
+      ]
+    }
+  ]
+}
