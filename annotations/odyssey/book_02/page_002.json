@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 2,
+  "page_number": 2,
+  "annotations": [
+    {
+      "id": "002.01-od007",
+      "line_number": 1,
+      "target_phrase": "rosy-fingered Dawn",
+      "annotation_text": "The formula 'child of morning, rosy-fingered Dawn' opens the day like a refrain. Such repeated epithets are the fingerprints of oral composition, letting the singer mark time while the audience settles; Butler keeps them, so the prose still pulses with the hexameter's habits.",
+      "categories": [
+        "sea-and-voyaging",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 4 (Calypso)"
+      ]
+    },
+    {
+      "id": "002.05-od010",
+      "line_number": 5,
+      "target_phrase": "burst into tears",
+      "annotation_text": "Telemachus dashes his staff down and weeps before the assembly, shaming Ithaca by spectacle. The gesture is calculated as much as felt: a son publicly grieving a father the community has failed, forcing the elders to sit in embarrassed silence. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "002.07-od008",
+      "line_number": 7,
+      "target_phrase": "unpick the stitches again by torchlight",
+      "annotation_text": "Antinous exposes Penelope's web trick: weaving Laertes' shroud by day, unpicking it by night for three years. Her cunning mirrors her husband's — the marriage is a match of two polytropoi — but the trick is spent, and the suitors now demand she choose.",
+      "categories": [
+        "home-and-household",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 17 (Ithaca)"
+      ]
+    },
+    {
+      "id": "002.09-od009",
+      "line_number": 9,
+      "target_phrase": "Jove sent two eagles",
+      "annotation_text": "Zeus sends two eagles that wheel and tear at each other above the assembly — an omen Halitherses reads as Ulysses' imminent return and the suitors' doom. Eurymachus sneers at bird-signs, but the poem's omens are never wrong; only their readers are.",
+      "categories": [
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "002.28-od011",
+      "line_number": 28,
+      "target_phrase": "swear that you will say nothing",
+      "annotation_text": "Euryclea, the old nurse who raised Ulysses himself, is sworn to secrecy about the voyage. Her loyalty is the household's memory made flesh; she will later recognise the scar and be silenced again — knowledge in this house must be rationed to survive.",
+      "categories": [
+        "home-and-household",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "002.31-od012",
+      "line_number": 31,
+      "target_phrase": "threw the suitors into a deep slumber",
+      "annotation_text": "Athena fuddles the suitors' wine and drops them into sleep so Telemachus can slip away by night. Divine help here is practical stage-management: the goddess does not fight his battles, she clears the room so he can begin his own. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "gods-and-fate",
+        "man-of-many-turns"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    }
+  ]
+}

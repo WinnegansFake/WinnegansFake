@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "work": "moby-dick",
+  "chapter": 114,
+  "page_number": 114,
+  "annotations": [
+    {
+      "id": "114.02-md01",
+      "line_number": 2,
+      "target_phrase": "his boat, light",
+      "annotation_text": "The wording “his boat, light” in “The Gilder” is worth pausing on, in a chapter where the Pequod's voyage proceeds through “The Gilder”. The sea is Melville's great indifferent text, and boat, ocean, abated sets human purpose against weather and water that answer to no sermon. Melville's comedy and terror share sentences like this, which is part of the book's enduring strangeness.",
+      "categories": [
+        "fate-omens-sea",
+        "whaling-craft"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Penguin Classics, 'Moby-Dick' ed. Delbanco, notes Quirk (penguinrandomhouse.com/books/323502/moby-dick-by-herman-melville/)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.05-md02",
+      "line_number": 5,
+      "target_phrase": "as temporary an effect",
+      "annotation_text": "Melville's “as temporary an effect” (“The Gilder”) concentrates the chapter's pressure: the Pequod's voyage proceeds through “The Gilder”. Melville keeps Ahab's metaphysics and his seamanship inseparable, and Ahab, temporary, secret shows the captain reading the sea as an adversary that can be answered. It is the kind of detail the annotations track because the novel's largest claims are built from such working particulars.",
+      "categories": [
+        "ahab-quarter-deck",
+        "whaling-craft"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Melville Electronic Library, 'Versions of Moby-Dick' (melville.electroniclibrary.org/how-to-use-the-edition-moby-dick)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "114.07-md03",
+      "line_number": 7,
+      "target_phrase": "gazing far down",
+      "annotation_text": "At “gazing far down” in “The Gilder”, the prose tightens around its subject, for here the Pequod's voyage proceeds through “The Gilder”. The craft detail is exact because Melville had shipped on whalers; Starbuck, boat, gazing belongs to a real sequence of labour whose danger and skill the novel refuses to romanticise away. Melville's comedy and terror share sentences like this, which is part of the book's enduring strangeness.",
+      "categories": [
+        "whaling-craft",
+        "the-crew"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Moby Dick; Or, The Whale' #2701 (gutenberg.org/ebooks/2701)",
+        "Leeper, Evelyn C., 'Annotations and Commentary on Moby-Dick' (leepers.us/evelyn/Moby-Dick_Annotations.htm)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

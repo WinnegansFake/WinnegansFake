@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 4,
+  "page_number": 4,
+  "annotations": [
+    {
+      "id": "004.11-od019",
+      "line_number": 11,
+      "target_phrase": "looking as lovely as Diana",
+      "annotation_text": "Helen enters like Artemis, attended, perfumed, serene — the woman for whom Troy burned, now domesticated in Sparta. The simile's divinity is double-edged: she remains numinous and dangerous, and her storytelling will soon compete with her husband's. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 3 (Proteus)"
+      ]
+    },
+    {
+      "id": "004.20-od020",
+      "line_number": 20,
+      "target_phrase": "drugged the wine with an herb",
+      "annotation_text": "Helen drugs the wine with nepenthe, an Egyptian sorrow-banishing drug, so the company can bear tales of Troy. It is the poem's emblem of narrative anaesthesia — stories of the war require chemical help — and a quiet comment on Helen's own past.",
+      "categories": [
+        "storytelling",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 5 (Lotus-Eaters)"
+      ]
+    },
+    {
+      "id": "004.29-od021",
+      "line_number": 29,
+      "target_phrase": "Proteus",
+      "annotation_text": "Menelaus tells how he wrestled the shape-shifting sea-god Proteus on Pharos, holding on through lion, serpent, water and tree. The episode is the Odyssey in miniature: truth is got by gripping a changing thing until it resumes its form and speaks. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "monsters-and-others",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 3 (Proteus)"
+      ]
+    },
+    {
+      "id": "004.47-od022",
+      "line_number": 47,
+      "target_phrase": "the Elysian plain",
+      "annotation_text": "Proteus prophesies Menelaus will not die but be translated to the Elysian plain, as Helen's husband and Zeus's son-in-law. The reward underlines the hierarchy of returns: Menelaus gets paradise, Ulysses gets Ithaca — the poem values home over bliss. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "gods-and-fate",
+        "iliads-shadow"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 6 (Hades)"
+      ]
+    },
+    {
+      "id": "004.74-od024",
+      "line_number": 74,
+      "target_phrase": "made a vision in the likeness",
+      "annotation_text": "Penelope, told of the ambush, collapses in grief and is comforted by a phantom Athena sends in her sister's shape. The dream-visit is tender and evasive at once: the goddess soothes without revealing, keeping Penelope in the ignorance the plot requires. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 18 (Penelope)"
+      ]
+    },
+    {
+      "id": "004.81-od023",
+      "line_number": 81,
+      "target_phrase": "intent on murdering Telemachus",
+      "annotation_text": "Back in Ithaca the suitors, learning of the voyage, plot to ambush and kill Telemachus on his return. The threat converts a coming-of-age journey into a survival plot and shows the suitors crossing from parasites to would-be murderers. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "home-and-household",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    }
+  ]
+}

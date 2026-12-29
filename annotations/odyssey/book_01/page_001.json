@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 1,
+  "page_number": 1,
+  "annotations": [
+    {
+      "id": "001.01-od001",
+      "line_number": 1,
+      "target_phrase": "Tell me, O Muse",
+      "annotation_text": "The invocation asks the Muse to tell of the 'ingenious hero' — Greek polytropos, the man of many turns. Unlike the Iliad's wrath, this epic's subject is versatility itself: survival by wit, disguise and endurance. Butler's plain 'ingenious' understates a word that also hints at the wanderer turned from his course.",
+      "categories": [
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "001.02-od002",
+      "line_number": 2,
+      "target_phrase": "detained by the goddess Calypso",
+      "annotation_text": "Everyone else is home; Ulysses alone is detained by Calypso on Ogygia, longing for wife and country. The poem begins near its end, with the hero absent and Ithaca disordered — the whole Telemachy that follows is structured around a man who is not there.",
+      "categories": [
+        "gods-and-fate",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 4 (Calypso)"
+      ]
+    },
+    {
+      "id": "001.04-od003",
+      "line_number": 4,
+      "target_phrase": "how men lay blame upon us gods",
+      "annotation_text": "Zeus opens the divine council by denying that gods cause human misery: Aegisthus was warned and chose ruin. The speech sets the poem's moral physics — fate is real, but men earn much of their suffering, a principle the suitors will test to destruction.",
+      "categories": [
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "001.14-od004",
+      "line_number": 14,
+      "target_phrase": "I am Mentes, son of Anchialus",
+      "annotation_text": "Athena arrives disguised as Mentes, a family guest-friend, because in this world gods move through the forms of xenia. Telemachus receives the stranger before asking his name — the correct order, and the exact opposite of the suitors' behaviour in his own hall.",
+      "categories": [
+        "gods-and-fate",
+        "hospitality-xenia"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "001.15-od005",
+      "line_number": 15,
+      "target_phrase": "it is a wise child that knows his own father",
+      "annotation_text": "Telemachus doubts his own paternity: his mother says he is Ulysses' son, but no child can know. The line launches his quest for identity through story — he must travel to Pylos and Sparta to hear who his father was, and so who he is.",
+      "categories": [
+        "home-and-household",
+        "storytelling"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 1 (Telemachus)"
+      ]
+    },
+    {
+      "id": "001.25-od006",
+      "line_number": 25,
+      "target_phrase": "let the bard sing what he has a mind to",
+      "annotation_text": "Penelope begs Phemius to stop singing the Achaeans' return; Telemachus overrules his mother, defending the bard's freedom and blaming Zeus, not the singer, for sorrow. It is his first public assertion of authority in the house — exercised, pointedly, over his mother.",
+      "categories": [
+        "storytelling",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 11 (Sirens)"
+      ]
+    }
+  ]
+}

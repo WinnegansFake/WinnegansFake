@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "work": "odyssey",
+  "book": 10,
+  "page_number": 10,
+  "annotations": [
+    {
+      "id": "010.01-od055",
+      "line_number": 1,
+      "target_phrase": "Aeolus",
+      "annotation_text": "Aeolus, keeper of the winds, gives Ulysses a bag containing every adverse wind — home is nine days away. The gift is the closest the voyage comes to a solved problem, which is why its undoing, by his own crew's suspicion, is so bitter.",
+      "categories": [
+        "sea-and-voyaging",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 7 (Aeolus)"
+      ]
+    },
+    {
+      "id": "010.02-od056",
+      "line_number": 2,
+      "target_phrase": "ox-hide to hold the ways of the roaring winds",
+      "annotation_text": "While Ulysses sleeps, the crew opens the bag expecting treasure and releases the storm that blows them back. Envy and mistrust within the ship mirror Ithaca's disorder; a leader who hoards knowledge, however wisely, breeds the curiosity that wrecks him. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "sea-and-voyaging",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 7 (Aeolus)"
+      ]
+    },
+    {
+      "id": "010.08-od057",
+      "line_number": 8,
+      "target_phrase": "Laestrygonians",
+      "annotation_text": "The giant Laestrygonians harpoon the fleet in their harbour like fish; only Ulysses' ship, moored outside, escapes. Eleven of twelve ships are lost in minutes — the voyage's arithmetic of attrition, narrowing toward the single survivor. It is one of the joints on which the whole homecoming plot silently turns.",
+      "categories": [
+        "monsters-and-others",
+        "sea-and-voyaging"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 8 (Laestrygonians)"
+      ]
+    },
+    {
+      "id": "010.12-od058",
+      "line_number": 12,
+      "target_phrase": "Circe",
+      "annotation_text": "Circe turns the scouts into swine with drugged food and a wand-tap, though their minds remain human. The transformation literalises appetite ungoverned — men who eat without asking become animals — and sets up the year-long, ambiguous domesticity that follows. Joyce's Ulysses replays the pattern in a single Dublin day, which is why the cross-reference matters.",
+      "categories": [
+        "monsters-and-others",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 15 (Circe)"
+      ]
+    },
+    {
+      "id": "010.24-od059",
+      "line_number": 24,
+      "target_phrase": "moly",
+      "annotation_text": "Hermes gives Ulysses the herb moly, black root and white flower, as antidote to Circe's drugs. Divine pharmacology levels the field so that negotiation, oath and bed can follow; the poem's magic is always partly a matter of correct procedure. Butler's Roman names — Ulysses, Minerva, Jove — keep the scene at an old-fashioned remove that the annotation must translate back.",
+      "categories": [
+        "gods-and-fate",
+        "monsters-and-others"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 15 (Circe)"
+      ]
+    },
+    {
+      "id": "010.39-od060",
+      "line_number": 39,
+      "target_phrase": "when the year had passed",
+      "annotation_text": "They stay a year feasting with Circe until the crew shames Ulysses into remembering home. The delay is the Lotus again, in comfort rather than oblivion; even the hero must be recalled to his own story by his men. The episode rewards slow reading: Homer's formulas and type-scenes carry meanings a first pass easily misses.",
+      "categories": [
+        "monsters-and-others",
+        "home-and-household"
+      ],
+      "sources": [
+        "Homer, The Odyssey, trans. Samuel Butler (1900), Project Gutenberg #1727",
+        "Butler's notes to The Odyssey, Project Gutenberg #1727"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Ulysses episode 15 (Circe)"
+      ]
+    }
+  ]
+}
