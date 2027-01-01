@@ -753,8 +753,8 @@ export class MonaLisaOverdriveChapterMapper extends TitledChapterMapper {
 
 
 /**
- * Titled unit lists for the v4.0.0 titled-chapter works (Bridge trilogy,
- * Book of the New Sun). Mirror the core registry divisions; a test
+ * Titled unit lists for the v4.0.0/v5.0.0 titled-chapter works (Bridge and
+ * Blue Ant trilogies, Book of the New Sun + Urth, Tolkien). Mirror the core registry divisions; a test
  * asserts agreement. Roman-numeral prefixes are stripped here and by
  * normalizeChapterHeading, so "XIII · The Claw of the Conciliator" and
  * "The Claw of the Conciliator" both match.
@@ -1073,6 +1073,377 @@ export const WORK_UNIT_TITLES: Record<string, string[]> = {
     "Of Bad Gold and Burning",
     "Across the River Again",
     "Resurrection"
+  ],
+  "pattern-recognition": [
+    "THE WEBSITE OF DREADFUL NIGHT",
+    "BITCH",
+    "THE ATTACHMENT",
+    "MATH GRENADES",
+    "WHAT THEY DESERVE",
+    "THE MATCH FACTORY",
+    "THE PROPOSITION",
+    "WATERMARK",
+    "TRANS",
+    "JACK MOVES, JANE FACES",
+    "BOONE CHU",
+    "APOPHENIA",
+    "LITTLE BOAT",
+    "THE GAIJIN FACE OF BIKKLE",
+    "SINGULARITY",
+    "GOING MOBILE",
+    "MAKING MAYHEM",
+    "HONGO",
+    "INTO THE MYSTIC",
+    "UBER-BONES",
+    "THE DEAD REMEMBER",
+    "TARN",
+    "DICKHEADS",
+    "CYPRUS",
+    "SIGIL",
+    "SIGINT",
+    "THE SHAPE OF THE ENTHUSIAST",
+    "WITHIN THE MEANING",
+    "PROTOCOL",
+    ".RU",
+    "THE PROTOTYPE",
+    "PARTICIPATION MYSTIQUE",
+    "BOT",
+    "ZAMOSKVARECH",
+    "KDOEMN",
+    "THE DIG",
+    "KINO",
+    "PUPPENKOPF",
+    "RED DUST",
+    "THE DREAM ACADEMY",
+    "A TOAST TO MR. POLLARD",
+    "HIS MISSINGNESS",
+    "MAIL"
+  ],
+  "spook-country": [
+    "WHITE LEGO",
+    "ANTS IN THE WATER",
+    "VOLAPUK",
+    "INTO THE LOCATIVE",
+    "TWO KINDS OF EMPTY",
+    "RIZE",
+    "BUENOS AIRES",
+    "CREEPING HER OUT",
+    "A COLD CIVIL WAR",
+    "NEW DEVONIAN",
+    "BOBBYLAND",
+    "THE SOURCE",
+    "BOXES",
+    "JUANA",
+    "SPIV",
+    "KNOWN EXITS",
+    "PIRATES AND TEAMS",
+    "ELEGGUA'S WINDOW",
+    "FISH",
+    "TULPA",
+    "SALT OF SOFIA",
+    "DRUM AND BASS",
+    "TWO MOORS",
+    "POPPIES",
+    "SUNSET PARK",
+    "GRAY'S PAPAYA",
+    "THE INTERNATIONAL CURRENCY OF BAD SHIT",
+    "BROTHERMAN",
+    "INSULATION",
+    "FOOTPRINT",
+    "PURO",
+    "MR. SIPPEE",
+    "COUNTERPANE",
+    "SPOOK COUNTRY",
+    "GUERREROS",
+    "SPECTACLES, TESTICLES, WALLET, AND WATCH",
+    "FREERUNNERS",
+    "TUBAL",
+    "TOOLMAKER",
+    "DANCING",
+    "HOUDINI",
+    "GOING AWAY",
+    "PONG",
+    "EXIT STRATEGY",
+    "BREAKBULK",
+    "VIP",
+    "N STREET",
+    "MONTAUK",
+    "ROTCH",
+    "WHISPERING GALLERY",
+    "CESSNA",
+    "SCHOOL CLOTHES",
+    "TO GIVE THEM THE PLEASURE",
+    "ICE",
+    "PHANTOM GUN SYNDROME",
+    "HENRY AND RICHARD",
+    "POPCORN",
+    "ALPHABET TALK",
+    "BLACK ZODIAC",
+    "ROLLING THE CODES",
+    "THE PELICAN CASE",
+    "SISTER",
+    "SURVIVAL, EVASION, RESISTANCE, AND ESCAPE",
+    "GLOCKING",
+    "EAST VAN HALEN",
+    "PING",
+    "WARDRIVING",
+    "SNAP",
+    "MAGNETS",
+    "PHO",
+    "HARD TO BE ONE",
+    "EVENT HORIZON",
+    "SPECIAL FORCES",
+    "AS DIRECTED",
+    "HEY, BUDDY",
+    "LOCATION SHOOT",
+    "SLACK ROPE",
+    "THEIR DIFFERENT DRUMMER",
+    "ARTIST AND REPERTOIRE",
+    "MONGOLIAN DEATH WORM",
+    "IN BETWEEN EVERYTHING",
+    "BEENIE'S",
+    "STRATHCONA",
+    "THE MAN WHO SHOT WALT DISNEY"
+  ],
+  "zero-history": [
+    "Cabinet",
+    "Edge City",
+    "Slut's Wool",
+    "Paradoxical Antagonist",
+    "Thin on the Ground",
+    "After the Gyratory",
+    "A Herf Gun in Frith Street",
+    "Curettage",
+    "Fuckstick",
+    "Eigenblich",
+    "Unpacking",
+    "Compliance Tool",
+    "Muskrat",
+    "Yellow Helmet",
+    "The Drop",
+    "Honor Bar",
+    "Homunculi",
+    "140",
+    "Presences",
+    "Augmented",
+    "Minus One",
+    "Foley",
+    "Meredith",
+    "Hunch",
+    "Tinfoil",
+    "Mother Russia",
+    "Japanese Baseball",
+    "White Pear Tea",
+    "Shiver",
+    "Sighting",
+    "Secret Machineries",
+    "Post-Acute",
+    "Burj",
+    "The Order Flow",
+    "Dongle",
+    "Vinegar and Brown Paper",
+    "Ajay",
+    "Getting Hotter",
+    "The Number",
+    "Enigma Rotors",
+    "Gear-Queer",
+    "Elvis, Graceland",
+    "Ichinomiya",
+    "The Verbals",
+    "Shrapnel, Supersonic",
+    "Tortoiseshell and Pinstripes",
+    "In the Cuisinart Atrium",
+    "Shotgun",
+    "Great Marlborough",
+    "Bank-Monument",
+    "Someone",
+    "The Matter in Greater Detail",
+    "Cricket",
+    "Air Glow",
+    "Mr. Wilson",
+    "Always is Genius",
+    "Something off the Shelf",
+    "Douche Baggage",
+    "The Art of the Thing",
+    "Ray",
+    "Facial Recognition",
+    "Walking",
+    "Curly Stays, Slow Food",
+    "Threat Management",
+    "Leopard Skin in Miniature",
+    "Zip",
+    "A Crushed Mouse",
+    "Hand-Eye",
+    "The Gifting Suite",
+    "Dazzle",
+    "The Ugly T-Shirt",
+    "Smithfield",
+    "The Patchwork Boyfriend",
+    "Map, Territory",
+    "Down the Darknets",
+    "Gone-Away Girl",
+    "Green Screen",
+    "El Lissitzky",
+    "Dungeon Master",
+    "Figures in a Landscape",
+    "On Site",
+    "London Eye",
+    "Please Go",
+    "New One",
+    "To Get a Handle on it",
+    "Doilies",
+    "The Other Side"
+  ],
+  "urth-of-the-new-sun": [
+    "The Mainmast",
+    "The Fifth Sailor",
+    "The Cabin",
+    "The Citizens of the Sails",
+    "The Hero and the Hierodules",
+    "A Death and the Dark",
+    "A Death in the Light",
+    "The Empty Sleeve",
+    "The Empty Air",
+    "Interlude",
+    "Skirmish",
+    "The Semblance",
+    "The Battles",
+    "The End of the Universe",
+    "Yesod",
+    "The Epitome",
+    "The Isle",
+    "The Examination",
+    "Silence",
+    "The Coiled Room",
+    "Tzadkiel",
+    "Descent",
+    "The Ship",
+    "The Captain",
+    "Passion and the Passageway",
+    "Gunnie and Burgundofara",
+    "The Return to Urth",
+    "The Village Beside the Stream",
+    "Among the Villagers",
+    "Ceryx",
+    "Zama",
+    "To the Alcyone",
+    "Aboard the Alcyone",
+    "Saltus Again",
+    "Nessus Again",
+    "The Citadel Again",
+    "The Book of the New Sun",
+    "To the Tomb of the Monarch",
+    "The Claw of the Conciliator Again",
+    "The Brook Beyond Briah",
+    "Severian from His Cenotaph",
+    "Ding, Dong, Ding!",
+    "The Evening Tide",
+    "The Morning Tide",
+    "The Boat",
+    "The Runaway",
+    "The Sunken City",
+    "Old Lands and New",
+    "Apu-Punchau",
+    "Darkness in the House of Day",
+    "The Urth of the New Sun"
+  ],
+  "the-silmarillion": [
+    "Ainulindalë",
+    "Valaquenta",
+    "Of the Beginning of Days",
+    "Of Aulë and Yavanna",
+    "Of the Coming of the Elves and the Captivity of Melkor",
+    "Of Thingol and Melian",
+    "Of Eldamar and the Princes of the Eldalië",
+    "Of Fëanor and the Unchaining of Melkor",
+    "Of the Silmarils and the Unrest of the Noldor",
+    "Of the Darkening of Valinor",
+    "Of the Flight of the Noldor",
+    "Of the Sindar",
+    "Of the Sun and Moon and the Hiding of Valinor",
+    "Of Men",
+    "Of the Return of the Noldor",
+    "Of Beleriand and Its Realms",
+    "Of the Noldor in Beleriand",
+    "Of Maeglin",
+    "Of the Coming of Men into the West",
+    "Of the Ruin of Beleriand and the Fall of Fingolfin",
+    "Of Beren and Lúthien",
+    "Of the Fifth Battle: Nirnaeth Arnoediad",
+    "Of Túrin Turambar",
+    "Of the Ruin of Doriath",
+    "Of Tuor and the Fall of Gondolin",
+    "Of the Voyage of Eärendil and the War of Wrath",
+    "Akallabêth",
+    "Of the Rings of Power and the Third Age"
+  ],
+  "fellowship-of-the-ring": [
+    "A Long-expected Party",
+    "The Shadow of the Past",
+    "Three is Company",
+    "A Short Cut to Mushrooms",
+    "A Conspiracy Unmasked",
+    "The Old Forest",
+    "In the House of Tom Bombadil",
+    "Fog on the Barrow-downs",
+    "At the Sign of The Prancing Pony",
+    "Strider",
+    "A Knife in the Dark",
+    "Flight to the Ford",
+    "Many Meetings",
+    "The Council of Elrond",
+    "The Ring Goes South",
+    "A Journey in the Dark",
+    "The Bridge of Khazad-dûm",
+    "Lothlórien",
+    "The Mirror of Galadriel",
+    "Farewell to Lórien",
+    "The Great River",
+    "The Breaking of the Fellowship"
+  ],
+  "the-two-towers": [
+    "The Departure of Boromir",
+    "The Riders of Rohan",
+    "The Uruk-hai",
+    "Treebeard",
+    "The White Rider",
+    "The King of the Golden Hall",
+    "Helm's Deep",
+    "The Road to Isengard",
+    "Flotsam and Jetsam",
+    "The Voice of Saruman",
+    "The Palantír",
+    "The Taming of Sméagol",
+    "The Passage of the Marshes",
+    "The Black Gate is Closed",
+    "Of Herbs and Stewed Rabbit",
+    "The Window on the West",
+    "The Forbidden Pool",
+    "Journey to the Cross-roads",
+    "The Stairs of Cirith Ungol",
+    "Shelob's Lair",
+    "The Choices of Master Samwise"
+  ],
+  "return-of-the-king": [
+    "Minas Tirith",
+    "The Passing of the Grey Company",
+    "The Muster of Rohan",
+    "The Siege of Gondor",
+    "The Ride of the Rohirrim",
+    "The Battle of the Pelennor Fields",
+    "The Pyre of Denethor",
+    "The Houses of Healing",
+    "The Last Debate",
+    "The Black Gate Opens",
+    "The Tower of Cirith Ungol",
+    "The Land of Shadow",
+    "Mount Doom",
+    "The Field of Cormallen",
+    "The Steward and the King",
+    "Many Partings",
+    "Homeward Bound",
+    "The Scouring of the Shire",
+    "The Grey Havens"
   ]
 };
 
@@ -1161,12 +1532,12 @@ export class SequentialUnitMapper implements EpubPageMapper {
           continue;
         }
 
-        if (seg.text.length < minChars && !headingPattern) continue;
         if (epigraph && seg.text.length < 400 &&
             !/<blockquote|<cite|epigraph/i.test(seg.html) && pageMap.size > 0) {
           const prev = pageMap.get(counter - 1);
           if (prev) { prev.text += '\n' + seg.text; continue; }
         }
+        if (seg.text.length < minChars && !headingPattern) continue;
         pageMap.set(counter, { href, text: seg.text });
         counter++;
       }
@@ -1346,6 +1717,204 @@ export function gravitysRainbowMapper(): SequentialUnitMapper {
   });
 }
 
+
+/** Iliad (Butler prose, Gutenberg #2199): BOOK I-XXIV heading split. */
+export function iliadMapper(): NumberedUnitMapper {
+  return new NumberedUnitMapper({
+    name: 'iliad-book', min: 1, max: 24,
+    parseHeading: (h) => {
+      const m = h.match(/\bbook\s+([IVXL]+)\b/i);
+      return m ? romanToInt(m[1].toUpperCase()) : NaN;
+    },
+  });
+}
+
+/** Aeneid (Mackail prose, Gutenberg #22456): BOOK I-XII heading split. */
+export function aeneidMapper(): NumberedUnitMapper {
+  return new NumberedUnitMapper({
+    name: 'aeneid-book', min: 1, max: 12,
+    parseHeading: (h) => {
+      const m = h.match(/\bbook\s+([IVXL]+)\b/i);
+      return m ? romanToInt(m[1].toUpperCase()) : NaN;
+    },
+  });
+}
+
+/**
+ * Don Quixote (Ormsby, Gutenberg #996): 126 sequential chapters; chapter
+ * numbering restarts at Part II, so units are counted in reading order
+ * from CHAPTER <roman> headings, never parsed as absolute numbers.
+ */
+export function donQuixoteMapper(): SequentialUnitMapper {
+  return new SequentialUnitMapper({
+    name: 'don-quixote-chapter-sequential', total: 126,
+    headingPattern: /^chapter\s+[ivxl]+\b/i,
+  });
+}
+
+export interface ChapterGroupSpec { volume: number; from: number; to: number }
+
+/** Parse "Volume I · Chapters I–VII" group titles into volume ranges. */
+export function parseChapterGroups(titles: string[]): ChapterGroupSpec[] {
+  return titles.map((t) => {
+    const m = t.match(/volume\s+([IVXL]+).*?chapters?\s+([IVXL]+)(?:\s*[\u2013-]\s*([IVXL]+))?/i);
+    if (!m) {
+      // Pseudo-chapter segment (Slawkenbergius's Tale, volume IV):
+      // chapter 0 of its volume.
+      const vol = t.match(/volume\s+([IVXL]+)/i);
+      return vol ? { volume: romanToInt(vol[1].toUpperCase()), from: 0, to: 0 } : { volume: 0, from: 0, to: 0 };
+    }
+    const from = romanToInt(m[2].toUpperCase());
+    return { volume: romanToInt(m[1].toUpperCase()), from, to: m[3] ? romanToInt(m[3].toUpperCase()) : from };
+  });
+}
+
+/**
+ * Chapter-group mapper (Tristram Shandy): printed chapters are short
+ * (311 headings), so annotation units group consecutive chapters within
+ * a volume. Segments headed CHAPTER <roman> (with VOLUME <roman>
+ * headings switching volume; Slawkenbergius's Tale counts as the
+ * volume-IV pseudo-chapter segment) append to the group containing
+ * that (volume, chapter).
+ */
+export class ChapterGroupMapper implements EpubPageMapper {
+  public readonly name: string;
+  private readonly groups: ChapterGroupSpec[];
+  constructor(titles: string[], name = 'chapter-group') {
+    this.groups = parseChapterGroups(titles);
+    this.name = name;
+  }
+  public async mapPages(archive: any): Promise<Map<number, { href: string; text: string }>> {
+    const pageMap = new Map<number, { href: string; text: string }>();
+    let volume = 1;
+    let current = NaN;
+    for (const href of archive.getSpine()) {
+      if (/toc|colophon|cover|nav|titlepage|title-page/i.test(href)) continue;
+      let rawHtml: string;
+      try { rawHtml = await archive.getText(href); } catch { continue; }
+      if (!rawHtml) continue;
+      for (const seg of splitSegments(rawHtml)) {
+        const heading = seg.heading.trim();
+        const vol = heading.match(/^volume\s+([IVXL]+)\b/i);
+        if (vol && heading.length < 60) { volume = romanToInt(vol[1].toUpperCase()); continue; }
+        const chap = heading.match(/^chapter\s+([IVXL]+)\b/i);
+        const slawken = /slawkenbergius/i.test(heading);
+        if (chap || slawken) {
+          const chapter = slawken ? 0 : romanToInt(chap![1].toUpperCase());
+          const idx = this.groups.findIndex((g) => g.volume === volume && chapter >= g.from && chapter <= g.to);
+          if (idx >= 0) {
+            current = idx + 1;
+            if (!pageMap.has(current)) pageMap.set(current, { href, text: seg.text });
+            else pageMap.get(current)!.text += '\n' + seg.text;
+            continue;
+          }
+        }
+        if (!Number.isNaN(current) && seg.text.length >= 20) {
+          const prev = pageMap.get(current);
+          if (prev) prev.text += '\n' + seg.text;
+        }
+      }
+    }
+    return pageMap;
+  }
+}
+
+export const TRISTRAM_SHANDY_GROUPS: string[] = [
+  "Volume I · Chapters I–VII",
+  "Volume I · Chapters VIII–X",
+  "Volume I · Chapters XI–XII",
+  "Volume I · Chapters XIII–XVI",
+  "Volume I · Chapters XVII–XIX",
+  "Volume I · Chapters XX–XXI",
+  "Volume I · Chapters XXII–XXV",
+  "Volume II · Chapters I–III",
+  "Volume II · Chapters IV–V",
+  "Volume II · Chapters VI–X",
+  "Volume II · Chapters XI–XIV",
+  "Volume II · Chapters XV–XVII",
+  "Volume II · Chapters XVIII–XIX",
+  "Volume III · Chapters I–VIII",
+  "Volume III · Chapters IX–XI",
+  "Volume III · Chapters XII–XVIII",
+  "Volume III · Chapters XIX–XX",
+  "Volume III · Chapters XXI–XXIV",
+  "Volume III · Chapters XXV–XXXIII",
+  "Volume III · Chapters XXXIV–XXXVIII",
+  "Volume III · Chapters XXXIX–XLII",
+  "Volume IV · Slawkenbergius’s Tale",
+  "Volume IV · Chapters I–IX",
+  "Volume IV · Chapters X–XV",
+  "Volume IV · Chapters XVI–XXI",
+  "Volume IV · Chapters XXII–XXVII",
+  "Volume IV · Chapters XXVIII–XXXII",
+  "Volume V · Chapters I–II",
+  "Volume V · Chapters III–VI",
+  "Volume V · Chapters VII–XII",
+  "Volume V · Chapters XIII–XIX",
+  "Volume V · Chapters XX–XXIX",
+  "Volume V · Chapters XXX–XXXVII",
+  "Volume V · Chapters XXXVIII–XLIII",
+  "Volume VI · Chapters I–VI",
+  "Volume VI · Chapters VII–X",
+  "Volume VI · Chapters XI–XVII",
+  "Volume VI · Chapters XVIII–XXII",
+  "Volume VI · Chapters XXIII–XXIX",
+  "Volume VI · Chapters XXX–XXXIV",
+  "Volume VI · Chapters XXXV–XL",
+  "Volume VII · Chapters I–VII",
+  "Volume VII · Chapters VIII–XVI",
+  "Volume VII · Chapters XVII–XXI",
+  "Volume VII · Chapters XXII–XXIX",
+  "Volume VII · Chapters XXX–XXXV",
+  "Volume VII · Chapters XXXVI–XLIII",
+  "Volume VIII · Chapters I–IX",
+  "Volume VIII · Chapters X–XVIII",
+  "Volume VIII · Chapter XIX",
+  "Volume VIII · Chapters XX–XXV",
+  "Volume VIII · Chapters XXVI–XXXIII",
+  "Volume VIII · Chapters XXXIV–XXXV",
+  "Volume IX · Chapters I–VII",
+  "Volume IX · Chapters VIII–XIV",
+  "Volume IX · Chapters XV–XXIV",
+  "Volume IX · Chapters XXV–XXX",
+  "Volume IX · Chapters XXXI–XXXIII"
+];
+
+export function tristramShandyMapper(): ChapterGroupMapper {
+  return new ChapterGroupMapper(TRISTRAM_SHANDY_GROUPS, 'tristram-shandy-chapter-group');
+}
+
+/** Dune sequels: epigraph-headed sequential chapters (prologue/epilogue
+ * units included in the count where the spec registers them). */
+export function duneSequelMapper(workId: string): SequentialUnitMapper {
+  const totals: Record<string, number> = {
+    'dune-messiah': 26, 'children-of-dune': 64, 'god-emperor-of-dune': 52,
+    'heretics-of-dune': 47, 'chapterhouse-dune': 48,
+  };
+  return new SequentialUnitMapper({
+    name: `${workId}-epigraph-sequential`, total: totals[workId] ?? 0, epigraph: true,
+  });
+}
+
+/** Sequential-unit works: 2666 sections, Underworld units,
+ * Recognitions/Ada part-chapter units in reading order. */
+export function sequentialWorkMapper(workId: string): SequentialUnitMapper {
+  if (workId === '2666') {
+    return new SequentialUnitMapper({
+      name: '2666-section-sequential', total: 50,
+      partResets: [
+        { pattern: /part about the critics/i, unit: 1 },
+        { pattern: /part about amalfitano/i, unit: 10 },
+        { pattern: /part about fate/i, unit: 14 },
+        { pattern: /part about the crimes/i, unit: 21 },
+        { pattern: /part about archimboldi/i, unit: 37 },
+      ],
+    });
+  }
+  const totals: Record<string, number> = { underworld: 45, 'the-recognitions': 22, ada: 69 };
+  return new SequentialUnitMapper({ name: `${workId}-sequential`, total: totals[workId] ?? 0 });
+}
+
 /** Runtime registry for work-specific page mappers */
 const WORK_MAPPERS = new Map<string, EpubPageMapper>();
 
@@ -1384,6 +1953,16 @@ export function getMapperForWork(workId?: string): EpubPageMapper {
   if (normalized === 'house-of-leaves') return houseOfLeavesMapper();
   if (normalized === 'pale-fire') return paleFireMapper();
   if (normalized === 'gravitys-rainbow') return gravitysRainbowMapper();
+  if (normalized === 'iliad') return iliadMapper();
+  if (normalized === 'aeneid') return aeneidMapper();
+  if (normalized === 'don-quixote') return donQuixoteMapper();
+  if (normalized === 'tristram-shandy') return tristramShandyMapper();
+  if (['dune-messiah', 'children-of-dune', 'god-emperor-of-dune', 'heretics-of-dune', 'chapterhouse-dune'].includes(normalized)) {
+    return duneSequelMapper(normalized);
+  }
+  if (['2666', 'underworld', 'the-recognitions', 'ada'].includes(normalized)) {
+    return sequentialWorkMapper(normalized);
+  }
   if (normalized === 'canticle-for-leibowitz') return canticleMapper();
   if (normalized === 'odyssey') return odysseyMapper();
   if (normalized === 'moby-dick') return mobyDickMapper();

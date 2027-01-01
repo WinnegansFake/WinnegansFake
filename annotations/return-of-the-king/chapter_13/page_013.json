@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 13,
+  "page_number": 13,
+  "unit_title": "Book VI · Chapter 3 — Mount Doom",
+  "annotations": [
+    {
+      "id": "013.01-return073",
+      "line_number": 1,
+      "target_phrase": "Mount Doom",
+      "annotation_text": "At the Cracks of Doom Frodo claims the Ring for himself; Gollum, who has followed them, bites it from his hand and falls with it into the fire. The quest succeeds by pity's long chain, not by the bearer's final strength.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.19-return074",
+      "line_number": 19,
+      "target_phrase": "Sam carries Frodo",
+      "annotation_text": "On the mountain's slopes Sam carries Frodo on his back, the Ring's weight and all. The image is the book's thesis in one picture: the companion bears the bearer.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.37-return075",
+      "line_number": 37,
+      "target_phrase": "Gollum's last attack",
+      "annotation_text": "Gollum springs on them on the path and Frodo, with the Ring's authority in his voice, commands him to begone. The mastery Frodo shows is the Ring speaking, and it foreshadows the claim in the chamber.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.55-return076",
+      "line_number": 55,
+      "target_phrase": "Frodo claims the Ring",
+      "annotation_text": "At the Sammath Naur, Frodo puts on the Ring and declares it his. Tolkien is explicit that no one could have done otherwise there; the failure is the point, and the rescue must come from elsewhere.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.73-return077",
+      "line_number": 73,
+      "target_phrase": "Gollum's fall",
+      "annotation_text": "Gollum fights the invisible Frodo, bites off his finger with the Ring, dances in triumph, and falls into the fire. Bilbo's pity, Frodo's pity, and Sam's pity have preserved the instrument of the Ring's destruction.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.91-return078",
+      "line_number": 91,
+      "target_phrase": "the fall of Sauron",
+      "annotation_text": "With the Ring unmade, Sauron's power collapses, Barad-dûr falls, and his armies scatter at the Black Gate. The eagles rescue Frodo and Sam from the mountain as Mordor breaks around them.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

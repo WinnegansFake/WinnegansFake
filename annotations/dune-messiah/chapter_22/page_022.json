@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 22,
+  "page_number": 22,
+  "unit_title": "Chapter 21 — The Dune Gospels",
+  "annotations": [
+    {
+      "id": "022.01-dmess127",
+      "line_number": 1,
+      "target_phrase": "no bitter stench of funeral-still",
+      "annotation_text": "The chapter opens under The Dune Gospels, its burden prescience and sequential events; in the twins and desert exile movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.19-dmess128",
+      "line_number": 19,
+      "target_phrase": "twins and desert exile: ghola memory restored",
+      "annotation_text": "Within twins and desert exile, Chani bears unforeseen twins and dies, Hayt's compulsion breaks into Duncan, Scytale is killed, and Paul walks into the desert. The pressure point here, under an epigraph on prescience and sequential events, is ghola memory restored, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.37-dmess129",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the twins and desert exile arc; Herbert keeps the figure legible as person and as instrument of succession and regency in the unit headed by The Dune Gospels. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "prescience-and-jihad"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.55-dmess130",
+      "line_number": 55,
+      "target_phrase": "succession and regency",
+      "annotation_text": "Succession and regency is not background colour in chapter 22 of Messiah: it constrains what Stilgar can choose and what the epigraph on prescience and sequential events can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.73-dmess131",
+      "line_number": 73,
+      "target_phrase": "Stilgar and ghola memory restored",
+      "annotation_text": "The pairing of Stilgar with ghola memory restored sharpens the volume's central bargain in this The Dune Gospels unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.91-dmess132",
+      "line_number": 91,
+      "target_phrase": "aftermath in twins and desert exile",
+      "annotation_text": "By the unit's close the twins and desert exile movement has shifted the board for Duncan Idaho and Stilgar alike; later chapters inherit this prescience and sequential events settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Book V · Chapter 1 — Minas Tirith",
+  "annotations": [
+    {
+      "id": "001.01-return001",
+      "line_number": 1,
+      "target_phrase": "Minas Tirith",
+      "annotation_text": "Gandalf and Pippin ride into Minas Tirith, the white city under threat, and Pippin swears service to Denethor the Steward. The chapter builds Gondor's capital as a fortress, a court, and a place running out of time.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-return002",
+      "line_number": 19,
+      "target_phrase": "the city of seven circles",
+      "annotation_text": "Minas Tirith rises in seven walled levels against Mount Mindolluin, each gate offset from the last. The architecture is defence and hierarchy at once, and Pippin climbs it as he climbs in responsibility.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-return003",
+      "line_number": 37,
+      "target_phrase": "Denethor",
+      "annotation_text": "Denethor, Steward of Gondor, questions Pippin shrewdly and grieves for Boromir with a pride that will not bend. He is presented as great and dangerous in the same breath: a ruler who has looked too long into a palantír.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-return004",
+      "line_number": 55,
+      "target_phrase": "Pippin's oath",
+      "annotation_text": "Pippin offers his sword to Denethor in repayment for Boromir's death, and is taken into the Guard of the Citadel. The hobbit's service is sincere and the Steward accepts it as a pawn's move; both things are true.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-return005",
+      "line_number": 73,
+      "target_phrase": "the beacons and the muster",
+      "annotation_text": "Beacons are lit and companies ride in from Gondor's fiefs, each captain named as he arrives. The catalogue of forces is Tolkien's muster-roll mode, honouring the realm's breadth as it gathers.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-return006",
+      "line_number": 91,
+      "target_phrase": "the darkness from Mordor",
+      "annotation_text": "A great shadow spreads from the east, blotting the sun: Sauron's darkness made weather. The siege begins as an eclipse, and the city's mood turns with the light.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

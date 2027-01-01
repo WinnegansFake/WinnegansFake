@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 33,
+  "page_number": 33,
+  "unit_title": "Part I · Chapter XXXIII — In which is Related the Novel of “the Ill-advised Curiosity”",
+  "part": 1,
+  "annotations": [
+    {
+      "id": "033.01-dq01",
+      "line_number": 1,
+      "target_phrase": "married man upon whom heaven",
+      "annotation_text": "“married man upon whom heaven” (Part I, Chapter XXXIII) is a small hinge in the larger design. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. The local pressure of wife, friends, though keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.16-dq02",
+      "line_number": 16,
+      "target_phrase": "Anselmo addressed to Lothario, who listened",
+      "annotation_text": "At “Anselmo addressed to Lothario, who listened” in Part I, Chapter XXXIII, the prose tightens around wouldst, enjoy, wilt. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.31-dq03",
+      "line_number": 31,
+      "target_phrase": "famous poet Luigi Tansillo",
+      "annotation_text": "The phrase “famous poet Luigi Tansillo” in Part I, Chapter XXXIII rewards pausing on. Cervantes writes against the romances of chivalry by letting their language collide with inns, roads, beatings and bills; the parody is affectionate as well as deflating, since the old books supply the only grandeur available. Around it, thee, aware, misfortune are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "chivalric-romance-parody",
+        "interpolated-tales"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.46-dq04",
+      "line_number": 46,
+      "target_phrase": "blame, nor have done anything",
+      "annotation_text": "In Part I, Chapter XXXIII, “blame, nor have done anything” marks a point where unfortunate, fault, lust carry the argument. The knight-and-squire dialogue is the engine: Don Quixote supplies the idealising interpretation, Sancho the proverb, the appetite and the bill, and each keeps converting the other a little. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "knight-and-squire",
+        "inns-roads-and-la-mancha"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.61-dq05",
+      "line_number": 61,
+      "target_phrase": "alone vanquish a squadron of armed",
+      "annotation_text": "“alone vanquish a squadron of armed” (Part I, Chapter XXXIII) concentrates the passage’s pressure, with lothario, pretence, anselmo close at hand. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "033.76-dq06",
+      "line_number": 76,
+      "target_phrase": "equal to greater responsibilities. Anselmo replied",
+      "annotation_text": "Read in place, “equal to greater responsibilities. Anselmo replied” in Part I, Chapter XXXIII shows the method at work among anyone, occupy, seat. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

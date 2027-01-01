@@ -1,0 +1,130 @@
+{
+  "id": "fellowship-of-the-ring",
+  "title": "The Fellowship of the Ring",
+  "author": "J. R. R. Tolkien",
+  "year": 1954,
+  "pagination": {
+    "totalPages": 22,
+    "startPage": 1,
+    "endPage": 22,
+    "citationFormat": "Fellowship {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-22), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1954 J. R. R. Tolkien. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 132,
+    "verbatim": 22,
+    "anchors": 110,
+    "units": 22,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "shire-hobbits",
+    "ring-temptation",
+    "journey-landscape",
+    "ancient-world",
+    "shadow-enemy",
+    "fellowship-company",
+    "language-song",
+    "pity-and-providence"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book I · Chapter 1 — A Long-expected Party"
+    },
+    {
+      "unit": 2,
+      "title": "Book I · Chapter 2 — The Shadow of the Past"
+    },
+    {
+      "unit": 3,
+      "title": "Book I · Chapter 3 — Three is Company"
+    },
+    {
+      "unit": 4,
+      "title": "Book I · Chapter 4 — A Short Cut to Mushrooms"
+    },
+    {
+      "unit": 5,
+      "title": "Book I · Chapter 5 — A Conspiracy Unmasked"
+    },
+    {
+      "unit": 6,
+      "title": "Book I · Chapter 6 — The Old Forest"
+    },
+    {
+      "unit": 7,
+      "title": "Book I · Chapter 7 — In the House of Tom Bombadil"
+    },
+    {
+      "unit": 8,
+      "title": "Book I · Chapter 8 — Fog on the Barrow-downs"
+    },
+    {
+      "unit": 9,
+      "title": "Book I · Chapter 9 — At the Sign of The Prancing Pony"
+    },
+    {
+      "unit": 10,
+      "title": "Book I · Chapter 10 — Strider"
+    },
+    {
+      "unit": 11,
+      "title": "Book I · Chapter 11 — A Knife in the Dark"
+    },
+    {
+      "unit": 12,
+      "title": "Book I · Chapter 12 — Flight to the Ford"
+    },
+    {
+      "unit": 13,
+      "title": "Book II · Chapter 1 — Many Meetings"
+    },
+    {
+      "unit": 14,
+      "title": "Book II · Chapter 2 — The Council of Elrond"
+    },
+    {
+      "unit": 15,
+      "title": "Book II · Chapter 3 — The Ring Goes South"
+    },
+    {
+      "unit": 16,
+      "title": "Book II · Chapter 4 — A Journey in the Dark"
+    },
+    {
+      "unit": 17,
+      "title": "Book II · Chapter 5 — The Bridge of Khazad-dûm"
+    },
+    {
+      "unit": 18,
+      "title": "Book II · Chapter 6 — Lothlórien"
+    },
+    {
+      "unit": 19,
+      "title": "Book II · Chapter 7 — The Mirror of Galadriel"
+    },
+    {
+      "unit": 20,
+      "title": "Book II · Chapter 8 — Farewell to Lórien"
+    },
+    {
+      "unit": 21,
+      "title": "Book II · Chapter 9 — The Great River"
+    },
+    {
+      "unit": 22,
+      "title": "Book II · Chapter 10 — The Breaking of the Fellowship"
+    }
+  ],
+  "notes": "In copyright (Tolkien estate; George Allen & Unwin 1954): no reproduced text; original glosses from chapter summaries, Tolkien Gateway, Encyclopedia of Arda and reference contents as cited per annotation. Books I-II of The Lord of the Rings: Book I 12 chapters, Book II 10 chapters, 22 x 6 = 132, chapter.line with page_number = global chapter 1-22 within this volume (Book I 1-12, Book II 13-22), line_number spread 1/19/37/55/73/91. Chapter titles verbatim as printed. The Prologue (Concerning Hobbits etc.) and Foreword are dossier-level, not chapter units; the Appendices are printed with The Return of the King and are dossier-level there. Verbatim count = 22, the chapter titles used as line-1 target_phrases; all other 110 target_phrases are original topic anchors, no passage quoted. epub:null - commercial EPUB is DRM'd and spine uninspected; mapper needs sequential counter with 12/10 book count validation and chapter-title fingerprint, no checksum pin.",
+  "epub": {
+    "filename": "fellowship-of-the-ring.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

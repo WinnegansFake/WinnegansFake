@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Chapter 3 — Fremen song",
+  "annotations": [
+    {
+      "id": "003.01-child013",
+      "line_number": 1,
+      "target_phrase": "epigraph: Fremen song",
+      "annotation_text": "The chapter opens under Fremen song, its burden the sietch at the desert rim; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-child014",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Corrino exile on Salusa",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on the sietch at the desert rim, is Corrino exile on Salusa, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-child015",
+      "line_number": 37,
+      "target_phrase": "the Preacher",
+      "annotation_text": "the Preacher carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Muad'Dib's church in the unit headed by Fremen song. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-child016",
+      "line_number": 55,
+      "target_phrase": "Muad'Dib's church",
+      "annotation_text": "Muad'dib's church is not background colour in chapter 3 of Children: it constrains what Irulan can choose and what the epigraph on the sietch at the desert rim can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-child017",
+      "line_number": 73,
+      "target_phrase": "Irulan and Corrino exile on Salusa",
+      "annotation_text": "The pairing of Irulan with Corrino exile on Salusa sharpens the volume's central bargain in this Fremen song unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-child018",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for the Preacher and Irulan alike; later chapters inherit this the sietch at the desert rim settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pattern-recognition",
+  "chapter": 26,
+  "page_number": 26,
+  "annotations": [
+    {
+      "id": "026.01-pr151",
+      "line_number": 1,
+      "target_phrase": "SIGINT",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In the trail toward Moscow, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, media and celebrity, colours the chapter: Pattern Recognition builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01",
+        "count-zero:026.01"
+      ]
+    },
+    {
+      "id": "026.19-pr152",
+      "line_number": 19,
+      "target_phrase": "logo allergy",
+      "annotation_text": "Cayce's reaction to corporate symbols literalises brand saturation as bodily harm. The Michelin figure and its kin are not neutral signs but psychic pollutants, and her gift is inseparable from damage. Read against this chapter, \"SIGINT\" (the trail toward Moscow), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "corporate-and-state-power",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "virtual-light:027.01"
+      ]
+    },
+    {
+      "id": "026.37-pr153",
+      "line_number": 37,
+      "target_phrase": "Win Pollard",
+      "annotation_text": "Cayce's father, a security specialist missing since September 11, 2001, haunts the novel as an unreadable pattern. His absence converts the footage quest into a grief quest: to find the maker is also to test whether the missing can be recovered by interpretation. Read against this chapter, \"SIGINT\" (the trail toward Moscow), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "bodies-and-identity",
+        "footage-and-apophenia"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "idoru:028.01"
+      ]
+    },
+    {
+      "id": "026.55-pr154",
+      "line_number": 55,
+      "target_phrase": "September 11",
+      "annotation_text": "The attacks function as the century's rupture, the event after which Gibson's present-tense fiction becomes possible. Private mourning and geopolitical violence share one semiotic wound, endlessly replayed as footage. Read against this chapter, \"SIGINT\" (the trail toward Moscow), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "grief-and-september-11"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "mona-lisa-overdrive:029.01"
+      ]
+    },
+    {
+      "id": "026.73-pr155",
+      "line_number": 73,
+      "target_phrase": "apophenia",
+      "annotation_text": "Apophenia, seeing meaningful pattern in noise, is the novel's named temptation and method. Gibson refuses to settle whether pattern-recognition is prophecy, pathology or simply what minds do under information overload. Read against this chapter, \"SIGINT\" (the trail toward Moscow), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "street-tech-and-slang",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "all-tomorrows-parties:030.01"
+      ]
+    },
+    {
+      "id": "026.91-pr156",
+      "line_number": 91,
+      "target_phrase": "Parkaboy",
+      "annotation_text": "Parkaboy, Cayce's forum ally, embodies online intimacy: known by handle, trusted with her life. The relationship tests whether mediated friendship is thinner than embodied life or, in this novel, more honest. Read against this chapter, \"SIGINT\" (the trail toward Moscow), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "footage-and-apophenia",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01",
+        "count-zero:031.01"
+      ]
+    }
+  ]
+}

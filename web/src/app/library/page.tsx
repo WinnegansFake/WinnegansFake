@@ -22,7 +22,7 @@ import {
   RotateCw,
   Flame,
 } from 'lucide-react';
-import { getAllWorks, FINNEGANS_WAKE, ULYSSES, NEUROMANCER, INFERNO, COUNT_ZERO, MONA_LISA_OVERDRIVE } from '@/lib/constants';
+import { getAllWorks, getAllSeries, getWork, FINNEGANS_WAKE, ULYSSES, NEUROMANCER, INFERNO, COUNT_ZERO, MONA_LISA_OVERDRIVE } from '@/lib/constants';
 
 export const metadata = {
   title: 'Library Catalog | WinnegansFake Universal Digital Humanities',
@@ -64,8 +64,8 @@ export default function LibraryPage() {
       title: 'The Life and Opinions of Tristram Shandy, Gentleman',
       author: 'Laurence Sterne',
       year: '1759–1767',
-      structure: '9 Volumes',
-      status: 'In Planning',
+      structure: '9 Volumes, 58 chapter-group units',
+      status: 'Live — v5.0.0',
       description: 'The great eighteenth-century anti-novel of digression, Locke\'s association of ideas, black pages, marbled inserts, and playful disruption of chronological narrative.',
       registers: ['Lockean Association of Ideas', 'Typographic & Visual Metafiction', 'Military Topography (Uncle Toby)', 'Satirical Erudition'],
       accentColor: 'teal',
@@ -221,6 +221,48 @@ export default function LibraryPage() {
             </div>
           </div>
         </div>
+
+        {/* Series grouping: reading-order volumes */}
+        <section className="space-y-6">
+          <div>
+            <h2 className="text-2xl font-serif font-bold text-white flex items-center space-x-2">
+              <span>Series</span>
+              <span className="bg-indigo-950/80 text-indigo-300 border border-indigo-500/40 text-xs px-2.5 py-0.5 rounded-full font-mono">
+                {getAllSeries().length} series
+              </span>
+            </h2>
+            <p className="text-sm text-slate-400">
+              Volumes in reading order — the reader carries prev/next-volume navigation within each series.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {getAllSeries().map((series) => (
+              <div key={series.id} className="rounded-2xl bg-slate-900/80 border border-slate-800 p-5 space-y-3">
+                <div>
+                  <h3 className="font-serif font-bold text-lg text-white">{series.title}</h3>
+                  <p className="text-xs text-slate-400">{series.author} — {series.description}</p>
+                </div>
+                <ol className="space-y-1.5">
+                  {series.workIds.map((workId, i) => {
+                    const w = getWork(workId);
+                    return (
+                      <li key={workId} className="flex items-center justify-between gap-2 text-sm">
+                        <span className="text-slate-300">
+                          <span className="font-mono text-[11px] text-slate-500 mr-2">{i + 1}.</span>
+                          {w.title} <span className="text-slate-500 text-xs">({w.year})</span>
+                        </span>
+                        <span className="flex items-center gap-2 text-[11px] font-mono shrink-0">
+                          <Link href={`/schemas/${w.id}`} className="text-amber-400 hover:underline">Dossier</Link>
+                          <Link href={`/reader?work=${w.id}&page=${w.startPage}`} className="text-emerald-400 hover:underline">Read &rarr;</Link>
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* Active Collections Section */}
         <section className="space-y-6">

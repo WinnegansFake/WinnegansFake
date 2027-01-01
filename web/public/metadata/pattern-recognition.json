@@ -1,0 +1,214 @@
+{
+  "id": "pattern-recognition",
+  "title": "Pattern Recognition",
+  "author": "William Gibson",
+  "year": 2003,
+  "pagination": {
+    "totalPages": 43,
+    "startPage": 1,
+    "endPage": 43,
+    "citationFormat": "PR {page}.{line}",
+    "note": "chapter.line: page_number = chapter, line_number = synthetic coordinate spread 1/19/37/55/73/91."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 2003 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 258,
+    "verbatim": 43,
+    "anchors": 215,
+    "units": 43,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "pattern-and-data",
+    "media-and-celebrity",
+    "corporate-and-state-power",
+    "bodies-and-identity",
+    "hardboiled-noir-intertext",
+    "street-tech-and-slang",
+    "footage-and-apophenia",
+    "grief-and-september-11"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "THE WEBSITE OF DREADFUL NIGHT"
+    },
+    {
+      "unit": 2,
+      "title": "BITCH"
+    },
+    {
+      "unit": 3,
+      "title": "THE ATTACHMENT"
+    },
+    {
+      "unit": 4,
+      "title": "MATH GRENADES"
+    },
+    {
+      "unit": 5,
+      "title": "WHAT THEY DESERVE"
+    },
+    {
+      "unit": 6,
+      "title": "THE MATCH FACTORY"
+    },
+    {
+      "unit": 7,
+      "title": "THE PROPOSITION"
+    },
+    {
+      "unit": 8,
+      "title": "WATERMARK"
+    },
+    {
+      "unit": 9,
+      "title": "TRANS"
+    },
+    {
+      "unit": 10,
+      "title": "JACK MOVES, JANE FACES"
+    },
+    {
+      "unit": 11,
+      "title": "BOONE CHU"
+    },
+    {
+      "unit": 12,
+      "title": "APOPHENIA"
+    },
+    {
+      "unit": 13,
+      "title": "LITTLE BOAT"
+    },
+    {
+      "unit": 14,
+      "title": "THE GAIJIN FACE OF BIKKLE"
+    },
+    {
+      "unit": 15,
+      "title": "SINGULARITY"
+    },
+    {
+      "unit": 16,
+      "title": "GOING MOBILE"
+    },
+    {
+      "unit": 17,
+      "title": "MAKING MAYHEM"
+    },
+    {
+      "unit": 18,
+      "title": "HONGO"
+    },
+    {
+      "unit": 19,
+      "title": "INTO THE MYSTIC"
+    },
+    {
+      "unit": 20,
+      "title": "UBER-BONES"
+    },
+    {
+      "unit": 21,
+      "title": "THE DEAD REMEMBER"
+    },
+    {
+      "unit": 22,
+      "title": "TARN"
+    },
+    {
+      "unit": 23,
+      "title": "DICKHEADS"
+    },
+    {
+      "unit": 24,
+      "title": "CYPRUS"
+    },
+    {
+      "unit": 25,
+      "title": "SIGIL"
+    },
+    {
+      "unit": 26,
+      "title": "SIGINT"
+    },
+    {
+      "unit": 27,
+      "title": "THE SHAPE OF THE ENTHUSIAST"
+    },
+    {
+      "unit": 28,
+      "title": "WITHIN THE MEANING"
+    },
+    {
+      "unit": 29,
+      "title": "PROTOCOL"
+    },
+    {
+      "unit": 30,
+      "title": ".RU"
+    },
+    {
+      "unit": 31,
+      "title": "THE PROTOTYPE"
+    },
+    {
+      "unit": 32,
+      "title": "PARTICIPATION MYSTIQUE"
+    },
+    {
+      "unit": 33,
+      "title": "BOT"
+    },
+    {
+      "unit": 34,
+      "title": "ZAMOSKVARECH"
+    },
+    {
+      "unit": 35,
+      "title": "KDOEMN"
+    },
+    {
+      "unit": 36,
+      "title": "THE DIG"
+    },
+    {
+      "unit": 37,
+      "title": "KINO"
+    },
+    {
+      "unit": 38,
+      "title": "PUPPENKOPF"
+    },
+    {
+      "unit": 39,
+      "title": "RED DUST"
+    },
+    {
+      "unit": 40,
+      "title": "THE DREAM ACADEMY"
+    },
+    {
+      "unit": 41,
+      "title": "A TOAST TO MR. POLLARD"
+    },
+    {
+      "unit": 42,
+      "title": "HIS MISSINGNESS"
+    },
+    {
+      "unit": 43,
+      "title": "MAIL"
+    }
+  ],
+  "notes": "Blue Ant trilogy. In copyright; original glosses from summaries/scholarship/wikis, no novel text reproduced. Verbatim = chapter-title target phrases only (one per chapter); all other target phrases are topic anchors. Cross-references to Sprawl (Neuromancer/Count Zero/Mona Lisa Overdrive) and Bridge (Virtual Light/Idoru/All Tomorrow's Parties) trilogies. No epub pin. See research-blueant.md for chapter-count/title sourcing and unknowns.",
+  "epub": {
+    "filename": "pattern-recognition.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

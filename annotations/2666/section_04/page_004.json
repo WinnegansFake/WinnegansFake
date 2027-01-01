@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 4,
+  "part": 1,
+  "page_number": 4,
+  "unit_title": "Part 1, Section 4 — London and the taxi driver",
+  "annotations": [
+    {
+      "id": "004.01-b019",
+      "line_number": 1,
+      "target_phrase": "London taxi driver",
+      "annotation_text": "London taxi driver: Pelletier and Espinoza beat a taxi driver who insults them and Norton. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-b020",
+      "line_number": 19,
+      "target_phrase": "violence beneath refinement",
+      "annotation_text": "violence beneath refinement: the assault exposes brutality inside cultivated lives. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-b021",
+      "line_number": 37,
+      "target_phrase": "release after violence",
+      "annotation_text": "release after violence: shame is mixed with something closer to relief, a disturbing Bolaño note. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-b022",
+      "line_number": 55,
+      "target_phrase": "racism and insult",
+      "annotation_text": "racism and insult: the episode refuses to let liberal Europe stand outside the novel's violence. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-b023",
+      "line_number": 73,
+      "target_phrase": "Norton between them",
+      "annotation_text": "Norton between them: Norton is witness to what her lovers are capable of. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-b024",
+      "line_number": 91,
+      "target_phrase": "foreshadowing Santa Teresa",
+      "annotation_text": "foreshadowing Santa Teresa: small, excused violence precedes the border's unexcused kind. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ]
+}

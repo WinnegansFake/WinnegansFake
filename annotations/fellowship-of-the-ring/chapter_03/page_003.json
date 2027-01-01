@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Book I · Chapter 3 — Three is Company",
+  "annotations": [
+    {
+      "id": "003.01-fellowship013",
+      "line_number": 1,
+      "target_phrase": "Three is Company",
+      "annotation_text": "Frodo sells Bag End, sets out with Sam and Pippin under cover of moving house, and the Black Riders enter the Shire. The journey begins as a walking holiday that keeps being interrupted by dread.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-fellowship014",
+      "line_number": 19,
+      "target_phrase": "the cover story",
+      "annotation_text": "Frodo's pretended move to Buckland is a small, necessary deception that fools almost nobody who matters. The Shire's gossip network is both comic relief and an intelligence leak.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-fellowship015",
+      "line_number": 37,
+      "target_phrase": "the first Black Rider",
+      "annotation_text": "A Rider sniffs for them on the road and the hobbits hide under a bank, Frodo's hand straying to the Ring. The temptation to put it on is presented as an urge from outside his will.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-fellowship016",
+      "line_number": 55,
+      "target_phrase": "Gildor and the Elves",
+      "annotation_text": "Wandering Elves under Gildor give food, shelter, and cryptic counsel, and Frodo speaks Elvish to their surprise. The wider world is older, sadder, and kinder than the Shire knew.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-fellowship017",
+      "line_number": 73,
+      "target_phrase": "the Elves departing",
+      "annotation_text": "Gildor's company is bound for the Havens, leaving Middle-earth. Even the first Elves met are in the act of departure; the novel's elegy for a fading age begins on the road.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-fellowship018",
+      "line_number": 91,
+      "target_phrase": "Sam's first sight of Elves",
+      "annotation_text": "Sam, who has always wanted to see Elves, finds the reality beyond his stories. His wonder, and his loyalty tested against it, set up his character: he chooses Frodo over marvels.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

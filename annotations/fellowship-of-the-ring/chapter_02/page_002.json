@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Book I · Chapter 2 — The Shadow of the Past",
+  "annotations": [
+    {
+      "id": "002.01-fellowship007",
+      "line_number": 1,
+      "target_phrase": "The Shadow of the Past",
+      "annotation_text": "Gandalf returns and tells Frodo the Ring's history: Isildur, Sméagol, Bilbo, and the Enemy seeking it again. The chapter is the novel's great exposition, delivered as a fireside history lesson with a test by fire.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-fellowship008",
+      "line_number": 19,
+      "target_phrase": "the Ring in the fire",
+      "annotation_text": "Cast into Frodo's hearth, the Ring reveals its inscription and is unharmed. Knowledge here is not abstract: Frodo must handle the evidence and accept what it makes of his inheritance.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-fellowship009",
+      "line_number": 37,
+      "target_phrase": "Gollum's history",
+      "annotation_text": "Gandalf recounts Sméagol's murder of Déagol and his long ruin under the Ring. Gollum is introduced as history and warning before he is a character, and Frodo's pity is tested against that knowledge.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-fellowship010",
+      "line_number": 55,
+      "target_phrase": "pity for Gollum",
+      "annotation_text": "Frodo wishes Bilbo had killed Gollum; Gandalf answers that pity stayed Bilbo's hand and may yet rule the fate of many. The novel's moral thesis is stated early, plainly, and will be cashed at Mount Doom.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-fellowship011",
+      "line_number": 73,
+      "target_phrase": "the Shire cannot be kept safe by ignorance",
+      "annotation_text": "Frodo offers the Ring to Gandalf, who refuses in alarm, knowing he would use it for good and become terrible. Refusal of the Ring by the wise is a recurring measure of wisdom.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-fellowship012",
+      "line_number": 91,
+      "target_phrase": "Sam caught eavesdropping",
+      "annotation_text": "Sam, trimming the grass under the window, is caught and conscripted as Frodo's companion. The quest's most important appointment is made as a punishment for curiosity, in a garden.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

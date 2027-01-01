@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 46,
+  "page_number": 46,
+  "unit_title": "Chapter 46 — Leto I, BG Archives",
+  "annotations": [
+    {
+      "id": "046.01-heret271",
+      "line_number": 1,
+      "target_phrase": "epigraph: Leto I, BG Archives",
+      "annotation_text": "The chapter opens under Leto I, BG Archives, its burden making our own justice on Arrakis; in the Rakis destroyed movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    },
+    {
+      "id": "046.19-heret272",
+      "line_number": 19,
+      "target_phrase": "Rakis destroyed: single worm preserved",
+      "annotation_text": "Within Rakis destroyed, Taraza dies, Teg rescues Sheeana and one worm, Honored Matres burn Rakis, and Odrade becomes Mother Superior. The pressure point here, under an epigraph on making our own justice on Arrakis, is single worm preserved, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    },
+    {
+      "id": "046.37-heret273",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the Rakis destroyed arc; Herbert keeps the figure legible as person and as instrument of planet-killing as design in the unit headed by Leto I, BG Archives. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    },
+    {
+      "id": "046.55-heret274",
+      "line_number": 55,
+      "target_phrase": "planet-killing as design",
+      "annotation_text": "Planet-killing as design is not background colour in chapter 46 of Heretics: it constrains what Taraza can choose and what the epigraph on making our own justice on Arrakis can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    },
+    {
+      "id": "046.73-heret275",
+      "line_number": 73,
+      "target_phrase": "Taraza and single worm preserved",
+      "annotation_text": "The pairing of Taraza with single worm preserved sharpens the volume's central bargain in this Leto I, BG Archives unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    },
+    {
+      "id": "046.91-heret276",
+      "line_number": 91,
+      "target_phrase": "aftermath in Rakis destroyed",
+      "annotation_text": "By the unit's close the Rakis destroyed movement has shifted the board for Duncan Idaho and Taraza alike; later chapters inherit this making our own justice on Arrakis settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "047.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

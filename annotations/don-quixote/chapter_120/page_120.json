@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 120,
+  "page_number": 120,
+  "unit_title": "Part II · Chapter LXVIII — Of the Bristly Adventure that Befell Don Quixote",
+  "part": 2,
+  "annotations": [
+    {
+      "id": "120.01-dq01",
+      "line_number": 1,
+      "target_phrase": "art sluggish and torpid from pure",
+      "annotation_text": "“art sluggish and torpid from pure” (Part II, Chapter LXVIII) is a small hinge in the larger design. The knight-and-squire dialogue is the engine: Don Quixote supplies the idealising interpretation, Sancho the proverb, the appetite and the bill, and each keeps converting the other a little. The local pressure of amazed, unconcern, temperament keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "knight-and-squire",
+        "inns-roads-and-la-mancha"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.16-dq02",
+      "line_number": 16,
+      "target_phrase": "neither fear nor hope, trouble nor",
+      "annotation_text": "At “neither fear nor hope, trouble nor” in Part II, Chapter LXVIII, the prose tightens around cold, seest, thyself. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.31-dq03",
+      "line_number": 31,
+      "target_phrase": "above six hundred pigs to sell",
+      "annotation_text": "The phrase “above six hundred pigs to sell” in Part II, Chapter LXVIII rewards pausing on. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. Around it, noise, quixotes, perturbation are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.46-dq04",
+      "line_number": 46,
+      "target_phrase": "thou wast born to sleep",
+      "annotation_text": "In Part II, Chapter LXVIII, “thou wast born to sleep” marks a point where night, dawn, panzas carry the argument. The material Spain of ventas, muleteers, goatherds, galley slaves and ducal households keeps pricing the quest in food, lodging, bruises and coin. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "inns-roads-and-la-mancha",
+        "chivalric-romance-parody"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.61-dq05",
+      "line_number": 61,
+      "target_phrase": "Quixote’s heart beat quick and Sancho’s",
+      "annotation_text": "“Quixote’s heart beat quick and Sancho’s” (Part II, Chapter LXVIII) concentrates the passage’s pressure, with seeing, havoc, pigs close at hand. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "120.76-dq06",
+      "line_number": 76,
+      "target_phrase": "rode completely dazed, unable",
+      "annotation_text": "Read in place, “rode completely dazed, unable” in Part II, Chapter LXVIII shows the method at work among wind, corn, being. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

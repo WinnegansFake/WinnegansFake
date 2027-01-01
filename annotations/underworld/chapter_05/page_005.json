@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 5,
+  "part": 1,
+  "page_number": 5,
+  "unit_title": "Part 1, Chapter 4 — Long Tall Sally: work, waste, talk",
+  "annotations": [
+    {
+      "id": "005.01-u025",
+      "line_number": 1,
+      "target_phrase": "waste management talk",
+      "annotation_text": "waste management talk: landfills and contracts are discussed as civilisation's foundation. Waste is the novel's other substance: what America discards defines what it was. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-u026",
+      "line_number": 19,
+      "target_phrase": "garbage barge",
+      "annotation_text": "garbage barge: a barge of New York waste turned away at ports haunts the talk. Waste is the novel's other substance: what America discards defines what it was. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-u027",
+      "line_number": 37,
+      "target_phrase": "consumerism to waste-ism",
+      "annotation_text": "consumerism to waste-ism: consumption's endpoint is a civilisation of disposal. Waste is the novel's other substance: what America discards defines what it was. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-u028",
+      "line_number": 55,
+      "target_phrase": "Nick's control",
+      "annotation_text": "Nick's control: containment and management are Nick's character and job. Waste is the novel's other substance: what America discards defines what it was. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-u029",
+      "line_number": 73,
+      "target_phrase": "Brian and Marian",
+      "annotation_text": "Brian and Marian: the affair continues under the marriage's surface. Fathers vanish, sons improvise, and the family romance runs backward. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-u030",
+      "line_number": 91,
+      "target_phrase": "Arizona present",
+      "annotation_text": "Arizona present: the 1990s present is the novel's starting shore, not its end. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ]
+}

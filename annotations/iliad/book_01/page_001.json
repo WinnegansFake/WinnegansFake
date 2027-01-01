@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 1,
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Book 1 — The quarrel between Agamemnon and Achilles—Achilles withdraws from the war, and sends his mother Thetis to ask Jove to help the Trojans—Scene between Jove and Juno on Olympus.",
+  "annotations": [
+    {
+      "id": "001.01-il001",
+      "line_number": 1,
+      "target_phrase": "Sing, O goddess, the anger of Achilles",
+      "annotation_text": "The first word of the Greek is menin, wrath: not Troy, not Helen, but one man's anger is the poem's subject and engine. Butler's 'anger' is mild for a term elsewhere reserved for gods. Everything that follows — plague, withdrawal, Patroclus, Hector — is this wrath working itself out.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 1 (Tell me, O Muse)",
+        "Aeneid book 1 (I sing of arms and the man)"
+      ]
+    },
+    {
+      "id": "001.03-il002",
+      "line_number": 3,
+      "target_phrase": "free my daughter, and accept a ransom for her",
+      "annotation_text": "Chryses comes with ransom and a suppliant's wreath, and the army assents; only Agamemnon refuses. The poem's first transaction is a rejected ransom, setting the pattern its last book will reverse when Priam's ransom is accepted. Honour, not wealth, is the currency being refused.",
+      "categories": [
+        "supplication-and-ransom",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Priam ransoms Hector)"
+      ]
+    },
+    {
+      "id": "001.06-il003",
+      "line_number": 6,
+      "target_phrase": "the arrows rattled on his back",
+      "annotation_text": "Apollo descends with a face as dark as night and shoots first mules and hounds, then men. Divine anger here is plague, not metaphor: the god is a sniper whose arrows make Agamemnon's insult a public catastrophe, forcing the assembly that starts the quarrel.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Apollo leaves Hector)"
+      ]
+    },
+    {
+      "id": "001.16-il004",
+      "line_number": 16,
+      "target_phrase": "You are steeped in insolence and lust of gain",
+      "annotation_text": "Achilles' charge is precise: Agamemnon takes the largest share while others do the fighting, and now proposes to seize a replacement prize. In a gift economy where the prize is visible honour, taking Briseis is not theft of property but public demotion of the best fighter.",
+      "categories": [
+        "wrath-and-honour",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (the embassy to Achilles)"
+      ]
+    },
+    {
+      "id": "001.23-il005",
+      "line_number": 23,
+      "target_phrase": "dashed his gold-bestudded sceptre on the ground",
+      "annotation_text": "The sceptre, cut from a tree that will never leaf again, is the oath-object of assembly speech. Dashing it down and swearing by it that the Achaeans will one day long for Achilles turns a quarrel into a binding curse: the plot is now sworn into being.",
+      "categories": [
+        "wrath-and-honour",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 2 (the ancestral staff)"
+      ]
+    },
+    {
+      "id": "001.36-il006",
+      "line_number": 36,
+      "target_phrase": "short of life and long of sorrow",
+      "annotation_text": "Thetis rises from the sea to her weeping son and names his condition: short-lived and sorrowful above his peers. Achilles asks her to make Zeus favour the Trojans until his honour is restored, converting a mother's grief into cosmic policy. The Achaeans must bleed to prove his worth.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Achilles' two fates)",
+        "Iliad book 18 (Thetis hears Achilles cry out)"
+      ]
+    }
+  ]
+}

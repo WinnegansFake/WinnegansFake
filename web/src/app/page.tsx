@@ -419,15 +419,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* v4.0.0 — 18 new works */}
+      {/* v5.0.0 — 45 works */}
       <section className="py-16 bg-slate-950 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-2">
-            <h2 className="text-3xl font-serif font-bold text-white">New in v4.0.0: 18 Works, 6,350 Annotations</h2>
+            <h2 className="text-3xl font-serif font-bold text-white">The Library at v5.0.0: 45 Works, 15,733 Annotations</h2>
             <p className="text-slate-400 text-sm max-w-3xl">
-              Dante completed, Gibson&apos;s Bridge trilogy, Homer, Melville, Eliot, Pynchon, Wallace,
-              Nabokov, Danielewski, Herbert, Wolfe&apos;s Book of the New Sun, and Miller — 24 works in all,
-              each indexed by its own units (canto, chapter, book, section, episode, note).
+              Dante completed, Gibson&apos;s Sprawl, Bridge and Blue Ant trilogies, Homer and Virgil,
+              Cervantes, Sterne, Melville, Eliot, Pynchon, Wallace, Nabokov, Danielewski, Herbert&apos;s
+              six Dune novels, Wolfe&apos;s New Sun and Urth, Miller, Bolaño, DeLillo, Gaddis and Tolkien —
+              45 works in all, each indexed by its own units (canto, chapter, book, section, episode, note),
+              searchable across the whole corpus at once.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

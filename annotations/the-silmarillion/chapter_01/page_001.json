@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Ainulindalë — The Music of the Ainur",
+  "annotations": [
+    {
+      "id": "001.01-silmarillion001",
+      "line_number": 1,
+      "target_phrase": "Ainulindalë",
+      "annotation_text": "The opening part is a creation myth told as music: the Ainur sing themes given by Ilúvatar, and the world is the music made visible. Framing cosmology as performance lets discord enter creation without making evil a second creator.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-silmarillion002",
+      "line_number": 19,
+      "target_phrase": "Ilúvatar and the Ainur",
+      "annotation_text": "Ilúvatar, the One, kindles the Ainur from his thought; they are offspring of his mind before they are powers in the world. Tolkien's monotheism is structural: every later 'god' is a creature, however exalted.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-silmarillion003",
+      "line_number": 37,
+      "target_phrase": "Melkor's discord",
+      "annotation_text": "Melkor, mightiest of the Ainur, weaves his own imaginings into the theme and the music wars with itself. Evil here begins as a bid for solo authorship — the desire to make, and own, rather than to join.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-silmarillion004",
+      "line_number": 55,
+      "target_phrase": "the Vision shown",
+      "annotation_text": "Ilúvatar shows the Ainur a vision of the world their music has shaped, then gives it being with a single word. The Children of Ilúvatar appear in the vision unlooked-for: Elves and Men are not the Ainur's invention.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-silmarillion005",
+      "line_number": 73,
+      "target_phrase": "the Flame Imperishable",
+      "annotation_text": "Melkor has searched the void for the Flame Imperishable, the power to give independent life, not knowing it is with Ilúvatar. The limit defines all later making in the legendarium: sub-creation can shape, never originate, souls.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-silmarillion006",
+      "line_number": 91,
+      "target_phrase": "Ainur entering Eä",
+      "annotation_text": "Some Ainur descend into the world and are bound to it until its end, becoming the Valar and Maiar. Their power is therefore real but finite, exercised inside a story whose last theme they have not heard.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ],
+  "book": "Ainulindalë"
+}

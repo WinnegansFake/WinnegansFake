@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Quenta Silmarillion · Chapter 1 — Of the Beginning of Days",
+  "annotations": [
+    {
+      "id": "003.01-silmarillion013",
+      "line_number": 1,
+      "target_phrase": "Of the Beginning of Days",
+      "annotation_text": "The Quenta opens with the Valar shaping Arda and Melkor undoing their work, so the world's geography is a record of contested labour. Every later landscape — lamps, trees, mountains — carries this first argument in it.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-silmarillion014",
+      "line_number": 19,
+      "target_phrase": "the Lamps of the Valar",
+      "annotation_text": "Two great lamps light the world from pillars north and south until Melkor casts them down. The fall of the lamps ends the Spring of Arda and drives the Valar to fortify Valinor, a retreat with long consequences.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-silmarillion015",
+      "line_number": 37,
+      "target_phrase": "Valinor and the Two Trees",
+      "annotation_text": "In Aman the Valar raise Valmar and Yavanna sings the Two Trees, Telperion and Laurelin, into being. Their mingled light becomes the measure of blessedness against which Middle-earth's darkness is judged.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-silmarillion016",
+      "line_number": 55,
+      "target_phrase": "Melkor fortifies the north",
+      "annotation_text": "While the Valar dwell in the west, Melkor builds Utumno and Angband in the north of Middle-earth. The map is moralised early: light hoarded in one continent, shadow gathering in the other.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-silmarillion017",
+      "line_number": 73,
+      "target_phrase": "the awakening foreseen",
+      "annotation_text": "Varda's stars are kindled in preparation for the coming of the Elves, whom the Valar know will awake in Middle-earth. Astronomy here is hospitality: the sky is lit for guests not yet arrived.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-silmarillion018",
+      "line_number": 91,
+      "target_phrase": "the long peace and its cost",
+      "annotation_text": "The Valar's contentment in Valinor leaves Middle-earth unwatched, a pattern the narrative will judge more than once. Withdrawal, even by the good, creates the vacuum the Enemy fills.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

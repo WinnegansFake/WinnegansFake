@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 34,
+  "page_number": 34,
+  "unit_title": "Chapter 34 — Leto II, Voice of Dar-es-Balat",
+  "annotations": [
+    {
+      "id": "034.01-heret199",
+      "line_number": 1,
+      "target_phrase": "epigraph: Leto II, Voice of Dar-es-Balat",
+      "annotation_text": "The chapter opens under Leto II, Voice of Dar-es-Balat, its burden forgetfulness and old lessons; in the flight from Gammu movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.19-heret200",
+      "line_number": 19,
+      "target_phrase": "flight from Gammu: Honored Matre conditioning",
+      "annotation_text": "Within flight from Gammu, Teg, Duncan and Lucilla escape, Murbella is captured and imprinted in reverse, and Taraza moves on Rakis. The pressure point here, under an epigraph on forgetfulness and old lessons, is Honored Matre conditioning, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.37-heret201",
+      "line_number": 37,
+      "target_phrase": "Lucilla",
+      "annotation_text": "Lucilla carries this unit's share of the flight from Gammu arc; Herbert keeps the figure legible as person and as instrument of no-ship escape in the unit headed by Leto II, Voice of Dar-es-Balat. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.55-heret202",
+      "line_number": 55,
+      "target_phrase": "no-ship escape",
+      "annotation_text": "No-ship escape is not background colour in chapter 34 of Heretics: it constrains what Waff can choose and what the epigraph on forgetfulness and old lessons can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.73-heret203",
+      "line_number": 73,
+      "target_phrase": "Waff and Honored Matre conditioning",
+      "annotation_text": "The pairing of Waff with Honored Matre conditioning sharpens the volume's central bargain in this Leto II, Voice of Dar-es-Balat unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.91-heret204",
+      "line_number": 91,
+      "target_phrase": "aftermath in flight from Gammu",
+      "annotation_text": "By the unit's close the flight from Gammu movement has shifted the board for Lucilla and Waff alike; later chapters inherit this forgetfulness and old lessons settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

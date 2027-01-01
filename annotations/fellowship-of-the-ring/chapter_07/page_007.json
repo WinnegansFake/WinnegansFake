@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Book I · Chapter 7 — In the House of Tom Bombadil",
+  "annotations": [
+    {
+      "id": "007.01-fellowship037",
+      "line_number": 1,
+      "target_phrase": "In the House of Tom Bombadil",
+      "annotation_text": "The hobbits rest in Bombadil's house, where Goldberry presides and dreams trouble their sleep. The chapter is a deliberate enigma: Bombadil is master in his country and the Ring has no power over him.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-fellowship038",
+      "line_number": 19,
+      "target_phrase": "Goldberry",
+      "annotation_text": "The River-daughter's presence makes the house a place of water, washing, and renewal after the Forest. Tolkien pairs Bombadil's mastery with Goldberry's grace and explains neither.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-fellowship039",
+      "line_number": 37,
+      "target_phrase": "Bombadil and the Ring",
+      "annotation_text": "Bombadil puts on the Ring and does not vanish, and sees Frodo when Frodo wears it. He is outside the Ring's system because he wants nothing it offers — mastery without possession.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-fellowship040",
+      "line_number": 55,
+      "target_phrase": "why the Ring cannot be left with him",
+      "annotation_text": "The Council will later reject leaving the Ring with Bombadil: he would forget it. Indifference to power is safety for him and uselessness for the quest, a distinction the novel insists on.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-fellowship041",
+      "line_number": 73,
+      "target_phrase": "the hobbits' dreams",
+      "annotation_text": "Frodo dreams of a white tower and the sea; the others dream of the Willow and of hoofbeats. Dreams in Tolkien are information arriving by another road, and Frodo's is the book's first glimpse of the Havens.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-fellowship042",
+      "line_number": 91,
+      "target_phrase": "songs and names",
+      "annotation_text": "Bombadil's talk runs in verse and his names for things are older than the hobbits' maps. Language here is not decoration but a claim about who was here first and what things are for.",
+      "categories": [
+        "language-song"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

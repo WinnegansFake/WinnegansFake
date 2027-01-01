@@ -1,0 +1,222 @@
+{
+  "id": "underworld",
+  "title": "Underworld",
+  "author": "Don DeLillo",
+  "year": 1997,
+  "pagination": {
+    "totalPages": 45,
+    "startPage": 1,
+    "endPage": 45,
+    "citationFormat": "UW {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-45), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright 1997 Don DeLillo (Scribner). Scholarly annotations distributed under CC BY-SA 4.0. No reproduced text; reader-supplied EPUB only; no canonical edition or checksum/hash pin is registered.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 270,
+    "verbatim": 0,
+    "anchors": 270,
+    "units": 45,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "baseball-and-memory",
+    "waste-and-landfill",
+    "cold-war-nuclear",
+    "art-and-commodity",
+    "faith-and-bronx",
+    "media-and-video",
+    "family-and-fathers",
+    "history-and-connection"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Prologue — The Triumph of Death, October 3, 1951"
+    },
+    {
+      "unit": 2,
+      "title": "Part 1, Chapter 1 — Long Tall Sally: Nick seeks Klara (Spring-Summer 1992)"
+    },
+    {
+      "unit": 3,
+      "title": "Part 1, Chapter 2 — Long Tall Sally: desert art and marriage"
+    },
+    {
+      "unit": 4,
+      "title": "Part 1, Chapter 3 — Long Tall Sally: Dodgers game, company box"
+    },
+    {
+      "unit": 5,
+      "title": "Part 1, Chapter 4 — Long Tall Sally: work, waste, talk"
+    },
+    {
+      "unit": 6,
+      "title": "Part 1, Chapter 5 — Long Tall Sally: Condomology"
+    },
+    {
+      "unit": 7,
+      "title": "Part 1, Chapter 6 — Long Tall Sally: Klara's project"
+    },
+    {
+      "unit": 8,
+      "title": "Part 1, Chapter 7 — Long Tall Sally: 1951 flashback, the ball taken"
+    },
+    {
+      "unit": 9,
+      "title": "Manx Martin 1 — October 3, 1951: selling the ball"
+    },
+    {
+      "unit": 10,
+      "title": "Part 2, Chapter 1 — Elegy for Left Hand Alone: Texas Highway Killer video"
+    },
+    {
+      "unit": 11,
+      "title": "Part 2, Chapter 2 — Elegy for Left Hand Alone: replay and dread"
+    },
+    {
+      "unit": 12,
+      "title": "Part 2, Chapter 3 — Elegy for Left Hand Alone: Brian visits Marvin Lundy"
+    },
+    {
+      "unit": 13,
+      "title": "Part 2, Chapter 4 — Elegy for Left Hand Alone: Lundy's history of the ball"
+    },
+    {
+      "unit": 14,
+      "title": "Part 2, Chapter 5 — Elegy for Left Hand Alone: Nick buys the ball"
+    },
+    {
+      "unit": 15,
+      "title": "Part 2, Chapter 6 — Elegy for Left Hand Alone: Matt visits Bronzini"
+    },
+    {
+      "unit": 16,
+      "title": "Part 2, Chapter 7 — Elegy for Left Hand Alone: Bronzini and the neighbourhood"
+    },
+    {
+      "unit": 17,
+      "title": "Part 2, Chapter 8 — Elegy for Left Hand Alone: Sister Edgar"
+    },
+    {
+      "unit": 18,
+      "title": "Part 2, Chapter 9 — Elegy for Left Hand Alone: Marian and Brian"
+    },
+    {
+      "unit": 19,
+      "title": "Part 2, Chapter 10 — Elegy for Left Hand Alone: Richard and the forty miles"
+    },
+    {
+      "unit": 20,
+      "title": "Part 3, Chapter 1 — The Cloud of Unknowing: Nick and Donna, 1978"
+    },
+    {
+      "unit": 21,
+      "title": "Part 3, Chapter 2 — The Cloud of Unknowing: Marvin in San Francisco"
+    },
+    {
+      "unit": 22,
+      "title": "Part 3, Chapter 3 — The Cloud of Unknowing: fight and return"
+    },
+    {
+      "unit": 23,
+      "title": "Manx Martin 2 — October 3, 1951: ball in pocket"
+    },
+    {
+      "unit": 24,
+      "title": "Part 4, Chapter 1 — Cocksucker Blues: Klara in New York, summer 1974"
+    },
+    {
+      "unit": 25,
+      "title": "Part 4, Chapter 2 — Cocksucker Blues: art, film, city"
+    },
+    {
+      "unit": 26,
+      "title": "Part 4, Chapter 3 — Cocksucker Blues: cinema and Matt in New Mexico"
+    },
+    {
+      "unit": 27,
+      "title": "Part 4, Chapter 4 — Cocksucker Blues: Matt and Janet camping"
+    },
+    {
+      "unit": 28,
+      "title": "Part 4, Chapter 5 — Cocksucker Blues: Klara chooses, 1974 closes"
+    },
+    {
+      "unit": 29,
+      "title": "Part 5, Chapter 1 — Better Things: Nick in detention, Lenny Bruce"
+    },
+    {
+      "unit": 30,
+      "title": "Part 5, Chapter 2 — Better Things: Demings, Sputnik, Jell-O"
+    },
+    {
+      "unit": 31,
+      "title": "Part 5, Chapter 3 — Better Things: Father Paulus, 1955"
+    },
+    {
+      "unit": 32,
+      "title": "Part 5, Chapter 4 — Better Things: Hoover and Tolson, 1966"
+    },
+    {
+      "unit": 33,
+      "title": "Part 5, Chapter 5 — Better Things: Lenny Bruce and other fragments"
+    },
+    {
+      "unit": 34,
+      "title": "Part 5, Chapter 6 — Better Things: Marian meets Nick, Vietnam"
+    },
+    {
+      "unit": 35,
+      "title": "Part 5, Chapter 7 — Better Things: 1953 and the fragments close"
+    },
+    {
+      "unit": 36,
+      "title": "Manx Martin 3 — October 3, 1951: the crowd of buyers"
+    },
+    {
+      "unit": 37,
+      "title": "Part 6, Chapter 1 — Arrangement in Gray and Black: Bronzini, 1951"
+    },
+    {
+      "unit": 38,
+      "title": "Part 6, Chapter 2 — Arrangement in Gray and Black: neighbourhood lives"
+    },
+    {
+      "unit": 39,
+      "title": "Part 6, Chapter 3 — Arrangement in Gray and Black: chess lesson"
+    },
+    {
+      "unit": 40,
+      "title": "Part 6, Chapter 4 — Arrangement in Gray and Black: Nick bored"
+    },
+    {
+      "unit": 41,
+      "title": "Part 6, Chapter 5 — Arrangement in Gray and Black: Klara and Nick, 1952"
+    },
+    {
+      "unit": 42,
+      "title": "Part 6, Chapter 6 — Arrangement in Gray and Black: after the affair"
+    },
+    {
+      "unit": 43,
+      "title": "Part 6, Chapter 7 — Arrangement in Gray and Black: Carmela and gossip"
+    },
+    {
+      "unit": 44,
+      "title": "Part 6, Chapter 8 — Arrangement in Gray and Black: Nick shoots George"
+    },
+    {
+      "unit": 45,
+      "title": "Epilogue — Das Kapital: Kazakhstan and the billboard"
+    }
+  ],
+  "notes": "Sequential chapters: Prologue (The Triumph of Death) + Part 1 Long Tall Sally ch1-7 + Manx Martin 1 + Part 2 Elegy for Left Hand Alone ch1-10 + Part 3 The Cloud of Unknowing ch1-3 + Manx Martin 2 + Part 4 Cocksucker Blues ch1-5 + Part 5 Better Things for Better Living Through Chemistry ch1-7 + Manx Martin 3 + Part 6 Arrangement in Gray and Black ch1-8 + Epilogue (Das Kapital) = 1+7+1+10+3+1+5+7+1+8+1 = 45 units (40 numbered chapters + prologue + 3 Manx Martin interludes + epilogue). chapter_NN/page_NNN.json, page_number=global unit 1-45, part=1-6 or prologue/manx-martin-N/epilogue, line_number spread 1/19/37/55/73/91. Chapter counts per part from Course Hero/BookRags chapter summaries. All target_phrase values are original topic anchors; verbatim=0, no pirated text consulted. Glosses are original, from the summaries/scholarship cited per annotation.",
+  "epub": {
+    "filename": "underworld.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Book V · Chapter 10 — The Black Gate Opens",
+  "annotations": [
+    {
+      "id": "010.01-return055",
+      "line_number": 1,
+      "target_phrase": "The Black Gate Opens",
+      "annotation_text": "At the Morannon, Sauron's Mouth parleys, displays Frodo's mithril shirt and sword to break their hope, and the trap closes as vast armies surround the host of the West. The book ends with the battle joined and no word of Frodo.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-return056",
+      "line_number": 19,
+      "target_phrase": "the Mouth of Sauron",
+      "annotation_text": "Sauron's lieutenant, a renegade Númenórean sorcerer, offers terms designed to humiliate and enslave. His courtesy is the Enemy's diplomacy: negotiation as a form of cruelty.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-return057",
+      "line_number": 37,
+      "target_phrase": "the tokens of Frodo",
+      "annotation_text": "The Mouth shows Sam's sword, Frodo's cloak, and the mithril shirt, implying the Ring-bearer is a prisoner. Gandalf takes the tokens and refuses the terms, acting on faith against evidence.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-return058",
+      "line_number": 55,
+      "target_phrase": "the trap sprung",
+      "annotation_text": "The Black Gate opens and armies pour out to encircle the small host on its hills. Sauron has emptied Mordor as Gandalf hoped — which means Frodo's road is clear, if Frodo still lives.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-return059",
+      "line_number": 73,
+      "target_phrase": "Pippin in the battle",
+      "annotation_text": "Pippin, in the Guard of the Citadel, fights beside Beregond and kills a great troll. The smallest soldier's stand mirrors Sam's and Merry's: hobbits keep being where the story needs them.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-return060",
+      "line_number": 91,
+      "target_phrase": "the eagles coming",
+      "annotation_text": "As the battle turns hopeless, Pippin hears voices crying that the eagles are coming, and darkness takes him. Book V ends on the edge of rescue it does not explain, because the explanation is in Mordor.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

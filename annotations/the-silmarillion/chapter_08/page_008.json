@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 8,
+  "page_number": 8,
+  "unit_title": "Quenta Silmarillion · Chapter 6 — Of Fëanor and the Unchaining of Melkor",
+  "annotations": [
+    {
+      "id": "008.01-silmarillion043",
+      "line_number": 1,
+      "target_phrase": "Of Fëanor and the Unchaining of Melkor",
+      "annotation_text": "Melkor's three ages of captivity end; he sues for pardon and is released under watch. The chapter is a study in failed rehabilitation — the Valar's mercy is genuine, and Melkor's repentance is theatre.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.19-silmarillion044",
+      "line_number": 19,
+      "target_phrase": "Melkor released",
+      "annotation_text": "Manwë, who cannot comprehend evil, believes Melkor's submission. Tolkien makes innocence itself a political liability: the chief of the Valar is deceived precisely by his freedom from malice.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.37-silmarillion045",
+      "line_number": 37,
+      "target_phrase": "Fëanor weds Nerdanel",
+      "annotation_text": "Fëanor marries Nerdanel, a sculptor of wisdom who later cannot follow him into exile. Their seven sons inherit his fire in differing measures; the marriage's cooling mirrors the house's hardening.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.55-silmarillion046",
+      "line_number": 55,
+      "target_phrase": "Melkor sows lies",
+      "annotation_text": "Freed, Melkor works among the Noldor, whispering that the Valar hoard Middle-earth and that Fingolfin plots usurpation. The lies succeed because they flatter real grievances about confinement in Aman.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.73-silmarillion047",
+      "line_number": 73,
+      "target_phrase": "the first weapons",
+      "annotation_text": "Stirred by lies, the Noldor begin forging swords and shields in secret. Arms enter the Blessed Realm as an idea before any enemy does — Melkor's best work is done by other hands.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.91-silmarillion048",
+      "line_number": 91,
+      "target_phrase": "Fëanor threatens Fingolfin",
+      "annotation_text": "Fëanor draws his sword on his half-brother and is banished from Tirion to Formenos. The exile is meant as cooling-off; instead it concentrates Fëanor, his sons, his treasury, and his grievance in one fortress.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

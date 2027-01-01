@@ -167,6 +167,27 @@ function syncAnnotations() {
     'sword-of-the-lictor': 38, // chapter = page unit
     'citadel-of-the-autarch': 38, // chapter = page unit
     'canticle-for-leibowitz': 30, // chapter = page unit
+    'iliad': 24, // book = page unit
+    'aeneid': 12, // book = page unit
+    'don-quixote': 126, // chapter = page unit
+    'tristram-shandy': 58, // chapter-group = page unit
+    '2666': 50, // section = page unit
+    'underworld': 45, // chapter = page unit
+    'the-recognitions': 22, // chapter = page unit
+    'ada': 69, // chapter = page unit
+    'pattern-recognition': 43, // chapter = page unit
+    'spook-country': 84, // chapter = page unit
+    'zero-history': 87, // chapter = page unit
+    'dune-messiah': 26, // chapter = page unit
+    'children-of-dune': 64, // chapter = page unit
+    'god-emperor-of-dune': 52, // chapter = page unit
+    'heretics-of-dune': 47, // chapter = page unit
+    'chapterhouse-dune': 48, // chapter = page unit
+    'urth-of-the-new-sun': 51, // chapter = page unit
+    'the-silmarillion': 28, // chapter = page unit
+    'fellowship-of-the-ring': 22, // chapter = page unit
+    'the-two-towers': 21, // chapter = page unit
+    'return-of-the-king': 19, // chapter = page unit
   };
 
   for (const [wId, total] of Object.entries(canonicalTotals)) {
@@ -307,6 +328,27 @@ function syncAnnotations() {
       { id: 'sword-of-the-lictor', title: "The Sword of the Lictor", totalPages: 38 },
       { id: 'citadel-of-the-autarch', title: "The Citadel of the Autarch", totalPages: 38 },
       { id: 'canticle-for-leibowitz', title: "A Canticle for Leibowitz", totalPages: 30 },
+      { id: 'iliad', title: "The Iliad", totalPages: 24 },
+      { id: 'aeneid', title: "The Aeneid", totalPages: 12 },
+      { id: 'don-quixote', title: "Don Quixote", totalPages: 126 },
+      { id: 'tristram-shandy', title: "The Life and Opinions of Tristram Shandy, Gentleman", totalPages: 58 },
+      { id: '2666', title: "2666", totalPages: 50 },
+      { id: 'underworld', title: "Underworld", totalPages: 45 },
+      { id: 'the-recognitions', title: "The Recognitions", totalPages: 22 },
+      { id: 'ada', title: "Ada, or Ardor: A Family Chronicle", totalPages: 69 },
+      { id: 'pattern-recognition', title: "Pattern Recognition", totalPages: 43 },
+      { id: 'spook-country', title: "Spook Country", totalPages: 84 },
+      { id: 'zero-history', title: "Zero History", totalPages: 87 },
+      { id: 'dune-messiah', title: "Dune Messiah", totalPages: 26 },
+      { id: 'children-of-dune', title: "Children of Dune", totalPages: 64 },
+      { id: 'god-emperor-of-dune', title: "God Emperor of Dune", totalPages: 52 },
+      { id: 'heretics-of-dune', title: "Heretics of Dune", totalPages: 47 },
+      { id: 'chapterhouse-dune', title: "Chapterhouse: Dune", totalPages: 48 },
+      { id: 'urth-of-the-new-sun', title: "The Urth of the New Sun", totalPages: 51 },
+      { id: 'the-silmarillion', title: "The Silmarillion", totalPages: 28 },
+      { id: 'fellowship-of-the-ring', title: "The Fellowship of the Ring", totalPages: 22 },
+      { id: 'the-two-towers', title: "The Two Towers", totalPages: 21 },
+      { id: 'return-of-the-king', title: "The Return of the King", totalPages: 19 },
     ];
   }
 

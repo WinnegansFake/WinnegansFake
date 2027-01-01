@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 6,
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Book 6 — Glaucus and Diomed—The story of Bellerophon—Hector and Andromache.",
+  "annotations": [
+    {
+      "id": "006.13-il031",
+      "line_number": 13,
+      "target_phrase": "Men come and go as leaves year by year",
+      "annotation_text": "Glaucus answers Diomed's challenge with the poem's most famous simile: generations of men are leaves, shed and renewed. It is spoken not in despair but as etiquette — lineage is recited precisely because individuals fall, and names are how the falling is resisted.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 3 (the falling leaves)"
+      ]
+    },
+    {
+      "id": "006.17-il032",
+      "line_number": 17,
+      "target_phrase": "he exchanged golden armour for bronze",
+      "annotation_text": "Discovering their grandfathers were guest-friends, Glaucus and Diomed swap armour instead of fighting — gold worth a hundred oxen for bronze worth nine. Zeus, Butler says, made Glaucus take leave of his wits. The joke preserves a serious law: xenia outranks battle, even mid-war.",
+      "categories": [
+        "kleos-and-mortality",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 8 (the gifts of the Phaeacians)"
+      ]
+    },
+    {
+      "id": "006.20-il033",
+      "line_number": 20,
+      "target_phrase": "bring no wine, lest you unman me",
+      "annotation_text": "Hector refuses his mother's wine and will not pray with bloodied hands; he sends the matrons to Athena instead. Piety and discipline are the same gesture in him, which is why Troy's defence and Troy's doom both run through his sense of what is owed.",
+      "categories": [
+        "wrath-and-honour",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hecuba pleads with Hector)"
+      ]
+    },
+    {
+      "id": "006.23-il034",
+      "line_number": 23,
+      "target_phrase": "he had built for him by the foremost builders",
+      "annotation_text": "Paris is found in the house he built near Priam and Hector, polishing his armour while the city fights. Hector's rebuke and Helen's self-contempt frame the poem's anti-hero: beauty and craft lavished on the man whose desire made the war necessary.",
+      "categories": [
+        "women-and-the-prize",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Paris in Helen's chamber)"
+      ]
+    },
+    {
+      "id": "006.31-il035",
+      "line_number": 31,
+      "target_phrase": "scared at the sight of his father’s armour",
+      "annotation_text": "Astyanax shrinks from Hector's nodding plume, and both parents laugh; Hector removes the helmet, kisses the child and prays he will surpass his father. The war's most tender scene is also its cruelest foreshadowing: the boy will be thrown from Troy's walls.",
+      "categories": [
+        "kleos-and-mortality",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 2 (Aeneas carries Anchises)"
+      ]
+    },
+    {
+      "id": "006.33-il036",
+      "line_number": 33,
+      "target_phrase": "mourned Hector in his own house",
+      "annotation_text": "Andromache returns home and sets her maidens lamenting Hector while he still lives, 'for they made sure he would never come back.' The household mourns in advance: everyone in Troy already knows the ending, and fights and grieves inside that knowledge.",
+      "categories": [
+        "kleos-and-mortality",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (the laments for Hector)"
+      ]
+    }
+  ]
+}

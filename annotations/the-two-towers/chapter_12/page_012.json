@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Book IV · Chapter 1 — The Taming of Sméagol",
+  "annotations": [
+    {
+      "id": "012.01-towers067",
+      "line_number": 1,
+      "target_phrase": "The Taming of Sméagol",
+      "annotation_text": "Frodo and Sam, lost in the Emyn Muil, capture Gollum and bind him by an oath on the Ring to guide them. The chapter begins the book's most intimate triangle: bearer, servant, and the creature the Ring made.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.19-towers068",
+      "line_number": 19,
+      "target_phrase": "the Emyn Muil",
+      "annotation_text": "A maze of rocky hills where the hobbits wander in circles, their Elven rope their only tool. The landscape east of the river is already Mordor's antechamber: barren, confusing, watched.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.37-towers069",
+      "line_number": 37,
+      "target_phrase": "Gollum caught",
+      "annotation_text": "Sam fights Gollum on a cliff edge and Frodo, with Sting at his throat, spares him. Pity is now policy: Frodo will use Gollum, and the using and the pitying are inseparable.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.55-towers070",
+      "line_number": 55,
+      "target_phrase": "the oath on the Precious",
+      "annotation_text": "Gollum swears by the Ring itself to serve its master, and Frodo accepts the oath knowing its danger. Binding a creature by the thing that ruined him is a desperate instrument, and it holds — almost.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.73-towers071",
+      "line_number": 73,
+      "target_phrase": "Sméagol and Gollum",
+      "annotation_text": "Frodo begins calling him Sméagol, and something in the creature answers to the name. The split personality Tolkien dramatises is a soul arguing with its own ruin.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.91-towers072",
+      "line_number": 91,
+      "target_phrase": "Sam's distrust",
+      "annotation_text": "Sam watches Gollum with open suspicion and is, in the short term, right. The chapter refuses to make pity and prudence the same virtue; the quest needs both men.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

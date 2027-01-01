@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 13,
+  "part": 2,
+  "page_number": 13,
+  "unit_title": "Part 2, Section 4 — Fear for Rosa",
+  "annotations": [
+    {
+      "id": "013.01-b073",
+      "line_number": 1,
+      "target_phrase": "fear for Rosa",
+      "annotation_text": "fear for Rosa: above everything he fears Rosa will become a victim. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.19-b074",
+      "line_number": 19,
+      "target_phrase": "Rosa's nights",
+      "annotation_text": "Rosa's nights: her social life reads to him as exposure. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.37-b075",
+      "line_number": 37,
+      "target_phrase": "university routine",
+      "annotation_text": "university routine: teaching continues while his inner life comes apart. Exile here is mental as well as geographic, a mind losing the partitions that keep dread at bay. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "exile-and-madness"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.55-b076",
+      "line_number": 55,
+      "target_phrase": "public danger ignored",
+      "annotation_text": "public danger ignored: the murders are public knowledge and public indifference at once. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.73-b077",
+      "line_number": 73,
+      "target_phrase": "no rescue in part two",
+      "annotation_text": "no rescue in part two: the part ends in dread, leaving Rosa's escape to Fate. The five-part form, each part a different genre, refuses a centre that would explain the rest. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.91-b078",
+      "line_number": 91,
+      "target_phrase": "Amalfitano refocused",
+      "annotation_text": "Amalfitano refocused: a bit player in Part 1 becomes a centre, then recedes again. The five-part form, each part a different genre, refuses a centre that would explain the rest. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ]
+}

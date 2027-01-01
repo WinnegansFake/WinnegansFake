@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 1,
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Book 1 — The Coming of Aeneas to Carthage",
+  "annotations": [
+    {
+      "id": "001.01-ae001",
+      "line_number": 1,
+      "target_phrase": "I sing of arms and the man",
+      "annotation_text": "Arma virumque: arms and the man, Iliad and Odyssey in two words. Mackail's prose keeps the programme plain — an exile of fate driven to Italy to found the city that will rule the world. The poem announces its ending first; suspense lies in the cost.",
+      "categories": [
+        "fate-and-prophecy",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 1 (Tell me, O Muse)",
+        "Iliad book 1 (Sing, O goddess)"
+      ]
+    },
+    {
+      "id": "001.02-ae002",
+      "line_number": 2,
+      "target_phrase": "Is anger so fierce in celestial spirits?",
+      "annotation_text": "The Muse is asked why Juno hounds a man excellent in goodness through so many toils. Unlike Homer's wrath, which burns out, Juno's is institutional and historical: Carthage must fall to Rome, and the goddess knows it. Personal spite carries world history.",
+      "categories": [
+        "gods-and-juno",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the anger of Achilles)"
+      ]
+    },
+    {
+      "id": "001.03-ae003",
+      "line_number": 3,
+      "target_phrase": "Such work was it to found the Roman people",
+      "annotation_text": "After the catalogue of Juno's grievances — Paris' judgement, Ganymede, her beloved Argos — the narrator sums up: such work was it to found the Roman people. Empire's origin is priced in suffering before a single Roman exists. The line is the poem's thesis and its unease.",
+      "categories": [
+        "empire-and-rome",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (the pageant of Romans)"
+      ]
+    },
+    {
+      "id": "001.17-ae004",
+      "line_number": 17,
+      "target_phrase": "he feigns hope on his face",
+      "annotation_text": "Shipwrecked, Aeneas tells his men they have survived worse and will remember even this, while sick with distress he feigns hope and buries his anguish. Leadership as performed confidence: pietas begins as acting for others what one does not feel oneself.",
+      "categories": [
+        "pietas-and-duty",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 5 (Ulysses on the raft)"
+      ]
+    },
+    {
+      "id": "001.20-ae005",
+      "line_number": 20,
+      "target_phrase": "thy people's destiny abides unshaken",
+      "annotation_text": "Venus pleads and Jupiter unrolls the future: Aeneas, Ascanius, Alba, Romulus, Caesar, empire without end in space or time. The prophecy consoles by abolishing contingency. Everything Juno does will delay, never defeat, a destiny already written in the poem's present.",
+      "categories": [
+        "fate-and-prophecy",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (Anchises shows the future Romans)"
+      ]
+    },
+    {
+      "id": "001.33-ae006",
+      "line_number": 33,
+      "target_phrase": "fills his soul with the painted show",
+      "annotation_text": "In Juno's temple at Carthage Aeneas finds murals of the Trojan war — Priam, Achilles, Hector's body — and weeps: here too tears are for things, and mortal sorrows touch the heart. His suffering is already art in a foreign city. Fame precedes him; so does grief.",
+      "categories": [
+        "homers-shadow",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Helen weaving the war)"
+      ]
+    }
+  ]
+}

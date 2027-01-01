@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 20,
+  "chapter": 20,
+  "page_number": 20,
+  "unit_title": "Book 20 — The gods hold a council and determine to watch the fight, from the hill Callicolone, and the barrow of Hercules—A fight between Achilles and AEneas is interrupted by Neptune, who saves AEneas—Achilles kills many Trojans.",
+  "annotations": [
+    {
+      "id": "020.01-il115",
+      "line_number": 1,
+      "target_phrase": "hungering for battle",
+      "annotation_text": "The narrator addresses Achilles directly as the Achaeans arm round him, hungering for battle, while Zeus lifts the ban and the gods take sides. Book 20 opens the final movement: heaven itself now spectates and participates in what the wrath has become.",
+      "categories": [
+        "wrath-and-honour",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Achilles pursues Hector)"
+      ]
+    },
+    {
+      "id": "020.05-il116",
+      "line_number": 5,
+      "target_phrase": "the gods took their several sides",
+      "annotation_text": "Hera, Athena, Poseidon and Hermes for the Achaeans; Apollo, Artemis, Leto, Xanthus and Aphrodite for Troy; Zeus watches, amused. The divine war is a family quarrel mapped onto a human one, and its comedy will shortly curdle into the river fight.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (the gods fight among themselves)"
+      ]
+    },
+    {
+      "id": "020.19-il117",
+      "line_number": 19,
+      "target_phrase": "Such do I declare my blood and lineage",
+      "annotation_text": "Aeneas recites his descent from Dardanus through Anchises before fighting Achilles, adding that Zeus gives valour as he wills. Genealogy is armour of words. Poseidon will rescue him because his line must survive to rule the Trojans — Rome is already latent.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (Aeneas son of Venus)"
+      ]
+    },
+    {
+      "id": "020.25-il118",
+      "line_number": 25,
+      "target_phrase": "removed the darkness from before the eyes of Achilles",
+      "annotation_text": "Poseidon whisks Aeneas from Achilles' spear and sets him down with a warning to avoid Achilles until he is dead. A Trojan god-partisan saves the future of Rome from the Greek hero: the poem's sympathies are wider than its war.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (Anchises shows the future Romans)"
+      ]
+    },
+    {
+      "id": "020.29-il119",
+      "line_number": 29,
+      "target_phrase": "he was afraid when he heard what the",
+      "annotation_text": "Apollo warns Hector not to fight Achilles alone, and Hector draws back into the crowd. It is not cowardice but instruction; still, the poem records the fear. Hector's courage in book 22 will be real precisely because he has felt this.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector waits for Achilles)"
+      ]
+    },
+    {
+      "id": "020.36-il120",
+      "line_number": 36,
+      "target_phrase": "As a fire raging in some mountain glen",
+      "annotation_text": "Achilles rampages like fire through a dry mountain glen, wind driving flame through the forest, earth blackening. The simile makes him elemental, no longer quite a man among men. What the wrath has turned him into, only a river and gods can check.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (Achilles and the river)"
+      ]
+    }
+  ]
+}

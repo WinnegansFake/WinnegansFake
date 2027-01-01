@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 26,
+  "page_number": 26,
+  "unit_title": "Epilogue: The Ghola's Hymn",
+  "annotations": [
+    {
+      "id": "026.01-dmess151",
+      "line_number": 1,
+      "target_phrase": "epigraph: Epilogue: The Ghola's Hymn",
+      "annotation_text": "The chapter opens under Epilogue: The Ghola's Hymn, its burden the fool saint wandering; in the twins and desert exile movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "026.19-dmess152",
+      "line_number": 19,
+      "target_phrase": "twins and desert exile: ghola memory restored",
+      "annotation_text": "Within twins and desert exile, Chani bears unforeseen twins and dies, Hayt's compulsion breaks into Duncan, Scytale is killed, and Paul walks into the desert. The pressure point here, under an epigraph on the fool saint wandering, is ghola memory restored, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "026.37-dmess153",
+      "line_number": 37,
+      "target_phrase": "Leto II",
+      "annotation_text": "Leto II carries this unit's share of the twins and desert exile arc; Herbert keeps the figure legible as person and as instrument of succession and regency in the unit headed by Epilogue: The Ghola's Hymn. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "026.55-dmess154",
+      "line_number": 55,
+      "target_phrase": "succession and regency",
+      "annotation_text": "Succession and regency is not background colour in chapter 26 of Messiah: it constrains what Duncan Idaho can choose and what the epigraph on the fool saint wandering can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "026.73-dmess155",
+      "line_number": 73,
+      "target_phrase": "Duncan Idaho and ghola memory restored",
+      "annotation_text": "The pairing of Duncan Idaho with ghola memory restored sharpens the volume's central bargain in this Epilogue: The Ghola's Hymn unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    },
+    {
+      "id": "026.91-dmess156",
+      "line_number": 91,
+      "target_phrase": "aftermath in twins and desert exile",
+      "annotation_text": "By the unit's close the twins and desert exile movement has shifted the board for Leto II and Duncan Idaho alike; later chapters inherit this the fool saint wandering settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "026.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

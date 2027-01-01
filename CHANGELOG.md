@@ -7,6 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [5.0.0] - 2026-12-28
+
+### Added
+- **21 new works (5,988 annotations; 45 works / 15,733 annotations total)**, each with analytical registers (8 per work; *Don Quixote* 7), a tabbed schemas dossier (threads / registers / units / indexing & EPUB) with hero art at `images/<id>-hero.jpg`, library/home cards, search/coverage wiring, sitemap entry, and unit.line indexing:
+  - Classical epics: *The Iliad* (24 books, 144; Butler prose) and *The Aeneid* (12 books, 72; Mackail prose), joining the *Odyssey*.
+  - Public-domain novels: *Don Quixote* (126 sequential chapters across both parts, 756; Ormsby) and *Tristram Shandy* (58 chapter-group units across nine volumes, 348).
+  - Maximalist moderns: Bolaño's *2666* (50 sections, 300), DeLillo's *Underworld* (45 units, 270), Gaddis's *The Recognitions* (22 part-chapter units, 132), Nabokov's *Ada* (69 part-chapter units, 414).
+  - Gibson's Blue Ant trilogy completed: *Pattern Recognition* (43 chapters, 258), *Spook Country* (84, 504), *Zero History* (87, 522), titled-chapter mapping.
+  - Herbert's *Dune* completed to six: *Dune Messiah* (26, 156), *Children of Dune* (64, 384), *God Emperor of Dune* (52, 312), *Heretics of Dune* (47, 282), *Chapterhouse: Dune* (48, 288), epigraph-sequential mapping.
+  - Wolfe's coda *The Urth of the New Sun* (51 chapters, 306) and Tolkien: *The Silmarillion* (28, 168), *The Fellowship of the Ring* (22, 132), *The Two Towers* (21, 126), *The Return of the King* (19, 114), titled-chapter mapping.
+- **Cross-work search**: search page and modal search all 45 works by default ("All Works" tab first), keeping per-work tabs/filters; rendered results capped at 200 with a narrowing hint.
+- **Series navigation**: eight series defined in `@winnegans/core` (Sprawl, Bridge, Blue Ant, Divine Comedy, Book of the New Sun + Urth, Dune Chronicles, Lord of the Rings + Silmarillion, Classical Epics) with library grouping in reading order and prev/next-volume controls in both readers.
+- **Footer dossier links** for all 45 works (Finnegans Wake links to `/sigla`, its constellation dossier).
+- **Unified bookmarks/progress**: one `wf_library_state_v2` record holds bookmarks and per-work read progress for every work, with backward-compatible migration from the v4 bookmark cookie, `wf_bookmarks_backup`, and `wf_read_pages_<work>` keys (legacy bookmarks without a workId are Finnegans Wake; legacy keys are still written for downgrade compatibility).
+- **EPUB mappers** for every new work in `@winnegans/epub-reader` (shared by web and React readers): titled-chapter (Blue Ant, Urth, Tolkien), epigraph-sequential Dune sequels, sequential units (2666 sections with part resets, Underworld, Recognitions, Ada), and Gutenberg heading splits (Iliad/Aeneid books, Don Quixote chapters counted sequentially across the Part II numbering restart, Tristram Shandy volume/chapter groups incl. Slawkenbergius's Tale). Synthetic fixture tests in `tests/round2.test.ts`.
+- **Public-domain checksum pins** (SHA-256) for the canonical Project Gutenberg EPUBs of *The Iliad* (#2199), *The Aeneid* (#22456), *Don Quixote* (#996), and *Tristram Shandy* (#39270). In-copyright works carry no canonical EPUB and no checksum pin: the reader supplies their own file and any edition loads without a hash refusal.
+
+### Fixed
+- *Ada* / *The Recognitions*: stripped non-schema `anchor_type` from 546 annotations and normalized 455 annotation ids to page.line form.
+- *Pale Fire* notes 107-109: canto metadata corrected to Canto Three (poem lines 501-872; Canto Four is 873-999) in corpus, registry, metadata, and dossier.
+- *Infinite Jest*: missing `section` field added to sections 97-192; register slug `entertainment-and-the-samzidat` renamed to `entertainment-and-the-samizdat` across annotations, registry, metadata, and dossier.
+- Public annotation copies, per-work and monolithic search indexes (15,733 entries), coverage matrix, and `works.json` regenerated for all 45 works.
+
+### Changed
+- Version 5.0.0 in lockstep across root, web, and all packages (8 package.json files).
+- Validator/schema bounds extended per work (Iliad/Aeneid line <= 1000, <= 200 elsewhere); division types extended with `chapter-group`.
+
+---
+
 ## [4.0.0] - 2026-12-28
 
 ### Added

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 17,
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Book 17 — The fight around the body of Patroclus.",
+  "annotations": [
+    {
+      "id": "017.01-il097",
+      "line_number": 1,
+      "target_phrase": "As a cow",
+      "annotation_text": "Menelaus bestrides Patroclus' body as a cow stands over her first calf, lowing. The maternal simile for a warrior guarding a corpse states the book's ethic: the dead are to be mothered, kept from dogs and stripping, whatever it costs the living.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (the body recovered)"
+      ]
+    },
+    {
+      "id": "017.13-il098",
+      "line_number": 13,
+      "target_phrase": "Hector fitted the armour to his body",
+      "annotation_text": "Hector puts on Achilles' armour, stripped from Patroclus, and Zeus shakes his head: the man is dressing in his death, but grants him strength for now. Armour in this poem is identity on loan; wearing the best man's gear summons the best man.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector in Achilles' armour)"
+      ]
+    },
+    {
+      "id": "017.17-il099",
+      "line_number": 17,
+      "target_phrase": "As a great wave that comes thundering",
+      "annotation_text": "The Trojans charge like a wave thundering into a river mouth, cliffs echoing, and the Achaeans give ground from the body. Book 17 is a tide-table of possession: the corpse changes hands with each surge, and honour is measured in yards of dust.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (the fight at the ships)"
+      ]
+    },
+    {
+      "id": "017.26-il100",
+      "line_number": 26,
+      "target_phrase": "Hot tears fell from their eyes",
+      "annotation_text": "Achilles' immortal horses stand stock-still like a tomb pillar, weeping for Patroclus, and Zeus pities them: why give ageless horses to a mortal, to share mankind's sorrows, of all creatures the most pitiable? The poem's bleakest sentence is spoken over horses.",
+      "categories": [
+        "kleos-and-mortality",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the chariot race)"
+      ]
+    },
+    {
+      "id": "017.43-il101",
+      "line_number": 43,
+      "target_phrase": "Father Jove heard him and had compassion upon his tears",
+      "annotation_text": "Ajax prays not for victory but for light: kill us in daylight, if you must. Zeus scatters the mist he had spread over the battle. It is the poem's most modest prayer and one of its most answered — clarity, not rescue, is what heroes ask.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Apollo hears Chryses)"
+      ]
+    },
+    {
+      "id": "017.46-il102",
+      "line_number": 46,
+      "target_phrase": "he was speechless; his eyes filled with tears",
+      "annotation_text": "Menelaus sends Antilochus running to Achilles with the news, and the young man is struck speechless, weeping, before he goes. The message is the book's true action: everything fought over the body is prologue to one man hearing that his friend is dead.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Antilochus brings the news)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Chapter 5 — Irulan, Words of Muad'dib",
+  "annotations": [
+    {
+      "id": "006.01-dmess031",
+      "line_number": 1,
+      "target_phrase": "epigraph: Irulan, Words of Muad'dib",
+      "annotation_text": "The chapter opens under Irulan, Words of Muad'dib, its burden empires and emptiness of purpose; in the conspiracy assembled movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-dmess032",
+      "line_number": 19,
+      "target_phrase": "conspiracy assembled: contraceptive treachery",
+      "annotation_text": "Within conspiracy assembled, the Wallach IX conspirators weaponise a Duncan ghola while Paul rules an empire his jihad made ungovernable. The pressure point here, under an epigraph on empires and emptiness of purpose, is contraceptive treachery, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-dmess033",
+      "line_number": 37,
+      "target_phrase": "Edric",
+      "annotation_text": "Edric carries this unit's share of the conspiracy assembled arc; Herbert keeps the figure legible as person and as instrument of jihad's dead in the unit headed by Irulan, Words of Muad'dib. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "prescience-and-jihad"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-dmess034",
+      "line_number": 55,
+      "target_phrase": "jihad's dead",
+      "annotation_text": "Jihad's dead is not background colour in chapter 6 of Messiah: it constrains what Alia can choose and what the epigraph on empires and emptiness of purpose can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-dmess035",
+      "line_number": 73,
+      "target_phrase": "Alia and contraceptive treachery",
+      "annotation_text": "The pairing of Alia with contraceptive treachery sharpens the volume's central bargain in this Irulan, Words of Muad'dib unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-dmess036",
+      "line_number": 91,
+      "target_phrase": "aftermath in conspiracy assembled",
+      "annotation_text": "By the unit's close the conspiracy assembled movement has shifted the board for Edric and Alia alike; later chapters inherit this empires and emptiness of purpose settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

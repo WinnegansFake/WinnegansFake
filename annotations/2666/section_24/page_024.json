@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 24,
+  "part": 4,
+  "page_number": 24,
+  "unit_title": "Part 4, Section 4 — 1994: the new dump and unidentified remains",
+  "annotations": [
+    {
+      "id": "024.01-b139",
+      "line_number": 1,
+      "target_phrase": "new city dump",
+      "annotation_text": "new city dump: an immense dump receiving a hundred trucks a day swallows evidence. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.19-b140",
+      "line_number": 19,
+      "target_phrase": "skeleton in a hole",
+      "annotation_text": "skeleton in a hole: remains ruled murder with no name, date or perpetrator. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.37-b141",
+      "line_number": 37,
+      "target_phrase": "Lucy Anne Sander",
+      "annotation_text": "Lucy Anne Sander: an American visitor from Huntsville is killed in Santa Teresa. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.55-b142",
+      "line_number": 55,
+      "target_phrase": "Felicidad Jimenez Jimenez",
+      "annotation_text": "Felicidad Jimenez Jimenez: found murdered at home, she leaves a son in the record. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.73-b143",
+      "line_number": 73,
+      "target_phrase": "Estrella Ruiz Sandoval",
+      "annotation_text": "Estrella Ruiz Sandoval: she dreamed of computer work; the detail indicts the file's brevity. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.91-b144",
+      "line_number": 91,
+      "target_phrase": "computer store lead",
+      "annotation_text": "computer store lead: investigation leads Epifanio to a tall blond man's computer store. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    }
+  ]
+}

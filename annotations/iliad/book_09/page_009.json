@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 9,
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Book 9 — The Embassy to Achilles.",
+  "annotations": [
+    {
+      "id": "009.01-il049",
+      "line_number": 1,
+      "target_phrase": "Panic, comrade of blood-stained Rout",
+      "annotation_text": "The Achaeans are held by Panic as by a companion, princes despairing while Trojan watch-fires ring the plain. Agamemnon weeps and proposes sailing home. Book 9 opens at the exact depth of humiliation Achilles' oath required: now they long for him.",
+      "categories": [
+        "wrath-and-honour",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (the Trojans reach the ships)"
+      ]
+    },
+    {
+      "id": "009.09-il050",
+      "line_number": 9,
+      "target_phrase": "I was wrong. I own it",
+      "annotation_text": "Agamemnon admits his folly to the council — then sends gifts rather than going himself, and adds that Achilles must yield to him as the greater king. The apology is real and structurally incapable of reaching its object: everything is delegated, priced and conditioned.",
+      "categories": [
+        "wrath-and-honour",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 19 (Agamemnon blames Ate)"
+      ]
+    },
+    {
+      "id": "009.10-il051",
+      "line_number": 10,
+      "target_phrase": "All these things will I give him",
+      "annotation_text": "Tripods, gold, cauldrons, horses, seven women and Briseis untouched, plus cities and a daughter in marriage: the catalogue of compensation is meant to overwhelm refusal. Achilles will answer that gifts do not buy back a life, exposing the limit of the whole economy.",
+      "categories": [
+        "supplication-and-ransom",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Priam's ransom)"
+      ]
+    },
+    {
+      "id": "009.21-il052",
+      "line_number": 21,
+      "target_phrase": "there are two ways in which I may meet my end",
+      "annotation_text": "Achilles tells the embassy his mother gave him two fates: long life without glory at home, or short life with imperishable fame at Troy. He now chooses to sail. The choice the whole heroic code depends on is, for one night, genuinely refused.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (Achilles among the dead)"
+      ]
+    },
+    {
+      "id": "009.24-il053",
+      "line_number": 24,
+      "target_phrase": "I have an old story in my mind",
+      "annotation_text": "Phoenix tells of Meleager, who withdrew in anger, refused gifts, and returned too late to save his city or earn thanks. The exemplum is the embassy's mirror held up to Achilles — and he hears it, houses Phoenix, and still will not fight. Stories persuade everyone except their subject.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 8 (Demodocus sings of Troy)"
+      ]
+    },
+    {
+      "id": "009.29-il054",
+      "line_number": 29,
+      "target_phrase": "you have spoken much to my liking",
+      "annotation_text": "Ajax's blunt appeal — one death, a comrade's honour, no endless wrath — moves Achilles furthest: he will fight when Hector reaches his own ships. The concession is the hinge of the poem. The wrath now has a tripwire, and Patroclus stands on it.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Patroclus begs to fight)"
+      ]
+    }
+  ]
+}

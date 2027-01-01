@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Quenta Silmarillion · Chapter 3 — Of the Coming of the Elves and the Captivity of Melkor",
+  "annotations": [
+    {
+      "id": "005.01-silmarillion025",
+      "line_number": 1,
+      "target_phrase": "Of the Coming of the Elves and the Captivity of Melkor",
+      "annotation_text": "The Elves awake at Cuiviénen under stars, and the Valar learn of them almost too late, after Melkor's riders have already terrified them. First contact is thus shadowed: the Elves' earliest name for danger shapes their later choices.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-silmarillion026",
+      "line_number": 19,
+      "target_phrase": "Cuiviénen",
+      "annotation_text": "The bay of Cuiviénen, Water of Awakening, is the Elves' first home and is lost to later ages. Tolkien's peoples are defined by remembered origins they cannot return to.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-silmarillion027",
+      "line_number": 37,
+      "target_phrase": "Oromë finds the Elves",
+      "annotation_text": "Oromë the hunter discovers the Elves and rides back to Valinor with the news. The Valar must then decide whether to summon the Elves west — a decision the text itself will question.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-silmarillion028",
+      "line_number": 55,
+      "target_phrase": "the war for the Elves' sake",
+      "annotation_text": "The Valar make war on Utumno and chain Melkor, breaking much of the north in the process. Liberation and devastation arrive together; Middle-earth bears the scars of its rescue.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-silmarillion029",
+      "line_number": 73,
+      "target_phrase": "the summons to Valinor",
+      "annotation_text": "The Elves are invited to dwell in Aman under the Trees' light. Christopher Tolkien's edition and later commentary both note Tolkien's own doubts about this summons: it divides the Elves and arguably unbalances their nature.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-silmarillion030",
+      "line_number": 91,
+      "target_phrase": "the sundering begins",
+      "annotation_text": "Those who refuse or fall behind on the great journey become the Avari and the sundered kindreds. Elvish history is from the start a story of partings, and the names for each group encode where they stopped.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

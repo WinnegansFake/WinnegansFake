@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-recognitions",
+  "part": 1,
+  "chapter": 2,
+  "page_number": 2,
+  "title": "Paris — the apprentice painter",
+  "annotations": [
+    {
+      "id": "002.01-rc01",
+      "line_number": 1,
+      "target_phrase": "Parisian apprenticeship",
+      "annotation_text": "Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. Old-master craft is both discipline and temptation: mastery learned by copying.",
+      "categories": [
+        "art-and-old-masters",
+        "alchemy-and-allusion"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.02-rc02",
+      "line_number": 2,
+      "target_phrase": "chapter turn",
+      "annotation_text": "For orientation: Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. Recognition fails or arrives too late, in keeping with the Clementine romance behind the title.",
+      "categories": [
+        "counterfeit-money",
+        "identity-and-recognition"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.03-rc03",
+      "line_number": 3,
+      "target_phrase": "village and parties",
+      "annotation_text": "The governing motif is Parisian apprenticeship. Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. Party talk is Gaddis's chorus, unattributed voices performing originality for each other.",
+      "categories": [
+        "village-and-parties",
+        "music-and-stanley"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.04-rc04",
+      "line_number": 4,
+      "target_phrase": "forgery and authenticity",
+      "annotation_text": "Read against the whole novel, this unit turns on Parisian apprenticeship. Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. The chapter asks what makes a made thing genuine when skill, signature and belief can all be borrowed.",
+      "categories": [
+        "alchemy-and-allusion",
+        "forgery-and-authenticity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.05-rc05",
+      "line_number": 5,
+      "target_phrase": "motif in context",
+      "annotation_text": "Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. That is why Parisian apprenticeship matters beyond the scene: recognition fails or arrives too late, in keeping with the Clementine romance behind the title.",
+      "categories": [
+        "identity-and-recognition",
+        "religion-and-mithraism"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "002.06-rc06",
+      "line_number": 6,
+      "target_phrase": "unit in the whole",
+      "annotation_text": "Scholarship stresses the pattern rather than the paraphrase here. Wyatt studies in expatriate Paris and tries to sell original work, meeting the corrupt criticism and fashion that will make originality feel like a market category. Europe gives him craft and disillusion in equal measure. Old-master craft is both discipline and temptation: mastery learned by copying.",
+      "categories": [
+        "music-and-stanley",
+        "art-and-old-masters"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Moore, Steven, A Reader's Guide to William Gaddis's The Recognitions (Univ. of Nebraska Press, 1982; online at williamgaddis.org)",
+        "Jones, D.A.N., 'Comprehending Gaddis', London Review of Books 8.4 (1986)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

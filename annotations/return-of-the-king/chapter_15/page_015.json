@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 15,
+  "page_number": 15,
+  "unit_title": "Book VI · Chapter 5 — The Steward and the King",
+  "annotations": [
+    {
+      "id": "015.01-return085",
+      "line_number": 1,
+      "target_phrase": "The Steward and the King",
+      "annotation_text": "Aragorn is crowned in Minas Tirith, Faramir surrenders the Steward's rod and receives it back, and Arwen arrives to wed the king. The chapter is the restoration of Gondor, told through ceremony and the love story's completion.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.19-return086",
+      "line_number": 19,
+      "target_phrase": "the coronation",
+      "annotation_text": "Frodo carries the crown to Gandalf, who sets it on Aragorn's head before the city. The Ring-bearer crowning the king binds the quest and the restoration in one gesture.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.37-return087",
+      "line_number": 37,
+      "target_phrase": "Faramir and the rod",
+      "annotation_text": "Faramir, as Steward, offers Aragorn the white rod of his office and is confirmed in it. The transfer Denethor would have refused is made gladly by his son.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.55-return088",
+      "line_number": 55,
+      "target_phrase": "Éowyn and Faramir",
+      "annotation_text": "In the Houses of Healing and after, Faramir woos Éowyn, who lays aside her desire for death and glory. Their love is the book's healing of two wounded people who recognise each other.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.73-return089",
+      "line_number": 73,
+      "target_phrase": "Arwen's arrival",
+      "annotation_text": "Elrond brings Arwen to the city, and she weds Aragorn, choosing mortality. The choice of Lúthien is repeated in the Third Age, and Elrond's grief is part of the wedding's price.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.91-return090",
+      "line_number": 91,
+      "target_phrase": "the White Tree sapling",
+      "annotation_text": "Aragorn finds a sapling of the White Tree on the mountain, descended from Nimloth, and plants it in the court. The sign confirms the line's renewal in living form, not only in ceremony.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

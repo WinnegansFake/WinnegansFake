@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "tristram-shandy",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Volume III · Chapters I–VIII",
+  "book": 3,
+  "annotations": [
+    {
+      "id": "014.01-ts01",
+      "line_number": 1,
+      "target_phrase": "dispute for four minutes",
+      "annotation_text": "“dispute for four minutes” (Volume III, Chapters I–VIII) is a small hinge in the larger design. Conception interrupted, a crushed nose, a mischristening, a falling window-sash: in Shandy Hall the body and the name decide what philosophy only discusses. The local pressure of sometimes, gain, advantage keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "body-accidents-and-names",
+        "hobby-horses"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.16-ts02",
+      "line_number": 16,
+      "target_phrase": "himself by holding the wig stiff",
+      "annotation_text": "At “himself by holding the wig stiff” in Volume III, Chapters I–VIII, the prose tightens around whole, coat, pocket. Tristram continually buttonholes, instructs, apologises to and quarrels with his reader, making the audience a character whose patience is part of the plot. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "reader-address",
+        "association-of-ideas"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.31-ts03",
+      "line_number": 31,
+      "target_phrase": "short, you might have played",
+      "annotation_text": "The phrase “short, you might have played” in Volume III, Chapters I–VIII rewards pausing on. Digression is not decoration here but the method: Tristram’s life keeps receding because every cause demands its own history, so time in the telling and time in the told pull opposite ways. Around it, honest, unthinking, shandean are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "digression-and-time",
+        "typographic-play"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.46-ts04",
+      "line_number": 46,
+      "target_phrase": "sixth of Avison Scarlatti--con furia",
+      "annotation_text": "In Volume III, Chapters I–VIII, “sixth of Avison Scarlatti--con furia” marks a point where madam, concord, arises carry the argument. Every Shandy rides a hobby-horse — Walter his theories, Toby his fortifications, Tristram his book — and Sterne’s tolerance for the ruling passion is the novel’s moral weather. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "hobby-horses",
+        "learned-wit-and-sermons"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.61-ts05",
+      "line_number": 61,
+      "target_phrase": "speed Obadiah threatened, they consulted",
+      "annotation_text": "“speed Obadiah threatened, they consulted” (Volume III, Chapters I–VIII) concentrates the passage’s pressure, with strings, mouth, across close at hand. Locke’s association of ideas, turned comic: a clock, a nose or a word knocks the next thought sideways, and character is what that sideways motion reveals. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "association-of-ideas",
+        "toby-trim-and-fortification"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "014.76-ts06",
+      "line_number": 76,
+      "target_phrase": "Dr. Slop must have had three-fifths",
+      "annotation_text": "Read in place, “Dr. Slop must have had three-fifths” in Volume III, Chapters I–VIII shows the method at work among tied, crosstied, fast. Black pages, marbled pages, blank chapters, asterisks and diagrams are part of the narration, not ornaments; the printed book keeps confessing that it is a made object. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "typographic-play",
+        "body-accidents-and-names"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

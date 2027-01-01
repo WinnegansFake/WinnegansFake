@@ -1,0 +1,390 @@
+{
+  "id": "zero-history",
+  "title": "Zero History",
+  "author": "William Gibson",
+  "year": 2010,
+  "pagination": {
+    "totalPages": 87,
+    "startPage": 1,
+    "endPage": 87,
+    "citationFormat": "ZH {page}.{line}",
+    "note": "chapter.line: page_number = chapter, line_number = synthetic coordinate spread 1/19/37/55/73/91."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 2010 William Gibson. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 522,
+    "verbatim": 87,
+    "anchors": 435,
+    "units": 87,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "pattern-and-data",
+    "media-and-celebrity",
+    "corporate-and-state-power",
+    "bodies-and-identity",
+    "hardboiled-noir-intertext",
+    "secret-brand-and-fashion",
+    "military-contracting",
+    "street-tech-and-slang"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Cabinet"
+    },
+    {
+      "unit": 2,
+      "title": "Edge City"
+    },
+    {
+      "unit": 3,
+      "title": "Slut's Wool"
+    },
+    {
+      "unit": 4,
+      "title": "Paradoxical Antagonist"
+    },
+    {
+      "unit": 5,
+      "title": "Thin on the Ground"
+    },
+    {
+      "unit": 6,
+      "title": "After the Gyratory"
+    },
+    {
+      "unit": 7,
+      "title": "A Herf Gun in Frith Street"
+    },
+    {
+      "unit": 8,
+      "title": "Curettage"
+    },
+    {
+      "unit": 9,
+      "title": "Fuckstick"
+    },
+    {
+      "unit": 10,
+      "title": "Eigenblich"
+    },
+    {
+      "unit": 11,
+      "title": "Unpacking"
+    },
+    {
+      "unit": 12,
+      "title": "Compliance Tool"
+    },
+    {
+      "unit": 13,
+      "title": "Muskrat"
+    },
+    {
+      "unit": 14,
+      "title": "Yellow Helmet"
+    },
+    {
+      "unit": 15,
+      "title": "The Drop"
+    },
+    {
+      "unit": 16,
+      "title": "Honor Bar"
+    },
+    {
+      "unit": 17,
+      "title": "Homunculi"
+    },
+    {
+      "unit": 18,
+      "title": "140"
+    },
+    {
+      "unit": 19,
+      "title": "Presences"
+    },
+    {
+      "unit": 20,
+      "title": "Augmented"
+    },
+    {
+      "unit": 21,
+      "title": "Minus One"
+    },
+    {
+      "unit": 22,
+      "title": "Foley"
+    },
+    {
+      "unit": 23,
+      "title": "Meredith"
+    },
+    {
+      "unit": 24,
+      "title": "Hunch"
+    },
+    {
+      "unit": 25,
+      "title": "Tinfoil"
+    },
+    {
+      "unit": 26,
+      "title": "Mother Russia"
+    },
+    {
+      "unit": 27,
+      "title": "Japanese Baseball"
+    },
+    {
+      "unit": 28,
+      "title": "White Pear Tea"
+    },
+    {
+      "unit": 29,
+      "title": "Shiver"
+    },
+    {
+      "unit": 30,
+      "title": "Sighting"
+    },
+    {
+      "unit": 31,
+      "title": "Secret Machineries"
+    },
+    {
+      "unit": 32,
+      "title": "Post-Acute"
+    },
+    {
+      "unit": 33,
+      "title": "Burj"
+    },
+    {
+      "unit": 34,
+      "title": "The Order Flow"
+    },
+    {
+      "unit": 35,
+      "title": "Dongle"
+    },
+    {
+      "unit": 36,
+      "title": "Vinegar and Brown Paper"
+    },
+    {
+      "unit": 37,
+      "title": "Ajay"
+    },
+    {
+      "unit": 38,
+      "title": "Getting Hotter"
+    },
+    {
+      "unit": 39,
+      "title": "The Number"
+    },
+    {
+      "unit": 40,
+      "title": "Enigma Rotors"
+    },
+    {
+      "unit": 41,
+      "title": "Gear-Queer"
+    },
+    {
+      "unit": 42,
+      "title": "Elvis, Graceland"
+    },
+    {
+      "unit": 43,
+      "title": "Ichinomiya"
+    },
+    {
+      "unit": 44,
+      "title": "The Verbals"
+    },
+    {
+      "unit": 45,
+      "title": "Shrapnel, Supersonic"
+    },
+    {
+      "unit": 46,
+      "title": "Tortoiseshell and Pinstripes"
+    },
+    {
+      "unit": 47,
+      "title": "In the Cuisinart Atrium"
+    },
+    {
+      "unit": 48,
+      "title": "Shotgun"
+    },
+    {
+      "unit": 49,
+      "title": "Great Marlborough"
+    },
+    {
+      "unit": 50,
+      "title": "Bank-Monument"
+    },
+    {
+      "unit": 51,
+      "title": "Someone"
+    },
+    {
+      "unit": 52,
+      "title": "The Matter in Greater Detail"
+    },
+    {
+      "unit": 53,
+      "title": "Cricket"
+    },
+    {
+      "unit": 54,
+      "title": "Air Glow"
+    },
+    {
+      "unit": 55,
+      "title": "Mr. Wilson"
+    },
+    {
+      "unit": 56,
+      "title": "Always is Genius"
+    },
+    {
+      "unit": 57,
+      "title": "Something off the Shelf"
+    },
+    {
+      "unit": 58,
+      "title": "Douche Baggage"
+    },
+    {
+      "unit": 59,
+      "title": "The Art of the Thing"
+    },
+    {
+      "unit": 60,
+      "title": "Ray"
+    },
+    {
+      "unit": 61,
+      "title": "Facial Recognition"
+    },
+    {
+      "unit": 62,
+      "title": "Walking"
+    },
+    {
+      "unit": 63,
+      "title": "Curly Stays, Slow Food"
+    },
+    {
+      "unit": 64,
+      "title": "Threat Management"
+    },
+    {
+      "unit": 65,
+      "title": "Leopard Skin in Miniature"
+    },
+    {
+      "unit": 66,
+      "title": "Zip"
+    },
+    {
+      "unit": 67,
+      "title": "A Crushed Mouse"
+    },
+    {
+      "unit": 68,
+      "title": "Hand-Eye"
+    },
+    {
+      "unit": 69,
+      "title": "The Gifting Suite"
+    },
+    {
+      "unit": 70,
+      "title": "Dazzle"
+    },
+    {
+      "unit": 71,
+      "title": "The Ugly T-Shirt"
+    },
+    {
+      "unit": 72,
+      "title": "Smithfield"
+    },
+    {
+      "unit": 73,
+      "title": "The Patchwork Boyfriend"
+    },
+    {
+      "unit": 74,
+      "title": "Map, Territory"
+    },
+    {
+      "unit": 75,
+      "title": "Down the Darknets"
+    },
+    {
+      "unit": 76,
+      "title": "Gone-Away Girl"
+    },
+    {
+      "unit": 77,
+      "title": "Green Screen"
+    },
+    {
+      "unit": 78,
+      "title": "El Lissitzky"
+    },
+    {
+      "unit": 79,
+      "title": "Dungeon Master"
+    },
+    {
+      "unit": 80,
+      "title": "Figures in a Landscape"
+    },
+    {
+      "unit": 81,
+      "title": "On Site"
+    },
+    {
+      "unit": 82,
+      "title": "London Eye"
+    },
+    {
+      "unit": 83,
+      "title": "Please Go"
+    },
+    {
+      "unit": 84,
+      "title": "New One"
+    },
+    {
+      "unit": 85,
+      "title": "To Get a Handle on it"
+    },
+    {
+      "unit": 86,
+      "title": "Doilies"
+    },
+    {
+      "unit": 87,
+      "title": "The Other Side"
+    }
+  ],
+  "notes": "Blue Ant trilogy. In copyright; original glosses from summaries/scholarship/wikis, no novel text reproduced. Verbatim = chapter-title target phrases only (one per chapter); all other target phrases are topic anchors. Cross-references to Sprawl (Neuromancer/Count Zero/Mona Lisa Overdrive) and Bridge (Virtual Light/Idoru/All Tomorrow's Parties) trilogies. No epub pin. See research-blueant.md for chapter-count/title sourcing and unknowns.",
+  "epub": {
+    "filename": "zero-history.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Book III · Chapter 11 — The Palantír",
+  "annotations": [
+    {
+      "id": "011.01-towers061",
+      "line_number": 1,
+      "target_phrase": "The Palantír",
+      "annotation_text": "Pippin steals a look into the palantír and is seen by Sauron, who mistakes him for the Ring-bearer; Gandalf rides with him to Minas Tirith, and Aragorn resolves to use the stone himself. Curiosity becomes strategy by accident.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-towers062",
+      "line_number": 19,
+      "target_phrase": "Pippin's temptation",
+      "annotation_text": "Pippin cannot stop thinking of the stone and takes it while Gandalf sleeps. The palantír works on him as the Ring works on others: a small desire, rationalised, with large consequences.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-towers063",
+      "line_number": 37,
+      "target_phrase": "the vision of Sauron",
+      "annotation_text": "In the stone Pippin sees Sauron, who questions him and concludes Saruman has the hobbit and the Ring. The Enemy's misreading will draw his eye to Isengard and away from Frodo.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-towers064",
+      "line_number": 55,
+      "target_phrase": "Gandalf's interpretation",
+      "annotation_text": "Gandalf reads the accident as providence: Sauron now believes the Ring is with Saruman and will act in haste. Error and grace are woven together throughout the book's strategy.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-towers065",
+      "line_number": 73,
+      "target_phrase": "Aragorn claims the stone",
+      "annotation_text": "Aragorn takes the palantír as his by right, heir of its makers' kings. He will wrest it to his own use and show Sauron the sword reforged — a challenge the Enemy cannot ignore.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-towers066",
+      "line_number": 91,
+      "target_phrase": "the ride to Gondor",
+      "annotation_text": "Gandalf and Pippin ride Shadowfax for Minas Tirith while the beacons' lighting approaches. Book III ends with the war converging on Gondor and the hobbits separated again.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

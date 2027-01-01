@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Book VI · Chapter 2 — The Land of Shadow",
+  "annotations": [
+    {
+      "id": "012.01-return067",
+      "line_number": 1,
+      "target_phrase": "The Land of Shadow",
+      "annotation_text": "Frodo and Sam cross Mordor's plateau, hiding from Orc patrols, starving, and sustained by lembas and memory. The chapter is endurance rendered day by day, with Mount Doom growing in the haze.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.19-return068",
+      "line_number": 19,
+      "target_phrase": "the plateau of Gorgoroth",
+      "annotation_text": "Mordor's interior is ash, slag, and fumes, a land ruined by its master. The hobbits cross it in Orc disguise, mistaken for deserters and briefly marched with a company.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.37-return069",
+      "line_number": 37,
+      "target_phrase": "water and lembas",
+      "annotation_text": "A trickle of bitter water and the last lembas keep them alive; the Elven waybread sustains the will as much as the body. Galadriel's gift is still working at the end of the world.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.55-return070",
+      "line_number": 55,
+      "target_phrase": "Sam's memories of the Shire",
+      "annotation_text": "Sam remembers the Shire's seasons and food to keep walking, and carries Frodo when he cannot. Memory as fuel is set against the Ring's erasure of everything but itself.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.73-return071",
+      "line_number": 73,
+      "target_phrase": "the Ring's growing weight",
+      "annotation_text": "Frodo can no longer recall the Shire, or taste, or touch; the Ring fills his mind. The cost accounting of chapter by chapter reaches its sum here: the bearer is being consumed.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.91-return072",
+      "line_number": 91,
+      "target_phrase": "the road to Mount Doom",
+      "annotation_text": "They leave the road and crawl toward the mountain across slag and ash, seen by no one because Sauron's eye is fixed on the Black Gate. Gandalf's feint and the hobbits' crawl are the same strategy at two scales.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

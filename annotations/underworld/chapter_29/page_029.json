@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 29,
+  "part": 5,
+  "page_number": 29,
+  "unit_title": "Part 5, Chapter 1 — Better Things: Nick in detention, Lenny Bruce",
+  "annotations": [
+    {
+      "id": "029.01-u169",
+      "line_number": 1,
+      "target_phrase": "fragments 1950s 1960s",
+      "annotation_text": "fragments 1950s 1960s: Part 5 is selected fragments, public and private. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.19-u170",
+      "line_number": 19,
+      "target_phrase": "Nick in Staatsburg",
+      "annotation_text": "Nick in Staatsburg: Nick enters juvenile detention for the killing. Fathers vanish, sons improvise, and the family romance runs backward. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.37-u171",
+      "line_number": 37,
+      "target_phrase": "November 1952 fragment",
+      "annotation_text": "November 1952 fragment: the first fragment dates to November 1952. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.55-u172",
+      "line_number": 55,
+      "target_phrase": "Cuban missile crisis",
+      "annotation_text": "Cuban missile crisis: October 1962 fragments answer detention with world crisis. Cold War nuclear fear shadows ballparks, deserts and landfills alike. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "cold-war-nuclear"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.73-u173",
+      "line_number": 73,
+      "target_phrase": "Lenny Bruce 1962",
+      "annotation_text": "Lenny Bruce 1962: Bruce performs as Soviet ships approach Cuba. Video, film and replay mediate violence until watching becomes participation. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.91-u174",
+      "line_number": 91,
+      "target_phrase": "chemistry title",
+      "annotation_text": "chemistry title: better living through chemistry is an advertising slogan. Art reclaims discarded matter while the market prices the reclamation. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

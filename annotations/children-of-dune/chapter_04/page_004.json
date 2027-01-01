@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Chapter 4 — Dictionary Royal",
+  "annotations": [
+    {
+      "id": "004.01-child019",
+      "line_number": 1,
+      "target_phrase": "epigraph: Dictionary Royal",
+      "annotation_text": "The chapter opens under Dictionary Royal, its burden melange defined; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-child020",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Fremen disillusion",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on melange defined, is Fremen disillusion, where private motive and imperial design stop being separable. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-child021",
+      "line_number": 37,
+      "target_phrase": "Stilgar",
+      "annotation_text": "Stilgar carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Corrino exile on Salusa in the unit headed by Dictionary Royal. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-child022",
+      "line_number": 55,
+      "target_phrase": "Corrino exile on Salusa",
+      "annotation_text": "Corrino exile on salusa is not background colour in chapter 4 of Children: it constrains what Gurney can choose and what the epigraph on melange defined can honestly claim. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-child023",
+      "line_number": 73,
+      "target_phrase": "Gurney and Fremen disillusion",
+      "annotation_text": "The pairing of Gurney with Fremen disillusion sharpens the volume's central bargain in this Dictionary Royal unit — control purchased by surrendering a future. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-child024",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for Stilgar and Gurney alike; later chapters inherit this melange defined settlement, not the intention behind it. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

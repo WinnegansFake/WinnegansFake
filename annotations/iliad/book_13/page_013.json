@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 13,
+  "chapter": 13,
+  "page_number": 13,
+  "unit_title": "Book 13 — Neptune helps the Achaeans—The feats of Idomeneus—Hector at the ships.",
+  "annotations": [
+    {
+      "id": "013.01-il073",
+      "line_number": 1,
+      "target_phrase": "he left them to their never-ending toil",
+      "annotation_text": "Zeus, having brought Hector to the ships, turns his eyes away to Thrace, confident no god will intervene. The poem's theology is attention: when Zeus looks elsewhere, Poseidon can cheat. Book 13 is the counter-attack that happens in the supreme god's blind spot.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 8 (Jove forbids the gods)"
+      ]
+    },
+    {
+      "id": "013.07-il074",
+      "line_number": 7,
+      "target_phrase": "the earth-encircling lord of the earthquake struck both of them with his sceptre",
+      "annotation_text": "Poseidon, disguised as Calchas, touches the Ajaxes with his sceptre and fills them with strength and hunger for battle. Divine help is tactile and deniable. Ajax feels his hands grasp the spear more firmly, his strength redoubled, and does not ask why it has come.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (Neptune withdraws)"
+      ]
+    },
+    {
+      "id": "013.12-il075",
+      "line_number": 12,
+      "target_phrase": "as a rock that comes thundering down",
+      "annotation_text": "Hector comes on like a boulder bounding down a mountainside, smashing through timber until it reaches level ground and stops. The simile contains his arc: irresistible momentum, then the flat place where Ajax's spear and later Achilles wait. Physics as prophecy.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector like a hawk)"
+      ]
+    },
+    {
+      "id": "013.17-il076",
+      "line_number": 17,
+      "target_phrase": "may he never return from Troy",
+      "annotation_text": "Poseidon, still disguised, curses whoever shirks the fighting — meaning Achilles, unnamed. Idomeneus answers that no one is at fault; they fight as best they can. The god's curse and the mortal's excuse frame the question book 9 left open: whose fault is this?",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (the embassy to Achilles)"
+      ]
+    },
+    {
+      "id": "013.23-il077",
+      "line_number": 23,
+      "target_phrase": "I know you for a brave man",
+      "annotation_text": "Idomeneus reassures Meriones, who has come for a spear: if the best men were ambushed, your courage would show. The grey-haired Cretan's aristeia follows, killing Othryoneus who came to Troy for Cassandra's hand — a bride-price paid in the wrong currency.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral games)"
+      ]
+    },
+    {
+      "id": "013.53-il078",
+      "line_number": 53,
+      "target_phrase": "a bird flew by upon his right hand",
+      "annotation_text": "Ajax taunts Hector that the Achaeans will defend their ships, and an eagle on the right confirms it to Achaean cheers. Hector answers with threats against Ajax's body. Omens here are morale instruments, read aloud to the army that needs them.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (the eagle and the snake)"
+      ]
+    }
+  ]
+}

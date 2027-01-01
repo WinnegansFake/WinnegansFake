@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 4,
+  "part": 1,
+  "page_number": 4,
+  "unit_title": "Part 1, Chapter 3 — Long Tall Sally: Dodgers game, company box",
+  "annotations": [
+    {
+      "id": "004.01-u019",
+      "line_number": 1,
+      "target_phrase": "Dodgers game Los Angeles",
+      "annotation_text": "Dodgers game Los Angeles: Nick and coworkers watch baseball from a company box. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-u020",
+      "line_number": 19,
+      "target_phrase": "baseball in 1992",
+      "annotation_text": "baseball in 1992: the game now is corporate hospitality, not 1951 crowd fate. Art reclaims discarded matter while the market prices the reclamation. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-u021",
+      "line_number": 37,
+      "target_phrase": "coworkers and clients",
+      "annotation_text": "coworkers and clients: waste business and baseball share the box. Waste is the novel's other substance: what America discards defines what it was. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-u022",
+      "line_number": 55,
+      "target_phrase": "memory of the ball",
+      "annotation_text": "memory of the ball: the Thomson ball's history presses on the present game. The Thomson baseball carries memory from hand to hand, an object history strangers can share. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-u023",
+      "line_number": 73,
+      "target_phrase": "Sister Edgar glimpsed",
+      "annotation_text": "Sister Edgar glimpsed: the Bronx nun of Nick's childhood enters the web of lives. Catholic Bronx faith persists among poverty, sickness and unbelief. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "faith-and-bronx"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-u024",
+      "line_number": 91,
+      "target_phrase": "connections accumulating",
+      "annotation_text": "connections accumulating: cameos and crossings build the novel's string theory. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ]
+}

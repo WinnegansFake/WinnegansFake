@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Chapter 14 — Analysis of the Tyrant, Taraza File",
+  "annotations": [
+    {
+      "id": "014.01-heret079",
+      "line_number": 1,
+      "target_phrase": "epigraph: Analysis of the Tyrant, Taraza File",
+      "annotation_text": "The chapter opens under Analysis of the Tyrant, Taraza File, its burden quantum indeterminacy and large numbers; in the Gammu and Teg movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-heret080",
+      "line_number": 19,
+      "target_phrase": "Gammu and Teg: imprinting danger",
+      "annotation_text": "Within Gammu and Teg, Miles Teg is recalled to guard the ghola on Gammu while Honored Matres hunt Sisterhood worlds. The pressure point here, under an epigraph on quantum indeterminacy and large numbers, is imprinting danger, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-heret081",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the Gammu and Teg arc; Herbert keeps the figure legible as person and as instrument of Bashar's reputation in the unit headed by Analysis of the Tyrant, Taraza File. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-heret082",
+      "line_number": 55,
+      "target_phrase": "Bashar's reputation",
+      "annotation_text": "Bashar's reputation is not background colour in chapter 14 of Heretics: it constrains what Burbzmali can choose and what the epigraph on quantum indeterminacy and large numbers can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-heret083",
+      "line_number": 73,
+      "target_phrase": "Burbzmali and imprinting danger",
+      "annotation_text": "The pairing of Burbzmali with imprinting danger sharpens the volume's central bargain in this Analysis of the Tyrant, Taraza File unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-heret084",
+      "line_number": 91,
+      "target_phrase": "aftermath in Gammu and Teg",
+      "annotation_text": "By the unit's close the Gammu and Teg movement has shifted the board for Duncan Idaho and Burbzmali alike; later chapters inherit this quantum indeterminacy and large numbers settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Book III · Chapter 3 — The Uruk-hai",
+  "annotations": [
+    {
+      "id": "003.01-towers013",
+      "line_number": 1,
+      "target_phrase": "The Uruk-hai",
+      "annotation_text": "Merry and Pippin, carried off by Saruman's Uruk-hai, witness the Orcs' quarrels and escape into Fangorn during the Rohirrim's night attack. The chapter is told from inside captivity, at hobbit height.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-towers014",
+      "line_number": 19,
+      "target_phrase": "the Orcs' factions",
+      "annotation_text": "Saruman's Uruks, Mordor's Orcs, and northern goblins bicker over orders and loot. The Enemy's forces are not monolithic; their rivalries are a weakness the hobbits exploit by doing nothing.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-towers015",
+      "line_number": 37,
+      "target_phrase": "Uglúk's command",
+      "annotation_text": "Uglúk drives the company by fear and a draught that burns the hobbits' throats. Saruman's new Orcs are stronger, sun-proof, and disciplined — an industrial improvement on an old evil.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-towers016",
+      "line_number": 55,
+      "target_phrase": "Pippin's brooch",
+      "annotation_text": "Pippin drops his Elven brooch in the grass for Aragorn to find, thinking clearly under terror. The smallest hobbit's presence of mind redirects the whole pursuit.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-towers017",
+      "line_number": 73,
+      "target_phrase": "the night attack",
+      "annotation_text": "Éomer's riders encircle the Orcs and destroy them at dawn; in the confusion the hobbits crawl free and cut their bonds. Rescue arrives as a battle they must escape from, not into.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-towers018",
+      "line_number": 91,
+      "target_phrase": "into Fangorn",
+      "annotation_text": "Merry and Pippin flee into the dark eaves of Fangorn Forest, where the trees are watching. Escape from Orcs delivers them to something older and less predictable.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

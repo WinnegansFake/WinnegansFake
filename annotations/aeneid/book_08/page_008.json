@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 8,
+  "chapter": 8,
+  "page_number": 8,
+  "unit_title": "Book 8 — The Embassage to Evander",
+  "annotations": [
+    {
+      "id": "008.06-ae043",
+      "line_number": 6,
+      "target_phrase": "the milk-white sow",
+      "annotation_text": "Tiber's god directs Aeneas upstream to Evander, and the prophesied white sow with thirty piglets appears on the bank — Alba Longa in embryo. Aeneas sacrifices sow and young to Juno, the enemy goddess, on her own ground. Piety disarms where arms cannot.",
+      "categories": [
+        "fate-and-prophecy",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 3 (Helenus' prophecy)"
+      ]
+    },
+    {
+      "id": "008.14-ae044",
+      "line_number": 14,
+      "target_phrase": "No idle superstition",
+      "annotation_text": "Evander explains the rite of Hercules and Cacus: the monster who dragged cattle backwards into his cave, the hero who tore the mountain open. Rome's future site already has a founding myth of rescued herds and punished theft, told over a humble feast.",
+      "categories": [
+        "pietas-and-duty",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (the temple murals)"
+      ]
+    },
+    {
+      "id": "008.19-ae045",
+      "line_number": 19,
+      "target_phrase": "scattered herds lowing on the Roman Forum",
+      "annotation_text": "Evander leads Aeneas past cattle lowing where the Forum will stand, to a poor house Hercules once stooped to enter: dare to despise riches, guest. The future capital is pasture and poverty. Virgil's Rome is founded on humility remembered, a rebuke inside the triumph.",
+      "categories": [
+        "empire-and-rome",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (the pageant of Romans)"
+      ]
+    },
+    {
+      "id": "008.22-ae046",
+      "line_number": 22,
+      "target_phrase": "clasps him round in the soft embrace of her snowy arms",
+      "annotation_text": "Venus seduces Vulcan to forge Aeneas new arms, as Thetis once supplicated him for Achilles and Hera for Zeus' sleep. The goddess of love obtains the instruments of war in bed. Virgil's shield will answer Homer's, and surpass it in prophecy.",
+      "categories": [
+        "love-and-loss",
+        "gods-and-juno"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 14 (the deception of Jove)"
+      ]
+    },
+    {
+      "id": "008.29-ae047",
+      "line_number": 29,
+      "target_phrase": "Oh, if Jupiter would restore me the years that are past",
+      "annotation_text": "Evander, too old to fight, entrusts his son Pallas to Aeneas to learn war under his example. The father's pride and foreboding are the book's emotional core: Pallas will die in book 10, and his sword-belt will decide the poem's final killing.",
+      "categories": [
+        "pietas-and-duty",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 11 (Nestor's long memory)"
+      ]
+    },
+    {
+      "id": "008.32-ae048",
+      "line_number": 32,
+      "target_phrase": "lifts on his shoulder the destined glories of his children",
+      "annotation_text": "On Vulcan's shield Aeneas admires Roman history he cannot understand — Romulus, the Sabines, Actium, Augustus — and lifts the destined glory of his descendants onto his shoulder. The founder carries a future legible only to readers. Ignorance and obedience are the same posture.",
+      "categories": [
+        "empire-and-rome",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (the shield of Achilles)"
+      ]
+    }
+  ]
+}

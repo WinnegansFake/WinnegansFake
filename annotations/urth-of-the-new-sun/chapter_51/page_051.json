@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 51,
+  "page_number": 51,
+  "annotations": [
+    {
+      "id": "051.01-uons301",
+      "line_number": 1,
+      "target_phrase": "The Urth of the New Sun",
+      "annotation_text": "The titled chapter LI opens the flood, Apu-Punchau, Ushas movement: tides drown old lands, Severian becomes Apu-Punchau to a primitive tribe, dies, and wakes on Ushas as the Sleeper. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.16-uons302",
+      "line_number": 16,
+      "target_phrase": "flood, Apu-Punchau, Ushas: darkness in the House of Day",
+      "annotation_text": "Here, in The Urth of the New Sun, darkness in the House of Day carries the chapter's weight within flood, Apu-Punchau, Ushas; Wolfe lets wonder and dread share the same mechanism. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.31-uons303",
+      "line_number": 31,
+      "target_phrase": "Ossipago",
+      "annotation_text": "Ossipago is this unit's human measure against sunken city in The Urth of the New Sun; Severian's regard for the figure says as much about the narrator as the figure. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.46-uons304",
+      "line_number": 46,
+      "target_phrase": "sunken city",
+      "annotation_text": "Sunken city links chapter LI back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.61-uons305",
+      "line_number": 61,
+      "target_phrase": "Famulimus and darkness in the House of Day",
+      "annotation_text": "The pairing of Famulimus with darkness in the House of Day tests whether Severian in The Urth of the New Sun is agent, eidolon, or instrument of the Hierogrammates' design. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.76-uons306",
+      "line_number": 76,
+      "target_phrase": "aftermath in flood, Apu-Punchau, Ushas",
+      "annotation_text": "The unit closes the flood, Apu-Punchau, Ushas arc one notch tighter: what Severian claims to remember of The Urth of the New Sun and what the chapter shows are not the same ledger. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 34,
+  "page_number": 34,
+  "unit_title": "Chapter 34 — Azhar Book, Shamra",
+  "annotations": [
+    {
+      "id": "034.01-child199",
+      "line_number": 1,
+      "target_phrase": "epigraph: Azhar Book, Shamra",
+      "annotation_text": "The chapter opens under Azhar Book, Shamra, its burden the one-eyed view; in the desert flight and possession movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.19-child200",
+      "line_number": 19,
+      "target_phrase": "desert flight and possession: spice trance",
+      "annotation_text": "Within desert flight and possession, Leto's staged death, Ghanima's trance, Alia's possession by the Baron and the Preacher's identity converge. The pressure point here, under an epigraph on the one-eyed view, is spice trance, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.37-child201",
+      "line_number": 37,
+      "target_phrase": "Baron Harkonnen within Alia",
+      "annotation_text": "Baron Harkonnen within Alia carries this unit's share of the desert flight and possession arc; Herbert keeps the figure legible as person and as instrument of sandtrout skin in the unit headed by Azhar Book, Shamra. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.55-child202",
+      "line_number": 55,
+      "target_phrase": "sandtrout skin",
+      "annotation_text": "Sandtrout skin is not background colour in chapter 34 of Children: it constrains what Duncan Idaho can choose and what the epigraph on the one-eyed view can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.73-child203",
+      "line_number": 73,
+      "target_phrase": "Duncan Idaho and spice trance",
+      "annotation_text": "The pairing of Duncan Idaho with spice trance sharpens the volume's central bargain in this Azhar Book, Shamra unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    },
+    {
+      "id": "034.91-child204",
+      "line_number": 91,
+      "target_phrase": "aftermath in desert flight and possession",
+      "annotation_text": "By the unit's close the desert flight and possession movement has shifted the board for Baron Harkonnen within Alia and Duncan Idaho alike; later chapters inherit this the one-eyed view settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "035.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

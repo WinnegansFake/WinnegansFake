@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 51,
+  "page_number": 51,
+  "unit_title": "Part I · Chapter LI — Which Deals with What the Goatherd Told Those Who Were Carrying Off Don Quixote",
+  "part": 1,
+  "annotations": [
+    {
+      "id": "051.01-dq01",
+      "line_number": 1,
+      "target_phrase": "rare and curious, or some wonder-working",
+      "annotation_text": "“rare and curious, or some wonder-working” (Part I, Chapter LI) is a small hinge in the larger design. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. The local pressure of watched, villages, merely keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.16-dq02",
+      "line_number": 16,
+      "target_phrase": "town one Vicente de la Roca",
+      "annotation_text": "At “town one Vicente de la Roca” in Part I, Chapter LI, the prose tightens around anselmo, myself, eugeniothat. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.31-dq03",
+      "line_number": 31,
+      "target_phrase": "gunshot wounds received in divers encounters",
+      "annotation_text": "The phrase “gunshot wounds received in divers encounters” in Part I, Chapter LI rewards pausing on. The material Spain of ventas, muleteers, goatherds, galley slaves and ducal households keeps pricing the quest in food, lodging, bruises and coin. Around it, garcilaso, diego, garcía are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "inns-roads-and-la-mancha",
+        "chivalric-romance-parody"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.46-dq04",
+      "line_number": 46,
+      "target_phrase": "They scoured the roads, they searched",
+      "annotation_text": "In Part I, Chapter LI, “They scoured the roads, they searched” marks a point where laid, claim, village carry the argument. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.61-dq05",
+      "line_number": 61,
+      "target_phrase": "Leandra withdrawn from sight, Anselmo’s eyes",
+      "annotation_text": "“Leandra withdrawn from sight, Anselmo’s eyes” (Part I, Chapter LI) concentrates the passage’s pressure, with grew, whom, consequence close at hand. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "051.76-dq06",
+      "line_number": 76,
+      "target_phrase": "rival Anselmo, for having",
+      "annotation_text": "Read in place, “rival Anselmo, for having” in Part I, Chapter LI shows the method at work among leandra, without, mountains. Cervantes writes against the romances of chivalry by letting their language collide with inns, roads, beatings and bills; the parody is affectionate as well as deflating, since the old books supply the only grandeur available. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "chivalric-romance-parody",
+        "interpolated-tales"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

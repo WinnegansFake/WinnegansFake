@@ -1,0 +1,146 @@
+{
+  "id": "dune-messiah",
+  "title": "Dune Messiah",
+  "author": "Frank Herbert",
+  "year": 1969,
+  "pagination": {
+    "totalPages": 26,
+    "startPage": 1,
+    "endPage": 26,
+    "citationFormat": "Dune Messiah {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-26), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1969 Frank Herbert. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 156,
+    "verbatim": 5,
+    "anchors": 151,
+    "units": 26,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "houses-imperium-politics",
+    "bene-gesserit-breeding",
+    "fremen-desert-ecology",
+    "spice-guild-choam",
+    "religion-manufactured-prophecy",
+    "epigraphs-histories",
+    "conspiracy-gholas-face-dancers",
+    "prescience-and-jihad"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Prologue: Bronso of Ix death-cell interview"
+    },
+    {
+      "unit": 2,
+      "title": "Chapter 1 — Muad'dib Concordance dedication"
+    },
+    {
+      "unit": 3,
+      "title": "Chapter 2 — Proverbs of Muad'dib"
+    },
+    {
+      "unit": 4,
+      "title": "Chapter 3 — Tleilaxu Theorem"
+    },
+    {
+      "unit": 5,
+      "title": "Chapter 4 — Stilgar Chronicle, War College lecture"
+    },
+    {
+      "unit": 6,
+      "title": "Chapter 5 — Irulan, Words of Muad'dib"
+    },
+    {
+      "unit": 7,
+      "title": "Chapter 6 — Paul on his ascension"
+    },
+    {
+      "unit": 8,
+      "title": "Chapter 7 — Ancient Fremen Saying"
+    },
+    {
+      "unit": 9,
+      "title": "Chapter 8 — Irulan Report on St Alia"
+    },
+    {
+      "unit": 10,
+      "title": "Chapter 9 — Steersman's Guide, Orgy as Tool of Statecraft"
+    },
+    {
+      "unit": 11,
+      "title": "Chapter 10 — Tleilaxu Epigram"
+    },
+    {
+      "unit": 12,
+      "title": "Chapter 11 — The Ghola Speaks, Alia's Commentary"
+    },
+    {
+      "unit": 13,
+      "title": "Chapter 12 — Stilgar Commentary, Muad'dib's Travail"
+    },
+    {
+      "unit": 14,
+      "title": "Chapter 13 — Hayt Chronicle, Book of Diatribes"
+    },
+    {
+      "unit": 15,
+      "title": "Chapter 14 — Wormsong, the Dunebook"
+    },
+    {
+      "unit": 16,
+      "title": "Chapter 15 — Yiam-el-Din, Book of Judgment"
+    },
+    {
+      "unit": 17,
+      "title": "Chapter 16 — Tleilaxu Godbuk"
+    },
+    {
+      "unit": 18,
+      "title": "Chapter 17 — Order in Council, Emperor Paul"
+    },
+    {
+      "unit": 19,
+      "title": "Chapter 18 — Addenda to Orders in Council"
+    },
+    {
+      "unit": 20,
+      "title": "Chapter 19 — Songs of Muad'dib, The Moon Falls Down"
+    },
+    {
+      "unit": 21,
+      "title": "Chapter 20 — Dunebuk of Irulan, on Tibana"
+    },
+    {
+      "unit": 22,
+      "title": "Chapter 21 — The Dune Gospels"
+    },
+    {
+      "unit": 23,
+      "title": "Chapter 22 — Stilgar Commentary, Muad'dib on Law"
+    },
+    {
+      "unit": 24,
+      "title": "Chapter 23 — History of Muad'dib, Children's Verse"
+    },
+    {
+      "unit": 25,
+      "title": "Chapter 24 — Preamble to the Qizarate Creed"
+    },
+    {
+      "unit": 26,
+      "title": "Epilogue: The Ghola's Hymn"
+    }
+  ],
+  "notes": "In copyright (Herbert 1969): no reproduced text, no pirated text; original glosses from Dune Notes epigraph index, SuperSummary and companions as cited. Units=26: Bronso prologue + 24 epigraph chapters + Ghola's Hymn epilogue (ebook contents/SuperSummary/Dune Notes); some companions merge to 23 chapters/24 sections - discrepancy recorded in research-dune-seq.md. No internal books/parts. chapter.line page_number=unit 1-26, lines 1/19/37/55/73/91, 6/unit=156. Verbatim=5 short epigraph fragments read in Dune Notes index; rest topic anchors, epigraphs glossed by source/function. epub:null, no pin; mapper=epigraph-sequential counter validating 1+24+1, fingerprint=epigraph attribution sequence.",
+  "epub": {
+    "filename": "dune-messiah.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 29,
+  "part": 4,
+  "page_number": 29,
+  "unit_title": "Part 4, Section 9 — Los Bisontes",
+  "annotations": [
+    {
+      "id": "029.01-b169",
+      "line_number": 1,
+      "target_phrase": "Los Bisontes gang",
+      "annotation_text": "Los Bisontes gang: five gang members are accused of murders during Haas's imprisonment. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.19-b170",
+      "line_number": 19,
+      "target_phrase": "hired-killer theory",
+      "annotation_text": "hired-killer theory: police link the gang tenuously to Haas as paymaster. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.37-b171",
+      "line_number": 37,
+      "target_phrase": "convenient suspects",
+      "annotation_text": "convenient suspects: arrests supply culprits without supplying explanation. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.55-b172",
+      "line_number": 55,
+      "target_phrase": "torture and confession",
+      "annotation_text": "torture and confession: coerced statements are part of the investigative method. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.73-b173",
+      "line_number": 73,
+      "target_phrase": "multiple perpetrators",
+      "annotation_text": "multiple perpetrators: the pattern increasingly suggests more than one killer. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    },
+    {
+      "id": "029.91-b174",
+      "line_number": 91,
+      "target_phrase": "impunity preserved",
+      "annotation_text": "impunity preserved: each arrest protects the system that produced it. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "030.01"
+      ]
+    }
+  ]
+}

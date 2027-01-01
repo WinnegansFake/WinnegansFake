@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 64,
+  "page_number": 64,
+  "unit_title": "Part II · Chapter XII — Of the Strange Adventure which Befell the Valiant Don Quixote with the Bold Knight of the Mirrors",
+  "part": 2,
+  "annotations": [
+    {
+      "id": "064.01-dq01",
+      "line_number": 1,
+      "target_phrase": "thou wert favourably disposed, for they",
+      "annotation_text": "“thou wert favourably disposed, for they” (Part II, Chapter XII) is a small hinge in the larger design. The knight-and-squire dialogue is the engine: Don Quixote supplies the idealising interpretation, Sancho the proverb, the appetite and the bill, and each keeps converting the other a little. The local pressure of drama, towards, accessories keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "knight-and-squire",
+        "inns-roads-and-la-mancha"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "064.16-dq02",
+      "line_number": 16,
+      "target_phrase": "laughed at Sancho’s affected phraseology",
+      "annotation_text": "At “laughed at Sancho’s affected phraseology” in Part II, Chapter XII, the prose tightens around service, society, tillage. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "064.31-dq03",
+      "line_number": 31,
+      "target_phrase": "Nisus and Euryalus, and Pylades",
+      "annotation_text": "The phrase “Nisus and Euryalus, and Pylades” in Part II, Chapter XII rewards pausing on. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. Around it, friendship, days, least are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "064.46-dq04",
+      "line_number": 46,
+      "target_phrase": "seems he is tuning a lute",
+      "annotation_text": "In Part II, Chapter XII, “seems he is tuning a lute” marks a point where adventure, worship, returned carry the argument. The material Spain of ventas, muleteers, goatherds, galley slaves and ducal households keeps pricing the quest in food, lodging, bruises and coin. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "inns-roads-and-la-mancha",
+        "chivalric-romance-parody"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "064.61-dq05",
+      "line_number": 61,
+      "target_phrase": "confessed anything of the sort, nor",
+      "annotation_text": "“confessed anything of the sort, nor” (Part II, Chapter XII) concentrates the passage’s pressure, with mancha, navarre, leonese close at hand. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "064.76-dq06",
+      "line_number": 76,
+      "target_phrase": "asked he of the Grove",
+      "annotation_text": "Read in place, “asked he of the Grove” in Part II, Chapter XII shows the method at work among lady, squire, excessive. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

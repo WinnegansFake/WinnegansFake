@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book V · Chapter 5 — The Ride of the Rohirrim",
+  "annotations": [
+    {
+      "id": "005.01-return025",
+      "line_number": 1,
+      "target_phrase": "The Ride of the Rohirrim",
+      "annotation_text": "The Rohirrim arrive at dawn, find the road blocked by a wild man of the woods who guides them by a forgotten path, and charge the besiegers as the sun rises. The chapter is the book's great cavalry arrival, prepared by patience.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-return026",
+      "line_number": 19,
+      "target_phrase": "the Drúadan Forest",
+      "annotation_text": "Ghân-buri-Ghân, chief of the Woses, offers to guide the Rohirrim past the Orcs watching the road. The wild men, despised by Gondor, save the army that saves Gondor; Tolkien keeps correcting his peoples' prejudices.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-return027",
+      "line_number": 37,
+      "target_phrase": "the horns at dawn",
+      "annotation_text": "Théoden, seeing the city burning and the darkness breaking, takes the horn from his banner-bearer and blows it himself. The king's rejuvenation of chapter 6 completes itself in this charge.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-return028",
+      "line_number": 55,
+      "target_phrase": "the charge of the Rohirrim",
+      "annotation_text": "Six thousand horsemen sing as they charge, and the besiegers break before them. The song is not decoration: Rohan fights as it lives, in verse and in the open.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-return029",
+      "line_number": 73,
+      "target_phrase": "Merry in the charge",
+      "annotation_text": "Merry, riding with Dernhelm, is carried into the battle he begged for and finds terror and exaltation together. His smallness among the spears is the point: he is there, and it will matter.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-return030",
+      "line_number": 91,
+      "target_phrase": "the Witch-king descends",
+      "annotation_text": "The Lord of the Nazgûl comes down on his winged beast toward Théoden's banner. The chapter ends as the king's triumph meets the enemy no living man can hinder.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

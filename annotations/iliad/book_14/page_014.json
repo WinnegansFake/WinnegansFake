@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 14,
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Book 14 — Agamemnon proposes that the Achaeans should sail home, and is rebuked by Ulysses—Juno beguiles Jupiter—Hector is wounded.",
+  "annotations": [
+    {
+      "id": "014.06-il079",
+      "line_number": 6,
+      "target_phrase": "Ulysses looked fiercely at him",
+      "annotation_text": "Agamemnon again proposes launching the ships, and Ulysses rebukes him fiercely: a king should not talk like a coward before the army. The wounded kings then arm and go out anyway. Leadership in this poem is repeatedly rescued by the man of counsel.",
+      "categories": [
+        "wrath-and-honour",
+        "odysseys-shadow"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Agamemnon proposes flight)"
+      ]
+    },
+    {
+      "id": "014.17-il080",
+      "line_number": 17,
+      "target_phrase": "the curiously embroidered girdle",
+      "annotation_text": "Hera borrows Aphrodite's girdle, into which all her charms are worked — love, desire, and the sweet talk that steals the wits of the wise. The deception of Zeus is erotic and strategic at once: the war will turn because a wife dresses to seduce her husband.",
+      "categories": [
+        "gods-and-fate",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 8 (the song of Ares and Aphrodite)"
+      ]
+    },
+    {
+      "id": "014.22-il081",
+      "line_number": 22,
+      "target_phrase": "swear it to me by the dread waters of",
+      "annotation_text": "Sleep, bribed with a Grace for a wife, makes Hera swear by the Styx before he will lull Zeus, remembering how Zeus raged when Sleep helped her against Heracles. Even gods insure themselves with oaths against other gods' anger. The Styx binds immortals as the sceptre binds kings.",
+      "categories": [
+        "gods-and-fate",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (Jove wakes)"
+      ]
+    },
+    {
+      "id": "014.28-il082",
+      "line_number": 28,
+      "target_phrase": "the earth sprouted them a cushion of young grass",
+      "annotation_text": "Zeus, cataloguing his past lovers to prove Hera surpasses them, takes her on Ida; earth sprouts grass, crocus and hyacinth, and a golden cloud hides them. The seduction is gorgeous and sordid at once — and below, men resume dying for the opposite of love.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Paris and Helen)"
+      ]
+    },
+    {
+      "id": "014.30-il083",
+      "line_number": 30,
+      "target_phrase": "leaving Neptune more eager than",
+      "annotation_text": "With Zeus asleep, Poseidon openly leads the Achaeans, and the wounded kings fight in the front rank. Ajax fells Hector with a stone; Hector vomits blood and is carried out. The whole balance of the war is one god's nap.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 13 (Neptune rallies the Achaeans)"
+      ]
+    },
+    {
+      "id": "014.40-il084",
+      "line_number": 40,
+      "target_phrase": "Tell me now, O Muses that dwell on Olympus",
+      "annotation_text": "The book ends with a Muse invocation for the tally of first kills, as if the killing had outrun ordinary narration. The catalogue of the slain is the dark twin of book 2's catalogue of ships: who came, and who was first to fall.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 2 (the catalogue invocation)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 15,
+  "page_number": 15,
+  "unit_title": "Quenta Silmarillion · Chapter 13 — Of the Return of the Noldor",
+  "annotations": [
+    {
+      "id": "015.01-silmarillion085",
+      "line_number": 1,
+      "target_phrase": "Of the Return of the Noldor",
+      "annotation_text": "Fëanor lands in Beleriand, wins a great battle, and is killed pursuing too far; Fingolfin's host crosses the grinding ice of the Helcaraxë. The return is triumph and catastrophe in the same season.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.19-silmarillion086",
+      "line_number": 19,
+      "target_phrase": "the Battle under Stars",
+      "annotation_text": "Fëanor's host destroys the Orcs in Dagor-nuin-Giliath, the Battle under Stars, before the Sun rises. Victory confirms Fëanor's confidence at exactly the moment it should warn him.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.37-silmarillion087",
+      "line_number": 37,
+      "target_phrase": "Fëanor's death",
+      "annotation_text": "Balrogs ambush Fëanor; mortally wounded, he curses Morgoth and charges his sons to keep the Oath. His body burns to ash from his own spirit's fire — the maker consumed by his making.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.55-silmarillion088",
+      "line_number": 55,
+      "target_phrase": "Maedhros captured",
+      "annotation_text": "Morgoth feigns parley and captures Maedhros, hanging him by the wrist from Thangorodrim. The eldest son's torment becomes the lever by which the Noldor's kingship is later transferred.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.73-silmarillion089",
+      "line_number": 73,
+      "target_phrase": "the crossing of the Helcaraxë",
+      "annotation_text": "Fingolfin leads his people over the northern ice, losing many, including Elenwë. The crossing is the Noldor's great act of endurance and the standing reproach to Fëanor's ship-burning.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.91-silmarillion090",
+      "line_number": 91,
+      "target_phrase": "Fingon's rescue of Maedhros",
+      "annotation_text": "Fingon, aided by the eagle Thorondor, cuts Maedhros down, severing his hand. The rescue heals the feud between the houses enough for Maedhros to yield the kingship to Fingolfin.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

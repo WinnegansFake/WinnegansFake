@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "spook-country",
+  "chapter": 22,
+  "page_number": 22,
+  "annotations": [
+    {
+      "id": "022.01-sc127",
+      "line_number": 1,
+      "target_phrase": "DRUM AND BASS",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In locative art and the container emerging, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, locative and everted cyberspace, colours the chapter: Spook Country builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "locative-and-everted-cyberspace"
+      ],
+      "sources": [
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01",
+        "virtual-light:022.01"
+      ]
+    },
+    {
+      "id": "022.19-sc128",
+      "line_number": 19,
+      "target_phrase": "Santeria",
+      "annotation_text": "Tito's grandmother Juana's Santeria, Elegguá at the crossroads, gives tradecraft a spiritual register. As with Count Zero's loa, Gibson treats Afro-Caribbean religion as a working system for navigating hostile networks. Read against this chapter, \"DRUM AND BASS\" (locative art and the container emerging), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "espionage-and-surveillance",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01",
+        "idoru:023.01"
+      ]
+    },
+    {
+      "id": "022.37-sc129",
+      "line_number": 37,
+      "target_phrase": "systema",
+      "annotation_text": "Tito's systema, Russian martial art as free-running tradecraft, makes the body a cipher. Movement itself is encrypted; pursuit must read a language written in rooftops and kitchens. Read against this chapter, \"DRUM AND BASS\" (locative art and the container emerging), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01",
+        "mona-lisa-overdrive:024.01"
+      ]
+    },
+    {
+      "id": "022.55-sc130",
+      "line_number": 55,
+      "target_phrase": "Los Angeles",
+      "annotation_text": "Los Angeles hosts the locative art scene, celebrity death sites and Chombo's factory grid. Gibson's LA is sprawl without the capital S, a present-day city already behaving like his futures. Read against this chapter, \"DRUM AND BASS\" (locative art and the container emerging), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)",
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01",
+        "all-tomorrows-parties:025.01"
+      ]
+    },
+    {
+      "id": "022.73-sc131",
+      "line_number": 73,
+      "target_phrase": "New York",
+      "annotation_text": "New York is Tito's and Milgrim's terrain: Washington Square chess tables, hotel kitchens, surveillance bugs in socks. The post-9/11 city is watched, and everyone in the novel knows it. Read against this chapter, \"DRUM AND BASS\" (locative art and the container emerging), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01",
+        "count-zero:026.01"
+      ]
+    },
+    {
+      "id": "022.91-sc132",
+      "line_number": 91,
+      "target_phrase": "Vancouver",
+      "annotation_text": "Vancouver, Gibson's home city, is where the strands converge and the container is irradiated. The trilogy's geography narrows from global to local, a port city as endgame. Read against this chapter, \"DRUM AND BASS\" (locative art and the container emerging), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "corporate-and-state-power",
+        "locative-and-everted-cyberspace"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01",
+        "virtual-light:027.01"
+      ]
+    }
+  ]
+}

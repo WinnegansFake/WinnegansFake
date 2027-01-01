@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Chapter 1 — Bene Gesserit Coda",
+  "annotations": [
+    {
+      "id": "001.01-chapt001",
+      "line_number": 1,
+      "target_phrase": "epigraph: Bene Gesserit Coda",
+      "annotation_text": "The chapter opens under Bene Gesserit Coda, its burden controlling history's teaching to repeat the past; in the Odrade's Chapterhouse movement that framing is tested against events rather than merely illustrated. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-chapt002",
+      "line_number": 19,
+      "target_phrase": "Odrade's Chapterhouse: sandtrout seeding",
+      "annotation_text": "Within Odrade's Chapterhouse, Odrade raises a Teg ghola, holds Duncan and Murbella, and turns Chapterhouse toward desert. The pressure point here, under an epigraph on controlling history's teaching to repeat the past, is sandtrout seeding, where private motive and imperial design stop being separable. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-chapt003",
+      "line_number": 37,
+      "target_phrase": "Odrade",
+      "annotation_text": "Odrade carries this unit's share of the Odrade's Chapterhouse arc; Herbert keeps the figure legible as person and as instrument of climate engineered to Dune in the unit headed by Bene Gesserit Coda. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-chapt004",
+      "line_number": 55,
+      "target_phrase": "climate engineered to Dune",
+      "annotation_text": "Climate engineered to dune is not background colour in chapter 1 of Chapterhouse: it constrains what Duncan Idaho can choose and what the epigraph on controlling history's teaching to repeat the past can honestly claim. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-chapt005",
+      "line_number": 73,
+      "target_phrase": "Duncan Idaho and sandtrout seeding",
+      "annotation_text": "The pairing of Duncan Idaho with sandtrout seeding sharpens the volume's central bargain in this Bene Gesserit Coda unit — control purchased by surrendering a future. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-chapt006",
+      "line_number": 91,
+      "target_phrase": "aftermath in Odrade's Chapterhouse",
+      "annotation_text": "By the unit's close the Odrade's Chapterhouse movement has shifted the board for Odrade and Duncan Idaho alike; later chapters inherit this controlling history's teaching to repeat the past settlement, not the intention behind it. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

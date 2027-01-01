@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Book II · Chapter 7 — The Mirror of Galadriel",
+  "annotations": [
+    {
+      "id": "019.01-fellowship109",
+      "line_number": 1,
+      "target_phrase": "The Mirror of Galadriel",
+      "annotation_text": "Galadriel shows Frodo and Sam her Mirror, refuses the Ring when Frodo offers it, and reveals she bears Nenya, one of the Three. The chapter is the Fellowship's second great temptation scene, met by renunciation.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.19-fellowship110",
+      "line_number": 19,
+      "target_phrase": "the Mirror's visions",
+      "annotation_text": "Sam sees the Shire industrialised and his father turned out; Frodo sees the Eye. The Mirror shows things that were, are, and may be, and Galadriel warns that acting on it is dangerous.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.37-fellowship111",
+      "line_number": 37,
+      "target_phrase": "Sam's choice",
+      "annotation_text": "Sam is tempted to turn back and save the Shire, and chooses to go on with Frodo. His loyalty is not ignorance of the cost; the Mirror makes sure he knows it.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.55-fellowship112",
+      "line_number": 55,
+      "target_phrase": "Frodo offers the Ring",
+      "annotation_text": "Frodo freely offers Galadriel the Ring, and she imagines herself a terrible queen before refusing. The vision of Galadriel as dark lady is the book's clearest picture of good corrupted by the Ring.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.73-fellowship113",
+      "line_number": 73,
+      "target_phrase": "Galadriel's renunciation",
+      "annotation_text": "She accepts diminishment and departure into the West instead of power. 'I pass the test' is the moral counterpart to Saruman's fall and Boromir's coming failure.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.91-fellowship114",
+      "line_number": 91,
+      "target_phrase": "Nenya revealed",
+      "annotation_text": "Galadriel shows Frodo the Ring of Adamant she bears, whose power preserves Lothlórien. If the One is destroyed, the Three will fade: victory will cost the Elves their enclaves, and she knows it.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

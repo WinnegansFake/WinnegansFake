@@ -104,7 +104,7 @@ const CHAPTER_UNIT_WORKS = {
 };
 const CHAPTER_UNIT_MAX_LINE = 200;
 
-// v4.0.0 unit works: page_number = unit (canto/chapter/book/section/
+// v4.0.0 + v5.0.0 unit works: page_number = unit (canto/chapter/book/section/
 // episode/note), line_number bounded per work — Pale Fire poem line
 // <=1000, Waste Land global line <=434, Moby-Dick/Odyssey paragraph
 // generous (<=1000), Dante canto verse lines exact, others <=200.
@@ -127,6 +127,27 @@ const UNIT_WORKS = {
   swordofthelictor: { title: "The Sword of the Lictor", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
   citadeloftheautarch: { title: "The Citadel of the Autarch", unit: 'chapter', min: 1, max: 38, maxLine: 200 },
   canticleforleibowitz: { title: "A Canticle for Leibowitz", unit: 'chapter', min: 1, max: 30, maxLine: 200 },
+  iliad: { title: "The Iliad", unit: 'book', min: 1, max: 24, maxLine: 1000 },
+  aeneid: { title: "The Aeneid", unit: 'book', min: 1, max: 12, maxLine: 1000 },
+  donquixote: { title: "Don Quixote", unit: 'chapter', min: 1, max: 126, maxLine: 200 },
+  tristramshandy: { title: "The Life and Opinions of Tristram Shandy, Gentleman", unit: 'chapter', min: 1, max: 58, maxLine: 200 },
+  2666: { title: "2666", unit: 'section', min: 1, max: 50, maxLine: 200 },
+  underworld: { title: "Underworld", unit: 'chapter', min: 1, max: 45, maxLine: 200 },
+  therecognitions: { title: "The Recognitions", unit: 'unit', min: 1, max: 22, maxLine: 200 },
+  ada: { title: "Ada, or Ardor: A Family Chronicle", unit: 'unit', min: 1, max: 69, maxLine: 200 },
+  patternrecognition: { title: "Pattern Recognition", unit: 'chapter', min: 1, max: 43, maxLine: 200 },
+  spookcountry: { title: "Spook Country", unit: 'chapter', min: 1, max: 84, maxLine: 200 },
+  zerohistory: { title: "Zero History", unit: 'chapter', min: 1, max: 87, maxLine: 200 },
+  dunemessiah: { title: "Dune Messiah", unit: 'chapter', min: 1, max: 26, maxLine: 200 },
+  childrenofdune: { title: "Children of Dune", unit: 'chapter', min: 1, max: 64, maxLine: 200 },
+  godemperorofdune: { title: "God Emperor of Dune", unit: 'chapter', min: 1, max: 52, maxLine: 200 },
+  hereticsofdune: { title: "Heretics of Dune", unit: 'chapter', min: 1, max: 47, maxLine: 200 },
+  chapterhousedune: { title: "Chapterhouse: Dune", unit: 'chapter', min: 1, max: 48, maxLine: 200 },
+  urthofthenewsun: { title: "The Urth of the New Sun", unit: 'chapter', min: 1, max: 51, maxLine: 200 },
+  thesilmarillion: { title: "The Silmarillion", unit: 'chapter', min: 1, max: 28, maxLine: 200 },
+  fellowshipofthering: { title: "The Fellowship of the Ring", unit: 'chapter', min: 1, max: 22, maxLine: 200 },
+  thetwotowers: { title: "The Two Towers", unit: 'chapter', min: 1, max: 21, maxLine: 200 },
+  returnoftheking: { title: "The Return of the King", unit: 'chapter', min: 1, max: 19, maxLine: 200 },
 };
 
 const NEUROMANCER_CHAPTER_PAGE_RANGES = {

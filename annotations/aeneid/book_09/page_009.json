@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 9,
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Book 9 — The Siege of the Trojan Camp",
+  "annotations": [
+    {
+      "id": "009.02-ae049",
+      "line_number": 2,
+      "target_phrase": "what no god had dared promise to thy prayer",
+      "annotation_text": "With Aeneas absent, Juno sends Iris to tell Turnus the moment has come to attack the Trojan camp. Heaven's queen works by timing and suggestion. Turnus, who needed little prompting, marches; the siege of the camp is the war's first full day.",
+      "categories": [
+        "gods-and-juno",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 7 (Allecto maddens Turnus)"
+      ]
+    },
+    {
+      "id": "009.07-ae050",
+      "line_number": 7,
+      "target_phrase": "sooner shall Turnus burn the seas",
+      "annotation_text": "Turnus fires the Trojan ships, but they are built of Ida's sacred pines and the Mother of the gods transforms them into sea-nymphs who swim away. The miracle saves the fleet by removing it: the Trojans must now win in Italy or die there. No retreat remains.",
+      "categories": [
+        "gods-and-juno",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (fire at the ships)"
+      ]
+    },
+    {
+      "id": "009.20-ae051",
+      "line_number": 20,
+      "target_phrase": "Happy pair! if my verse is aught of avail",
+      "annotation_text": "Nisus and Euryalus slip through the sleeping Rutulian camp killing as they go, are caught for a gleaming helmet, and die for each other; Virgil apostrophises them — no length of days shall blot you from memory while Rome endures. The poem pays its debt in fame.",
+      "categories": [
+        "pietas-and-duty",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (the death of Patroclus)"
+      ]
+    },
+    {
+      "id": "009.26-ae052",
+      "line_number": 26,
+      "target_phrase": "Ascanius first aimed his flying shaft in war",
+      "annotation_text": "Ascanius, taunted by Numanus Remulus as a Phrygian twice-captured, shoots him through the head — his first kill in war — and Apollo, disguised as old Butes, praises and restrains him: enough, son of Aeneas. The dynasty's heir is blooded and immediately benched.",
+      "categories": [
+        "empire-and-rome",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 7 (Ascanius kills the stag)"
+      ]
+    },
+    {
+      "id": "009.27-ae053",
+      "line_number": 27,
+      "target_phrase": "O Phrygians twice taken",
+      "annotation_text": "Numanus' taunt — you are Phrygian women, not men, twice taken — states the Italian case against the Trojans: effeminate easterners come to steal brides and land. Virgil gives the enemy's contempt full voice, then has a boy's arrow answer it. The argument outlives the man.",
+      "categories": [
+        "war-and-rage",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Paris rebuked)"
+      ]
+    },
+    {
+      "id": "009.34-ae054",
+      "line_number": 34,
+      "target_phrase": "Little by little Turnus drew away from the fight towards the river",
+      "annotation_text": "Turnus breaks into the camp alone, kills like a tiger among cattle, and is only driven out when Mnestheus shames the Trojans into rallying; he escapes by leaping into the Tiber in full armour. One man inside the walls rehearses what Achilles did to Troy's army.",
+      "categories": [
+        "war-and-rage",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Patroclus in the camp)"
+      ]
+    }
+  ]
+}

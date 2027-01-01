@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 5,
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book 5 — The Games of the Fleet",
+  "annotations": [
+    {
+      "id": "005.05-ae025",
+      "line_number": 5,
+      "target_phrase": "the yearly circle of the months is measured out to fulfilment",
+      "annotation_text": "A year after Anchises' death, Aeneas holds funeral games in Sicily — boat race, foot race, boxing, archery, the boys' cavalry display. Book 5 is the poem's breathing space, modelled on Patroclus' games, where the future Romans rehearse being a people at play.",
+      "categories": [
+        "pietas-and-duty",
+        "underworld-and-ancestors"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral games)"
+      ]
+    },
+    {
+      "id": "005.13-ae026",
+      "line_number": 13,
+      "target_phrase": "This fashion of riding, these games Ascanius first revived",
+      "annotation_text": "The lusus Troiae, the boys' equestrian manoeuvres, is traced from Ascanius at Alba to Augustan Rome. Virgil folds contemporary ceremony into mythic origin: the games his readers watched are given a Trojan pedigree, and the child on horseback carries the empire's future.",
+      "categories": [
+        "empire-and-rome",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (the pageant of Romans)"
+      ]
+    },
+    {
+      "id": "005.14-ae027",
+      "line_number": 14,
+      "target_phrase": "Fortune broke faith and grew",
+      "annotation_text": "While the men watch games, the Trojan women, weary of wandering, are incited by Juno's Iris to burn the ships. Four are lost. The women's revolt is the human cost of endless destiny, voiced by those who were never consulted about founding Rome.",
+      "categories": [
+        "gods-and-juno",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 4 (Dido's pyre)"
+      ]
+    },
+    {
+      "id": "005.16-ae028",
+      "line_number": 16,
+      "target_phrase": "follow we fate's ebb and flow",
+      "annotation_text": "Old Nautes advises leaving the weary — women, old men, the faint-hearted — in a new city in Sicily and sailing on with the strong. Aeneas agonises until Anchises' ghost confirms it. Founding requires abandonment, sorted by fitness, and the poem makes him grieve the sorting.",
+      "categories": [
+        "fate-and-prophecy",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 3 (the wanderings)"
+      ]
+    },
+    {
+      "id": "005.18-ae029",
+      "line_number": 18,
+      "target_phrase": "more dear to me than life once of old",
+      "annotation_text": "Anchises' ghost tells Aeneas to seek him in the underworld, where he will learn his people's future. The dead father remains the mission's director. Pietas is not memory but ongoing obedience, and book 6 is already being prepared as a family consultation.",
+      "categories": [
+        "underworld-and-ancestors",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (Anchises in Elysium)"
+      ]
+    },
+    {
+      "id": "005.22-ae030",
+      "line_number": 22,
+      "target_phrase": "one life shall be given for many",
+      "annotation_text": "Neptune guarantees safe passage to Italy at a price: one life for many. Palinurus the steersman will fall asleep at the helm and drown, unburied, while Aeneas steers grieving through the night. Safe arrival is purchased, and the poem names the currency in advance.",
+      "categories": [
+        "fate-and-prophecy",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (Palinurus unburied)"
+      ]
+    }
+  ]
+}

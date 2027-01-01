@@ -304,6 +304,12 @@ function SearchPageContent() {
     { label: 'White Whale', query: 'whale', work: 'moby-dick' },
     { label: 'Waxwing', query: 'waxwing', work: 'pale-fire' },
     { label: 'Carlisle Sections', query: 'section', work: 'infinite-jest' },
+    { label: 'Wrath of Achilles', query: 'wrath', work: 'iliad' },
+    { label: 'Windmills', query: 'windmill', work: 'don-quixote' },
+    { label: 'Santa Teresa', query: 'santa teresa', work: '2666' },
+    { label: 'Footage', query: 'footage', work: 'pattern-recognition' },
+    { label: 'Golden Path', query: 'golden path', work: 'god-emperor-of-dune' },
+    { label: 'One Ring', query: 'ring', work: 'fellowship-of-the-ring' },
   ];
 
   return (
@@ -318,7 +324,7 @@ function SearchPageContent() {
           Search Scholarly Annotations
         </h1>
         <p className="text-sm text-slate-400">
-          Query glosses, multilingual lemmata, Homeric parallels, and analytical registers across all 24 works — Joyce, Dante, Homer, Melville, Eliot, Gibson, Pynchon, Wallace, Nabokov, Danielewski, Herbert, Wolfe, and Miller.
+          Query glosses, multilingual lemmata, Homeric parallels, and analytical registers across all 45 works — Joyce, Dante, Homer, Virgil, Cervantes, Sterne, Melville, Eliot, Gibson, Pynchon, Wallace, Nabokov, Danielewski, Herbert, Wolfe, Miller, Bolaño, DeLillo, Gaddis and Tolkien. Search every work at once, or narrow to one work with the tabs below.
         </p>
       </div>
 
@@ -502,7 +508,7 @@ function SearchPageContent() {
             <span>Loading annotation corpus...</span>
           ) : (
             <span>
-              Showing <strong className="text-slate-200">{results.length}</strong> matching{' '}
+              Showing <strong className="text-slate-200">{Math.min(results.length, 200)}</strong> of {results.length} matching{' '}
               {results.length === 1 ? 'annotation' : 'annotations'}
               {query && (
                 <>
@@ -544,7 +550,7 @@ function SearchPageContent() {
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {results.map((item) => {
+          {results.slice(0, 200).map((item) => {
             const resultWork = getWork(item.work || 'finnegans-wake');
             const workSlug = resultWork.id;
             const workBadgeColor = 'bg-emerald-950/60 text-emerald-300 border-emerald-500/40';

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 89,
+  "page_number": 89,
+  "unit_title": "Part II · Chapter XXXVII — Wherein is Continued the Notable Adventure of the Distressed Duenna",
+  "part": 2,
+  "annotations": [
+    {
+      "id": "089.01-dq01",
+      "line_number": 1,
+      "target_phrase": "nothing good could happen. God bless",
+      "annotation_text": "“nothing good could happen. God bless” (Part II, Chapter XXXVII) is a small hinge in the larger design. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. The local pressure of apothecary, duennas, scheme keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "089.16-dq02",
+      "line_number": 16,
+      "target_phrase": "Doña Rodriguez, who was present",
+      "annotation_text": "At “Doña Rodriguez, who was present” in Part II, Chapter XXXVII, the prose tightens around duennas, countesses, service. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "089.31-dq03",
+      "line_number": 31,
+      "target_phrase": "step, whenever they are not saying",
+      "annotation_text": "The phrase “step, whenever they are not saying” in Part II, Chapter XXXVII rewards pausing on. Cervantes writes against the romances of chivalry by letting their language collide with inns, roads, beatings and bills; the parody is affectionate as well as deflating, since the old books supply the only grandeur available. Around it, though, clipped, duennas are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "chivalric-romance-parody",
+        "interpolated-tales"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "089.46-dq04",
+      "line_number": 46,
+      "target_phrase": "better bide her time for fighting",
+      "annotation_text": "In Part II, Chapter XXXVII, “better bide her time for fighting” marks a point where present, virtue, duenna carry the argument. The knight-and-squire dialogue is the engine: Don Quixote supplies the idealising interpretation, Sancho the proverb, the appetite and the bill, and each keeps converting the other a little. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "knight-and-squire",
+        "inns-roads-and-la-mancha"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "089.61-dq05",
+      "line_number": 61,
+      "target_phrase": "entrance. The duchess asked the duke",
+      "annotation_text": "“entrance. The duchess asked the duke” (Part II, Chapter XXXVII) concentrates the passage’s pressure, with duenna, receive, countess close at hand. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "089.76-dq06",
+      "line_number": 76,
+      "target_phrase": "measure the courtesy that is due",
+      "annotation_text": "Read in place, “measure the courtesy that is due” in Part II, Chapter XXXVII shows the method at work among card, heard, worship. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 18,
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Book 18 — The grief of Achilles over Patroclus—The visit of Thetis to Vulcan and the armour that he made for Achilles.",
+  "annotations": [
+    {
+      "id": "018.03-il103",
+      "line_number": 3,
+      "target_phrase": "He filled both hands with dust",
+      "annotation_text": "Antilochus tells Achilles, who pours dust over his head, tears his hair and lies sprawling in the dirt, while the captive women wail and Antilochus holds his hands for fear he will cut his throat. Grief here is physical, public and dangerous.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Priam in the mire)"
+      ]
+    },
+    {
+      "id": "018.07-il104",
+      "line_number": 7,
+      "target_phrase": "your own death awaits you",
+      "annotation_text": "Thetis warns that if Achilles kills Hector his own death follows soon after; he answers that he would die here and now, having failed his friend. The two fates of book 9 collapse into one: vengeance chosen with open eyes is the poem's definition of the hero.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Achilles' two fates)"
+      ]
+    },
+    {
+      "id": "018.20-il105",
+      "line_number": 20,
+      "target_phrase": "Thrice did Achilles raise his loud cry",
+      "annotation_text": "Unarmed, Achilles stands at the trench with Athena's aegis on his shoulders and shouts; thrice the Trojans panic, twelve men die in the crush of their own chariots. His voice alone does what his spear will do tomorrow. The wrath has changed direction, not temperature.",
+      "categories": [
+        "wrath-and-honour",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Achilles pursues Hector)"
+      ]
+    },
+    {
+      "id": "018.25-il106",
+      "line_number": 25,
+      "target_phrase": "the Trojans, fools that they were, shouted in applause",
+      "annotation_text": "Polydamas urges retreat into the city now Achilles is roused; Hector refuses, and the Trojans applaud the worse counsel, Athena having taken their wits. The narrator's 'fools' is unusually blunt: the poem wants us to see the decision, not just the doom.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (Hector rejects the omen)"
+      ]
+    },
+    {
+      "id": "018.37-il107",
+      "line_number": 37,
+      "target_phrase": "He wrought also two cities",
+      "annotation_text": "On the new shield Vulcan sets two cities, one at peace with weddings and a law-case, one besieged, with ploughing, harvest, vintage, cattle and dancing around them, Oceanus at the rim. The whole of human life is pictured on the instrument that will end Hector's.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 8 (the shield of Aeneas)"
+      ]
+    },
+    {
+      "id": "018.48-il108",
+      "line_number": 48,
+      "target_phrase": "set it before the mother of Achilles",
+      "annotation_text": "The lame god finishes the armour and lays it before Thetis, who darts like a falcon from snowy Olympus to the ships. Craft, beauty and death are delivered in one parcel; Achilles will arm at dawn in work no mortal smith could make or withstand.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 19 (Achilles arms)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Chapter 12 — Mentat Text One",
+  "annotations": [
+    {
+      "id": "012.01-chapt067",
+      "line_number": 1,
+      "target_phrase": "All states are abstractions",
+      "annotation_text": "The chapter opens under Mentat Text One, its burden education versus intelligence; in the Junction and Gammu movement that framing is tested against events rather than merely illustrated. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.19-chapt068",
+      "line_number": 19,
+      "target_phrase": "Junction and Gammu: Face Dancer visions of Daniel and Marty",
+      "annotation_text": "Within Junction and Gammu, Honored Matres rule from Junction under Dama while the Sisterhood seeds a sanctuary on Gammu. The pressure point here, under an epigraph on education versus intelligence, is Face Dancer visions of Daniel and Marty, where private motive and imperial design stop being separable. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.37-chapt069",
+      "line_number": 37,
+      "target_phrase": "Murbella",
+      "annotation_text": "Murbella carries this unit's share of the Junction and Gammu arc; Herbert keeps the figure legible as person and as instrument of Jews of Gammu sanctuary in the unit headed by Mentat Text One. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.55-chapt070",
+      "line_number": 55,
+      "target_phrase": "Jews of Gammu sanctuary",
+      "annotation_text": "Jews of gammu sanctuary is not background colour in chapter 12 of Chapterhouse: it constrains what Logno can choose and what the epigraph on education versus intelligence can honestly claim. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.73-chapt071",
+      "line_number": 73,
+      "target_phrase": "Logno and Face Dancer visions of Daniel and Marty",
+      "annotation_text": "The pairing of Logno with Face Dancer visions of Daniel and Marty sharpens the volume's central bargain in this Mentat Text One unit — control purchased by surrendering a future. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.91-chapt072",
+      "line_number": 91,
+      "target_phrase": "aftermath in Junction and Gammu",
+      "annotation_text": "By the unit's close the Junction and Gammu movement has shifted the board for Murbella and Logno alike; later chapters inherit this education versus intelligence settlement, not the intention behind it. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

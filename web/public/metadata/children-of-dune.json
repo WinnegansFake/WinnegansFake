@@ -1,0 +1,298 @@
+{
+  "id": "children-of-dune",
+  "title": "Children of Dune",
+  "author": "Frank Herbert",
+  "year": 1976,
+  "pagination": {
+    "totalPages": 64,
+    "startPage": 1,
+    "endPage": 64,
+    "citationFormat": "Children of Dune {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-64), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1976 Frank Herbert. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 384,
+    "verbatim": 5,
+    "anchors": 379,
+    "units": 64,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "houses-imperium-politics",
+    "bene-gesserit-breeding",
+    "fremen-desert-ecology",
+    "spice-guild-choam",
+    "religion-manufactured-prophecy",
+    "epigraphs-histories",
+    "abomination-and-possession",
+    "twins-and-golden-path"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Chapter 1 — Words of the Mentat Duncan Idaho"
+    },
+    {
+      "unit": 2,
+      "title": "Chapter 2 — Riddles of Arrakis, Harq al-Ada"
+    },
+    {
+      "unit": 3,
+      "title": "Chapter 3 — Fremen song"
+    },
+    {
+      "unit": 4,
+      "title": "Chapter 4 — Dictionary Royal"
+    },
+    {
+      "unit": 5,
+      "title": "Chapter 5 — The Preacher at Arrakeen"
+    },
+    {
+      "unit": 6,
+      "title": "Chapter 6 — Hayt Chronicle, Book of Diatribes"
+    },
+    {
+      "unit": 7,
+      "title": "Chapter 7 — C.E.T. Commentaries"
+    },
+    {
+      "unit": 8,
+      "title": "Chapter 8 — Revised Orange Catholic Bible"
+    },
+    {
+      "unit": 9,
+      "title": "Chapter 9 — The Pedant Heresy"
+    },
+    {
+      "unit": 10,
+      "title": "Chapter 10 — Lectures on Prescience, Harq al-Ada"
+    },
+    {
+      "unit": 11,
+      "title": "Chapter 11 — Leto's Vow, after Harq al-Ada"
+    },
+    {
+      "unit": 12,
+      "title": "Chapter 12 — Missionaria Protectiva Instruction Manual"
+    },
+    {
+      "unit": 13,
+      "title": "Chapter 13 — Leto Commentary, after Harq al-Ada"
+    },
+    {
+      "unit": 14,
+      "title": "Chapter 14 — Testament of Arrakis, Harq al-Ada"
+    },
+    {
+      "unit": 15,
+      "title": "Chapter 15 — Book of Ghanima"
+    },
+    {
+      "unit": 16,
+      "title": "Chapter 16 — Apocrypha of Muad'Dib"
+    },
+    {
+      "unit": 17,
+      "title": "Chapter 17 — The Preacher at Arrakeen"
+    },
+    {
+      "unit": 18,
+      "title": "Chapter 18 — Book of Leto, after Harq al-Ada"
+    },
+    {
+      "unit": 19,
+      "title": "Chapter 19 — Stilgar, the Commentaries"
+    },
+    {
+      "unit": 20,
+      "title": "Chapter 20 — Habbanya Lament"
+    },
+    {
+      "unit": 21,
+      "title": "Chapter 21 — Book of Leto, after Harq al-Ada"
+    },
+    {
+      "unit": 22,
+      "title": "Chapter 22 — Spacing Guild Manual, Law and Governance"
+    },
+    {
+      "unit": 23,
+      "title": "Chapter 23 — The Preacher at Arrakeen"
+    },
+    {
+      "unit": 24,
+      "title": "Chapter 24 — Ancient philosopher via Harq al-Ada"
+    },
+    {
+      "unit": 25,
+      "title": "Chapter 25 — Preacher's Message to the Sisterhood"
+    },
+    {
+      "unit": 26,
+      "title": "Chapter 26 — Muad'Dib to his Fedaykin"
+    },
+    {
+      "unit": 27,
+      "title": "Chapter 27 — The Commentaries"
+    },
+    {
+      "unit": 28,
+      "title": "Chapter 28 — Bene Gesserit Training Manual"
+    },
+    {
+      "unit": 29,
+      "title": "Chapter 29 — Handbook of the Hajj"
+    },
+    {
+      "unit": 30,
+      "title": "Chapter 30 — Irulan, Arrakeen War College lecture"
+    },
+    {
+      "unit": 31,
+      "title": "Chapter 31 — Tagir Mohandis, Conversations with a Friend"
+    },
+    {
+      "unit": 32,
+      "title": "Chapter 32 — Stilgar's Report to the Landsraad"
+    },
+    {
+      "unit": 33,
+      "title": "Chapter 33 — Mentat Handbook"
+    },
+    {
+      "unit": 34,
+      "title": "Chapter 34 — Azhar Book, Shamra"
+    },
+    {
+      "unit": 35,
+      "title": "Chapter 35 — Pallmbasha, Lectures at Sietch Tabr"
+    },
+    {
+      "unit": 36,
+      "title": "Chapter 36 — Leo Atreides II, His Voice"
+    },
+    {
+      "unit": 37,
+      "title": "Chapter 37 — Panoplia Prophetica, Open-Ended Proof"
+    },
+    {
+      "unit": 38,
+      "title": "Chapter 38 — Liet-Kynes, Arrakis Workbook"
+    },
+    {
+      "unit": 39,
+      "title": "Chapter 39 — Mentat Handbook"
+    },
+    {
+      "unit": 40,
+      "title": "Chapter 40 — Songs of Muad'Dib"
+    },
+    {
+      "unit": 41,
+      "title": "Chapter 41 — Book of Kreos"
+    },
+    {
+      "unit": 42,
+      "title": "Chapter 42 — Leto II to His Memory-Lives"
+    },
+    {
+      "unit": 43,
+      "title": "Chapter 43 — Apocrypha of Muad'Dib"
+    },
+    {
+      "unit": 44,
+      "title": "Chapter 44 — Dune Catastrophe, after Harq al-Ada"
+    },
+    {
+      "unit": 45,
+      "title": "Chapter 45 — Lament for Leto II"
+    },
+    {
+      "unit": 46,
+      "title": "Chapter 46 — Words of My Father, via Harq al-Ada"
+    },
+    {
+      "unit": 47,
+      "title": "Chapter 47 — Lines at the Shrine of an Atreides Duke"
+    },
+    {
+      "unit": 48,
+      "title": "Chapter 48 — Dune Catastrophe, after Harq al-Ada"
+    },
+    {
+      "unit": 49,
+      "title": "Chapter 49 — Letter to CHOAM attributed to the Preacher"
+    },
+    {
+      "unit": 50,
+      "title": "Chapter 50 — Kalima, Shuloch Commentary"
+    },
+    {
+      "unit": 51,
+      "title": "Chapter 51 — Bene Gesserit Private Reports"
+    },
+    {
+      "unit": 52,
+      "title": "Chapter 52 — Fedaykin Compact"
+    },
+    {
+      "unit": 53,
+      "title": "Chapter 53 — Arrakis, the Transformation, Harq al-Ada"
+    },
+    {
+      "unit": 54,
+      "title": "Chapter 54 — Revised Orange Catholic Bible, Arran"
+    },
+    {
+      "unit": 55,
+      "title": "Chapter 55 — Story of Liet-Kynes, Harq al-Ada"
+    },
+    {
+      "unit": 56,
+      "title": "Chapter 56 — Arrakeen Catastrophe, after Harq al-Ada"
+    },
+    {
+      "unit": 57,
+      "title": "Chapter 57 — Spacing Guild Handbook"
+    },
+    {
+      "unit": 58,
+      "title": "Chapter 58 — Holy Metamorphosis, Harq al-Ada"
+    },
+    {
+      "unit": 59,
+      "title": "Chapter 59 — Mahdinate analysis, Harq al-Ada"
+    },
+    {
+      "unit": 60,
+      "title": "Chapter 60 — Preacher at Arrakeen, after Harq al-Ada"
+    },
+    {
+      "unit": 61,
+      "title": "Chapter 61 — Prescient Vision, Harq al-Ada"
+    },
+    {
+      "unit": 62,
+      "title": "Chapter 62 — Harq al-Ada Biography of Leto"
+    },
+    {
+      "unit": 63,
+      "title": "Chapter 63 — Butlerian Jihad, Harq al-Ada"
+    },
+    {
+      "unit": 64,
+      "title": "Chapter 64 — Saying attributed to Lu Tung-pin"
+    }
+  ],
+  "notes": "In copyright (Herbert 1976): no reproduced/pirated text; original glosses from cited companions. Units=64 epigraph chapters (Dune Notes 1-64, SuperSummary/LitCharts ch.64, ebook contents 1-64); no prologue/epilogue/books/parts. page_number=chapter 1-64, lines 1/19/37/55/73/91, 6/ch=384. Verbatim=5 short epigraph fragments read in Dune Notes; rest anchors. epub:null no pin; epigraph-sequential mapper validating 64, attribution fingerprint (Harq al-Ada histories dominate).",
+  "epub": {
+    "filename": "children-of-dune.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

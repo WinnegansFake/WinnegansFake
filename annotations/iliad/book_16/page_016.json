@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 16,
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Book 16 — Fire being now thrown on the ship of Protesilaus, Patroclus fights in the armour of Achilles—He drives the Trojans back, but is in the end killed by Euphorbus and Hector.",
+  "annotations": [
+    {
+      "id": "016.03-il091",
+      "line_number": 3,
+      "target_phrase": "He knew not what he was asking",
+      "annotation_text": "Patroclus weeps and begs to fight in Achilles' armour; the narrator says he was suing for his own destruction, and Achilles, deeply moved, agrees with conditions: drive them from the ships, then return. The conditions are the kind a man sets when he already fears the outcome.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Achilles' two fates)"
+      ]
+    },
+    {
+      "id": "016.12-il092",
+      "line_number": 12,
+      "target_phrase": "two men, with but one",
+      "annotation_text": "Patroclus and Automedon arm in front of the Myrmidons, two men with one mind between them. Achilles prays Zeus to give Patroclus glory and safe return; Zeus grants half. The prayer scene is the poem's cruelest arithmetic: glory yes, return no.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral of Patroclus)"
+      ]
+    },
+    {
+      "id": "016.30-il093",
+      "line_number": 30,
+      "target_phrase": "he shed a rain of blood upon the earth",
+      "annotation_text": "Zeus longs to save Sarpedon, his son, and Hera warns that every god will then rescue favourites; he assents to the death and rains blood in honour. The king of gods is bound by the system he runs. Fate is not his whim but his constitution.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Jove weighs the fates)"
+      ]
+    },
+    {
+      "id": "016.33-il094",
+      "line_number": 33,
+      "target_phrase": "Death closed his eyes as he spoke",
+      "annotation_text": "Sarpedon dies calling on Glaucus to defend his body, and Patroclus plants his heel on the breast to draw the spear. A god's son dies like any man, and the fight over his corpse rehearses, at one remove, the fight over Patroclus' own.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (Sarpedon at the wall)"
+      ]
+    },
+    {
+      "id": "016.45-il095",
+      "line_number": 45,
+      "target_phrase": "the gods had now called you to meet your doom",
+      "annotation_text": "The narrator addresses Patroclus directly — who first, who last did you kill, now the gods have called you — and apostrophe marks the death-watch. Patroclus storms the wall thrice, Apollo thrusts him back thrice, and the fourth time the god warns him off.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Achilles mourns Patroclus)"
+      ]
+    },
+    {
+      "id": "016.53-il096",
+      "line_number": 53,
+      "target_phrase": "his soul left his body and flitted down",
+      "annotation_text": "Apollo strikes Patroclus' back, the armour falls from him, Euphorbus spears him, Hector finishes him; dying, he prophesies Hector's death at Achilles' hands. His soul flits to Hades lamenting its lost youth. The wrath has now cost the one life it cannot repay.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (Patroclus among the dead)"
+      ]
+    }
+  ]
+}

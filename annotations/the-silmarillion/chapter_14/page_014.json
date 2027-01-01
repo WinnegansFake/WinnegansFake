@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Quenta Silmarillion · Chapter 12 — Of Men",
+  "annotations": [
+    {
+      "id": "014.01-silmarillion079",
+      "line_number": 1,
+      "target_phrase": "Of Men",
+      "annotation_text": "A short, dense chapter on the second Children: Men awake in Hildórien, are found first by Morgoth, and carry a shadow from that meeting. Their mortality is presented as gift and mystery, not simply defect.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-silmarillion080",
+      "line_number": 19,
+      "target_phrase": "the Gift of Men",
+      "annotation_text": "Men die and leave the world, to a fate even the Valar do not know. The Elves call death a gift because Elvish immortality binds them to a marred world; the chapter asks readers to hold both views at once.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-silmarillion081",
+      "line_number": 37,
+      "target_phrase": "Morgoth finds Men first",
+      "annotation_text": "Morgoth comes to Men before the Valar do and sets himself up as their god and king, then abandons them. Human fallenness in Tolkien is thus historical and taught, a captivity rather than an essence.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-silmarillion082",
+      "line_number": 55,
+      "target_phrase": "the rumour of the west",
+      "annotation_text": "Some Men flee Morgoth's shadow westward, seeking a light they have only heard of. The Edain's migration is an act of repentance and hope, which is why the Elves honour them as Elf-friends.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-silmarillion083",
+      "line_number": 73,
+      "target_phrase": "Elves and Men estranged",
+      "annotation_text": "Elves and Men are sundered by lifespan, language, and Morgoth's lies about each to the other. The chapter sets up the alliances and misunderstandings that drive the rest of the Quenta.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-silmarillion084",
+      "line_number": 91,
+      "target_phrase": "the fates apart",
+      "annotation_text": "Elves are bound to Arda until its end; Men pass beyond. This asymmetry — one kindred remembering everything, the other departing — is the deep structure beneath every Elf-Man love story in the book.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

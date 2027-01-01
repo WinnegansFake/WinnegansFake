@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Book V · Chapter 6 — The Battle of the Pelennor Fields",
+  "annotations": [
+    {
+      "id": "006.01-return031",
+      "line_number": 1,
+      "target_phrase": "The Battle of the Pelennor Fields",
+      "annotation_text": "Théoden is slain, Éowyn and Merry destroy the Witch-king, and Aragorn arrives by ship with the Dead's work done behind him, turning the battle. The chapter is the war's climax in the west, won at grievous cost.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-return032",
+      "line_number": 19,
+      "target_phrase": "the death of Théoden",
+      "annotation_text": "Théoden's horse falls on him as the Witch-king's beast descends; he dies bidding Éomer farewell, content to have ridden to Gondor's aid. His death is the completion of his healing: he dies as a king in the open, not a dotard in a hall.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-return033",
+      "line_number": 37,
+      "target_phrase": "Éowyn faces the Witch-king",
+      "annotation_text": "Dernhelm revealed as Éowyn stands between the Nazgûl and her uncle's body, declaring she is no living man. The prophecy that no living man could hinder him is fulfilled by a woman and a hobbit together.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-return034",
+      "line_number": 55,
+      "target_phrase": "Merry's stroke",
+      "annotation_text": "Merry, unseen, stabs the Witch-king behind the knee with his barrow-blade, breaking the spell that knit his sinews. The sword from chapter 8 of Book I, made for this enemy, does its work ages later.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-return035",
+      "line_number": 73,
+      "target_phrase": "the black ships",
+      "annotation_text": "Ships with black sails come up the Anduin, and the defenders despair — until Aragorn's banner of the White Tree breaks out. The Corsairs' fleet, captured at Pelargir, brings the king and fresh forces together.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-return036",
+      "line_number": 91,
+      "target_phrase": "the field won",
+      "annotation_text": "By evening the Pelennor is cleared and the city saved, at the cost of Théoden and thousands. Victory is real and immediately shadowed by the knowledge that Sauron's strength is barely dented.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

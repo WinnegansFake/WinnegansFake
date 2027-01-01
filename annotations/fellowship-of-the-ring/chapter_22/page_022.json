@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 22,
+  "page_number": 22,
+  "unit_title": "Book II · Chapter 10 — The Breaking of the Fellowship",
+  "annotations": [
+    {
+      "id": "022.01-fellowship127",
+      "line_number": 1,
+      "target_phrase": "The Breaking of the Fellowship",
+      "annotation_text": "Boromir tries to take the Ring, Frodo escapes by wearing it and sees the war spread out from Amon Hen, and the Fellowship breaks: Frodo and Sam go east alone, the rest are scattered by Orcs. The volume ends in dispersal.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "022.19-fellowship128",
+      "line_number": 19,
+      "target_phrase": "Boromir's temptation",
+      "annotation_text": "Boromir argues for using the Ring to defend Gondor, then grabs at Frodo, then comes to himself in horror. His fall is patriotic desire, not malice, which is why his repentance can be complete.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "022.37-fellowship129",
+      "line_number": 37,
+      "target_phrase": "the Seat of Seeing",
+      "annotation_text": "From Amon Hen, wearing the Ring, Frodo sees armies moving across Middle-earth and feels the Eye searching. Vision at that scale is itself a danger: to see all is to be seen.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "022.55-fellowship130",
+      "line_number": 55,
+      "target_phrase": "Frodo's decision",
+      "annotation_text": "Frodo resolves to go to Mordor alone, to spare his friends the Ring's corruption and the quest's death. It is the Council's logic carried to its personal conclusion.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "022.73-fellowship131",
+      "line_number": 73,
+      "target_phrase": "Sam refuses to be left",
+      "annotation_text": "Sam guesses the plan, nearly drowns reaching the boat, and will not be sent back. The breaking of the Fellowship leaves its smallest unit intact: bearer and companion.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "022.91-fellowship132",
+      "line_number": 91,
+      "target_phrase": "the horn of Boromir",
+      "annotation_text": "As Frodo and Sam cross the river, Boromir's horn sounds behind them. The volume ends on a sound the reader cannot yet interpret, and the war for the others begins offstage.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 32,
+  "page_number": 32,
+  "annotations": [
+    {
+      "id": "032.01-uons187",
+      "line_number": 1,
+      "target_phrase": "To the Alcyone",
+      "annotation_text": "The titled chapter XXXII opens the return and Alcyone movement: Severian returns to a past Urth, lives among villagers, meets Ceryx and Zama, and sails the Alcyone with its tale. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.16-uons188",
+      "line_number": 16,
+      "target_phrase": "return and Alcyone: autarch unrecognised",
+      "annotation_text": "Here, in To the Alcyone, autarch unrecognised carries the chapter's weight within return and Alcyone; Wolfe lets wonder and dread share the same mechanism. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.31-uons189",
+      "line_number": 31,
+      "target_phrase": "Ceryx",
+      "annotation_text": "Ceryx is this unit's human measure against tale of the town that forgot Fauna in To the Alcyone; Severian's regard for the figure says as much about the narrator as the figure. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.46-uons190",
+      "line_number": 46,
+      "target_phrase": "tale of the town that forgot Fauna",
+      "annotation_text": "Tale of the town that forgot fauna links chapter XXXII back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.61-uons191",
+      "line_number": 61,
+      "target_phrase": "the villagers and autarch unrecognised",
+      "annotation_text": "The pairing of the villagers with autarch unrecognised tests whether Severian in To the Alcyone is agent, eidolon, or instrument of the Hierogrammates' design. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "032.76-uons192",
+      "line_number": 76,
+      "target_phrase": "aftermath in return and Alcyone",
+      "annotation_text": "The unit closes the return and Alcyone arc one notch tighter: what Severian claims to remember of To the Alcyone and what the chapter shows are not the same ledger. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

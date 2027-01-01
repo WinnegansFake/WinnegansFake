@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 33,
+  "part": 5,
+  "page_number": 33,
+  "unit_title": "Part 5, Chapter 5 — Better Things: Lenny Bruce and other fragments",
+  "annotations": [
+    {
+      "id": "033.01-u193",
+      "line_number": 1,
+      "target_phrase": "Lenny Bruce stage",
+      "annotation_text": "Lenny Bruce stage: Bruce performs two days after missile-crisis news breaks. Video, film and replay mediate violence until watching becomes participation. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.19-u194",
+      "line_number": 19,
+      "target_phrase": "comedy and apocalypse",
+      "annotation_text": "comedy and apocalypse: stand-up metabolises nuclear dread nightly. Cold War nuclear fear shadows ballparks, deserts and landfills alike. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "cold-war-nuclear"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.37-u195",
+      "line_number": 37,
+      "target_phrase": "Zapruder film",
+      "annotation_text": "Zapruder film: the Kennedy assassination film is watched and rewatched. Video, film and replay mediate violence until watching becomes participation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.55-u196",
+      "line_number": 55,
+      "target_phrase": "two shots",
+      "annotation_text": "two shots: Thomson's shot and Oswald's shot become interchangeable. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.73-u197",
+      "line_number": 73,
+      "target_phrase": "replay speeds",
+      "annotation_text": "replay speeds: film replayed fast and slow remakes memory. Video, film and replay mediate violence until watching becomes participation. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.91-u198",
+      "line_number": 91,
+      "target_phrase": "public fragments",
+      "annotation_text": "public fragments: assassination, comedy and crisis share the file. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    }
+  ]
+}

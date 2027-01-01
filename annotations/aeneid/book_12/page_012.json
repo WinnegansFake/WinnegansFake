@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 12,
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Book 12 — The Slaying of Turnus",
+  "annotations": [
+    {
+      "id": "012.02-ae067",
+      "line_number": 2,
+      "target_phrase": "Turnus stops not the way",
+      "annotation_text": "Turnus demands the single combat Drances proposed, refusing all delay, while Latinus pleads the marriage could be settled otherwise and Amata clings to him weeping. Everyone who loves Turnus tries to stop the duel; his honour, like Hector's, forbids him to be saved.",
+      "categories": [
+        "war-and-rage",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 11 (the Latin council)"
+      ]
+    },
+    {
+      "id": "012.15-ae068",
+      "line_number": 15,
+      "target_phrase": "Be the Sun now witness",
+      "annotation_text": "Aeneas and Latinus swear the treaty: if Turnus wins, Trojans withdraw; if Aeneas wins, Italians and Trojans merge under equal laws, Lavinia his wife, a city named from her. The terms are generous and precise — and Juturna is already moving to break them.",
+      "categories": [
+        "pietas-and-duty",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (the oath-offerings)"
+      ]
+    },
+    {
+      "id": "012.21-ae069",
+      "line_number": 21,
+      "target_phrase": "his head bared, kept stretching his unarmed hand",
+      "annotation_text": "When the treaty breaks and an arrow wounds Aeneas, he stands unarmed, head bared, calling his men back from battle. The founder's instinct is to stop the fighting his own side is winning. Pietas restrains even righteous violence — until Venus heals him and he re-enters.",
+      "categories": [
+        "pietas-and-duty",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 4 (Aeneas leaves Dido)"
+      ]
+    },
+    {
+      "id": "012.35-ae070",
+      "line_number": 35,
+      "target_phrase": "Jove's own sister thou art",
+      "annotation_text": "Jupiter at last bargains with Juno: she yields, on condition the merged people keep the Latin name, language and dress, Troy's name perishing. She consents, smiling. Rome will be Italian, not Trojan — the goddess who lost the war wins the identity of the peace.",
+      "categories": [
+        "gods-and-juno",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (Juno's anger)"
+      ]
+    },
+    {
+      "id": "012.38-ae071",
+      "line_number": 38,
+      "target_phrase": "What more delay is there",
+      "annotation_text": "Juturna gone, Turnus stands alone as Hector stood, and Aeneas taunts him to transform, fly to the stars or sink into earth — the duel is hand to hand now. The Dira has beaten its wings in Turnus' face. Fate, having used every intermediary, arrives in person.",
+      "categories": [
+        "war-and-rage",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector waits for Achilles)"
+      ]
+    },
+    {
+      "id": "012.39-ae072",
+      "line_number": 39,
+      "target_phrase": "Pallas it is, Pallas who now strikes the sacrifice",
+      "annotation_text": "Turnus, beaten, begs for his body to be returned; Aeneas wavers — then sees Pallas' sword-belt on his shoulder, kindles to fury, and kills him as a sacrifice to the dead boy. The poem ends on that blow, life fleeing indignant to the shades. No wedding, no founding: vengeance closes the epic.",
+      "categories": [
+        "war-and-rage",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (the death of Hector)",
+        "Inferno canto 26 (Ulysses)"
+      ]
+    }
+  ]
+}

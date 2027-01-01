@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 26,
+  "page_number": 26,
+  "unit_title": "Chapter 26 — Jokes of Ancient Dune, BG Archives",
+  "annotations": [
+    {
+      "id": "026.01-heret151",
+      "line_number": 1,
+      "target_phrase": "epigraph: Jokes of Ancient Dune, BG Archives",
+      "annotation_text": "The chapter opens under Jokes of Ancient Dune, BG Archives, its burden water, wealth and the drylander; in the Sheeana and the worm movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.19-heret152",
+      "line_number": 19,
+      "target_phrase": "Sheeana and the worm: Atreides Manifesto",
+      "annotation_text": "Within Sheeana and the worm, Sheeana rides and commands a Rakian worm, Teg's latent speed wakes under torture, and the Atreides Manifesto spreads. The pressure point here, under an epigraph on water, wealth and the drylander, is Atreides Manifesto, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.37-heret153",
+      "line_number": 37,
+      "target_phrase": "Miles Teg",
+      "annotation_text": "Miles Teg carries this unit's share of the Sheeana and the worm arc; Herbert keeps the figure legible as person and as instrument of sandworm language in the unit headed by Jokes of Ancient Dune, BG Archives. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.55-heret154",
+      "line_number": 55,
+      "target_phrase": "sandworm language",
+      "annotation_text": "Sandworm language is not background colour in chapter 26 of Heretics: it constrains what Lucilla can choose and what the epigraph on water, wealth and the drylander can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.73-heret155",
+      "line_number": 73,
+      "target_phrase": "Lucilla and Atreides Manifesto",
+      "annotation_text": "The pairing of Lucilla with Atreides Manifesto sharpens the volume's central bargain in this Jokes of Ancient Dune, BG Archives unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.91-heret156",
+      "line_number": 91,
+      "target_phrase": "aftermath in Sheeana and the worm",
+      "annotation_text": "By the unit's close the Sheeana and the worm movement has shifted the board for Miles Teg and Lucilla alike; later chapters inherit this water, wealth and the drylander settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

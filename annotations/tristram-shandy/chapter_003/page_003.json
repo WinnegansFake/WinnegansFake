@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "tristram-shandy",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Volume I · Chapters XI–XII",
+  "book": 1,
+  "annotations": [
+    {
+      "id": "003.01-ts01",
+      "line_number": 1,
+      "target_phrase": "reign of Horwendillus, king of Denmark",
+      "annotation_text": "“reign of Horwendillus, king of Denmark” (Volume I, Chapters XI–XII) is a small hinge in the larger design. Black pages, marbled pages, blank chapters, asterisks and diagrams are part of the narration, not ornaments; the printed book keeps confessing that it is a made object. The local pressure of yoricks, family, considerable keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "typographic-play",
+        "body-accidents-and-names"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.16-ts02",
+      "line_number": 16,
+      "target_phrase": "philosophize one moment with you",
+      "annotation_text": "At “philosophize one moment with you” in Volume I, Chapters XI–XII, the prose tightens around remember, accounts, ever. Sermons, curses, Latin, law and scholastic learning are quoted, parodied and lived in at once; Sterne the clergyman lets erudition perform until it trips over the body. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "learned-wit-and-sermons",
+        "reader-address"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.31-ts03",
+      "line_number": 31,
+      "target_phrase": "usually translate into plain English without",
+      "annotation_text": "The phrase “usually translate into plain English without” in Volume I, Chapters XI–XII rewards pausing on. Uncle Toby and Corporal Trim rebuild the war on the bowling green, and their miniature sieges carry the novel’s gentlest thinking about wounds, honour and peace. Around it, impression, altogether, indiscreet are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "toby-trim-and-fortification",
+        "digression-and-time"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.46-ts04",
+      "line_number": 46,
+      "target_phrase": "lecture upon discretion in words",
+      "annotation_text": "In Volume I, Chapters XI–XII, “lecture upon discretion in words” marks a point where thee, pent, social carry the argument. Conception interrupted, a crushed nose, a mischristening, a falling window-sash: in Shandy Hall the body and the name decide what philosophy only discusses. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "body-accidents-and-names",
+        "hobby-horses"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.61-ts05",
+      "line_number": 61,
+      "target_phrase": "attack, just as Eugenius had foreboded",
+      "annotation_text": "“attack, just as Eugenius had foreboded” (Volume I, Chapters XI–XII) concentrates the passage’s pressure, with resolved, ride, sobriety close at hand. Tristram continually buttonholes, instructs, apologises to and quarrels with his reader, making the audience a character whose patience is part of the plot. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "reader-address",
+        "association-of-ideas"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "003.76-ts06",
+      "line_number": 76,
+      "target_phrase": "hanging upon his trembling lips ready",
+      "annotation_text": "Read in place, “hanging upon his trembling lips ready” in Volume I, Chapters XI–XII shows the method at work among uttered, others, unhandsomely. Digression is not decoration here but the method: Tristram’s life keeps receding because every cause demands its own history, so time in the telling and time in the told pull opposite ways. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "digression-and-time",
+        "typographic-play"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

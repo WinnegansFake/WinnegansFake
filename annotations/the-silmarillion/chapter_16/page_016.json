@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Quenta Silmarillion · Chapter 14 — Of Beleriand and Its Realms",
+  "annotations": [
+    {
+      "id": "016.01-silmarillion091",
+      "line_number": 1,
+      "target_phrase": "Of Beleriand and Its Realms",
+      "annotation_text": "A geography chapter mapping Beleriand's rivers, realms, and strongholds at the height of the Siege of Angband. The map is a political argument: who holds which valley determines who can aid whom when the siege breaks.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-silmarillion092",
+      "line_number": 19,
+      "target_phrase": "the Siege of Angband",
+      "annotation_text": "For nearly four hundred years the Noldor and Sindar watch Angband so closely that Morgoth cannot move openly. The long peace is armed and watchful, and its very success breeds the complacency Morgoth exploits.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-silmarillion093",
+      "line_number": 37,
+      "target_phrase": "Gondolin and Nargothrond founded",
+      "annotation_text": "Turgon builds hidden Gondolin; Finrod, guided by Ulmo's dream, delved Nargothrond on the Narog. Both refuges are founded on concealment, and both will fall through betrayal from within their trust.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-silmarillion094",
+      "line_number": 55,
+      "target_phrase": "Thingol's ban on Quenya",
+      "annotation_text": "Learning of the Kinslaying, Thingol forbids the High-elven tongue in his realm. Language politics follow blood guilt: Quenya becomes a lore-language, Sindarin the speech of daily life.",
+      "categories": [
+        "language-names"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-silmarillion095",
+      "line_number": 73,
+      "target_phrase": "the realms of the princes",
+      "annotation_text": "Maedhros holds the eastern march, his brothers spread through the south and east, Fingolfin and Fingon the north-west. The disposition shows a confederation of proud princes rather than a united kingdom.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-silmarillion096",
+      "line_number": 91,
+      "target_phrase": "Beleriand itself",
+      "annotation_text": "The land is later drowned beneath the sea after the War of Wrath, so this chapter describes a country that no longer exists. Tolkien's geography is elegiac: the map is a memorial.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

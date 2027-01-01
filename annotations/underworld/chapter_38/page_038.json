@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 38,
+  "part": 6,
+  "page_number": 38,
+  "unit_title": "Part 6, Chapter 2 — Arrangement in Gray and Black: neighbourhood lives",
+  "annotations": [
+    {
+      "id": "038.01-u223",
+      "line_number": 1,
+      "target_phrase": "George the Waiter",
+      "annotation_text": "George the Waiter: Bronzini talks with George about growing up locally. Catholic Bronx faith persists among poverty, sickness and unbelief. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "faith-and-bronx"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.19-u224",
+      "line_number": 19,
+      "target_phrase": "Rosemary Shay",
+      "annotation_text": "Rosemary Shay: the mother beads sweaters and holds the household. Fathers vanish, sons improvise, and the family romance runs backward. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.37-u225",
+      "line_number": 37,
+      "target_phrase": "Nick running loose",
+      "annotation_text": "Nick running loose: after his father left, Nick runs loose in the Bronx. Fathers vanish, sons improvise, and the family romance runs backward. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.55-u226",
+      "line_number": 55,
+      "target_phrase": "Matt the prodigy",
+      "annotation_text": "Matt the prodigy: the younger brother's chess gift emerges. Fathers vanish, sons improvise, and the family romance runs backward. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.73-u227",
+      "line_number": 73,
+      "target_phrase": "Sister Edgar teaching",
+      "annotation_text": "Sister Edgar teaching: Catholic school discipline frames the boys' days. Catholic Bronx faith persists among poverty, sickness and unbelief. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "faith-and-bronx"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.91-u228",
+      "line_number": 91,
+      "target_phrase": "1951 aftermath",
+      "annotation_text": "1951 aftermath: the pennant autumn settles into ordinary poverty. The Thomson baseball carries memory from hand to hand, an object history strangers can share. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 23,
+  "page_number": 23,
+  "unit_title": "Quenta Silmarillion · Chapter 21 — Of Túrin Turambar",
+  "annotations": [
+    {
+      "id": "023.01-silmarillion133",
+      "line_number": 1,
+      "target_phrase": "Of Túrin Turambar",
+      "annotation_text": "The longest and darkest tale in the Quenta: Túrin, son of Húrin, grows up under Morgoth's curse and his own pride, and every refuge he finds he helps destroy. It is Tolkien's tragedy in the classical mode.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.19-silmarillion134",
+      "line_number": 19,
+      "target_phrase": "Túrin in Doriath",
+      "annotation_text": "Fostered by Thingol, Túrin is proud and touchy; a quarrel and an accidental killing drive him into outlawry. The curse works through character: at each turn a humbler choice was available and refused.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.37-silmarillion135",
+      "line_number": 37,
+      "target_phrase": "Beleg Strongbow",
+      "annotation_text": "Beleg, Túrin's friend, seeks him in the wild and is slain by Túrin himself in a moment of confusion and darkness. The killing of the faithful friend by the hero's own hand is the tale's moral centre.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.55-silmarillion136",
+      "line_number": 55,
+      "target_phrase": "Nargothrond and the bridge",
+      "annotation_text": "Túrin, become counsellor in Nargothrond, persuades Orodreth to open warfare and build a great bridge — against Ulmo's warning. Pride makes the hidden kingdom visible, and Glaurung comes.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.73-silmarillion137",
+      "line_number": 73,
+      "target_phrase": "Glaurung's malice",
+      "annotation_text": "The dragon Glaurung, father of dragons, works by lies and enchantment as much as fire, wiping Túrin's sister Nienor's memory. Dragon-speech in Tolkien is hypnosis: the victim's will is the weapon.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    },
+    {
+      "id": "023.91-silmarillion138",
+      "line_number": 91,
+      "target_phrase": "the deaths of Túrin and Nienor",
+      "annotation_text": "Túrin kills Glaurung, learns he has wed his sister, and falls on his sword; Nienor casts herself into the river. The curse is fulfilled through ignorance and haste, and Húrin, released, finds their stone.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "024.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

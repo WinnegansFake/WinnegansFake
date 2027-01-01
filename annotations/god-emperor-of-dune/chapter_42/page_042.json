@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "god-emperor-of-dune",
+  "chapter": 42,
+  "page_number": 42,
+  "unit_title": "Chapter 41 — Stolen Journals",
+  "annotations": [
+    {
+      "id": "042.01-godem247",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stolen Journals",
+      "annotation_text": "The chapter opens under Stolen Journals, its burden Duncans asking about exotic ideas; in the wedding and conspiracy movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    },
+    {
+      "id": "042.19-godem248",
+      "line_number": 19,
+      "target_phrase": "wedding and conspiracy: Tuono wedding",
+      "annotation_text": "Within wedding and conspiracy, Leto announces marriage to Hwi, Siona and Duncan plot, and Nayla's planted obedience is readied. The pressure point here, under an epigraph on Duncans asking about exotic ideas, is Tuono wedding, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    },
+    {
+      "id": "042.37-godem249",
+      "line_number": 37,
+      "target_phrase": "Moneo",
+      "annotation_text": "Moneo carries this unit's share of the wedding and conspiracy arc; Herbert keeps the figure legible as person and as instrument of Royal Cart and road in the unit headed by Stolen Journals. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    },
+    {
+      "id": "042.55-godem250",
+      "line_number": 55,
+      "target_phrase": "Royal Cart and road",
+      "annotation_text": "Royal cart and road is not background colour in chapter 42 of God Emperor: it constrains what Hwi Noree can choose and what the epigraph on Duncans asking about exotic ideas can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    },
+    {
+      "id": "042.73-godem251",
+      "line_number": 73,
+      "target_phrase": "Hwi Noree and Tuono wedding",
+      "annotation_text": "The pairing of Hwi Noree with Tuono wedding sharpens the volume's central bargain in this Stolen Journals unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    },
+    {
+      "id": "042.91-godem252",
+      "line_number": 91,
+      "target_phrase": "aftermath in wedding and conspiracy",
+      "annotation_text": "By the unit's close the wedding and conspiracy movement has shifted the board for Moneo and Hwi Noree alike; later chapters inherit this Duncans asking about exotic ideas settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "golden-path-tyranny"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "043.01"
+      ]
+    }
+  ],
+  "book": "God Emperor of Dune"
+}

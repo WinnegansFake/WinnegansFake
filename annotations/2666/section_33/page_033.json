@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 33,
+  "part": 4,
+  "page_number": 33,
+  "unit_title": "Part 4, Section 13 — Police, protection and corruption",
+  "annotations": [
+    {
+      "id": "033.01-b193",
+      "line_number": 1,
+      "target_phrase": "officers protecting Haas",
+      "annotation_text": "officers protecting Haas: Martinez's suspicion implicates the force itself. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.19-b194",
+      "line_number": 19,
+      "target_phrase": "lost ballistic analysis",
+      "annotation_text": "lost ballistic analysis: evidence is lost between courts, as in Isabel Urrea's case. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.37-b195",
+      "line_number": 37,
+      "target_phrase": "no autopsy",
+      "annotation_text": "no autopsy: deference to family can also bury evidence. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.55-b196",
+      "line_number": 55,
+      "target_phrase": "public statements evading",
+      "annotation_text": "public statements evading: police statements evade responsibility in formulaic language. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.73-b197",
+      "line_number": 73,
+      "target_phrase": "cartel shadow",
+      "annotation_text": "cartel shadow: drug power stands behind civic power in the border city. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    },
+    {
+      "id": "033.91-b198",
+      "line_number": 91,
+      "target_phrase": "systemic evil",
+      "annotation_text": "systemic evil: the catalogue's antagonist is a system, not a monster. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "034.01"
+      ]
+    }
+  ]
+}

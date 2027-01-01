@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Book I · Chapter 4 — A Short Cut to Mushrooms",
+  "annotations": [
+    {
+      "id": "004.01-fellowship019",
+      "line_number": 1,
+      "target_phrase": "A Short Cut to Mushrooms",
+      "annotation_text": "Cutting across country to avoid the road, the hobbits blunder into Farmer Maggot's fields and are rewarded with mushrooms and a lift to the Ferry. Danger and hospitality alternate at Shire scale.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-fellowship020",
+      "line_number": 19,
+      "target_phrase": "Farmer Maggot",
+      "annotation_text": "Maggot, once Bilbo's nemesis, proves shrewd, generous, and unafraid of the Black Rider who questioned him. Tolkien's minor figures repeatedly exceed the hobbits' — and the reader's — first estimate.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-fellowship021",
+      "line_number": 37,
+      "target_phrase": "the Rider at Maggot's door",
+      "annotation_text": "A Black Rider has already called at the farm asking for Baggins. The Enemy's search is systematic and local: it asks directions like anyone else, which makes it more frightening.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-fellowship022",
+      "line_number": 55,
+      "target_phrase": "mushrooms and memory",
+      "annotation_text": "Maggot's gift of mushrooms recalls Frodo's youthful raids on the farm. Food in Tolkien is memory and moral weather; a basket of mushrooms marks how far Frodo has come and what he is leaving.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-fellowship023",
+      "line_number": 73,
+      "target_phrase": "the dogs and the lane",
+      "annotation_text": "Maggot's dogs and his cart get the hobbits to Bucklebury Ferry by lanes the Riders do not watch. Local knowledge, not force, is the Shire's defence, and it works exactly once.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-fellowship024",
+      "line_number": 91,
+      "target_phrase": "Merry meets them at the Ferry",
+      "annotation_text": "Merry, waiting with ponies, reveals the conspiracy of friends has known more than Frodo guessed. The chapter ends by widening the company and the hobbits' competence together.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

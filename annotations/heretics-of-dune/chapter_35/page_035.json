@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 35,
+  "page_number": 35,
+  "unit_title": "Chapter 35 — Leto II to Hwi Noree, Dar-es-Balat",
+  "annotations": [
+    {
+      "id": "035.01-heret205",
+      "line_number": 1,
+      "target_phrase": "epigraph: Leto II to Hwi Noree, Dar-es-Balat",
+      "annotation_text": "The chapter opens under Leto II to Hwi Noree, Dar-es-Balat, its burden survival of self, species and environment; in the flight from Gammu movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.19-heret206",
+      "line_number": 19,
+      "target_phrase": "flight from Gammu: Tleilaxu Masters",
+      "annotation_text": "Within flight from Gammu, Teg, Duncan and Lucilla escape, Murbella is captured and imprinted in reverse, and Taraza moves on Rakis. The pressure point here, under an epigraph on survival of self, species and environment, is Tleilaxu Masters, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.37-heret207",
+      "line_number": 37,
+      "target_phrase": "Odrade",
+      "annotation_text": "Odrade carries this unit's share of the flight from Gammu arc; Herbert keeps the figure legible as person and as instrument of Honored Matre conditioning in the unit headed by Leto II to Hwi Noree, Dar-es-Balat. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.55-heret208",
+      "line_number": 55,
+      "target_phrase": "Honored Matre conditioning",
+      "annotation_text": "Honored matre conditioning is not background colour in chapter 35 of Heretics: it constrains what Miles Teg can choose and what the epigraph on survival of self, species and environment can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.73-heret209",
+      "line_number": 73,
+      "target_phrase": "Miles Teg and Tleilaxu Masters",
+      "annotation_text": "The pairing of Miles Teg with Tleilaxu Masters sharpens the volume's central bargain in this Leto II to Hwi Noree, Dar-es-Balat unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    },
+    {
+      "id": "035.91-heret210",
+      "line_number": 91,
+      "target_phrase": "aftermath in flight from Gammu",
+      "annotation_text": "By the unit's close the flight from Gammu movement has shifted the board for Odrade and Miles Teg alike; later chapters inherit this survival of self, species and environment settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "036.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

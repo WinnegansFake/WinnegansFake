@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "tristram-shandy",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Volume III · Chapters XXV–XXXIII",
+  "book": 3,
+  "annotations": [
+    {
+      "id": "019.01-ts01",
+      "line_number": 1,
+      "target_phrase": "middle, one half of which turning",
+      "annotation_text": "“middle, one half of which turning” (Volume III, Chapters XXV–XXXIII) is a small hinge in the larger design. Black pages, marbled pages, blank chapters, asterisks and diagrams are part of the narration, not ornaments; the printed book keeps confessing that it is a made object. The local pressure of toby, cried, corporal keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "typographic-play",
+        "body-accidents-and-names"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.16-ts02",
+      "line_number": 16,
+      "target_phrase": "beginning to triumph---- When Trim’s",
+      "annotation_text": "At “beginning to triumph---- When Trim’s” in Volume III, Chapters XXV–XXXIII, the prose tightens around itit, given, distinct. Sermons, curses, Latin, law and scholastic learning are quoted, parodied and lived in at once; Sterne the clergyman lets erudition perform until it trips over the body. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "learned-wit-and-sermons",
+        "reader-address"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.31-ts03",
+      "line_number": 31,
+      "target_phrase": "bed, his knuckles reclining upon",
+      "annotation_text": "The phrase “bed, his knuckles reclining upon” in Volume III, Chapters XXV–XXXIII rewards pausing on. Uncle Toby and Corporal Trim rebuild the war on the bowling green, and their miniature sieges carry the novel’s gentlest thinking about wounds, honour and peace. Around it, hung, side, fell are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "toby-trim-and-fortification",
+        "digression-and-time"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.46-ts04",
+      "line_number": 46,
+      "target_phrase": "word Nose a second time--to avoid",
+      "annotation_text": "In Volume III, Chapters XXV–XXXIII, “word Nose a second time--to avoid” marks a point where pounds, madam, thousand carry the argument. Conception interrupted, a crushed nose, a mischristening, a falling window-sash: in Shandy Hall the body and the name decide what philosophy only discusses. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "body-accidents-and-names",
+        "hobby-horses"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.61-ts05",
+      "line_number": 61,
+      "target_phrase": "children, whom Pantagruel found dwelling upon",
+      "annotation_text": "“children, whom Pantagruel found dwelling upon” (Volume III, Chapters XXV–XXXIII) concentrates the passage’s pressure, with nose, sdeath, cried close at hand. Tristram continually buttonholes, instructs, apologises to and quarrels with his reader, making the audience a character whose patience is part of the plot. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "reader-address",
+        "association-of-ideas"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "019.76-ts06",
+      "line_number": 76,
+      "target_phrase": "greatest family in England could stand",
+      "annotation_text": "Read in place, “greatest family in England could stand” in Volume III, Chapters XXV–XXXIII shows the method at work among noses, mothers, milk. Digression is not decoration here but the method: Tristram’s life keeps receding because every cause demands its own history, so time in the telling and time in the told pull opposite ways. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "digression-and-time",
+        "typographic-play"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

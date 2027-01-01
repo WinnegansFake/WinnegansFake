@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 31,
+  "page_number": 31,
+  "annotations": [
+    {
+      "id": "031.01-uons181",
+      "line_number": 1,
+      "target_phrase": "Zama",
+      "annotation_text": "The titled chapter XXXI opens the return and Alcyone movement: Severian returns to a past Urth, lives among villagers, meets Ceryx and Zama, and sails the Alcyone with its tale. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.16-uons182",
+      "line_number": 16,
+      "target_phrase": "return and Alcyone: tale of the town that forgot Fauna",
+      "annotation_text": "Here, in Zama, tale of the town that forgot Fauna carries the chapter's weight within return and Alcyone; Wolfe lets wonder and dread share the same mechanism. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.31-uons183",
+      "line_number": 31,
+      "target_phrase": "Severian",
+      "annotation_text": "Severian is this unit's human measure against village beside the stream in Zama; Severian's regard for the figure says as much about the narrator as the figure. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.46-uons184",
+      "line_number": 46,
+      "target_phrase": "village beside the stream",
+      "annotation_text": "Village beside the stream links chapter XXXI back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.61-uons185",
+      "line_number": 61,
+      "target_phrase": "Zama and tale of the town that forgot Fauna",
+      "annotation_text": "The pairing of Zama with tale of the town that forgot Fauna tests whether Severian in Zama is agent, eidolon, or instrument of the Hierogrammates' design. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "031.76-uons186",
+      "line_number": 76,
+      "target_phrase": "aftermath in return and Alcyone",
+      "annotation_text": "The unit closes the return and Alcyone arc one notch tighter: what Severian claims to remember of Zama and what the chapter shows are not the same ledger. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

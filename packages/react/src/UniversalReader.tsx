@@ -13,6 +13,10 @@ import {
   GITHUB_REPO_URL,
   getWork,
   getAllWorks,
+  getSeriesNeighbors,
+  loadLibraryState,
+  saveLibraryState,
+  withProgress,
   type WorkDefinition,
   type LayerGroupMode,
   type AnnotationSortMode,
@@ -183,9 +187,8 @@ export function UniversalReader({
   useEffect(() => {
     if (typeof window !== 'undefined') {
       try {
-        const stored = localStorage.getItem(`wf_read_pages_${currentWorkId}`);
-        if (stored) setReadPages(JSON.parse(stored));
-        else setReadPages([]);
+        // Unified cross-work progress; legacy keys migrated in.
+        setReadPages(loadLibraryState(localStorage).progress[currentWorkId]?.readPages ?? []);
       } catch {
         setReadPages([]);
       }
@@ -199,7 +202,7 @@ export function UniversalReader({
         ? prev.filter((p) => p !== currentPage)
         : [...prev, currentPage].sort((a, b) => a - b);
       try {
-        localStorage.setItem(`wf_read_pages_${currentWorkId}`, JSON.stringify(updated));
+        saveLibraryState(localStorage, withProgress(loadLibraryState(localStorage), currentWorkId, updated, currentPage));
       } catch (e) {
         console.error('Failed to save read progress:', e);
       }
@@ -1179,6 +1182,7 @@ export function UniversalReader({
 
   const bookInfo = getBookAndChapterInfo(currentPage, currentWorkId);
   const activeWork = getWork(currentWorkId);
+  const seriesNeighbors = getSeriesNeighbors(currentWorkId);
   const maxPages = activeWork.totalPages || 628;
   const activeRegisters = activeWork.registers && activeWork.registers.length > 0 ? activeWork.registers : ANALYTICAL_REGISTERS;
 
@@ -1202,6 +1206,37 @@ export function UniversalReader({
                   </option>
                 ))}
               </select>
+              {seriesNeighbors && (
+                <div className="hidden md:flex items-center space-x-1.5 text-[11px] font-mono" aria-label={`${seriesNeighbors.series.title} volume navigation`}>
+                  {seriesNeighbors.previous ? (
+                    <button
+                      type="button"
+                      onClick={() => switchWork(seriesNeighbors.previous!.id)}
+                      className="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-colors cursor-pointer"
+                      title={`Previous volume: ${seriesNeighbors.previous.title}`}
+                    >
+                      &larr; {seriesNeighbors.previous.shortTitle}
+                    </button>
+                  ) : (
+                    <span className="px-1.5 py-0.5 rounded bg-slate-900 text-slate-600 border border-slate-800">&larr;</span>
+                  )}
+                  <span className="text-slate-500" title={seriesNeighbors.series.title}>
+                    {seriesNeighbors.series.title} {seriesNeighbors.index + 1}/{seriesNeighbors.total}
+                  </span>
+                  {seriesNeighbors.next ? (
+                    <button
+                      type="button"
+                      onClick={() => switchWork(seriesNeighbors.next!.id)}
+                      className="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-colors cursor-pointer"
+                      title={`Next volume: ${seriesNeighbors.next.title}`}
+                    >
+                      {seriesNeighbors.next.shortTitle} &rarr;
+                    </button>
+                  ) : (
+                    <span className="px-1.5 py-0.5 rounded bg-slate-900 text-slate-600 border border-slate-800">&rarr;</span>
+                  )}
+                </div>
+              )}
 
               <div className="flex items-center space-x-2">
                 <span className="font-serif font-bold text-sm sm:text-base text-emerald-400">

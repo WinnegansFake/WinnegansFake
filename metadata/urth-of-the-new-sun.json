@@ -1,0 +1,246 @@
+{
+  "id": "urth-of-the-new-sun",
+  "title": "The Urth of the New Sun",
+  "author": "Gene Wolfe",
+  "year": 1987,
+  "pagination": {
+    "totalPages": 51,
+    "startPage": 1,
+    "endPage": 51,
+    "citationFormat": "UONS {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-51), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1987 Gene Wolfe. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 306,
+    "verbatim": 51,
+    "anchors": 255,
+    "units": 51,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "severian-and-memory",
+    "torturers-and-guilds",
+    "urth-and-dying-sun",
+    "archaic-lexicon",
+    "religion-and-conciliator",
+    "alzabo-and-identity",
+    "women-of-urth",
+    "unreliable-narration"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "I · The Mainmast"
+    },
+    {
+      "unit": 2,
+      "title": "II · The Fifth Sailor"
+    },
+    {
+      "unit": 3,
+      "title": "III · The Cabin"
+    },
+    {
+      "unit": 4,
+      "title": "IV · The Citizens of the Sails"
+    },
+    {
+      "unit": 5,
+      "title": "V · The Hero and the Hierodules"
+    },
+    {
+      "unit": 6,
+      "title": "VI · A Death and the Dark"
+    },
+    {
+      "unit": 7,
+      "title": "VII · A Death in the Light"
+    },
+    {
+      "unit": 8,
+      "title": "VIII · The Empty Sleeve"
+    },
+    {
+      "unit": 9,
+      "title": "IX · The Empty Air"
+    },
+    {
+      "unit": 10,
+      "title": "X · Interlude"
+    },
+    {
+      "unit": 11,
+      "title": "XI · Skirmish"
+    },
+    {
+      "unit": 12,
+      "title": "XII · The Semblance"
+    },
+    {
+      "unit": 13,
+      "title": "XIII · The Battles"
+    },
+    {
+      "unit": 14,
+      "title": "XIV · The End of the Universe"
+    },
+    {
+      "unit": 15,
+      "title": "XV · Yesod"
+    },
+    {
+      "unit": 16,
+      "title": "XVI · The Epitome"
+    },
+    {
+      "unit": 17,
+      "title": "XVII · The Isle"
+    },
+    {
+      "unit": 18,
+      "title": "XVIII · The Examination"
+    },
+    {
+      "unit": 19,
+      "title": "XIX · Silence"
+    },
+    {
+      "unit": 20,
+      "title": "XX · The Coiled Room"
+    },
+    {
+      "unit": 21,
+      "title": "XXI · Tzadkiel"
+    },
+    {
+      "unit": 22,
+      "title": "XXII · Descent"
+    },
+    {
+      "unit": 23,
+      "title": "XXIII · The Ship"
+    },
+    {
+      "unit": 24,
+      "title": "XXIV · The Captain"
+    },
+    {
+      "unit": 25,
+      "title": "XXV · Passion and the Passageway"
+    },
+    {
+      "unit": 26,
+      "title": "XXVI · Gunnie and Burgundofara"
+    },
+    {
+      "unit": 27,
+      "title": "XXVII · The Return to Urth"
+    },
+    {
+      "unit": 28,
+      "title": "XXVIII · The Village Beside the Stream"
+    },
+    {
+      "unit": 29,
+      "title": "XXIX · Among the Villagers"
+    },
+    {
+      "unit": 30,
+      "title": "XXX · Ceryx"
+    },
+    {
+      "unit": 31,
+      "title": "XXXI · Zama"
+    },
+    {
+      "unit": 32,
+      "title": "XXXII · To the Alcyone"
+    },
+    {
+      "unit": 33,
+      "title": "XXXIII · Aboard the Alcyone"
+    },
+    {
+      "unit": 34,
+      "title": "XXXIV · Saltus Again"
+    },
+    {
+      "unit": 35,
+      "title": "XXXV · Nessus Again"
+    },
+    {
+      "unit": 36,
+      "title": "XXXVI · The Citadel Again"
+    },
+    {
+      "unit": 37,
+      "title": "XXXVII · The Book of the New Sun"
+    },
+    {
+      "unit": 38,
+      "title": "XXXVIII · To the Tomb of the Monarch"
+    },
+    {
+      "unit": 39,
+      "title": "XXXIX · The Claw of the Conciliator Again"
+    },
+    {
+      "unit": 40,
+      "title": "XL · The Brook Beyond Briah"
+    },
+    {
+      "unit": 41,
+      "title": "XLI · Severian from His Cenotaph"
+    },
+    {
+      "unit": 42,
+      "title": "XLII · Ding, Dong, Ding!"
+    },
+    {
+      "unit": 43,
+      "title": "XLIII · The Evening Tide"
+    },
+    {
+      "unit": 44,
+      "title": "XLIV · The Morning Tide"
+    },
+    {
+      "unit": 45,
+      "title": "XLV · The Boat"
+    },
+    {
+      "unit": 46,
+      "title": "XLVI · The Runaway"
+    },
+    {
+      "unit": 47,
+      "title": "XLVII · The Sunken City"
+    },
+    {
+      "unit": 48,
+      "title": "XLVIII · Old Lands and New"
+    },
+    {
+      "unit": 49,
+      "title": "XLIX · Apu-Punchau"
+    },
+    {
+      "unit": 50,
+      "title": "L · Darkness in the House of Day"
+    },
+    {
+      "unit": 51,
+      "title": "LI · The Urth of the New Sun"
+    }
+  ],
+  "notes": "In copyright (Wolfe 1987, coda to Book of the New Sun): no reproduced/pirated novel text; original glosses from contents listing, Lexicon Urthus paraphrase, summaries/scholarship as cited. 51 Roman-numeral titled chapters I The Mainmast to LI The Urth of the New Sun, plus Appendix The Miracle of Apu-Punchau (not a chapter, not annotated, mirroring Shadow Note on Translation). Titles verified jehlp.net contents; audiobook listings merging to 48 tracks are not chapter count. page_number=chapter 1-51, dir chapter_XX/page_0XX.json, lines 1/16/31/46/61/76, 6/ch=306. Verbatim=51 chapter-title phrases only; other 255 anchors. Registers=eight shared New Sun registers. epub:null no pin; Roman-numeral titled-heading mapper validating I-LI, appendix excluded.",
+  "epub": {
+    "filename": "urth-of-the-new-sun.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

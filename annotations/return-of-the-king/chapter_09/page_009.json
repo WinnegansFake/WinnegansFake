@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Book V · Chapter 9 — The Last Debate",
+  "annotations": [
+    {
+      "id": "009.01-return049",
+      "line_number": 1,
+      "target_phrase": "The Last Debate",
+      "annotation_text": "The captains of the West debate strategy and choose to march on the Black Gate with a small army, to draw Sauron's eye from Frodo. The chapter is the war's moral logic stated plainly: they cannot win, and they go anyway.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.19-return050",
+      "line_number": 19,
+      "target_phrase": "Gandalf's counsel",
+      "annotation_text": "Gandalf argues that their only weapon is to make Sauron believe they have the Ring and will use it, so he empties Mordor to meet them. The strategy is a feint built on the Enemy's own assumptions about power.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.37-return051",
+      "line_number": 37,
+      "target_phrase": "Aragorn's assent",
+      "annotation_text": "Aragorn, as king in all but name, accepts the plan and its likely cost. Leadership here is the willingness to spend an army on a hope centred on two hobbits he cannot contact.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.55-return052",
+      "line_number": 55,
+      "target_phrase": "the army of the West",
+      "annotation_text": "Seven thousand men march from Minas Tirith, a fraction of Sauron's strength, with banners displayed. The smallness is deliberate: enough to be believed, not enough to be a real threat.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.73-return053",
+      "line_number": 73,
+      "target_phrase": "Éowyn and Faramir left behind",
+      "annotation_text": "Faramir, still healing, is left as Steward in the city, and Éowyn remains in the Houses. The chapter pairs the two wounded for the love story that will heal them both.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.91-return054",
+      "line_number": 91,
+      "target_phrase": "the march to the Morannon",
+      "annotation_text": "The host moves through Ithilien, destroying what it can of the Enemy's works, toward the Black Gate. Book V ends with the army as bait, walking into the trap it has set for itself.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

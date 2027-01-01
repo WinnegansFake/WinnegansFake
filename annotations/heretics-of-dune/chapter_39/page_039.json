@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 39,
+  "page_number": 39,
+  "unit_title": "Chapter 39 — Mentat Handbook",
+  "annotations": [
+    {
+      "id": "039.01-heret229",
+      "line_number": 1,
+      "target_phrase": "epigraph: Mentat Handbook",
+      "annotation_text": "The chapter opens under Mentat Handbook, its burden memory reconstructing, never recapturing; in the flight from Gammu movement that framing is tested against events rather than merely illustrated. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    },
+    {
+      "id": "039.19-heret230",
+      "line_number": 19,
+      "target_phrase": "flight from Gammu: Tleilaxu Masters",
+      "annotation_text": "Within flight from Gammu, Teg, Duncan and Lucilla escape, Murbella is captured and imprinted in reverse, and Taraza moves on Rakis. The pressure point here, under an epigraph on memory reconstructing, never recapturing, is Tleilaxu Masters, where private motive and imperial design stop being separable. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    },
+    {
+      "id": "039.37-heret231",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the flight from Gammu arc; Herbert keeps the figure legible as person and as instrument of Honored Matre conditioning in the unit headed by Mentat Handbook. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    },
+    {
+      "id": "039.55-heret232",
+      "line_number": 55,
+      "target_phrase": "Honored Matre conditioning",
+      "annotation_text": "Honored matre conditioning is not background colour in chapter 39 of Heretics: it constrains what Odrade can choose and what the epigraph on memory reconstructing, never recapturing can honestly claim. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    },
+    {
+      "id": "039.73-heret233",
+      "line_number": 73,
+      "target_phrase": "Odrade and Tleilaxu Masters",
+      "annotation_text": "The pairing of Odrade with Tleilaxu Masters sharpens the volume's central bargain in this Mentat Handbook unit — control purchased by surrendering a future. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    },
+    {
+      "id": "039.91-heret234",
+      "line_number": 91,
+      "target_phrase": "aftermath in flight from Gammu",
+      "annotation_text": "By the unit's close the flight from Gammu movement has shifted the board for Duncan Idaho and Odrade alike; later chapters inherit this memory reconstructing, never recapturing settlement, not the intention behind it. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "040.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

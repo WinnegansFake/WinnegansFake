@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 10,
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Book 10 — The Battle On the Beach",
+  "annotations": [
+    {
+      "id": "010.02-ae055",
+      "line_number": 2,
+      "target_phrase": "wherefore is your decree turned back",
+      "annotation_text": "Jupiter opens a council to ask why heaven is at strife, Venus and Juno plead, and he abdicates: let each man's fate find its way, king of all alike. The abdication is policy — with gods neutral, the war's outcome belongs to fate and men.",
+      "categories": [
+        "gods-and-juno",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 20 (the gods take sides)"
+      ]
+    },
+    {
+      "id": "010.11-ae056",
+      "line_number": 11,
+      "target_phrase": "Open now the gates of Helicon",
+      "annotation_text": "A second catalogue lists the Etruscan allies sailing with Aeneas — Massicus, Cinyras, Cupavo with swan-feather crest, Ocnus of Mantua. Italy is divided against itself; the future Rome is already a coalition, not an invasion. Virgil catalogues both sides with equal love.",
+      "categories": [
+        "war-and-rage",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 7 (the catalogue of Italians)"
+      ]
+    },
+    {
+      "id": "010.22-ae057",
+      "line_number": 22,
+      "target_phrase": "Pallas, Evander, all flash before his eyes",
+      "annotation_text": "Turnus has killed Pallas and taken his sword-belt; the messenger reaches Aeneas, who mows a path through the battle seeking Turnus, Pallas and Evander flashing before his eyes. He takes eight young captives alive for sacrifice at Pallas' funeral. Grief makes the founder Achillean.",
+      "categories": [
+        "war-and-rage",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 8 (Evander entrusts Pallas)"
+      ]
+    },
+    {
+      "id": "010.25-ae058",
+      "line_number": 25,
+      "target_phrase": "delay of present death",
+      "annotation_text": "Juno begs to rescue Turnus; Jupiter grants only delay — she may snatch him from this battle, but his fate stands. She fashions a phantom Aeneas to lure him aboard a ship and away. Even the queen of heaven can purchase time, never outcome.",
+      "categories": [
+        "gods-and-juno",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Jove and Sarpedon)"
+      ]
+    },
+    {
+      "id": "010.28-ae059",
+      "line_number": 28,
+      "target_phrase": "fiery Mezentius takes his place in the battle",
+      "annotation_text": "Mezentius, the exiled Etruscan tyrant who tied living men to corpses, fights like a boar at bay and is wounded; his son Lausus dies shielding him, and Aeneas, moved, grants the body and armour. Cruelty and filial piety share one family, and Virgil honours the son.",
+      "categories": [
+        "war-and-rage",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 25 (the thieves)"
+      ]
+    },
+    {
+      "id": "010.30-ae060",
+      "line_number": 30,
+      "target_phrase": "stanched his wound with water",
+      "annotation_text": "The book ends with Mezentius by the Tiber, washing his wound, his helmet hanging on a tree, asking after Lausus and then riding out to die avenging him, begging burial beside his son. The god-scorner's last prayer is granted by the man who kills him.",
+      "categories": [
+        "pietas-and-duty",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 12 (the death of Turnus)"
+      ]
+    }
+  ]
+}

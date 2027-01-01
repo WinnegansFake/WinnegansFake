@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "god-emperor-of-dune",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Chapter 2 — Stolen Journals",
+  "annotations": [
+    {
+      "id": "003.01-godem013",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stolen Journals",
+      "annotation_text": "The chapter opens under Stolen Journals, its burden the ardent people-watcher; in the rebels and a new Duncan movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-godem014",
+      "line_number": 19,
+      "target_phrase": "rebels and a new Duncan: Fish Speaker army",
+      "annotation_text": "Within rebels and a new Duncan, Siona steals journal volumes, a Duncan ghola tries to kill Leto, and Moneo manages a court built on fear. The pressure point here, under an epigraph on the ardent people-watcher, is Fish Speaker army, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-godem015",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the rebels and a new Duncan arc; Herbert keeps the figure legible as person and as instrument of Forbidden Forest in the unit headed by Stolen Journals. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-godem016",
+      "line_number": 55,
+      "target_phrase": "Forbidden Forest",
+      "annotation_text": "Forbidden forest is not background colour in chapter 3 of God Emperor: it constrains what Nayla can choose and what the epigraph on the ardent people-watcher can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-godem017",
+      "line_number": 73,
+      "target_phrase": "Nayla and Fish Speaker army",
+      "annotation_text": "The pairing of Nayla with Fish Speaker army sharpens the volume's central bargain in this Stolen Journals unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "golden-path-tyranny"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-godem018",
+      "line_number": 91,
+      "target_phrase": "aftermath in rebels and a new Duncan",
+      "annotation_text": "By the unit's close the rebels and a new Duncan movement has shifted the board for Duncan Idaho and Nayla alike; later chapters inherit this the ardent people-watcher settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "fish-speakers-and-siona"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "God Emperor of Dune"
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 24,
+  "chapter": 24,
+  "page_number": 24,
+  "unit_title": "Book 24 — Priam ransoms the body of Hector—Hector’s funeral.",
+  "annotations": [
+    {
+      "id": "024.02-il139",
+      "line_number": 2,
+      "target_phrase": "Thus shamefully did Achilles in his fury dishonour Hector",
+      "annotation_text": "For twelve days Achilles drags Hector's body round Patroclus' tomb, and the narrator calls it shameful while the gods look down in pity. The poem judges its hero in its own voice. Wrath that began as righteous honour has become the offence heaven must correct.",
+      "categories": [
+        "wrath-and-honour",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector dragged)"
+      ]
+    },
+    {
+      "id": "024.05-il140",
+      "line_number": 5,
+      "target_phrase": "be not so bitter",
+      "annotation_text": "Apollo protests Achilles' desecration of Hector; Hera rages that Hector, a mortal, should not equal Achilles, a goddess's son. Zeus rules the honours unequal but the body must be ransomed. Heaven's court finally sets a limit to wrath, and the poem's last movement begins.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Juno and Jove quarrel)"
+      ]
+    },
+    {
+      "id": "024.15-il141",
+      "line_number": 15,
+      "target_phrase": "do not therefore stay me nor be as a bird of ill omen",
+      "annotation_text": "Priam overrides Hecuba and goes to Achilles' tent by night with ransom, trusting Zeus' omen of an eagle. The old king who could not move his son now risks the journey himself. Supplication's last and greatest act is performed by the father, not sent.",
+      "categories": [
+        "supplication-and-ransom",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Priam begs Hector)"
+      ]
+    },
+    {
+      "id": "024.32-il142",
+      "line_number": 32,
+      "target_phrase": "neither hounds nor vultures have yet",
+      "annotation_text": "Hermes, disguised as a young Myrmidon, guides Priam through the camp and assures him Hector's body lies fresh, wounds closed, preserved by gods. The escort is a god playing a servant; the poem's tenderness operates through disguise, as its cruelty operated through Athena-as-Deiphobus.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (Venus guards the body)"
+      ]
+    },
+    {
+      "id": "024.38-il143",
+      "line_number": 38,
+      "target_phrase": "the heart of Achilles yearned as he bethought him of his father",
+      "annotation_text": "Priam clasps Achilles' knees and kisses the hands that killed his sons; Achilles weeps for his own father and Patroclus, Priam for Hector, together. Shared grief does what gifts, embassies and gods could not: it makes the enemy's father recognisable as one's own.",
+      "categories": [
+        "supplication-and-ransom",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 24 (Ulysses and Laertes)"
+      ]
+    },
+    {
+      "id": "024.56-il144",
+      "line_number": 56,
+      "target_phrase": "Thus, then, did they celebrate the funeral of Hector tamer of horses",
+      "annotation_text": "The poem ends not with Troy's fall, which it never shows, but with Hector's funeral: nine days of gathering wood, laments by Andromache, Hecuba and Helen, burial, feast. 'Tamer of horses' is the last word on him. Wrath is spent; mourning, shared and ordered, remains.",
+      "categories": [
+        "kleos-and-mortality",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 12 (the death of Turnus)"
+      ]
+    }
+  ]
+}

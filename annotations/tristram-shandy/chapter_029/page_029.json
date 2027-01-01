@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "tristram-shandy",
+  "chapter": 29,
+  "page_number": 29,
+  "unit_title": "Volume V · Chapters III–VI",
+  "book": 5,
+  "annotations": [
+    {
+      "id": "029.01-ts01",
+      "line_number": 1,
+      "target_phrase": "bereft of his dear daughter Tullia",
+      "annotation_text": "“bereft of his dear daughter Tullia” (Volume V, Chapters III–VI) is a small hinge in the larger design. Uncle Toby and Corporal Trim rebuild the war on the bowling green, and their miniature sieges carry the novel’s gentlest thinking about wounds, honour and peace. The local pressure of drowned, germansnor, curse keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "toby-trim-and-fortification",
+        "digression-and-time"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.16-ts02",
+      "line_number": 16,
+      "target_phrase": "repartee--the Attic salt brought water",
+      "annotation_text": "At “repartee--the Attic salt brought water” in Volume V, Chapters III–VI, the prose tightens around obadiah, fathers, death. Conception interrupted, a crushed nose, a mischristening, a falling window-sash: in Shandy Hall the body and the name decide what philosophy only discusses. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "body-accidents-and-names",
+        "hobby-horses"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.31-ts03",
+      "line_number": 31,
+      "target_phrase": "behind me, Megara was before, Pyræus",
+      "annotation_text": "The phrase “behind me, Megara was before, Pyræus” in Volume V, Chapters III–VI rewards pausing on. Tristram continually buttonholes, instructs, apologises to and quarrels with his reader, making the audience a character whose patience is part of the plot. Around it, toby, ægina, alas are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "reader-address",
+        "association-of-ideas"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.46-ts04",
+      "line_number": 46,
+      "target_phrase": "Thracians wept when a child",
+      "annotation_text": "In Volume V, Chapters III–VI, “Thracians wept when a child” marks a point where gate, anchor, gone carry the argument. Digression is not decoration here but the method: Tristram’s life keeps receding because every cause demands its own history, so time in the telling and time in the told pull opposite ways. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "digression-and-time",
+        "typographic-play"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.61-ts05",
+      "line_number": 61,
+      "target_phrase": "Toby pronounced the word wife",
+      "annotation_text": "“Toby pronounced the word wife” (Volume V, Chapters III–VI) concentrates the passage’s pressure, with tobythere, hurt, thats close at hand. Every Shandy rides a hobby-horse — Walter his theories, Toby his fortifications, Tristram his book — and Sterne’s tolerance for the ruling passion is the novel’s moral weather. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "hobby-horses",
+        "learned-wit-and-sermons"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "029.76-ts06",
+      "line_number": 76,
+      "target_phrase": "surprise, and entered upon this harangue",
+      "annotation_text": "Read in place, “surprise, and entered upon this harangue” in Volume V, Chapters III–VI shows the method at work among curious, worth, moment. Locke’s association of ideas, turned comic: a clock, a nose or a word knocks the next thought sideways, and character is what that sideways motion reveals. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "association-of-ideas",
+        "toby-trim-and-fortification"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

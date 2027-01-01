@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 1,
+  "part": "prologue",
+  "page_number": 1,
+  "unit_title": "Prologue — The Triumph of Death, October 3, 1951",
+  "annotations": [
+    {
+      "id": "001.01-u001",
+      "line_number": 1,
+      "target_phrase": "Bobby Thomson home run",
+      "annotation_text": "Bobby Thomson home run: the Shot Heard Round the World wins the Giants the 1951 pennant. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-u002",
+      "line_number": 19,
+      "target_phrase": "Cotter Martin",
+      "annotation_text": "Cotter Martin: the young Black fan from Harlem comes away with the ball. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-u003",
+      "line_number": 37,
+      "target_phrase": "turnstile jumpers",
+      "annotation_text": "turnstile jumpers: Cotter joins youths jumping turnstiles into the Polo Grounds. Catholic Bronx faith persists among poverty, sickness and unbelief. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "faith-and-bronx"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-u004",
+      "line_number": 55,
+      "target_phrase": "J. Edgar Hoover in the stands",
+      "annotation_text": "J. Edgar Hoover in the stands: Hoover is told mid-game of the second Soviet atomic test. Cold War nuclear fear shadows ballparks, deserts and landfills alike. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "cold-war-nuclear"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-u005",
+      "line_number": 73,
+      "target_phrase": "front page October 4 1951",
+      "annotation_text": "front page October 4 1951: baseball and Soviet bomb share a newspaper front page, the novel's seed. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-u006",
+      "line_number": 91,
+      "target_phrase": "crowd and individual",
+      "annotation_text": "crowd and individual: communal ecstasy contains one boy, one ball, one secret. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ]
+}

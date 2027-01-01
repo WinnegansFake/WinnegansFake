@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Book I · Chapter 6 — The Old Forest",
+  "annotations": [
+    {
+      "id": "006.01-fellowship031",
+      "line_number": 1,
+      "target_phrase": "The Old Forest",
+      "annotation_text": "The Old Forest is awake, watchful, and actively herding the hobbits toward the Withywindle and Old Man Willow. Nature in Tolkien is not scenery; some of it remembers injury and holds a grudge.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-fellowship032",
+      "line_number": 19,
+      "target_phrase": "the hedge and the gate",
+      "annotation_text": "The hobbits pass the great hedge the Bucklanders maintain against the Forest. Borders in the Shire are maintained by work and memory, and crossing one is a deliberate act.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-fellowship033",
+      "line_number": 37,
+      "target_phrase": "the Forest's malice",
+      "annotation_text": "Paths shift, trees crowd, and the hobbits are steered downhill to the river. The Forest's hostility has a history — the Bucklanders once burned and felled — which the text gives without excusing either side.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-fellowship034",
+      "line_number": 55,
+      "target_phrase": "Old Man Willow",
+      "annotation_text": "The great willow traps Merry and Pippin in its trunk and sings Frodo and Sam toward sleep. Enchantment here is drowsiness and surrender, a temptation shaped like rest.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-fellowship035",
+      "line_number": 73,
+      "target_phrase": "Sam's resistance",
+      "annotation_text": "Sam, suspicious and practical, stays awake and tries fire and axe on the tree. His plain sense is a form of strength the novel values as highly as lore.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-fellowship036",
+      "line_number": 91,
+      "target_phrase": "Tom Bombadil arrives",
+      "annotation_text": "A singing figure in yellow boots bounds in and commands the Willow to release them. Rescue comes from outside the hobbits' categories entirely, which is the point of Bombadil.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

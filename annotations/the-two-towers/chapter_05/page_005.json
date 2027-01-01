@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book III · Chapter 5 — The White Rider",
+  "annotations": [
+    {
+      "id": "005.01-towers025",
+      "line_number": 1,
+      "target_phrase": "The White Rider",
+      "annotation_text": "In Fangorn the hunters meet a white-clad old man they take for Saruman and discover Gandalf returned from death, changed and greater. The chapter withholds and then grants the book's central resurrection.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-towers026",
+      "line_number": 19,
+      "target_phrase": "the old man in the forest",
+      "annotation_text": "Aragorn, Legolas, and Gimli track hobbit signs and are confronted by a figure whose presence stills their weapons. Tolkien stages recognition slowly, through voice and manner before name.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-towers027",
+      "line_number": 37,
+      "target_phrase": "Gandalf returned",
+      "annotation_text": "Gandalf tells of falling with the Balrog, dying, and being sent back until his task is done. The account is brief and awed; he is now Gandalf the White, Saruman as he should have been.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-towers028",
+      "line_number": 55,
+      "target_phrase": "news exchanged",
+      "annotation_text": "Gandalf knows of Frodo's choice, Boromir's death, and the hobbits' escape, by means he does not fully explain. His knowledge reorders the war: the pieces are moving as they must.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-towers029",
+      "line_number": 73,
+      "target_phrase": "Shadowfax",
+      "annotation_text": "Gandalf summons Shadowfax, chief of the Mearas, who will bear him without saddle or bridle. The horse-lords' greatest horse choosing the wizard is Rohan's own judgment on where help lies.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-towers030",
+      "line_number": 91,
+      "target_phrase": "the ride to Edoras",
+      "annotation_text": "They ride for Théoden's hall to break Saruman's hold on Rohan. The war's western front will be decided first in a king's mind, then on a battlefield.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

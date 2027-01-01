@@ -1,0 +1,230 @@
+{
+  "id": "heretics-of-dune",
+  "title": "Heretics of Dune",
+  "author": "Frank Herbert",
+  "year": 1984,
+  "pagination": {
+    "totalPages": 47,
+    "startPage": 1,
+    "endPage": 47,
+    "citationFormat": "Heretics {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-47), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1984 Frank Herbert. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 282,
+    "verbatim": 5,
+    "anchors": 277,
+    "units": 47,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "houses-imperium-politics",
+    "bene-gesserit-breeding",
+    "fremen-desert-ecology",
+    "spice-guild-choam",
+    "religion-manufactured-prophecy",
+    "epigraphs-histories",
+    "honored-matres-scattering",
+    "teg-sheeana-no-ships"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Chapter 1 — Apocrypha of Arrakis"
+    },
+    {
+      "unit": 2,
+      "title": "Chapter 2 — Leto II"
+    },
+    {
+      "unit": 3,
+      "title": "Chapter 3 — Bene Gesserit Analysis"
+    },
+    {
+      "unit": 4,
+      "title": "Chapter 4 — Bene Gesserit Teaching"
+    },
+    {
+      "unit": 5,
+      "title": "Chapter 5 — Tleilaxu Question, Muad'dib Speaks"
+    },
+    {
+      "unit": 6,
+      "title": "Chapter 6 — Rakian Aphorism"
+    },
+    {
+      "unit": 7,
+      "title": "Chapter 7 — Teachings of the Golden Path, BG Archives"
+    },
+    {
+      "unit": 8,
+      "title": "Chapter 8 — Metamorphosis of Leto II peroration"
+    },
+    {
+      "unit": 9,
+      "title": "Chapter 9 — Assessment of Ix, BG Archives"
+    },
+    {
+      "unit": 10,
+      "title": "Chapter 10 — Taraza conversational record"
+    },
+    {
+      "unit": 11,
+      "title": "Chapter 11 — Bene Gesserit Analysis"
+    },
+    {
+      "unit": 12,
+      "title": "Chapter 12 — BG response to Ixian probe proposal"
+    },
+    {
+      "unit": 13,
+      "title": "Chapter 13 — BG Council notes"
+    },
+    {
+      "unit": 14,
+      "title": "Chapter 14 — Analysis of the Tyrant, Taraza File"
+    },
+    {
+      "unit": 15,
+      "title": "Chapter 15 — Chenoeh, Conversations with Leto II"
+    },
+    {
+      "unit": 16,
+      "title": "Chapter 16 — BG Council Proceedings"
+    },
+    {
+      "unit": 17,
+      "title": "Chapter 17 — Bene Gesserit Coda"
+    },
+    {
+      "unit": 18,
+      "title": "Chapter 18 — Leto II, Dar-es-Balat Records"
+    },
+    {
+      "unit": 19,
+      "title": "Chapter 19 — BG Analysis"
+    },
+    {
+      "unit": 20,
+      "title": "Chapter 20 — The Scattering, BG Analysis"
+    },
+    {
+      "unit": 21,
+      "title": "Chapter 21 — Leto II, Dar-es-Balat Records"
+    },
+    {
+      "unit": 22,
+      "title": "Chapter 22 — Assessment of Ix, BG Archives"
+    },
+    {
+      "unit": 23,
+      "title": "Chapter 23 — Guide to Trial and Error, BG Archives"
+    },
+    {
+      "unit": 24,
+      "title": "Chapter 24 — Dar-es-Balat museum display"
+    },
+    {
+      "unit": 25,
+      "title": "Chapter 25 — Leadership Secrets of the Bene Gesserit"
+    },
+    {
+      "unit": 26,
+      "title": "Chapter 26 — Jokes of Ancient Dune, BG Archives"
+    },
+    {
+      "unit": 27,
+      "title": "Chapter 27 — Atreides Manifesto, first draft"
+    },
+    {
+      "unit": 28,
+      "title": "Chapter 28 — Taraza, Argument in Council"
+    },
+    {
+      "unit": 29,
+      "title": "Chapter 29 — Atreides Manifesto, BG Archives"
+    },
+    {
+      "unit": 30,
+      "title": "Chapter 30 — Dar-es-Balat museum guide"
+    },
+    {
+      "unit": 31,
+      "title": "Chapter 31 — Songs of Gurney Halleck, Dar-es-Balat"
+    },
+    {
+      "unit": 32,
+      "title": "Chapter 32 — Missionaria Protectiva inner teachings"
+    },
+    {
+      "unit": 33,
+      "title": "Chapter 33 — Songs of the Scattering"
+    },
+    {
+      "unit": 34,
+      "title": "Chapter 34 — Leto II, Voice of Dar-es-Balat"
+    },
+    {
+      "unit": 35,
+      "title": "Chapter 35 — Leto II to Hwi Noree, Dar-es-Balat"
+    },
+    {
+      "unit": 36,
+      "title": "Chapter 36 — Stories of Hidden Wisdom, Oral History of Rakis"
+    },
+    {
+      "unit": 37,
+      "title": "Chapter 37 — Leto II, Dar-es-Balat"
+    },
+    {
+      "unit": 38,
+      "title": "Chapter 38 — Atreides assertion, BG Archives"
+    },
+    {
+      "unit": 39,
+      "title": "Chapter 39 — Mentat Handbook"
+    },
+    {
+      "unit": 40,
+      "title": "Chapter 40 — Darwi Odrade, Argument in Council"
+    },
+    {
+      "unit": 41,
+      "title": "Chapter 41 — Lady Jessica, Wisdom of Arrakis"
+    },
+    {
+      "unit": 42,
+      "title": "Chapter 42 — Ancient Drinking Toast"
+    },
+    {
+      "unit": 43,
+      "title": "Chapter 43 — Lessons of Arrakis"
+    },
+    {
+      "unit": 44,
+      "title": "Chapter 44 — Sign over Arrakeen Landing Field"
+    },
+    {
+      "unit": 45,
+      "title": "Chapter 45 — Theodore Roethke, Dar-es-Balat"
+    },
+    {
+      "unit": 46,
+      "title": "Chapter 46 — Leto I, BG Archives"
+    },
+    {
+      "unit": 47,
+      "title": "Chapter 47 — Taraza, Argument in Council"
+    }
+  ],
+  "notes": "In copyright (Herbert 1984): no reproduced/pirated text. Units=47 epigraph chapters (Dune Notes 1-47, PagePosse 47 sections); no prologue/epilogue/books/parts. page_number=chapter 1-47, lines 1/19/37/55/73/91, 6/ch=282. Verbatim=5 short fragments read in Dune Notes; rest anchors. epub:null no pin; epigraph-sequential mapper validating 47, BG-archive attribution fingerprint.",
+  "epub": {
+    "filename": "heretics-of-dune.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

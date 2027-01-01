@@ -1,0 +1,141 @@
+{
+  "id": "iliad",
+  "title": "The Iliad",
+  "author": "Homer (trans. Samuel Butler)",
+  "year": 1898,
+  "pagination": {
+    "totalPages": 24,
+    "startPage": 1,
+    "endPage": 24,
+    "citationFormat": "IL {page}.{line}",
+    "note": "book.paragraph: page_number = book (1-24), line_number = paragraph within the book in Gutenberg #2199 (Butler's descriptive book argument excluded)."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "isPublicDomain": true,
+    "notice": "Homer; Samuel Butler's prose translation (1898; Butler d. 1902) and Project Gutenberg #2199 text are in the public domain. Scholarly annotations distributed under CC BY-SA 4.0."
+  },
+  "annotations": {
+    "total": 144,
+    "verbatim": 144,
+    "anchors": 0,
+    "units": 24,
+    "unitType": "book"
+  },
+  "registers": [
+    "wrath-and-honour",
+    "kleos-and-mortality",
+    "gods-and-fate",
+    "war-craft-and-duels",
+    "supplication-and-ransom",
+    "women-and-the-prize",
+    "similes-and-the-natural-world",
+    "odysseys-shadow"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book 1 — The quarrel between Agamemnon and Achilles—Achilles withdraws from the war, and sends his mother Thetis to ask Jove to help the Trojans—Scene between Jove and Juno on Olympus."
+    },
+    {
+      "unit": 2,
+      "title": "Book 2 — Jove sends a lying dream to Agamemnon, who thereon calls the chiefs in assembly, and proposes to sound the mind of his army—In the end they march to fight—Catalogue of the Achaean and Trojan forces."
+    },
+    {
+      "unit": 3,
+      "title": "Book 3 — Alexandria, also called Paris, challenges Menelaus—Helen and Priam view the Achaeans from the wall—The covenant—Paris and Menelaus fight, and Paris is worsted—Venus carries him off to save him—Scene between him and Helen."
+    },
+    {
+      "unit": 4,
+      "title": "Book 4 — A quarrel in Olympus—Minerva goes down and persuades Pandarus to violate the oaths by wounding Menelaus with an arrow—Agamemnon makes a speech and sends for Machaon—He then goes about among his captains and upbraids Ulysses and Sthenelus, who each of them retort fiercely—Diomed checks Sthenelus, and the two hosts then engage, with great slaughter on either side."
+    },
+    {
+      "unit": 5,
+      "title": "Book 5 — The exploits of Diomed, who, though wounded by Pandarus, continues fighting—He kills Pandarus and wounds AEneas—Venus rescues AEneas, but being wounded by Diomed, commits him to the care of Apollo and goes to Olympus, where she is tended by her mother Dione—Mars encourages the Trojans, and AEneas returns to the fight cured of his wound—Minerva and Juno help the Achaeans, and by the advice of the former Diomed wounds Mars, who returns to Olympus to get cured."
+    },
+    {
+      "unit": 6,
+      "title": "Book 6 — Glaucus and Diomed—The story of Bellerophon—Hector and Andromache."
+    },
+    {
+      "unit": 7,
+      "title": "Book 7 — Hector and Ajax fight—Hector is getting worsted when night comes on and parts them—They exchange presents—The burial of the dead, and the building of a wall round their ships by the Achaeans—The Achaeans buy their wine of Agamemnon and Menelaus."
+    },
+    {
+      "unit": 8,
+      "title": "Book 8 — Jove forbids the gods to interfere further—There is an even fight till midday, but then Jove inclines the scales of victory in favour of the Trojans, who eventually chase the Achaeans within their wall—Juno and Minerva set out to help the Trojans: Jove sends Iris to turn them back, but later on he promises Juno that she shall have her way in the end—Hector’s triumph is stayed by nightfall—The Trojans bivouac on the plain."
+    },
+    {
+      "unit": 9,
+      "title": "Book 9 — The Embassy to Achilles."
+    },
+    {
+      "unit": 10,
+      "title": "Book 10 — Ulysses and Diomed go out as spies, and meet Dolon, who gives them information: they then kill him, and profiting by what he had told them, kill Rhesus king of the Thracians and take his horses."
+    },
+    {
+      "unit": 11,
+      "title": "Book 11 — In the forenoon the fight is equal, but Agamemnon turns the fortune of the day towards the Achaeans until he gets wounded and leaves the field—Hector then drives everything before him till he is wounded by Diomed—Paris wounds Diomed—Ulysses, Nestor, and Idomeneus perform prodigies of valour—Machaon is wounded—Nestor drives him off in his chariot—Achilles sees the pair driving towards the camp and sends Patroclus to ask who it is that is wounded—This is the beginning of evil for Patroclus—Nestor makes a long speech."
+    },
+    {
+      "unit": 12,
+      "title": "Book 12 — The Trojans and their allies break the wall, led on by Hector."
+    },
+    {
+      "unit": 13,
+      "title": "Book 13 — Neptune helps the Achaeans—The feats of Idomeneus—Hector at the ships."
+    },
+    {
+      "unit": 14,
+      "title": "Book 14 — Agamemnon proposes that the Achaeans should sail home, and is rebuked by Ulysses—Juno beguiles Jupiter—Hector is wounded."
+    },
+    {
+      "unit": 15,
+      "title": "Book 15 — Jove awakes, tells Apollo to heal Hector, and the Trojans again become victorious."
+    },
+    {
+      "unit": 16,
+      "title": "Book 16 — Fire being now thrown on the ship of Protesilaus, Patroclus fights in the armour of Achilles—He drives the Trojans back, but is in the end killed by Euphorbus and Hector."
+    },
+    {
+      "unit": 17,
+      "title": "Book 17 — The fight around the body of Patroclus."
+    },
+    {
+      "unit": 18,
+      "title": "Book 18 — The grief of Achilles over Patroclus—The visit of Thetis to Vulcan and the armour that he made for Achilles."
+    },
+    {
+      "unit": 19,
+      "title": "Book 19 — Achilles is reconciled with Agamemnon, puts on the armour which Vulcan had made him, and goes out to fight."
+    },
+    {
+      "unit": 20,
+      "title": "Book 20 — The gods hold a council and determine to watch the fight, from the hill Callicolone, and the barrow of Hercules—A fight between Achilles and AEneas is interrupted by Neptune, who saves AEneas—Achilles kills many Trojans."
+    },
+    {
+      "unit": 21,
+      "title": "Book 21 — The fight between Achilles and the river Scamander—The gods fight among themselves—Achilles drives the Trojans within their gates."
+    },
+    {
+      "unit": 22,
+      "title": "Book 22 — The death of Hector."
+    },
+    {
+      "unit": 23,
+      "title": "Book 23 — The funeral of Patroclus, and the funeral games."
+    },
+    {
+      "unit": 24,
+      "title": "Book 24 — Priam ransoms the body of Hector—Hector’s funeral."
+    }
+  ],
+  "notes": "Mirror of odyssey (Butler prose, book.paragraph): annotations/iliad/book_NN/page_NNN.json, page_number=book, chapter=book, line_number=blank-line-separated body paragraph in PG #2199 plain text, Butler's argument paragraph after each BOOK heading excluded and used as unit_title (PG typo 'Fandarus' corrected to 'Pandarus' in book 4 title). 6 annotations/book = 144, all verbatim target phrases verified in the claimed paragraph (curly apostrophes normalised). Butler uses Roman names (Jove, Juno, Minerva, Ulysses). year=translation year 1898 per odyssey precedent (1900). Validator/metadata wiring still needed outside this slice: UNIT_WORKS entry iliad {unit:'book',min:1,max:24,maxLine:1000} and metadata/iliad.json. Cross-references are named intertexts (Odyssey/Aeneid/Inferno/Ulysses), as in odyssey files.",
+  "epub": {
+    "filename": "pg2199.epub",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.epub",
+    "sha256": "f32b68a9a7a21c8c03a83f58f1d57329ffb9f069af8a1bfb4fe80b6e0511b7ec",
+    "size_bytes": 452478,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

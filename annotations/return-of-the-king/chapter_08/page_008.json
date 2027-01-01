@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 8,
+  "page_number": 8,
+  "unit_title": "Book V · Chapter 8 — The Houses of Healing",
+  "annotations": [
+    {
+      "id": "008.01-return043",
+      "line_number": 1,
+      "target_phrase": "The Houses of Healing",
+      "annotation_text": "Aragorn heals Faramir, Éowyn, and Merry of the Black Breath with athelas, and the city acclaims him as king by his hands. The chapter is the quiet counterpart to the battle: kingship proved by healing.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.19-return044",
+      "line_number": 19,
+      "target_phrase": "the Black Breath",
+      "annotation_text": "Those who faced the Nazgûl sink into a despairing fever that Gondor's healers cannot treat. The wound is spiritual as much as physical, and its cure must match it.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.37-return045",
+      "line_number": 37,
+      "target_phrase": "athelas, kingsfoil",
+      "annotation_text": "Aragorn calls for athelas, a common herb the healers dismiss as a weed, and its fragrance recalls the sick to life. The old lore that the king's hands heal is enacted, not merely quoted.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.55-return046",
+      "line_number": 55,
+      "target_phrase": "Faramir wakes",
+      "annotation_text": "Faramir wakes and recognises Aragorn as his king and captain without being told. The Steward's heir transfers his loyalty in a sentence, and Gondor's succession is settled in a sickroom.",
+      "categories": [
+        "gondor"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.73-return047",
+      "line_number": 73,
+      "target_phrase": "Éowyn's healing",
+      "annotation_text": "Éowyn wakes to find the war's glory has passed her by and her brother alive; her healing will take longer and run deeper than the fever. Aragorn understands her despair better than he can cure it.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.91-return048",
+      "line_number": 91,
+      "target_phrase": "Merry and Pippin reunited",
+      "annotation_text": "Merry wakes hungry and asking for his pipe, and Pippin tends him. The hobbits' recovery is measured in appetite, Tolkien's reliable vital sign.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

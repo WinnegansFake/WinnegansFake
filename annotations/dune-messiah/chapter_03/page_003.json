@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Chapter 2 — Proverbs of Muad'dib",
+  "annotations": [
+    {
+      "id": "003.01-dmess013",
+      "line_number": 1,
+      "target_phrase": "epigraph: Proverbs of Muad'dib",
+      "annotation_text": "The chapter opens under Proverbs of Muad'dib, its burden gods and men blending; in the conspiracy assembled movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-dmess014",
+      "line_number": 19,
+      "target_phrase": "conspiracy assembled: Guild prescience-screen",
+      "annotation_text": "Within conspiracy assembled, the Wallach IX conspirators weaponise a Duncan ghola while Paul rules an empire his jihad made ungovernable. The pressure point here, under an epigraph on gods and men blending, is Guild prescience-screen, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-dmess015",
+      "line_number": 37,
+      "target_phrase": "Irulan",
+      "annotation_text": "Irulan carries this unit's share of the conspiracy assembled arc; Herbert keeps the figure legible as person and as instrument of contraceptive treachery in the unit headed by Proverbs of Muad'dib. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-dmess016",
+      "line_number": 55,
+      "target_phrase": "contraceptive treachery",
+      "annotation_text": "Contraceptive treachery is not background colour in chapter 3 of Messiah: it constrains what Mohiam can choose and what the epigraph on gods and men blending can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-dmess017",
+      "line_number": 73,
+      "target_phrase": "Mohiam and Guild prescience-screen",
+      "annotation_text": "The pairing of Mohiam with Guild prescience-screen sharpens the volume's central bargain in this Proverbs of Muad'dib unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-dmess018",
+      "line_number": 91,
+      "target_phrase": "aftermath in conspiracy assembled",
+      "annotation_text": "By the unit's close the conspiracy assembled movement has shifted the board for Irulan and Mohiam alike; later chapters inherit this gods and men blending settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "prescience-and-jihad"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

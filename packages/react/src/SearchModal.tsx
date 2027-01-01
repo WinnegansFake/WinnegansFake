@@ -49,7 +49,7 @@ export function SearchModal({
   } = useSearch();
 
   const currentActiveWork = currentWorkId || activeWorkId || 'finnegans-wake';
-  const [workFilter, setWorkFilter] = useState<string>(currentActiveWork);
+  const [workFilter, setWorkFilter] = useState<string>(currentWorkId || 'all');
   const [query, setQuery] = useState<string>('');
   const [selectedIndex, setSelectedIndex] = useState<number>(0);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -57,10 +57,10 @@ export function SearchModal({
 
   // Sync active work when modal opens or currentWorkId changes
   useEffect(() => {
+    // Cross-work by default; only an explicit currentWorkId prop
+    // narrows to one work (per-work tabs remain available).
     if (currentWorkId) {
       setWorkFilter(currentWorkId);
-    } else if (activeWorkId) {
-      setWorkFilter(activeWorkId);
     }
   }, [currentWorkId, activeWorkId, isSearchOpen]);
 
@@ -481,7 +481,7 @@ export function SearchModal({
               <div className="space-y-1">
                 <h3 className="text-sm font-serif font-bold">Universal Wake Search Engine</h3>
                 <p className="text-xs opacity-75 max-w-md mx-auto">
-                  Search across 1,997+ crowdsourced annotations, 19 analytical registers, cited scholarship, or search the text itself.
+                  Search across 15,733 annotations in all 45 works — every work at once, or one work per tab — plus cited scholarship and the text itself.
                 </p>
               </div>
 
@@ -531,12 +531,12 @@ export function SearchModal({
             <div className="space-y-2">
               <div className="flex items-center justify-between text-[11px] font-mono opacity-60 px-1 pb-1">
                 <span>
-                  {combinedResults.length} result{combinedResults.length !== 1 ? 's' : ''} found
+                  {combinedResults.length} result{combinedResults.length !== 1 ? 's' : ''} found{combinedResults.length > 200 ? ' (showing first 200 — narrow by work tab or scope)' : ''}
                 </span>
                 <span>Press [Enter] to jump</span>
               </div>
 
-              {combinedResults.map((res, idx) => {
+              {combinedResults.slice(0, 200).map((res, idx) => {
                 const isSelected = idx === selectedIndex;
                 const workId = (res as any).work || 'finnegans-wake';
                 const info = getBookAndChapterInfo(res.page, workId);

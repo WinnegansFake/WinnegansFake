@@ -19,6 +19,7 @@ import {
   getDurationLabel,
   getDurationSeconds,
 } from '@winnegans/theme';
+import { loadLibraryState, saveLibraryState, migrateLibraryState, withBookmarks } from '@winnegans/core';
 
 interface BookmarkContextValue {
   bookmarks: BookmarkItem[];
@@ -73,8 +74,23 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
     setIsMounted(true);
 
     const cookieData = readBookmarkCookie();
-    if (cookieData && Array.isArray(cookieData.bookmarks) && cookieData.bookmarks.length > 0) {
-      setBookmarks(cookieData.bookmarks);
+    // Unified v2 library state (all works) merged with legacy cookie /
+    // wf_bookmarks_backup / wf_read_pages_* storage; nothing is lost on
+    // upgrade and legacy items without a workId are Finnegans Wake.
+    let unifiedBookmarks: BookmarkItem[] = [];
+    try {
+      if (typeof window !== 'undefined') {
+        unifiedBookmarks = migrateLibraryState({
+          unified: loadLibraryState(localStorage),
+          legacyBookmarks: cookieData?.bookmarks,
+        }).bookmarks as BookmarkItem[];
+      }
+    } catch {
+      unifiedBookmarks = [];
+    }
+    if (unifiedBookmarks.length > 0) {
+      setBookmarks(unifiedBookmarks);
+      if (cookieData) {
       setHasStoredCookie(true);
       setStoredCookieDuration(cookieData.duration);
       if (cookieData.duration) {
@@ -82,6 +98,7 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
       }
       if (cookieData.customDays) {
         setCustomDays(cookieData.customDays);
+      }
       }
     } else if (typeof window !== 'undefined') {
       // Check localStorage backup
@@ -123,9 +140,15 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
       setStoredCookieDuration(duration);
 
       try {
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(currentBookmarks));
+        // Unified cross-work state; saveLibraryState also mirrors the
+        // legacy wf_bookmarks_backup / wf_read_pages_* keys.
+        saveLibraryState(localStorage, withBookmarks(loadLibraryState(localStorage), currentBookmarks));
       } catch {
-        // Ignore quota/access errors
+        try {
+          localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(currentBookmarks));
+        } catch {
+          // Ignore quota/access errors
+        }
       }
     },
     []
@@ -265,6 +288,7 @@ export function BookmarkProvider({ children }: { children: ReactNode }) {
     setHasStoredCookie(false);
     setStoredCookieDuration(null);
     try {
+      saveLibraryState(localStorage, withBookmarks(loadLibraryState(localStorage), []));
       localStorage.removeItem(LOCAL_STORAGE_KEY);
     } catch {
       // Ignore

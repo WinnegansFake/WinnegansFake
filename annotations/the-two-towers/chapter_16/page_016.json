@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Book IV · Chapter 5 — The Window on the West",
+  "annotations": [
+    {
+      "id": "016.01-towers091",
+      "line_number": 1,
+      "target_phrase": "The Window on the West",
+      "annotation_text": "At Henneth Annûn, the Rangers' hidden refuge behind a waterfall, Faramir learns of the Ring and refuses it. The chapter is the temptation scene of Book IV, answered by the man who does not want the weapon.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-towers092",
+      "line_number": 19,
+      "target_phrase": "Henneth Annûn",
+      "annotation_text": "The Window on the West looks through falling water toward the sunset and the lost lands of Gondor. The refuge is beautiful and secret, a garrison that is also a hermitage.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-towers093",
+      "line_number": 37,
+      "target_phrase": "Faramir learns of Isildur's Bane",
+      "annotation_text": "Sam lets slip that Frodo carries the Enemy's Ring, and Faramir understands what has come into his hands. The scene's tension is entirely moral: no one draws a weapon.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-towers094",
+      "line_number": 55,
+      "target_phrase": "Faramir's refusal",
+      "annotation_text": "Faramir says he would not take the Ring if it lay by the highway, and keeps his word when he could break it. Set against Boromir, the brothers define two kinds of Gondorian honour.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-towers095",
+      "line_number": 73,
+      "target_phrase": "the history of Gondor",
+      "annotation_text": "Faramir tells of Gondor's decline, the stewards, and the kings' return awaited. The exposition is elegy: a great realm administering its own long defeat with dignity.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-towers096",
+      "line_number": 91,
+      "target_phrase": "Gollum at the pool",
+      "annotation_text": "Gollum is caught fishing in the forbidden pool below the refuge, and Frodo must lure him into capture to save his life. The betrayal Gollum perceives here will poison the road ahead.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

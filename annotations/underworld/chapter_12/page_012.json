@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 12,
+  "part": 2,
+  "page_number": 12,
+  "unit_title": "Part 2, Chapter 3 — Elegy for Left Hand Alone: Brian visits Marvin Lundy",
+  "annotations": [
+    {
+      "id": "012.01-u067",
+      "line_number": 1,
+      "target_phrase": "Marvin Lundy",
+      "annotation_text": "Marvin Lundy: the memorabilia collector has traced the Thomson ball for years. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.19-u068",
+      "line_number": 19,
+      "target_phrase": "Brian drives to Lundy",
+      "annotation_text": "Brian drives to Lundy: Brian visits Lundy after reading about him. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.37-u069",
+      "line_number": 37,
+      "target_phrase": "Fresh Kills Landfill",
+      "annotation_text": "Fresh Kills Landfill: Brian's New York trip includes the vast Fresh Kills landfill. Waste is the novel's other substance: what America discards defines what it was. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.55-u070",
+      "line_number": 55,
+      "target_phrase": "collector's archive",
+      "annotation_text": "collector's archive: Lundy's files turn fandom into historiography. The Thomson baseball carries memory from hand to hand, an object history strangers can share. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.73-u071",
+      "line_number": 73,
+      "target_phrase": "provenance",
+      "annotation_text": "provenance: the ball's ownership chain is researched like a relic's. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.91-u072",
+      "line_number": 91,
+      "target_phrase": "waste and relic",
+      "annotation_text": "waste and relic: landfill and baseball shrine are the same trip. Waste is the novel's other substance: what America discards defines what it was. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ]
+}

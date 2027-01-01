@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "god-emperor-of-dune",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Chapter 3 — Stolen Journals",
+  "annotations": [
+    {
+      "id": "004.01-godem019",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stolen Journals",
+      "annotation_text": "The chapter opens under Stolen Journals, its burden landscapes and peoples remembered; in the rebels and a new Duncan movement that framing is tested against events rather than merely illustrated. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-godem020",
+      "line_number": 19,
+      "target_phrase": "rebels and a new Duncan: spice hoard rumours",
+      "annotation_text": "Within rebels and a new Duncan, Siona steals journal volumes, a Duncan ghola tries to kill Leto, and Moneo manages a court built on fear. The pressure point here, under an epigraph on landscapes and peoples remembered, is spice hoard rumours, where private motive and imperial design stop being separable. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-godem021",
+      "line_number": 37,
+      "target_phrase": "Moneo",
+      "annotation_text": "Moneo carries this unit's share of the rebels and a new Duncan arc; Herbert keeps the figure legible as person and as instrument of Fish Speaker army in the unit headed by Stolen Journals. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-godem022",
+      "line_number": 55,
+      "target_phrase": "Fish Speaker army",
+      "annotation_text": "Fish speaker army is not background colour in chapter 4 of God Emperor: it constrains what the D-wolves can choose and what the epigraph on landscapes and peoples remembered can honestly claim. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "golden-path-tyranny"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-godem023",
+      "line_number": 73,
+      "target_phrase": "the D-wolves and spice hoard rumours",
+      "annotation_text": "The pairing of the D-wolves with spice hoard rumours sharpens the volume's central bargain in this Stolen Journals unit — control purchased by surrendering a future. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "fish-speakers-and-siona"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-godem024",
+      "line_number": 91,
+      "target_phrase": "aftermath in rebels and a new Duncan",
+      "annotation_text": "By the unit's close the rebels and a new Duncan movement has shifted the board for Moneo and the D-wolves alike; later chapters inherit this landscapes and peoples remembered settlement, not the intention behind it. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "God Emperor of Dune"
+}

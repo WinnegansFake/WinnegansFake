@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 23,
+  "page_number": 23,
+  "annotations": [
+    {
+      "id": "023.01-uons133",
+      "line_number": 1,
+      "target_phrase": "The Ship",
+      "annotation_text": "The titled chapter XXIII opens the return and Alcyone movement: Severian returns to a past Urth, lives among villagers, meets Ceryx and Zama, and sails the Alcyone with its tale. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.16-uons134",
+      "line_number": 16,
+      "target_phrase": "return and Alcyone: tale of the town that forgot Fauna",
+      "annotation_text": "Here, in The Ship, tale of the town that forgot Fauna carries the chapter's weight within return and Alcyone; Wolfe lets wonder and dread share the same mechanism. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.31-uons135",
+      "line_number": 31,
+      "target_phrase": "Gunnie",
+      "annotation_text": "Gunnie is this unit's human measure against village beside the stream in The Ship; Severian's regard for the figure says as much about the narrator as the figure. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.46-uons136",
+      "line_number": 46,
+      "target_phrase": "village beside the stream",
+      "annotation_text": "Village beside the stream links chapter XXIII back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.61-uons137",
+      "line_number": 61,
+      "target_phrase": "Severian and tale of the town that forgot Fauna",
+      "annotation_text": "The pairing of Severian with tale of the town that forgot Fauna tests whether Severian in The Ship is agent, eidolon, or instrument of the Hierogrammates' design. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "023.76-uons138",
+      "line_number": 76,
+      "target_phrase": "aftermath in return and Alcyone",
+      "annotation_text": "The unit closes the return and Alcyone arc one notch tighter: what Severian claims to remember of The Ship and what the chapter shows are not the same ledger. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 20,
+  "page_number": 20,
+  "unit_title": "Book II · Chapter 8 — Farewell to Lórien",
+  "annotations": [
+    {
+      "id": "020.01-fellowship115",
+      "line_number": 1,
+      "target_phrase": "Farewell to Lórien",
+      "annotation_text": "The Fellowship departs by boat with gifts from Galadriel and Celeborn, including the phial of light for Frodo. The chapter is a leave-taking structured by gift-giving, each gift a tool and a token.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.19-fellowship116",
+      "line_number": 19,
+      "target_phrase": "the boats and the river",
+      "annotation_text": "Elven boats, light and unsinkable in skilled hands, carry them down the Anduin. The river becomes the road, and the journey's tempo changes from walking to drifting toward decision.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.37-fellowship117",
+      "line_number": 37,
+      "target_phrase": "Galadriel's gifts",
+      "annotation_text": "Cloaks, rope, lembas, and personal gifts — Gimli asks for a hair from Galadriel's head and receives three. The gifts are practical and symbolic at once, and several will matter at exact moments.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.55-fellowship118",
+      "line_number": 55,
+      "target_phrase": "the phial of Galadriel",
+      "annotation_text": "Frodo receives a phial holding the light of Eärendil's star, caught in water from Galadriel's fountain. Silmaril-light, at several removes, is put into the Ring-bearer's hand against darkness.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.73-fellowship119",
+      "line_number": 73,
+      "target_phrase": "Sam's box of earth",
+      "annotation_text": "Sam is given earth from Galadriel's orchard with a seed. The gift looks smallest and proves largest: it will restore the Shire after the Scouring.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.91-fellowship120",
+      "line_number": 91,
+      "target_phrase": "the song of departure",
+      "annotation_text": "Galadriel sings farewell in Quenya, the High-elven tongue rarely heard in Middle-earth. The Company leaves the last place where the Elder Days are still present tense.",
+      "categories": [
+        "language-song"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

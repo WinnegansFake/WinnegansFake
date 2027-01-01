@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 13,
+  "part": 2,
+  "page_number": 13,
+  "unit_title": "Part 2, Chapter 4 — Elegy for Left Hand Alone: Lundy's history of the ball",
+  "annotations": [
+    {
+      "id": "013.01-u073",
+      "line_number": 1,
+      "target_phrase": "ball ownership chain",
+      "annotation_text": "ball ownership chain: owners between Cotter and Nick are reconstructed. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.19-u074",
+      "line_number": 19,
+      "target_phrase": "memorabilia market",
+      "annotation_text": "memorabilia market: memory has a price list and authentication rituals. Art reclaims discarded matter while the market prices the reclamation. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.37-u075",
+      "line_number": 37,
+      "target_phrase": "Lundy as historian",
+      "annotation_text": "Lundy as historian: the collector does the novel's archival work in miniature. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.55-u076",
+      "line_number": 55,
+      "target_phrase": "doubts of authenticity",
+      "annotation_text": "doubts of authenticity: is this the ball? provenance can never fully prove it. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.73-u077",
+      "line_number": 73,
+      "target_phrase": "Nick drawn in",
+      "annotation_text": "Nick drawn in: Brian's visit pulls Nick toward buying the ball. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.91-u078",
+      "line_number": 91,
+      "target_phrase": "history through objects",
+      "annotation_text": "history through objects: individual lives touch history through one object. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ]
+}

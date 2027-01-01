@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 12,
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Book 12 — The Trojans and their allies break the wall, led on by Hector.",
+  "annotations": [
+    {
+      "id": "012.02-il067",
+      "line_number": 2,
+      "target_phrase": "This was what Neptune and Apollo were to do in after time",
+      "annotation_text": "The narrator steps forward: the Achaean wall will one day be washed away by rivers Poseidon and Apollo turn against it, its timbers buried under sand. The whole war is already archaeology. What men build and die for, water and time will unbuild.",
+      "categories": [
+        "gods-and-fate",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 7 (Poseidon complains of the wall)"
+      ]
+    },
+    {
+      "id": "012.03-il068",
+      "line_number": 3,
+      "target_phrase": "the horses dared not do so",
+      "annotation_text": "Polydamas persuades Hector to leave the chariots and attack the wall on foot; only Asius insists on driving through the gate, and dies for it. Hector listening to good counsel is Troy's best self — which makes his refusal of Polydamas in book 18 the fatal turn.",
+      "categories": [
+        "war-craft-and-duels",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 8 (Hector camps on the plain)"
+      ]
+    },
+    {
+      "id": "012.09-il069",
+      "line_number": 9,
+      "target_phrase": "I like not of your reading",
+      "annotation_text": "An eagle drops a wounded snake among the Trojans, and Polydamas reads retreat; Hector answers that the best omen is to fight for one's country. Both readings are defensible, which is the point: omens do not decide, men decide and call it omen.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Polydamas advises retreat)"
+      ]
+    },
+    {
+      "id": "012.12-il070",
+      "line_number": 12,
+      "target_phrase": "As the flakes that fall thick",
+      "annotation_text": "Stones fall on the wall-fighters like snowflakes in a winter storm, helmets and shields ringing. The simile cools the battle into weather: individual throws vanish into a white density of violence in which no one can see the whole or stop it.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (the armies advance)"
+      ]
+    },
+    {
+      "id": "012.13-il071",
+      "line_number": 13,
+      "target_phrase": "as a lion against a herd of horned cattle",
+      "annotation_text": "Zeus sends his son Sarpedon against the wall like a lion at cattle, and Sarpedon tells Glaucus why Lycian kings eat the best meat and hold the best land: so they must fight in the front rank. Privilege is justified only by exposure to death.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (the death of Sarpedon)"
+      ]
+    },
+    {
+      "id": "012.21-il072",
+      "line_number": 21,
+      "target_phrase": "scaled the battlements with sharp spears in their hands",
+      "annotation_text": "Hector hurls a boulder no two men of today could lift, smashes the gate-bar, and pours through like night. The wall built in book 7 falls in a paragraph. The Achaeans are driven to their ships, exactly where Achilles' oath required them to be.",
+      "categories": [
+        "war-craft-and-duels",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (the fight at the ships)"
+      ]
+    }
+  ]
+}

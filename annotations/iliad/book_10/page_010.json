@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 10,
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Book 10 — Ulysses and Diomed go out as spies, and meet Dolon, who gives them information: they then kill him, and profiting by what he had told them, kill Rhesus king of the Thracians and take his horses.",
+  "annotations": [
+    {
+      "id": "010.02-il055",
+      "line_number": 2,
+      "target_phrase": "Neither could Menelaus sleep",
+      "annotation_text": "The night raid begins in insomnia: Agamemnon and Menelaus, whose quarrel and marriage started everything, lie awake while others sleep. Book 10, the Doloneia, is a self-contained nocturne of councils and spies, often suspected as a later insertion, and the poem breathes differently in it.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Achilles cannot sleep)"
+      ]
+    },
+    {
+      "id": "010.13-il056",
+      "line_number": 13,
+      "target_phrase": "your heart is of iron",
+      "annotation_text": "Diomed teases Nestor for never resting, and the old man answers that his sons might do his work — but he will not stop. Nestor's authority is endurance and memory; in a poem of young men's deaths he is the survivor who remembers every earlier war.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 11 (Nestor's long memory)"
+      ]
+    },
+    {
+      "id": "010.21-il057",
+      "line_number": 21,
+      "target_phrase": "say neither good nor ill about me",
+      "annotation_text": "Chosen as Diomed's partner, Ulysses deflects praise: neither praise nor blame me, you are among Argives who know me. The man of many turns manages his reputation even at midnight, and the pairing of force and cunning previews the Odyssey's whole method.",
+      "categories": [
+        "kleos-and-mortality",
+        "odysseys-shadow"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 9 (Ulysses names himself)"
+      ]
+    },
+    {
+      "id": "010.27-il058",
+      "line_number": 27,
+      "target_phrase": "there was among the Trojans a certain man named Dolon",
+      "annotation_text": "Hector offers Achilles' horses and chariot for a spy, and Dolon, swift-footed and ugly, volunteers. The reward is absurd — no Trojan will ride those horses — and the oath Hector swears on it is bootless. Greed for a hero's gear sends a nobody into the dark.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 10 (the spoils on the tamarisk)"
+      ]
+    },
+    {
+      "id": "010.38-il059",
+      "line_number": 38,
+      "target_phrase": "Think not, Dolon, for all the good information you",
+      "annotation_text": "Dolon tells everything — positions, allies, the newly arrived Thracians — and begs for his life, reaching for Diomed's beard. Diomed beheads him anyway: a spy released would return. Supplication fails here without ceremony, a rehearsal for Achilles refusing Lycaon.",
+      "categories": [
+        "supplication-and-ransom",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (Lycaon supplicates Achilles)"
+      ]
+    },
+    {
+      "id": "010.40-il060",
+      "line_number": 40,
+      "target_phrase": "they marked the place",
+      "annotation_text": "They hang Dolon's spoils on a tamarisk, kill Rhesus and twelve Thracians in their sleep, and steal the famous horses, Athena guiding Diomed's hand. The raid changes nothing strategically; its glory is pure kleos, a night's work sung because it was daring.",
+      "categories": [
+        "war-craft-and-duels",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 10 (Circe's island)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "god-emperor-of-dune",
+  "chapter": 30,
+  "page_number": 30,
+  "unit_title": "Chapter 29 — Stolen Journals",
+  "annotations": [
+    {
+      "id": "030.01-godem175",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stolen Journals",
+      "annotation_text": "The chapter opens under Stolen Journals, its burden groups conditioning their surroundings; in the Siona's desert test movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.19-godem176",
+      "line_number": 19,
+      "target_phrase": "Siona's desert test: stillsuit discipline",
+      "annotation_text": "Within Siona's desert test, Leto tests Siona in the Sareer; spice essence shows her the Golden Path and her prescience-invisibility. The pressure point here, under an epigraph on groups conditioning their surroundings, is stillsuit discipline, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "golden-path-tyranny"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.37-godem177",
+      "line_number": 37,
+      "target_phrase": "Hwi Noree",
+      "annotation_text": "Hwi Noree carries this unit's share of the Siona's desert test arc; Herbert keeps the figure legible as person and as instrument of Sareer desert in the unit headed by Stolen Journals. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "fish-speakers-and-siona"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.55-godem178",
+      "line_number": 55,
+      "target_phrase": "Sareer desert",
+      "annotation_text": "Sareer desert is not background colour in chapter 30 of God Emperor: it constrains what Leto II can choose and what the epigraph on groups conditioning their surroundings can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.73-godem179",
+      "line_number": 73,
+      "target_phrase": "Leto II and stillsuit discipline",
+      "annotation_text": "The pairing of Leto II with stillsuit discipline sharpens the volume's central bargain in this Stolen Journals unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.91-godem180",
+      "line_number": 91,
+      "target_phrase": "aftermath in Siona's desert test",
+      "annotation_text": "By the unit's close the Siona's desert test movement has shifted the board for Hwi Noree and Leto II alike; later chapters inherit this groups conditioning their surroundings settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ],
+  "book": "God Emperor of Dune"
+}

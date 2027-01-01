@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 11,
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Book 11 — In the forenoon the fight is equal, but Agamemnon turns the fortune of the day towards the Achaeans until he gets wounded and leaves the field—Hector then drives everything before him till he is wounded by Diomed—Paris wounds Diomed—Ulysses, Nestor, and Idomeneus perform prodigies of valour—Machaon is wounded—Nestor drives him off in his chariot—Achilles sees the pair driving towards the camp and sends Patroclus to ask who it is that is wounded—This is the beginning of evil for Patroclus—Nestor makes a long speech.",
+  "annotations": [
+    {
+      "id": "011.05-il061",
+      "line_number": 5,
+      "target_phrase": "as a band of reapers mow swathes of wheat",
+      "annotation_text": "The armies mow each other like reapers in a rich man's field, swathes falling. Harvest imagery for battle is the poem's bleakest economics: men are a crop, the field is someone else's, and the yield is counted in corpses by owners who watch.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 19 (Achilles arms)"
+      ]
+    },
+    {
+      "id": "011.09-il062",
+      "line_number": 9,
+      "target_phrase": "they heard no pitiful answer",
+      "annotation_text": "Antimachus' sons beg Agamemnon with ransom; he kills both, because their father once urged killing Menelaus and Helen's envoys. Supplication is refused on inherited guilt. The king's aristeia is magnificent and pitiless, the standard Achilles' wrath must outbid before the day is done.",
+      "categories": [
+        "supplication-and-ransom",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 6 (Adrestus supplicates Menelaus)"
+      ]
+    },
+    {
+      "id": "011.17-il063",
+      "line_number": 17,
+      "target_phrase": "as long as the blood still welled warm",
+      "annotation_text": "Coon wounds Agamemnon in the arm; while the blood runs warm he fights on, then pain drives him from the field. One by one the Achaean captains are wounded out of the battle — Diomed, Ulysses, Machaon, Eurypylus — clearing the stage for Patroclus.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Patroclus in Achilles' armour)"
+      ]
+    },
+    {
+      "id": "011.29-il064",
+      "line_number": 29,
+      "target_phrase": "Archer, you who without your bow are nothing",
+      "annotation_text": "Paris shoots Diomed through the foot and laughs; Diomed calls him a seducer, nothing without his bow. The insult defines the heroic hierarchy of weapons — spear-work face to face over archery from cover — and Paris' arrow will one day answer it in Achilles' heel.",
+      "categories": [
+        "war-craft-and-duels",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (the death of Achilles foretold)"
+      ]
+    },
+    {
+      "id": "011.31-il065",
+      "line_number": 31,
+      "target_phrase": "Ulysses was now alone",
+      "annotation_text": "Wounded and ringed by Trojans, Ulysses debates with his own heart whether to flee or stand, and stands, killing Socus after being speared through the shield. The interior monologue is the Odyssey's hero in embryo: endurance argued out loud, alone.",
+      "categories": [
+        "odysseys-shadow",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 5 (Ulysses alone on the raft)"
+      ]
+    },
+    {
+      "id": "011.52-il066",
+      "line_number": 52,
+      "target_phrase": "he moved the heart of Patroclus",
+      "annotation_text": "Nestor, tending wounded Machaon, tells Patroclus of his own youth and asks why Achilles hoards his valour while the best men lie wounded. If Achilles will not fight, let Patroclus wear his armour. The suggestion is kind, practical and fatal: the poem's trap closes.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Patroclus begs to fight)"
+      ]
+    }
+  ]
+}

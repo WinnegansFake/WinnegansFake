@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Book V · Chapter 3 — The Muster of Rohan",
+  "annotations": [
+    {
+      "id": "003.01-return013",
+      "line_number": 1,
+      "target_phrase": "The Muster of Rohan",
+      "annotation_text": "Théoden musters Rohan at Dunharrow and rides for Gondor, leaving Éowyn to govern and refusing Merry a place in the host. The chapter is farewell and frustration: those left behind are its subject.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-return014",
+      "line_number": 19,
+      "target_phrase": "Dunharrow and the Púkel-men",
+      "annotation_text": "The muster gathers at Dunharrow among ancient statues of forgotten men. Rohan's own past is older than Rohan, and the chapter lets that depth show.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-return015",
+      "line_number": 37,
+      "target_phrase": "Éowyn left to rule",
+      "annotation_text": "Théoden names Éowyn to lead the people in his absence, an honour she experiences as a cage. Her despair at being left to 'mind the house' while men ride to glory is stated without apology.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-return016",
+      "line_number": 55,
+      "target_phrase": "Merry refused",
+      "annotation_text": "Théoden will not take Merry to war, fearing for him and doubting his use. Merry's grief at being left is the hobbit version of Éowyn's, and the two find each other in it.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-return017",
+      "line_number": 73,
+      "target_phrase": "Dernhelm",
+      "annotation_text": "A young rider, Dernhelm, offers Merry a place on his horse in secret. The disguise is transparent to the reader and opaque to the host, as the old tales require.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-return018",
+      "line_number": 91,
+      "target_phrase": "the ride of the Rohirrim begins",
+      "annotation_text": "Six thousand spears ride for Minas Tirith, knowing they may arrive too late. The muster is magnificent and insufficient, and Théoden knows both.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

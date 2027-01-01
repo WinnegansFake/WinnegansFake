@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 6,
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Book 6 — The Vision of the Under World",
+  "annotations": [
+    {
+      "id": "006.09-ae031",
+      "line_number": 9,
+      "target_phrase": "easy is the descent into hell",
+      "annotation_text": "The Sibyl warns that descending is easy — the door stands open night and day — but returning is the labour, granted to few of divine stock. Aeneas must first bury Misenus and find the golden bough. Access to the dead is earned by rites, not curiosity.",
+      "categories": [
+        "underworld-and-ancestors",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 3 (the gate of Hell)"
+      ]
+    },
+    {
+      "id": "006.14-ae032",
+      "line_number": 14,
+      "target_phrase": "They went darkling through the dusk",
+      "annotation_text": "Aeneas and the Sibyl go darkling through empty halls where Grief, Disease, Old Age, Fear, Hunger and Death lodge, past the elm of false dreams. Virgil's underworld is moralised architecture, not Homer's misty plain: abstractions have addresses, and the journey is an education.",
+      "categories": [
+        "underworld-and-ancestors",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (the visit to the dead)"
+      ]
+    },
+    {
+      "id": "006.21-ae033",
+      "line_number": 21,
+      "target_phrase": "Whence, O Palinurus, this fierce longing",
+      "annotation_text": "Palinurus, drowned and unburied, begs passage across Styx; the Sibyl rebukes his longing and promises a tomb and a cape bearing his name. The unburied must wait a hundred years. Even in death, ritual status governs, and consolation takes the form of a place-name.",
+      "categories": [
+        "underworld-and-ancestors",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 5 (the death of Palinurus)"
+      ]
+    },
+    {
+      "id": "006.25-ae034",
+      "line_number": 25,
+      "target_phrase": "Alas, Dido! so the news was true",
+      "annotation_text": "Among the fields of mourning Aeneas finds Dido, fresh from her wound, and pleads that he left unwillingly, by gods' command. She turns away in silence to Sychaeus, her first husband. The most famous non-answer in Latin poetry: forgiveness is not available, even from the dead.",
+      "categories": [
+        "love-and-loss",
+        "underworld-and-ancestors"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 5 (Dido among the lustful)"
+      ]
+    },
+    {
+      "id": "006.39-ae035",
+      "line_number": 39,
+      "target_phrase": "Thrice there did he essay to fling his arms about",
+      "annotation_text": "In Elysium Anchises explains rebirth and shows the unborn Romans; Aeneas thrice tries to embrace him and thrice the shade slips through his hands like wind. Ulysses failed to hold his mother the same way. Knowledge is granted; touch is not.",
+      "categories": [
+        "underworld-and-ancestors",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (Achilles among the dead)"
+      ]
+    },
+    {
+      "id": "006.49-ae036",
+      "line_number": 49,
+      "target_phrase": "There are twin portals of Sleep",
+      "annotation_text": "Anchises sends Aeneas out by the ivory gate, through which false dreams ascend — not the horn gate of true shades. Generations have asked whether the pageant of Roman glory is thereby marked a beautiful falsehood. Virgil ends his central book on that deliberate splinter.",
+      "categories": [
+        "fate-and-prophecy",
+        "underworld-and-ancestors"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 19 (the gates of horn and ivory)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Quenta Silmarillion · Chapter 8 — Of the Darkening of Valinor",
+  "annotations": [
+    {
+      "id": "010.01-silmarillion055",
+      "line_number": 1,
+      "target_phrase": "Of the Darkening of Valinor",
+      "annotation_text": "Melkor allies with Ungoliant, a spider-spirit of darkness, and together they kill the Two Trees. The Darkening is the legendarium's fall of light itself, and every later star, jewel, and lamp is a response to it.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-silmarillion056",
+      "line_number": 19,
+      "target_phrase": "Ungoliant",
+      "annotation_text": "Ungoliant, who weaves webs of darkness and hungers insatiably, is older than Melkor's service and never wholly his. Tolkien leaves her origin deliberately obscure; she is appetite, not ideology.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-silmarillion057",
+      "line_number": 37,
+      "target_phrase": "the Trees destroyed",
+      "annotation_text": "Ungoliant drains the Trees and their light while Melkor strikes with his spear. Yavanna's song cannot revive them; only Fëanor's jewels now hold that light untainted, which is why the Valar will ask for them.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-silmarillion058",
+      "line_number": 55,
+      "target_phrase": "the Valar ask for the Silmarils",
+      "annotation_text": "The Valar plead with Fëanor to surrender the jewels to rekindle the Trees. His refusal — before he knows of his father's murder — is the moral hinge of the book: the maker will not unmake for the world's healing.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-silmarillion059",
+      "line_number": 73,
+      "target_phrase": "Finwë slain at Formenos",
+      "annotation_text": "While the plea is made, Melkor murders Finwë and steals the Silmarils. The first Elf-king's death and the theft convert Fëanor's pride into a grievance with real blood in it, far harder to argue down.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-silmarillion060",
+      "line_number": 91,
+      "target_phrase": "Morgoth named",
+      "annotation_text": "Fëanor names Melkor 'Morgoth', the Black Enemy, and the name sticks for all later ages. The naming is just; the tragedy is that Fëanor's cause is just and his oath will still ruin his house.",
+      "categories": [
+        "language-names"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Book VI · Chapter 7 — Homeward Bound",
+  "annotations": [
+    {
+      "id": "017.01-return097",
+      "line_number": 1,
+      "target_phrase": "Homeward Bound",
+      "annotation_text": "The hobbits reach Bree and hear that the Shire has been troubled by ruffians and new rules. The chapter is the approach to the Scouring: the war's last front is home.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-return098",
+      "line_number": 19,
+      "target_phrase": "Bree after the war",
+      "annotation_text": "Butterbur's inn has suffered from the troubles and Bill Ferny is gone; Bree is recovering but wary. The wider world's war has touched even the crossroads village.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-return099",
+      "line_number": 37,
+      "target_phrase": "news of the Shire",
+      "annotation_text": "Travellers report the Shire shut up, with Men and hobbit collaborators enforcing new orders. The hobbits' alarm grows as the reports converge: something has been done to their home in their absence.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-return100",
+      "line_number": 55,
+      "target_phrase": "the hobbits' stature",
+      "annotation_text": "Merry and Pippin, in the gear of Rohan and Gondor, are no longer figures Bree can patronise. Their growth is visible to others now, which prepares the Shire's reckoning.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-return101",
+      "line_number": 73,
+      "target_phrase": "Gandalf leaves them",
+      "annotation_text": "Gandalf turns aside to visit Tom Bombadil and tells the hobbits the Shire is theirs to set right. The wizard's refusal to intervene is the final lesson: they are grown, and the work is theirs.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-return102",
+      "line_number": 91,
+      "target_phrase": "the gate at the Brandywine",
+      "annotation_text": "They find the Shire's border gated and guarded, with rules posted and a surly gatekeeper. Home has become a place that must be entered by permission, and the hobbits decline to ask.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

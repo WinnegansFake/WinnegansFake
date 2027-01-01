@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Book II · Chapter 6 — Lothlórien",
+  "annotations": [
+    {
+      "id": "018.01-fellowship103",
+      "line_number": 1,
+      "target_phrase": "Lothlórien",
+      "annotation_text": "The Fellowship enters Lothlórien, is blindfolded at the border for Gimli's sake, and climbs to Cerin Amroth. The golden wood is the novel's vision of Elvish time: preserved, beautiful, and already passing.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.19-fellowship104",
+      "line_number": 19,
+      "target_phrase": "Haldir and the border",
+      "annotation_text": "Haldir's wardens challenge them; the blindfolding of the whole Company, at Aragorn's insistence, turns an insult to Gimli into shared humility. Diplomacy here is the management of honour.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.37-fellowship105",
+      "line_number": 37,
+      "target_phrase": "the mallorn trees",
+      "annotation_text": "Great trees with golden leaves and silver bark house the Galadhrim in flets. Lothlórien's ecology is its politics: a realm grown rather than built, sustained by Galadriel's Ring.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.55-fellowship106",
+      "line_number": 55,
+      "target_phrase": "Cerin Amroth",
+      "annotation_text": "On the hill of Amroth, Frodo feels he has stepped into a song of the Elder Days. The place remembers a king who waited for a ship that never came; even Lothlórien is built on loss.",
+      "categories": [
+        "language-song"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.73-fellowship107",
+      "line_number": 73,
+      "target_phrase": "time in Lothlórien",
+      "annotation_text": "The Company will later find a month has passed like days. Elvish preservation bends time, and the effect is both gift and warning: to stay is to leave the world's calendar.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.91-fellowship108",
+      "line_number": 91,
+      "target_phrase": "the lament for Gandalf",
+      "annotation_text": "Elves sing of Gandalf in the trees, and the hobbits grieve in safety at last. Mourning is given room here that the road denied, which is part of Lothlórien's healing.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

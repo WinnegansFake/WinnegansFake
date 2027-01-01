@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 2,
+  "part": 1,
+  "page_number": 2,
+  "unit_title": "Part 1, Section 2 — Careers, translations and reputation",
+  "annotations": [
+    {
+      "id": "002.01-b007",
+      "line_number": 1,
+      "target_phrase": "Archimboldi translations",
+      "annotation_text": "Archimboldi translations: translation is both homage and territory-marking among the four. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-b008",
+      "line_number": 19,
+      "target_phrase": "academic rivalry",
+      "annotation_text": "academic rivalry: friendship and competition are inseparable in the critics' circle. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-b009",
+      "line_number": 37,
+      "target_phrase": "Nobel rumour",
+      "annotation_text": "Nobel rumour: talk of a Nobel Prize that never comes measures reputation without a person. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-b010",
+      "line_number": 55,
+      "target_phrase": "Mrs Bubis",
+      "annotation_text": "Mrs Bubis: the publisher's widow is a trace of Archimboldi that leads nowhere solid. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-b011",
+      "line_number": 73,
+      "target_phrase": "German literature",
+      "annotation_text": "German literature: their specialism makes postwar Germany the novel's first map. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-b012",
+      "line_number": 91,
+      "target_phrase": "reading as passion",
+      "annotation_text": "reading as passion: devotion to one author organises love, work and travel alike. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ]
+}

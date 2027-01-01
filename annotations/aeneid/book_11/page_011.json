@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 11,
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Book 11 — The Council of the Latins, and the Life and Death of Camilla",
+  "annotations": [
+    {
+      "id": "011.02-ae061",
+      "line_number": 2,
+      "target_phrase": "The greatest deed is done",
+      "annotation_text": "Aeneas sets up Mezentius' armour as a trophy to Mars, then turns to burying the dead, beginning with Pallas. Victory is immediately converted into funeral duty. The sequence is the poem's ethic in miniature: spoils, then graves, then — only then — the next battle.",
+      "categories": [
+        "war-and-rage",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral games)"
+      ]
+    },
+    {
+      "id": "011.04-ae062",
+      "line_number": 4,
+      "target_phrase": "O luckless boy",
+      "annotation_text": "Aeneas laments over Pallas' body, laid like a plucked flower, and sends him home to Evander with a thousand mourners and the spoils of his kills. Fortune grudged the boy sight of the coming kingdom. The debt incurred here will be collected from Turnus.",
+      "categories": [
+        "love-and-loss",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 8 (Evander entrusts Pallas)"
+      ]
+    },
+    {
+      "id": "011.08-ae063",
+      "line_number": 8,
+      "target_phrase": "Twelve days' truce is struck",
+      "annotation_text": "Latin envoys beg leave to bury their dead and Aeneas grants twelve days, wishing he could grant peace to the living too. Both sides build pyres through the forests. Burial truce is the one institution enemies share, in Homer and Virgil alike.",
+      "categories": [
+        "pietas-and-duty",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 7 (the burial truce)"
+      ]
+    },
+    {
+      "id": "011.14-ae064",
+      "line_number": 14,
+      "target_phrase": "O fortunate races, realm of Saturn",
+      "annotation_text": "Diomedes, settled in Italy, refuses to fight Aeneas again and advises the Latins to make peace: he has paid for Troy's war with his men's transformations and exile. The Greek who wounded Venus now counsels surrender to fate. Experience has made him a prophet.",
+      "categories": [
+        "fate-and-prophecy",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (the pageant of Romans)"
+      ]
+    },
+    {
+      "id": "011.21-ae065",
+      "line_number": 21,
+      "target_phrase": "Copious indeed, Drances",
+      "annotation_text": "In the Latin council Drances urges Turnus to settle by single combat or yield Lavinia; Turnus answers with contempt for the fluent talker. The Thersites-figure here speaks reason and is hated for it. Virgil lets the demagogue be right, which is its own bleakness.",
+      "categories": [
+        "war-and-rage",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 2 (Thersites)"
+      ]
+    },
+    {
+      "id": "011.28-ae066",
+      "line_number": 28,
+      "target_phrase": "Camilla rages, a quivered Amazon",
+      "annotation_text": "Camilla slaughters through the cavalry battle until, dazzled by Chloreus' golden armour, she pursues the spoil and Arruns' spear finds her; Diana's Opis avenges her. The desire for beautiful armour kills as it killed Euryalus. Splendour is this poem's most reliable trap.",
+      "categories": [
+        "war-and-rage",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 7 (Camilla in the catalogue)"
+      ]
+    }
+  ]
+}

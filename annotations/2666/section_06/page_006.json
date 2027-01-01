@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 6,
+  "part": 1,
+  "page_number": 6,
+  "unit_title": "Part 1, Section 6 — Arrival in Santa Teresa",
+  "annotations": [
+    {
+      "id": "006.01-b031",
+      "line_number": 1,
+      "target_phrase": "Santa Teresa",
+      "annotation_text": "Santa Teresa: the fictional Sonora border city, modelled on Ciudad Juárez, receives them. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-b032",
+      "line_number": 19,
+      "target_phrase": "hotels and questions",
+      "annotation_text": "hotels and questions: hotel rooms and enquiries produce atmosphere, not Archimboldi. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-b033",
+      "line_number": 37,
+      "target_phrase": "Oscar Amalfitano introduced",
+      "annotation_text": "Oscar Amalfitano introduced: the local professor who helps them is looked down on by the visitors. Exile here is mental as well as geographic, a mind losing the partitions that keep dread at bay. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "exile-and-madness"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-b034",
+      "line_number": 55,
+      "target_phrase": "murders first heard of",
+      "annotation_text": "murders first heard of: the killings reach the critics glancingly, as local talk. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-b035",
+      "line_number": 73,
+      "target_phrase": "desert light",
+      "annotation_text": "desert light: heat and dust undo European habits of interpretation. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-b036",
+      "line_number": 91,
+      "target_phrase": "the trail runs dry",
+      "annotation_text": "the trail runs dry: Santa Teresa gives the critics everything except their author. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ]
+}

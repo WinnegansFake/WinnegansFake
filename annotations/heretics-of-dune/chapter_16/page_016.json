@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Chapter 16 — BG Council Proceedings",
+  "annotations": [
+    {
+      "id": "016.01-heret091",
+      "line_number": 1,
+      "target_phrase": "epigraph: BG Council Proceedings",
+      "annotation_text": "The chapter opens under BG Council Proceedings, its burden law choosing sides by enforcement; in the Gammu and Teg movement that framing is tested against events rather than merely illustrated. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-heret092",
+      "line_number": 19,
+      "target_phrase": "Gammu and Teg: Scattering's Lost Ones",
+      "annotation_text": "Within Gammu and Teg, Miles Teg is recalled to guard the ghola on Gammu while Honored Matres hunt Sisterhood worlds. The pressure point here, under an epigraph on law choosing sides by enforcement, is Scattering's Lost Ones, where private motive and imperial design stop being separable. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-heret093",
+      "line_number": 37,
+      "target_phrase": "Burbzmali",
+      "annotation_text": "Burbzmali carries this unit's share of the Gammu and Teg arc; Herbert keeps the figure legible as person and as instrument of Gammu keep in the unit headed by BG Council Proceedings. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-heret094",
+      "line_number": 55,
+      "target_phrase": "Gammu keep",
+      "annotation_text": "Gammu keep is not background colour in chapter 16 of Heretics: it constrains what Odrade can choose and what the epigraph on law choosing sides by enforcement can honestly claim. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-heret095",
+      "line_number": 73,
+      "target_phrase": "Odrade and Scattering's Lost Ones",
+      "annotation_text": "The pairing of Odrade with Scattering's Lost Ones sharpens the volume's central bargain in this BG Council Proceedings unit — control purchased by surrendering a future. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-heret096",
+      "line_number": 91,
+      "target_phrase": "aftermath in Gammu and Teg",
+      "annotation_text": "By the unit's close the Gammu and Teg movement has shifted the board for Burbzmali and Odrade alike; later chapters inherit this law choosing sides by enforcement settlement, not the intention behind it. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

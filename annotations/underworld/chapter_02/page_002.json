@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 2,
+  "part": 1,
+  "page_number": 2,
+  "unit_title": "Part 1, Chapter 1 — Long Tall Sally: Nick seeks Klara (Spring-Summer 1992)",
+  "annotations": [
+    {
+      "id": "002.01-u007",
+      "line_number": 1,
+      "target_phrase": "Nick Shay in Arizona",
+      "annotation_text": "Nick Shay in Arizona: the waste-management executive lives in Arizona with Marian. Waste is the novel's other substance: what America discards defines what it was. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "waste-and-landfill"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-u008",
+      "line_number": 19,
+      "target_phrase": "driving to Klara Sax",
+      "annotation_text": "driving to Klara Sax: Nick drives through desert searching for the artist Klara. Art reclaims discarded matter while the market prices the reclamation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-u009",
+      "line_number": 37,
+      "target_phrase": "painted B-52s",
+      "annotation_text": "painted B-52s: Klara's crew paints retired B-52 bombers in the desert. Art reclaims discarded matter while the market prices the reclamation. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-u010",
+      "line_number": 55,
+      "target_phrase": "affair forty years earlier",
+      "annotation_text": "affair forty years earlier: Nick and Klara were lovers four decades before. Fathers vanish, sons improvise, and the family romance runs backward. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-u011",
+      "line_number": 73,
+      "target_phrase": "reverse chronology begins",
+      "annotation_text": "reverse chronology begins: after 1951, the novel restarts in 1992 and moves backward. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-u012",
+      "line_number": 91,
+      "target_phrase": "Long Tall Sally title",
+      "annotation_text": "Long Tall Sally title: the part title borrows a rock-and-roll standard for 1992. Video, film and replay mediate violence until watching becomes participation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ]
+}

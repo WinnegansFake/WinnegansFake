@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 36,
+  "page_number": 36,
+  "unit_title": "Chapter 36 — Stories of Hidden Wisdom, Oral History of Rakis",
+  "annotations": [
+    {
+      "id": "036.01-heret211",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stories of Hidden Wisdom, Oral History of Rakis",
+      "annotation_text": "The chapter opens under Stories of Hidden Wisdom, Oral History of Rakis, its burden the man at the narrow opening; in the flight from Gammu movement that framing is tested against events rather than merely illustrated. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.19-heret212",
+      "line_number": 19,
+      "target_phrase": "flight from Gammu: face-dancer infiltration",
+      "annotation_text": "Within flight from Gammu, Teg, Duncan and Lucilla escape, Murbella is captured and imprinted in reverse, and Taraza moves on Rakis. The pressure point here, under an epigraph on the man at the narrow opening, is face-dancer infiltration, where private motive and imperial design stop being separable. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.37-heret213",
+      "line_number": 37,
+      "target_phrase": "Waff",
+      "annotation_text": "Waff carries this unit's share of the flight from Gammu arc; Herbert keeps the figure legible as person and as instrument of Tleilaxu Masters in the unit headed by Stories of Hidden Wisdom, Oral History of Rakis. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.55-heret214",
+      "line_number": 55,
+      "target_phrase": "Tleilaxu Masters",
+      "annotation_text": "Tleilaxu masters is not background colour in chapter 36 of Heretics: it constrains what Murbella can choose and what the epigraph on the man at the narrow opening can honestly claim. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.73-heret215",
+      "line_number": 73,
+      "target_phrase": "Murbella and face-dancer infiltration",
+      "annotation_text": "The pairing of Murbella with face-dancer infiltration sharpens the volume's central bargain in this Stories of Hidden Wisdom, Oral History of Rakis unit — control purchased by surrendering a future. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.91-heret216",
+      "line_number": 91,
+      "target_phrase": "aftermath in flight from Gammu",
+      "annotation_text": "By the unit's close the flight from Gammu movement has shifted the board for Waff and Murbella alike; later chapters inherit this the man at the narrow opening settlement, not the intention behind it. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

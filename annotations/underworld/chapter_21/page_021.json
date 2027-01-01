@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 21,
+  "part": 3,
+  "page_number": 21,
+  "unit_title": "Part 3, Chapter 2 — The Cloud of Unknowing: Marvin in San Francisco",
+  "annotations": [
+    {
+      "id": "021.01-u121",
+      "line_number": 1,
+      "target_phrase": "Marvin Lundy tracing",
+      "annotation_text": "Marvin Lundy tracing: Marvin traces the baseball to San Francisco. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.19-u122",
+      "line_number": 19,
+      "target_phrase": "Eleanor Lundy",
+      "annotation_text": "Eleanor Lundy: Marvin travels with his wife Eleanor. Fathers vanish, sons improvise, and the family romance runs backward. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "family-and-fathers"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.37-u123",
+      "line_number": 37,
+      "target_phrase": "waterfront wait",
+      "annotation_text": "waterfront wait: he waits for Chuck Wainwright, who holds information. The Thomson baseball carries memory from hand to hand, an object history strangers can share. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.55-u124",
+      "line_number": 55,
+      "target_phrase": "Wainwright lead",
+      "annotation_text": "Wainwright lead: a name in the chain promises the ball's whereabouts. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.73-u125",
+      "line_number": 73,
+      "target_phrase": "collector as detective",
+      "annotation_text": "collector as detective: provenance research mimics a mystery plot. The Thomson baseball carries memory from hand to hand, an object history strangers can share. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.91-u126",
+      "line_number": 91,
+      "target_phrase": "1978 ball hunt",
+      "annotation_text": "1978 ball hunt: the ball's past is hunted while Nick lives its future. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    }
+  ]
+}

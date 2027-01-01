@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 28,
+  "page_number": 28,
+  "unit_title": "Of the Rings of Power and the Third Age",
+  "annotations": [
+    {
+      "id": "028.01-silmarillion163",
+      "line_number": 1,
+      "target_phrase": "Of the Rings of Power and the Third Age",
+      "annotation_text": "A compressed history bridging to The Lord of the Rings: the forging of the Rings, Sauron's One Ring, the Last Alliance, and the long Third Age decline. It is the Silmarillion's own summary of the next book's backstory.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "028.19-silmarillion164",
+      "line_number": 19,
+      "target_phrase": "Celebrimbor and the smiths of Eregion",
+      "annotation_text": "Elven-smiths under Celebrimbor, Fëanor's grandson, learn ring-craft from Sauron in fair disguise. The desire to preserve and heal Middle-earth — a good desire — is the opening Sauron uses.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "028.37-silmarillion165",
+      "line_number": 37,
+      "target_phrase": "the One Ring forged",
+      "annotation_text": "Sauron forges the Ruling Ring in secret to govern the others, and the Elves perceive him and hide the Three. Power poured into an object can be lost with the object: the Ring is Sauron's strength and his vulnerability.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "028.55-silmarillion166",
+      "line_number": 55,
+      "target_phrase": "the war of the Elves and Sauron",
+      "annotation_text": "Sauron destroys Eregion and kills Celebrimbor; the Dwarves and Men who received rings are corrupted or enslaved as Nazgûl. The Seven and Nine are distributed as gifts, Tolkien's recurring image of domination offered as generosity.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "028.73-silmarillion167",
+      "line_number": 73,
+      "target_phrase": "the Last Alliance",
+      "annotation_text": "Elendil and Gil-galad lead the Last Alliance; Sauron is overthrown and Isildur cuts the Ring from his hand, then refuses to destroy it. The Third Age begins with a victory left unfinished by possessiveness.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "028.91-silmarillion168",
+      "line_number": 91,
+      "target_phrase": "the long defeat",
+      "annotation_text": "The chapter surveys the Third Age as Galadriel's 'long defeat': kingdoms fall, the Ring is lost and found, and the Wise watch and wait. It sets the elegiac key in which The Lord of the Rings will be written.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    }
+  ],
+  "book": "Of the Rings of Power and the Third Age"
+}

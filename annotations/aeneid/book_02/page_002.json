@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 2,
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Book 2 — The Story of the Sack of Troy",
+  "annotations": [
+    {
+      "id": "002.02-ae007",
+      "line_number": 2,
+      "target_phrase": "Dreadful, O Queen, is the woe thou bidst me recall",
+      "annotation_text": "Aeneas begins his tale to Dido as Ulysses began his to the Phaeacians, but where Ulysses performs, Aeneas shudders: who could tell such things without tears? The narration is itself an act of pietas and of seduction, and Dido hears it as both.",
+      "categories": [
+        "love-and-loss",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 9 (Ulysses begins his story)"
+      ]
+    },
+    {
+      "id": "002.05-ae008",
+      "line_number": 5,
+      "target_phrase": "Laocoön runs hotly down from the high citadel",
+      "annotation_text": "Laocoön hurls his spear into the wooden horse — whatever it is, I fear the Greeks even bearing gifts — and two serpents from Tenedos strangle him and his sons. The one man who reads the sign rightly is killed by heaven for it. Troy is not permitted to be saved.",
+      "categories": [
+        "fate-and-prophecy",
+        "gods-and-juno"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (the eagle and the snake)"
+      ]
+    },
+    {
+      "id": "002.12-ae009",
+      "line_number": 12,
+      "target_phrase": "by Sinon's wiles and craft and perjury",
+      "annotation_text": "Sinon's lying tale — the horse as offering, too big for the gates lest Troy be safe — persuades a city that ten years of war could not break. Virgil makes Troy fall by pity and credulity, the virtues, turned against it. Ulysses' cunning wins where Achilles failed.",
+      "categories": [
+        "homers-shadow",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 8 (the wooden horse in song)"
+      ]
+    },
+    {
+      "id": "002.19-ae010",
+      "line_number": 19,
+      "target_phrase": "like wolves ravening in a black fog",
+      "annotation_text": "Aeneas arms with a band of youths and they rush through burning Troy like wolves in fog, resolved to die in the thick of it. The simile is Homeric; the despair is not. This is heroism with no object left, fury as the last form of loyalty.",
+      "categories": [
+        "war-and-rage",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 4 (the armies join battle)"
+      ]
+    },
+    {
+      "id": "002.25-ae011",
+      "line_number": 25,
+      "target_phrase": "what was Priam's fate",
+      "annotation_text": "Pyrrhus kills Priam at the household altar, dragging the old king through his son's blood, after Priam's feeble spear-cast and curse. The Iliad ended with Priam ransoming Hector; the Aeneid shows what that mercy deferred. A father's death at his own altar seals the city.",
+      "categories": [
+        "war-and-rage",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Priam supplicates Achilles)"
+      ]
+    },
+    {
+      "id": "002.42-ae012",
+      "line_number": 42,
+      "target_phrase": "a people gathered for exile",
+      "annotation_text": "Carrying Anchises, leading Ascanius, losing Creusa, Aeneas reaches the rendezvous to find a marvellous company gathered for exile. The book ends not with escape but with a people: mothers and men ready to follow him anywhere. Rome begins as refugees who choose to assemble.",
+      "categories": [
+        "pietas-and-duty",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 3 (the wanderings begin)"
+      ]
+    }
+  ]
+}
