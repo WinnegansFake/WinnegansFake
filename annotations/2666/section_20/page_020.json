@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 20,
+  "part": 3,
+  "page_number": 20,
+  "unit_title": "Part 3, Section 7 — Fate as hinge",
+  "annotations": [
+    {
+      "id": "020.01-b115",
+      "line_number": 1,
+      "target_phrase": "central part",
+      "annotation_text": "central part: Part 3 is the hinge between European search and crime catalogue. The five-part form, each part a different genre, refuses a centre that would explain the rest. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.19-b116",
+      "line_number": 19,
+      "target_phrase": "two Oscars",
+      "annotation_text": "two Oscars: Amalfitano and Fate share a first name across Parts 2 and 3. The five-part form, each part a different genre, refuses a centre that would explain the rest. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.37-b117",
+      "line_number": 37,
+      "target_phrase": "race and outsiderhood",
+      "annotation_text": "race and outsiderhood: a Black American reporter reads the border differently from Europeans. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.55-b118",
+      "line_number": 55,
+      "target_phrase": "story not his job",
+      "annotation_text": "story not his job: the refusal names who gets to tell the murders. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.73-b119",
+      "line_number": 73,
+      "target_phrase": "boxing and femicide",
+      "annotation_text": "boxing and femicide: spectacle sport and uncounted dead share a city and a weekend. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.91-b120",
+      "line_number": 91,
+      "target_phrase": "toward the catalogue",
+      "annotation_text": "toward the catalogue: after Fate, narration itself becomes a police file. The five-part form, each part a different genre, refuses a centre that would explain the rest. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    }
+  ]
+}

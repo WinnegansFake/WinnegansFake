@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Chapter 6 — Leto II via Vether Bebe",
+  "annotations": [
+    {
+      "id": "006.01-chapt031",
+      "line_number": 1,
+      "target_phrase": "epigraph: Leto II via Vether Bebe",
+      "annotation_text": "The chapter opens under Leto II via Vether Bebe, its burden leaders moving with history's currents; in the Odrade's Chapterhouse movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-chapt032",
+      "line_number": 19,
+      "target_phrase": "Odrade's Chapterhouse: no-ship prison",
+      "annotation_text": "Within Odrade's Chapterhouse, Odrade raises a Teg ghola, holds Duncan and Murbella, and turns Chapterhouse toward desert. The pressure point here, under an epigraph on leaders moving with history's currents, is no-ship prison, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-chapt033",
+      "line_number": 37,
+      "target_phrase": "Bellonda",
+      "annotation_text": "Bellonda carries this unit's share of the Odrade's Chapterhouse arc; Herbert keeps the figure legible as person and as instrument of sandtrout seeding in the unit headed by Leto II via Vether Bebe. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-chapt034",
+      "line_number": 55,
+      "target_phrase": "sandtrout seeding",
+      "annotation_text": "Sandtrout seeding is not background colour in chapter 6 of Chapterhouse: it constrains what Miles Teg ghola can choose and what the epigraph on leaders moving with history's currents can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-chapt035",
+      "line_number": 73,
+      "target_phrase": "Miles Teg ghola and no-ship prison",
+      "annotation_text": "The pairing of Miles Teg ghola with no-ship prison sharpens the volume's central bargain in this Leto II via Vether Bebe unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-chapt036",
+      "line_number": 91,
+      "target_phrase": "aftermath in Odrade's Chapterhouse",
+      "annotation_text": "By the unit's close the Odrade's Chapterhouse movement has shifted the board for Bellonda and Miles Teg ghola alike; later chapters inherit this leaders moving with history's currents settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

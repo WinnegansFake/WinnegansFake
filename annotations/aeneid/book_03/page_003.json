@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 3,
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Book 3 — The Story of the Seven Years' Wandering",
+  "annotations": [
+    {
+      "id": "003.03-ae013",
+      "line_number": 3,
+      "target_phrase": "drops of black blood trickle",
+      "annotation_text": "In Thrace Aeneas tears myrtle for an altar and the stems bleed: Polydorus, murdered by his host for Priam's gold, speaks from the mound. The first attempted city is abandoned as polluted. Founding requires clean ground, and the dead have veto power over where Rome begins.",
+      "categories": [
+        "pietas-and-duty",
+        "underworld-and-ancestors"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 13 (the wood of suicides)"
+      ]
+    },
+    {
+      "id": "003.08-ae014",
+      "line_number": 8,
+      "target_phrase": "the sacred images of the gods",
+      "annotation_text": "At Delos the oracle sends them to their ancient mother; Anchises reads Crete, and plague corrects him — the Penates appear in a dream naming Italy, Hesperia, the true origin of Dardanus. Prophecy in this book is a series of misreadings corrected by suffering.",
+      "categories": [
+        "fate-and-prophecy",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 2 (the household gods)"
+      ]
+    },
+    {
+      "id": "003.12-ae015",
+      "line_number": 12,
+      "target_phrase": "War is it for your slaughtered oxen",
+      "annotation_text": "On the Strophades the Trojans slaughter cattle and the Harpies foul the feast; Celaeno prophesies they will eat their tables before founding their city. The Odyssey's monsters are recycled as omens: every landing in book 3 is a riddle about where home is.",
+      "categories": [
+        "homers-shadow",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 12 (the cattle of the Sun)"
+      ]
+    },
+    {
+      "id": "003.15-ae016",
+      "line_number": 15,
+      "target_phrase": "Helenus son of Priam is reigning over Greek towns",
+      "annotation_text": "At Buthrotum Aeneas finds a miniature Troy built by Helenus and Andromache, Hector's widow now married to his brother, still mourning at an empty tomb. It is the road not taken: a replica home that preserves the past instead of founding a future. Aeneas sails on.",
+      "categories": [
+        "fate-and-prophecy",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 6 (Hector and Andromache)"
+      ]
+    },
+    {
+      "id": "003.24-ae017",
+      "line_number": 24,
+      "target_phrase": "Live happily, as they do whose fortunes are perfected",
+      "annotation_text": "Aeneas bids Helenus and Andromache live happily, their fortunes already fulfilled, while his own are still to seek through peril. The blessing is wistful and structural: some Trojans get an ending; the founder is denied one until history itself ends.",
+      "categories": [
+        "fate-and-prophecy",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (the unborn Romans)"
+      ]
+    },
+    {
+      "id": "003.29-ae018",
+      "line_number": 29,
+      "target_phrase": "Achemenides by name",
+      "annotation_text": "On Sicily they rescue Achaemenides, a Greek left behind by Ulysses in the Cyclops' cave, starving and begging to be taken aboard or killed. Aeneas takes him. The enemy's abandoned man is saved by Trojan pietas — Virgil quietly outbidding Homer in mercy.",
+      "categories": [
+        "homers-shadow",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 9 (the Cyclops)"
+      ]
+    }
+  ]
+}

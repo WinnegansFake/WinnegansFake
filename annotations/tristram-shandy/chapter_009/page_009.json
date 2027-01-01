@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "tristram-shandy",
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Volume II · Chapters IV–V",
+  "book": 2,
+  "annotations": [
+    {
+      "id": "009.01-ts01",
+      "line_number": 1,
+      "target_phrase": "allow his surgeon scarce time sufficient",
+      "annotation_text": "“allow his surgeon scarce time sufficient” (Volume II, Chapters IV–V) is a small hinge in the larger design. Every Shandy rides a hobby-horse — Walter his theories, Toby his fortifications, Tristram his book — and Sterne’s tolerance for the ruling passion is the novel’s moral weather. The local pressure of began, fortification, pleasure keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "hobby-horses",
+        "learned-wit-and-sermons"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.16-ts02",
+      "line_number": 16,
+      "target_phrase": "words, when his HOBBY-HORSE grows headstrong",
+      "annotation_text": "At “words, when his HOBBY-HORSE grows headstrong” in Volume II, Chapters IV–V, the prose tightens around thats, done, twill. Locke’s association of ideas, turned comic: a clock, a nose or a word knocks the next thought sideways, and character is what that sideways motion reveals. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "association-of-ideas",
+        "toby-trim-and-fortification"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.31-ts03",
+      "line_number": 31,
+      "target_phrase": "T. I must here inform you",
+      "annotation_text": "The phrase “T. I must here inform you” in Volume II, Chapters IV–V rewards pausing on. Black pages, marbled pages, blank chapters, asterisks and diagrams are part of the narration, not ornaments; the printed book keeps confessing that it is a made object. Around it, honour, trim, please are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "typographic-play",
+        "body-accidents-and-names"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.46-ts04",
+      "line_number": 46,
+      "target_phrase": "welcome, Trim, quoth my uncle Toby--speak",
+      "annotation_text": "In Volume II, Chapters IV–V, “welcome, Trim, quoth my uncle Toby--speak” marks a point where ever, looked, faithful carry the argument. Sermons, curses, Latin, law and scholastic learning are quoted, parodied and lived in at once; Sterne the clergyman lets erudition perform until it trips over the body. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "learned-wit-and-sermons",
+        "reader-address"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)",
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.61-ts05",
+      "line_number": 61,
+      "target_phrase": "Honour please to let the bespeaking",
+      "annotation_text": "“Honour please to let the bespeaking” (Volume II, Chapters IV–V) concentrates the passage’s pressure, with without, bringing, rubbish close at hand. Uncle Toby and Corporal Trim rebuild the war on the bowling green, and their miniature sieges carry the novel’s gentlest thinking about wounds, honour and peace. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "toby-trim-and-fortification",
+        "digression-and-time"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Laurence Sterne, The Life and Opinions of Tristram Shandy, Gentleman, vols. I–IX (1759–1767)",
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "009.76-ts06",
+      "line_number": 76,
+      "target_phrase": "ground as Corporal Trim wished",
+      "annotation_text": "Read in place, “ground as Corporal Trim wished” in Volume II, Chapters IV–V shows the method at work among half, bowlinggreen, hundred. Conception interrupted, a crushed nose, a mischristening, a falling window-sash: in Shandy Hall the body and the name decide what philosophy only discusses. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "body-accidents-and-names",
+        "hobby-horses"
+      ],
+      "cross_references": [],
+      "sources": [
+        "George Saintsbury, introduction to Tristram Shandy, Everyman's Library No. 617 (in Project Gutenberg #39270)",
+        "Project Gutenberg, 'The Life and Opinions of Tristram Shandy, Gentleman' #39270, Everyman (1912) text (gutenberg.org/ebooks/39270)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "work": "don-quixote",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Part I · Chapter XVI — Of What Happened to the Ingenious Gentleman in the Inn which he Took to Be a Castle",
+  "part": 1,
+  "annotations": [
+    {
+      "id": "016.01-dq01",
+      "line_number": 1,
+      "target_phrase": "Quixote’s consisted simply of four rough",
+      "annotation_text": "“Quixote’s consisted simply of four rough” (Part I, Chapter XVI) is a small hinge in the larger design. Enchantment is Don Quixote’s all-purpose explanation for failure, and the novel keeps testing it against a Spain of windmills, wineskins, puppets and practical jokers who learn to play along. The local pressure of quixotes, served, years keeps that general claim tied to this passage rather than to the novel in the abstract.",
+      "categories": [
+        "enchantment-vs-reality",
+        "honour-fame-and-madness"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.16-dq02",
+      "line_number": 16,
+      "target_phrase": "wound, or fall, and I am",
+      "annotation_text": "At “wound, or fall, and I am” in Part I, Chapter XVI, the prose tightens around month, going, quest. Part I especially is a story-collection as much as a quest, with inserted tales, poems, letters and debates interrupting the road; the interruptions are where Cervantes tries out the other kinds of fiction his hero has read. Placed in sequence, the moment helps explain why the book’s comedy keeps turning into something more tender, or more serious, than its machinery promises.",
+      "categories": [
+        "interpolated-tales",
+        "meta-fiction-and-cide-hamete"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.31-dq03",
+      "line_number": 31,
+      "target_phrase": "rich carriers of Arévalo, according",
+      "annotation_text": "The phrase “rich carriers of Arévalo, according” in Part I, Chapter XVI rewards pausing on. The material Spain of ventas, muleteers, goatherds, galley slaves and ducal households keeps pricing the quest in food, lodging, bruises and coin. Around it, beds, packsaddles, trappings are not background detail but the terms in which the scene thinks.",
+      "categories": [
+        "inns-roads-and-la-mancha",
+        "chivalric-romance-parody"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.46-dq04",
+      "line_number": 46,
+      "target_phrase": "receive his beauteous damsel. The Asturian",
+      "annotation_text": "In Part I, Chapter XVI, “receive his beauteous damsel. The Asturian” marks a point where arms, quartered, quest carry the argument. Honour and fame are the currency Don Quixote thinks he is earning; the comedy and the pathos come from how completely he spends his body and estate to purchase them. Such moments are the units from which the whole long, digressive structure is built.",
+      "categories": [
+        "honour-fame-and-madness",
+        "knight-and-squire"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)",
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.61-dq05",
+      "line_number": 61,
+      "target_phrase": "drew nearer to Don Quixote’s bed",
+      "annotation_text": "“drew nearer to Don Quixote’s bed” (Part I, Chapter XVI) concentrates the passage’s pressure, with free, herself, worthy close at hand. The found-manuscript frame — Cide Hamete Benengeli, translators, editors, and in Part II characters who have read Part I — makes the book argue about its own truth while telling it. It is the kind of detail these annotations track because the largest claims are assembled from such particulars.",
+      "categories": [
+        "meta-fiction-and-cide-hamete",
+        "enchantment-vs-reality"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Miguel de Cervantes Saavedra, Don Quixote, Part I (1605) / Part II (1615), Ormsby chapter heading and text",
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.76-dq06",
+      "line_number": 76,
+      "target_phrase": "Holy Brotherhood of Toledo",
+      "annotation_text": "Read in place, “Holy Brotherhood of Toledo” in Part I, Chapter XVI shows the method at work among hold, laid, mass. Cervantes writes against the romances of chivalry by letting their language collide with inns, roads, beatings and bills; the parody is affectionate as well as deflating, since the old books supply the only grandeur available. The effect depends on timing — on exactly where in the sequence the reader meets it.",
+      "categories": [
+        "chivalric-romance-parody",
+        "interpolated-tales"
+      ],
+      "cross_references": [],
+      "sources": [
+        "John Ormsby, translator's preface and introduction to Don Quixote (Project Gutenberg #996)",
+        "Project Gutenberg, 'Don Quixote' #996, trans. John Ormsby (gutenberg.org/ebooks/996)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

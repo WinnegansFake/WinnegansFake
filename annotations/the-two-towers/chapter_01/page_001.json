@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 1,
+  "page_number": 1,
+  "unit_title": "Book III · Chapter 1 — The Departure of Boromir",
+  "annotations": [
+    {
+      "id": "001.01-towers001",
+      "line_number": 1,
+      "target_phrase": "The Departure of Boromir",
+      "annotation_text": "Aragorn finds Boromir dying among slain Orcs, confessed and absolved, and the three hunters resolve to pursue the Orcs who took Merry and Pippin. The volume opens with a death that redeems the breaking.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-towers002",
+      "line_number": 19,
+      "target_phrase": "Boromir's confession",
+      "annotation_text": "Boromir tells Aragorn he tried to take the Ring and is sorry, and asks him to save Minas Tirith. Confession, not victory, is his redemption, and Aragorn grants it without reserve.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-towers003",
+      "line_number": 37,
+      "target_phrase": "the funeral boat",
+      "annotation_text": "They lay Boromir in an Elven boat with his arms and send him over Rauros. The river funeral is the Company's last rite together; Gondor will see the boat and read the omen.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-towers004",
+      "line_number": 55,
+      "target_phrase": "the choice of roads",
+      "annotation_text": "Aragorn must choose between following Frodo and rescuing the hobbits, and chooses the captives. The decision defines his kingship in embryo: he will not abandon the helpless for the strategic.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-towers005",
+      "line_number": 73,
+      "target_phrase": "the Three Hunters",
+      "annotation_text": "Aragorn, Legolas, and Gimli set out on foot across Rohan in pursuit. The chase across the plains is the book's great feat of endurance, told through tracks and signs.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-towers006",
+      "line_number": 91,
+      "target_phrase": "reading the signs",
+      "annotation_text": "Aragorn reads the Orcs' trail, the hobbits' footprints, and a dropped brooch. Woodcraft as literacy: the land is a text and he is its fluent reader.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 27,
+  "part": 4,
+  "page_number": 27,
+  "unit_title": "Part 4, Section 7 — Sergio, the press and the power system",
+  "annotations": [
+    {
+      "id": "027.01-b157",
+      "line_number": 1,
+      "target_phrase": "Sergio Gonzalez reporting",
+      "annotation_text": "Sergio Gonzalez reporting: the reporter thread shows what can and cannot be printed. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.19-b158",
+      "line_number": 19,
+      "target_phrase": "panorama of power",
+      "annotation_text": "panorama of power: the part maps police, politicians, narcos and press together. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.37-b159",
+      "line_number": 37,
+      "target_phrase": "snuff-film rumours",
+      "annotation_text": "snuff-film rumours: claims of films for wealthy clients circulate without proof. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.55-b160",
+      "line_number": 55,
+      "target_phrase": "wealthy ranchers",
+      "annotation_text": "wealthy ranchers: land near body sites ties wealth to geography. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.73-b161",
+      "line_number": 73,
+      "target_phrase": "journalists at risk",
+      "annotation_text": "journalists at risk: reporting the murders is itself dangerous work. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.91-b162",
+      "line_number": 91,
+      "target_phrase": "story versus file",
+      "annotation_text": "story versus file: journalism and police files compete as records of the dead. The five-part form, each part a different genre, refuses a centre that would explain the rest. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ]
+}

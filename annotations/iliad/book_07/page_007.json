@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 7,
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Book 7 — Hector and Ajax fight—Hector is getting worsted when night comes on and parts them—They exchange presents—The burial of the dead, and the building of a wall round their ships by the Achaeans—The Achaeans buy their wine of Agamemnon and Menelaus.",
+  "annotations": [
+    {
+      "id": "007.05-il037",
+      "line_number": 5,
+      "target_phrase": "challenge some one of the Danaans",
+      "annotation_text": "Athena and Apollo agree to pause the mass battle with a single combat: Hector will challenge the best Achaean. The gods stage-manage honour like promoters, and Helenus divines their counsel — even a duel meant to spare the armies is a divine production.",
+      "categories": [
+        "war-craft-and-duels",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Paris and Menelaus)"
+      ]
+    },
+    {
+      "id": "007.09-il038",
+      "line_number": 9,
+      "target_phrase": "ashamed to decline the challenge, yet fearing",
+      "annotation_text": "Silence answers Hector: the Achaeans are ashamed to refuse and afraid to accept, until Menelaus rises and is restrained, and Nestor shames nine champions to their feet. The lot then chooses Ajax. Honour here is a lottery men volunteer for under public scorn.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector waits for Achilles)"
+      ]
+    },
+    {
+      "id": "007.17-il039",
+      "line_number": 17,
+      "target_phrase": "treat me not as though I",
+      "annotation_text": "Hector tells Ajax not to test him as if he were a boy or a woman ignorant of war. The duel is even, night parts them, and they exchange gifts — a sword and a belt that will later drag Hector's body and hang Ajax. Gifts remember.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 6 (Glaucus and Diomed)"
+      ]
+    },
+    {
+      "id": "007.23-il040",
+      "line_number": 23,
+      "target_phrase": "many of the Achaeans are now dead",
+      "annotation_text": "Nestor proposes a truce to burn the dead and build a wall and ditch before the ships. Burial is the first shared institution the war produces: both sides gather corpses washed in blood, and the Achaeans fortify a camp that admits they may lose.",
+      "categories": [
+        "supplication-and-ransom",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral of Patroclus)"
+      ]
+    },
+    {
+      "id": "007.28-il041",
+      "line_number": 28,
+      "target_phrase": "Let there be no taking, neither treasure, nor yet Helen",
+      "annotation_text": "Antenor urges returning Helen; Paris offers treasure but not the woman, and Diomed refuses even both. The refusal matters: by now the Achaeans fight for the insult and the dead, not the original prize, so no settlement denominated in goods can close the account.",
+      "categories": [
+        "women-and-the-prize",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (the oath-offerings)"
+      ]
+    },
+    {
+      "id": "007.33-il042",
+      "line_number": 33,
+      "target_phrase": "the gods, seated by the side of Jove",
+      "annotation_text": "Poseidon complains the Achaean wall, built without hecatombs, will outshine the wall he and Apollo built for Troy; Zeus promises he may wash it away after the war. Human fortification offends divine copyright, and the poem pre-announces the wall's erasure from the landscape.",
+      "categories": [
+        "gods-and-fate",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (the wall falls)"
+      ]
+    }
+  ]
+}

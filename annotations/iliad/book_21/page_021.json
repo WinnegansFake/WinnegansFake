@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 21,
+  "chapter": 21,
+  "page_number": 21,
+  "unit_title": "Book 21 — The fight between Achilles and the river Scamander—The gods fight among themselves—Achilles drives the Trojans within their gates.",
+  "annotations": [
+    {
+      "id": "021.02-il121",
+      "line_number": 2,
+      "target_phrase": "plunged into the river like a god",
+      "annotation_text": "Achilles cuts the Trojan rout in two at the Xanthus ford, drives half into the river and leaps in after them with only his sword, killing like a dolphin among fish. The water fills with corpses until the river itself objects. Excess summons its opposite.",
+      "categories": [
+        "war-craft-and-duels",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 20 (Achilles like fire)"
+      ]
+    },
+    {
+      "id": "021.05-il122",
+      "line_number": 5,
+      "target_phrase": "trying hard to embrace his knees",
+      "annotation_text": "Lycaon, once ransomed and sold, now begs Achilles by the knees and is told no Trojan will live, Patroclus being dead; Achilles kills him and throws him to the fish. Supplication, the poem's sacred mechanism, is switched off by grief — until Priam switches it on.",
+      "categories": [
+        "supplication-and-ransom",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Priam supplicates Achilles)"
+      ]
+    },
+    {
+      "id": "021.11-il123",
+      "line_number": 11,
+      "target_phrase": "I will never cease dealing out death",
+      "annotation_text": "Achilles defies the river-god Scamander, kills Asteropaeus, and boasts over the body that rivers cannot save Trojans. The boast is hubris with a deadline: the flood rises, and the hero who would not be checked by men is nearly drowned by water.",
+      "categories": [
+        "wrath-and-honour",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (the death of Hector)"
+      ]
+    },
+    {
+      "id": "021.20-il124",
+      "line_number": 20,
+      "target_phrase": "He was boiling as he spoke",
+      "annotation_text": "Hera sends Hephaestus against the river; fire burns the plain, the corpses, the banks, until Xanthus boils like a cauldron and begs for mercy. Element fights element while Achilles watches. The theomachy is sublime and faintly absurd, as divine wars are.",
+      "categories": [
+        "gods-and-fate",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 20 (the gods take sides)"
+      ]
+    },
+    {
+      "id": "021.28-il125",
+      "line_number": 28,
+      "target_phrase": "a pack of miserable mortals",
+      "annotation_text": "Apollo refuses to fight Poseidon over mortals who flourish like leaves and fall lifeless, while Athena fells Mars and Aphrodite and Hera boxes Artemis' ears with her own bow. The gods' war is slapstick; only Apollo's sentence, refusing it, is serious.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 6 (men as leaves)"
+      ]
+    },
+    {
+      "id": "021.35-il126",
+      "line_number": 35,
+      "target_phrase": "Old King Priam stood on a high tower",
+      "annotation_text": "Priam watches from the tower and orders the gates opened to receive the routed Trojans, then shut against Achilles. Apollo sends Agenor to delay him. The city is now a trap with one man outside it who will not come in: Hector.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (Priam on the wall)"
+      ]
+    }
+  ]
+}

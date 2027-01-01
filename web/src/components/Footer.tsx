@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Shield, BookOpen, ExternalLink, Heart, Terminal } from 'lucide-react';
-import { ARCHIVE_EPUB_URL, GITHUB_REPO_URL } from '@/lib/constants';
+import { ARCHIVE_EPUB_URL, GITHUB_REPO_URL, getAllWorks } from '@/lib/constants';
 
 export function Footer() {
   return (
@@ -165,6 +165,25 @@ export function Footer() {
                   Contribute Annotations (PR)
                 </Link>
               </li>
+            </ul>
+          </div>
+
+          {/* Col 5: Dossiers for every work */}
+          <div className="md:col-span-4">
+            <h4 className="font-mono text-[11px] uppercase tracking-wider text-slate-200 font-semibold mb-3">
+              Work Dossiers — all {getAllWorks().length} works
+            </h4>
+            <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-1.5">
+              {getAllWorks().map((w) => (
+                <li key={w.id}>
+                  <Link
+                    href={w.id === 'finnegans-wake' ? '/sigla' : `/schemas/${w.id}`}
+                    className="hover:text-amber-300 transition-colors"
+                  >
+                    {w.title}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

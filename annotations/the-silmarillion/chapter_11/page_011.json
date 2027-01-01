@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Quenta Silmarillion · Chapter 9 — Of the Flight of the Noldor",
+  "annotations": [
+    {
+      "id": "011.01-silmarillion061",
+      "line_number": 1,
+      "target_phrase": "Of the Flight of the Noldor",
+      "annotation_text": "Fëanor rouses the Noldor to leave Valinor and pursue Morgoth, and swears with his sons the terrible Oath. The Flight is rebellion, exodus, and self-exile at once, undertaken against the Valar's counsel.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-silmarillion062",
+      "line_number": 19,
+      "target_phrase": "Fëanor's speech in Tirion",
+      "annotation_text": "Fëanor argues that the Valar have caged the Elves and failed to guard them, and promises kingdoms in Middle-earth. The speech works because much of it is true; Tolkien's demagogues rarely need to lie outright.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-silmarillion063",
+      "line_number": 37,
+      "target_phrase": "the Oath of Fëanor",
+      "annotation_text": "Fëanor and his seven sons swear to pursue with vengeance anyone who withholds a Silmaril. The Oath is described as a thing that will drive them and cannot be broken — a self-laid doom that outlives its occasion.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-silmarillion064",
+      "line_number": 55,
+      "target_phrase": "the Kinslaying at Alqualondë",
+      "annotation_text": "Needing ships, the Noldor try to seize the Teleri's swan-ships and kill their kin in the fighting. The first Elvish blood shed by Elves stains the enterprise at its start and triggers the Doom.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-silmarillion065",
+      "line_number": 73,
+      "target_phrase": "the Doom of Mandos",
+      "annotation_text": "Mandos pronounces the Prophecy of the North: exile, treachery, and grief for the Noldor, and the Valar fence Valinor against their return. Whether it is curse or foresight is left pointedly open.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-silmarillion066",
+      "line_number": 91,
+      "target_phrase": "the burning of the ships",
+      "annotation_text": "Fëanor, crossing first, burns the ships at Losgar rather than send them back for Fingolfin's host. The fire is seen across the sea: betrayal made visible, and Fingolfin's people are left to the ice.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "zero-history",
+  "chapter": 20,
+  "page_number": 20,
+  "annotations": [
+    {
+      "id": "020.01-zh115",
+      "line_number": 1,
+      "target_phrase": "Augmented",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In Hollis and Milgrim rehired, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, bodies and identity, colours the chapter: Zero History builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01",
+        "all-tomorrows-parties:020.01"
+      ]
+    },
+    {
+      "id": "020.19-zh116",
+      "line_number": 19,
+      "target_phrase": "the secret brand",
+      "annotation_text": "A brand that refuses visibility inverts Pattern Recognition's logo allergy. Cayce's world punished symbols; Gabriel Hounds withholds them, and scarcity does the signalling. Read against this chapter, \"Augmented\" (Hollis and Milgrim rehired), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "count-zero:021.01"
+      ]
+    },
+    {
+      "id": "020.37-zh117",
+      "line_number": 37,
+      "target_phrase": "military fashion",
+      "annotation_text": "Combat-wear contracting, recession-proof and margin-rich, is Bigend's new frontier. Gibson tracks tacticool before it flooded coffee shops: the battlefield as fashion's research lab. Read against this chapter, \"Augmented\" (Hollis and Milgrim rehired), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "secret-brand-and-fashion",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "virtual-light:022.01"
+      ]
+    },
+    {
+      "id": "020.55-zh118",
+      "line_number": 55,
+      "target_phrase": "Garreth",
+      "annotation_text": "Garreth, Hollis's daredevil ex, jumped from the Burj and was hit by a car, then vanished into other people's favours. His return entangles romance with the arms trade, Gibson's lovers always carrying plot. Read against this chapter, \"Augmented\" (Hollis and Milgrim rehired), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "military-contracting",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "idoru:023.01"
+      ]
+    },
+    {
+      "id": "020.73-zh119",
+      "line_number": 73,
+      "target_phrase": "Michael Preston Gracie",
+      "annotation_text": "Gracie, ex-military competitor and arms dealer, is Bigend's dark mirror: confidence, connections and a personal grudge against Milgrim. Corporate rivalry in Gibson escalates to ordnance. Read against this chapter, \"Augmented\" (Hollis and Milgrim rehired), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "mona-lisa-overdrive:024.01"
+      ]
+    },
+    {
+      "id": "020.91-zh120",
+      "line_number": 91,
+      "target_phrase": "the order flow",
+      "annotation_text": "Chombo's order-flow discovery, a tiny slice of the future read from market data, is pattern recognition financialised. Seventeen seconds of foresight: the trilogy's divination finally priced. Read against this chapter, \"Augmented\" (Hollis and Milgrim rehired), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01",
+        "all-tomorrows-parties:025.01"
+      ]
+    }
+  ]
+}

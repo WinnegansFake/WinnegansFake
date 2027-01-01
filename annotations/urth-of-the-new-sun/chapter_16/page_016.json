@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 16,
+  "page_number": 16,
+  "annotations": [
+    {
+      "id": "016.01-uons091",
+      "line_number": 1,
+      "target_phrase": "The Epitome",
+      "annotation_text": "The titled chapter XVI opens the Yesod and examination movement: through skirmish and semblance to Yesod, the Epitome and Isle, Severian is examined and meets Tzadkiel. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.16-uons092",
+      "line_number": 16,
+      "target_phrase": "Yesod and examination: white fountain promised",
+      "annotation_text": "Here, in The Epitome, white fountain promised carries the chapter's weight within Yesod and examination; Wolfe lets wonder and dread share the same mechanism. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.31-uons093",
+      "line_number": 31,
+      "target_phrase": "the Hierogrammates",
+      "annotation_text": "the Hierogrammates is this unit's human measure against coiled room in The Epitome; Severian's regard for the figure says as much about the narrator as the figure. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.46-uons094",
+      "line_number": 46,
+      "target_phrase": "coiled room",
+      "annotation_text": "Coiled room links chapter XVI back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.61-uons095",
+      "line_number": 61,
+      "target_phrase": "Burgundofara and white fountain promised",
+      "annotation_text": "The pairing of Burgundofara with white fountain promised tests whether Severian in The Epitome is agent, eidolon, or instrument of the Hierogrammates' design. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "016.76-uons096",
+      "line_number": 76,
+      "target_phrase": "aftermath in Yesod and examination",
+      "annotation_text": "The unit closes the Yesod and examination arc one notch tighter: what Severian claims to remember of The Epitome and what the chapter shows are not the same ledger. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

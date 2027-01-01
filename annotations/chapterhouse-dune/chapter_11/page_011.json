@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Chapter 11 — Tleilaxu Thu-zen",
+  "annotations": [
+    {
+      "id": "011.01-chapt061",
+      "line_number": 1,
+      "target_phrase": "epigraph: Tleilaxu Thu-zen",
+      "annotation_text": "The chapter opens under Tleilaxu Thu-zen, its burden corruption's infinite disguises; in the Junction and Gammu movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-chapt062",
+      "line_number": 19,
+      "target_phrase": "Junction and Gammu: Jews of Gammu sanctuary",
+      "annotation_text": "Within Junction and Gammu, Honored Matres rule from Junction under Dama while the Sisterhood seeds a sanctuary on Gammu. The pressure point here, under an epigraph on corruption's infinite disguises, is Jews of Gammu sanctuary, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-chapt063",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho",
+      "annotation_text": "Duncan Idaho carries this unit's share of the Junction and Gammu arc; Herbert keeps the figure legible as person and as instrument of Tleilaxu prisoner Scytale in the unit headed by Tleilaxu Thu-zen. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-chapt064",
+      "line_number": 55,
+      "target_phrase": "Tleilaxu prisoner Scytale",
+      "annotation_text": "Tleilaxu prisoner scytale is not background colour in chapter 11 of Chapterhouse: it constrains what Dama can choose and what the epigraph on corruption's infinite disguises can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-chapt065",
+      "line_number": 73,
+      "target_phrase": "Dama and Jews of Gammu sanctuary",
+      "annotation_text": "The pairing of Dama with Jews of Gammu sanctuary sharpens the volume's central bargain in this Tleilaxu Thu-zen unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-chapt066",
+      "line_number": 91,
+      "target_phrase": "aftermath in Junction and Gammu",
+      "annotation_text": "By the unit's close the Junction and Gammu movement has shifted the board for Duncan Idaho and Dama alike; later chapters inherit this corruption's infinite disguises settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

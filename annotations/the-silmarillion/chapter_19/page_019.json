@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Quenta Silmarillion · Chapter 17 — Of the Coming of Men into the West",
+  "annotations": [
+    {
+      "id": "019.01-silmarillion109",
+      "line_number": 1,
+      "target_phrase": "Of the Coming of Men into the West",
+      "annotation_text": "Bëor's people, the first Edain, cross the mountains and are found by Finrod singing among them. The meeting of Elves and Men is told as wonder on both sides, and the alliance that sustains the First Age begins.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.19-silmarillion110",
+      "line_number": 19,
+      "target_phrase": "Finrod among the Edain",
+      "annotation_text": "Finrod takes up a harp in their camp and teaches them, learning their speech in turn. First contact here is music and language, deliberately echoing the Ainulindalë at human scale.",
+      "categories": [
+        "language-names"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.37-silmarillion111",
+      "line_number": 37,
+      "target_phrase": "Bëor the Old",
+      "annotation_text": "Bëor, first lord of his house, serves Finrod and dies at ninety-three, the first Man the Elves watch age and die. Elvish grief at human brevity — and envy of it — starts in this friendship.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.55-silmarillion112",
+      "line_number": 55,
+      "target_phrase": "the three houses of the Edain",
+      "annotation_text": "The houses of Bëor, Haleth, and Hador settle in Beleriand and take service with Elvish kings. Their distinct characters — wise, woodland-proud, golden-haired warriors — persist in their descendants.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.73-silmarillion113",
+      "line_number": 73,
+      "target_phrase": "Haleth and her people",
+      "annotation_text": "Haleth, a woman who leads her people after her father and brother are slain, refuses Elvish overlordship and settles in Brethil. Tolkien gives the Haladin an independence the other houses trade away.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.91-silmarillion114",
+      "line_number": 91,
+      "target_phrase": "Hador and the northern march",
+      "annotation_text": "Hador's house holds Dor-lómin under Fingolfin and becomes the chief strength of Men in the war. From this house come Húrin and Túrin, and the line's honour and doom together.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

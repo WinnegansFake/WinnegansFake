@@ -206,12 +206,12 @@ export function CoverageHeatmap() {
             Annotation Coverage Heatmap
           </h1>
           <p className="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
-            Live diagnostic visualization across every canonical page/unit boundary in all 24 works.
+            Live diagnostic visualization across every canonical page/unit boundary in all 45 works.
             Inspect gloss density, locate unannotated gaps, and contribute missing glosses.
           </p>
         </div>
 
-        {/* Work Selector — all 24 registered works */}
+        {/* Work Selector — all 45 registered works */}
         <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-xl bg-slate-900 border border-slate-800 shadow-inner max-w-3xl">
           {getAllWorks().map((w) => {
             const key = w.id === 'finnegans-wake' ? 'finneganswake' : w.id;

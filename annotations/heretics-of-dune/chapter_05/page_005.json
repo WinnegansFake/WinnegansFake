@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Chapter 5 — Tleilaxu Question, Muad'dib Speaks",
+  "annotations": [
+    {
+      "id": "005.01-heret025",
+      "line_number": 1,
+      "target_phrase": "epigraph: Tleilaxu Question, Muad'dib Speaks",
+      "annotation_text": "The chapter opens under Tleilaxu Question, Muad'dib Speaks, its burden religion's patent on creation; in the Taraza's design movement that framing is tested against events rather than merely illustrated. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-heret026",
+      "line_number": 19,
+      "target_phrase": "Taraza's design: Honored Matres returning",
+      "annotation_text": "Within Taraza's design, fifteen centuries after Leto, Taraza orders a Duncan ghola from the Tleilaxu and plans around Rakis and Sheeana. The pressure point here, under an epigraph on religion's patent on creation, is Honored Matres returning, where private motive and imperial design stop being separable. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-heret027",
+      "line_number": 37,
+      "target_phrase": "Schwangyu",
+      "annotation_text": "Schwangyu carries this unit's share of the Taraza's design arc; Herbert keeps the figure legible as person and as instrument of Bene Gesserit archives in the unit headed by Tleilaxu Question, Muad'dib Speaks. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-heret028",
+      "line_number": 55,
+      "target_phrase": "Bene Gesserit archives",
+      "annotation_text": "Bene gesserit archives is not background colour in chapter 5 of Heretics: it constrains what Taraza can choose and what the epigraph on religion's patent on creation can honestly claim. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-heret029",
+      "line_number": 73,
+      "target_phrase": "Taraza and Honored Matres returning",
+      "annotation_text": "The pairing of Taraza with Honored Matres returning sharpens the volume's central bargain in this Tleilaxu Question, Muad'dib Speaks unit — control purchased by surrendering a future. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-heret030",
+      "line_number": 91,
+      "target_phrase": "aftermath in Taraza's design",
+      "annotation_text": "By the unit's close the Taraza's design movement has shifted the board for Schwangyu and Taraza alike; later chapters inherit this religion's patent on creation settlement, not the intention behind it. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

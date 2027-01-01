@@ -8,7 +8,7 @@
       "id": "001.01-ido001",
       "line_number": 1,
       "target_phrase": "Death Cube K",
-      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. Laney, ex-Slitscan researcher, is hired in a Kafka-themed Tokyo bar by Blackwell and Yamazaki. Gibson's titled chapters, like Count Zero's, let the reader navigate by emblem rather than number alone, and the title's register, bridge and sprawl geography, colours everything that follows in the chapter.",
+      "annotation_text": "Laney, ex-Slitscan researcher, is hired in a Kafka-themed Tokyo bar by Blackwell and Yamazaki.",
       "categories": [
         "bridge-and-sprawl-geography"
       ],
@@ -28,7 +28,7 @@
       "id": "001.19-ido002",
       "line_number": 19,
       "target_phrase": "Death Cube K",
-      "annotation_text": "The Kafka theme bar, its rooms named for The Metamorphosis, The Penal Colony and The Trial, turns literature into nightlife décor. Gibson's Tokyo commodifies even dread, elegantly. Place here is never backdrop; Gibson's near-future cities sort people by access, visibility and the right to remain unnoticed.",
+      "annotation_text": "The Kafka theme bar, its rooms named for The Metamorphosis, The Penal Colony and The Trial, turns literature into nightlife décor. Gibson's Tokyo commodifies even dread, elegantly.",
       "categories": [
         "bridge-and-sprawl-geography",
         "media-and-celebrity"
@@ -49,7 +49,7 @@
       "id": "001.37-ido003",
       "line_number": 37,
       "target_phrase": "Colin Laney",
-      "annotation_text": "Laney's gift, seeing nodal points in data, was formed by an experimental drug in childhood and exploited by Slitscan. He is the Sprawl console cowboy reimagined as analyst, pattern instead of intrusion. Information is the contraband that matters; objects matter because of the data they hide, carry or make legible.",
+      "annotation_text": "Laney's gift, seeing nodal points in data, was formed by an experimental drug in childhood and exploited by Slitscan. He is the Sprawl console cowboy reimagined as analyst, pattern instead of intrusion.",
       "categories": [
         "pattern-and-data",
         "idoru-and-virtual-idols"
@@ -70,7 +70,7 @@
       "id": "001.55-ido004",
       "line_number": 55,
       "target_phrase": "Blackwell",
-      "annotation_text": "Keith Alan Blackwell, Lo/Rez's scarred security chief, hires Laney to learn whether Rez is being manipulated. Security, as in Virtual Light, is where corporate power becomes a person. Gibson's corporations rarely appear as boardrooms; they appear as employees, enforcers and paperwork, power at one remove from its owners.",
+      "annotation_text": "Keith Alan Blackwell, Lo/Rez's scarred security chief, hires Laney to learn whether Rez is being manipulated. Security, as in Virtual Light, is where corporate power becomes a person.",
       "categories": [
         "corporate-and-state-power",
         "nanotech"
@@ -91,7 +91,7 @@
       "id": "001.73-ido005",
       "line_number": 73,
       "target_phrase": "Yamazaki again",
-      "annotation_text": "Shinya Yamazaki, the Bridge's ethnographer, now assists in Tokyo, linking the trilogy's California and Japan. His presence signals one world, two interstitial cities. Scholarship on the trilogy reads such spaces as interstitial: improvised order accreted in the gaps of official planning, neither simply refuge nor simply slum.",
+      "annotation_text": "Shinya Yamazaki, the Bridge's ethnographer, now assists in Tokyo, linking the trilogy's California and Japan. His presence signals one world, two interstitial cities.",
       "categories": [
         "bridge-and-sprawl-geography",
         "corporate-and-state-power"
@@ -112,7 +112,7 @@
       "id": "001.91-ido006",
       "line_number": 91,
       "target_phrase": "Slitscan",
-      "annotation_text": "Slitscan, the celebrity-scandal programme Laney fled, manufactures ruin from data. It is Cops in Trouble grown predatory, media as blackmail industry. Celebrity in Gibson is an industrial process, assembled from images, data and audience hunger, and it can act on the world like a person.",
+      "annotation_text": "Slitscan, the celebrity-scandal programme Laney fled, manufactures ruin from data. It is Cops in Trouble grown predatory, media as blackmail industry.",
       "categories": [
         "media-and-celebrity",
         "pattern-and-data"

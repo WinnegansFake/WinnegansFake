@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Book I · Chapter 10 — Strider",
+  "annotations": [
+    {
+      "id": "010.01-fellowship055",
+      "line_number": 1,
+      "target_phrase": "Strider",
+      "annotation_text": "Strider convinces the hobbits to accept his guidance, and the inn is attacked in the night. The chapter tests trust: credentials, a letter, and a man's manner against the hobbits' fear.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-fellowship056",
+      "line_number": 19,
+      "target_phrase": "Aragorn's credentials",
+      "annotation_text": "Strider knows too much to be a mere vagabond and admits it frankly. Sam's suspicion is reasonable and is answered, not mocked — Tolkien lets caution have its say.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-fellowship057",
+      "line_number": 37,
+      "target_phrase": "the attack on the inn",
+      "annotation_text": "Black Riders slash the hobbits' empty beds in the night. The Enemy's violence, so far mostly dread and pursuit, becomes attempted murder, and Bree's safety is shown as illusion.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-fellowship058",
+      "line_number": 55,
+      "target_phrase": "Bill the pony",
+      "annotation_text": "They buy Bill from the odious Bill Ferny, and Sam's care of the pony begins. Animal husbandry is characterisation: Sam's competence and tenderness are the same trait.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-fellowship059",
+      "line_number": 73,
+      "target_phrase": "leaving Bree",
+      "annotation_text": "They slip out of Bree by back ways while the village gossips. The journey's secrecy is already compromised, and Strider's woodcraft becomes their only margin.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-fellowship060",
+      "line_number": 91,
+      "target_phrase": "the road to Weathertop",
+      "annotation_text": "Strider leads them off the road toward the hill of Weathertop, an old watchtower of Arnor. Every landmark is a ruin with a function, and the Riders know the country as well as he does.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 4,
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Book 4 — The Love of Dido, and Her End",
+  "annotations": [
+    {
+      "id": "004.01-ae019",
+      "line_number": 1,
+      "target_phrase": "feeds the wound with her life-blood",
+      "annotation_text": "Dido feeds her wound with her blood and catches the unseen fire; the book opens inside her body, not Aeneas'. Virgil gives the abandoned queen the epic's full interiority. Love here is not episode but pathology with political consequences: a city stops building.",
+      "categories": [
+        "love-and-loss",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 5 (Paolo and Francesca)"
+      ]
+    },
+    {
+      "id": "004.05-ae020",
+      "line_number": 5,
+      "target_phrase": "madly careless of her name",
+      "annotation_text": "Juno and Venus stage the cave 'marriage' during the hunt storm; Dido calls it marriage and no longer cares for reputation. The narrator refuses the word: this was the first day of her death. Two goddesses' bargain is paid for by one woman's name.",
+      "categories": [
+        "love-and-loss",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (Dido founds Carthage)"
+      ]
+    },
+    {
+      "id": "004.11-ae021",
+      "line_number": 11,
+      "target_phrase": "Rumour runs through the great cities of Libya",
+      "annotation_text": "Rumour, swiftest of evils, feathered and many-eyed, spreads the lovers' idyll to Iarbas, whose prayer moves Jupiter. Private love becomes public scandal becomes divine intervention. Virgil personifies the mechanism by which reputation destroys what secrecy, left to itself, might have saved.",
+      "categories": [
+        "love-and-loss",
+        "fate-and-prophecy"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 24 (rumour of the suitors' death)"
+      ]
+    },
+    {
+      "id": "004.20-ae022",
+      "line_number": 20,
+      "target_phrase": "held his gaze unstirred",
+      "annotation_text": "Confronted, Aeneas holds his gaze unstirred by Jupiter's command and keeps his distress hard down, answering that Italy, not inclination, is his love and his country. The speech is true and intolerable. Pietas here looks exactly like coldness, and Virgil does not rescue him.",
+      "categories": [
+        "pietas-and-duty",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 6 (Dido in the underworld)"
+      ]
+    },
+    {
+      "id": "004.23-ae023",
+      "line_number": 23,
+      "target_phrase": "No goddess was thy mother",
+      "annotation_text": "Dido's curse-speech strips Aeneas of divine parentage — rough Caucasus bore him, tigers nursed him — and prophesies shipwreck, war, a son's death, and an avenger from her bones: Hannibal. The abandoned woman writes the next centuries of Roman history as a curse.",
+      "categories": [
+        "love-and-loss",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (Patroclus reproaches Achilles)"
+      ]
+    },
+    {
+      "id": "004.40-ae024",
+      "line_number": 40,
+      "target_phrase": "receive my spirit now, and release me from",
+      "annotation_text": "On the pyre built of Aeneas' leavings, Dido falls on his sword; Juno in pity sends Iris to cut the lock and free her struggling soul. The goddess who engineered the love performs the mercy. Carthage's queen dies as the first casualty of Rome's founding.",
+      "categories": [
+        "love-and-loss",
+        "gods-and-juno"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 12 (the death of Turnus)"
+      ]
+    }
+  ]
+}

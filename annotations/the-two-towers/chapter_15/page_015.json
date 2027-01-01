@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 15,
+  "page_number": 15,
+  "unit_title": "Book IV · Chapter 4 — Of Herbs and Stewed Rabbit",
+  "annotations": [
+    {
+      "id": "015.01-towers085",
+      "line_number": 1,
+      "target_phrase": "Of Herbs and Stewed Rabbit",
+      "annotation_text": "In Ithilien, Sam cooks a rabbit stew and the hobbits are captured by Faramir's Rangers of Gondor. The chapter contrasts the garden-land of Ithilien with Mordor's waste and introduces the book's most thoughtful Man.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.19-towers086",
+      "line_number": 19,
+      "target_phrase": "Ithilien",
+      "annotation_text": "Ithilien is Gondor's lost garden province, still fair under occupation, full of herbs and old stonework. Sam's delight in it is a hobbit's recognition of a kindred country.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.37-towers087",
+      "line_number": 37,
+      "target_phrase": "Sam's stew",
+      "annotation_text": "Sam's cooking, with Gollum's rabbits and gathered herbs, is an act of civilisation in the wild and it betrays them by its smoke. Domestic virtue and operational security are at odds, as often in this book.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.55-towers088",
+      "line_number": 55,
+      "target_phrase": "the ambush of the Haradrim",
+      "annotation_text": "Faramir's men ambush a column of Southrons, and Sam sees a dead Harad warrior and wonders about his home. The enemy soldier is given a moment of imagined interiority rare in war stories of the period.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.73-towers089",
+      "line_number": 73,
+      "target_phrase": "Faramir's first appearance",
+      "annotation_text": "Faramir questions the hobbits with courtesy and penetration, guessing more than they say. He is Boromir's brother and his opposite in temperament: a captain who loves lore more than glory.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.91-towers090",
+      "line_number": 91,
+      "target_phrase": "the Rangers' law",
+      "annotation_text": "Strangers in Ithilien without leave face death under Gondor's law, and Faramir suspends judgment until he knows more. Law, mercy, and military necessity are balanced in one man's discretion.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

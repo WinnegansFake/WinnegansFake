@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "zero-history",
+  "chapter": 81,
+  "page_number": 81,
+  "annotations": [
+    {
+      "id": "081.01-zh481",
+      "line_number": 1,
+      "target_phrase": "On Site",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In order flow, dazzle and resolution, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, pattern and data, colours the chapter: Zero History builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "082.01",
+        "count-zero:009.01"
+      ]
+    },
+    {
+      "id": "081.19-zh482",
+      "line_number": 19,
+      "target_phrase": "Bobby Chombo",
+      "annotation_text": "Chombo returns from Spook Country, still tracking, now reading markets. His gift generalises: coordinates, containers, order flow, all one problem of finding signal in systems. Read against this chapter, \"On Site\" (order flow, dazzle and resolution), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "081.01",
+        "virtual-light:004.01"
+      ]
+    },
+    {
+      "id": "081.37-zh483",
+      "line_number": 37,
+      "target_phrase": "Cayce Pollard",
+      "annotation_text": "Cayce's return as the hidden designer behind Gabriel Hounds closes the trilogy's loop. The coolhunter who served Bigend beats him at secrecy, agency reclaimed from patronage. Read against this chapter, \"On Site\" (order flow, dazzle and resolution), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "corporate-and-state-power",
+        "secret-brand-and-fashion"
+      ],
+      "sources": [
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "081.01",
+        "idoru:037.01"
+      ]
+    },
+    {
+      "id": "081.55-zh484",
+      "line_number": 55,
+      "target_phrase": "Cabinet hotel",
+      "annotation_text": "The Cabinet, a steampunk-ish London hotel of curiosities, is Hollis's base and the novel's emblem: curated clutter, rooms as exhibits. Gibson's interiors always argue his themes. Read against this chapter, \"On Site\" (order flow, dazzle and resolution), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "bodies-and-identity",
+        "military-contracting"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "081.01",
+        "mona-lisa-overdrive:039.01"
+      ]
+    },
+    {
+      "id": "081.73-zh485",
+      "line_number": 73,
+      "target_phrase": "London",
+      "annotation_text": "Post-crash London, couriers, clubs and Great Marlborough Street, is the novel's home grid. Hollis and Milgrim relocated there make the trilogy's geography settle into one watched capital. Read against this chapter, \"On Site\" (order flow, dazzle and resolution), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "081.01",
+        "all-tomorrows-parties:012.01"
+      ]
+    },
+    {
+      "id": "081.91-zh486",
+      "line_number": 91,
+      "target_phrase": "Paris",
+      "annotation_text": "Paris trips extend the hunt and the romance, the city as Gibson's recurring elsewhere. From Count Zero's Paris to Zero History's, his characters go there to change state. Read against this chapter, \"On Site\" (order flow, dazzle and resolution), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "secret-brand-and-fashion",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "081.01",
+        "count-zero:014.01"
+      ]
+    }
+  ]
+}

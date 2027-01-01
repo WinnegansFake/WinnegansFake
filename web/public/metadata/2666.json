@@ -1,0 +1,242 @@
+{
+  "id": "2666",
+  "title": "2666",
+  "author": "Roberto Bolaño",
+  "year": 2004,
+  "pagination": {
+    "totalPages": 50,
+    "startPage": 1,
+    "endPage": 50,
+    "citationFormat": "2666 {page}.{line}",
+    "note": "section.line: page_number = section (1-50), line_number = synthetic coordinate spread through the section. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright the estate of Roberto Bolano (Anagrama 2004; English translation Natasha Wimmer 2008). Scholarly annotations distributed under CC BY-SA 4.0. No reproduced text; reader-supplied EPUB only; no canonical edition or checksum/hash pin is registered.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 300,
+    "verbatim": 0,
+    "anchors": 300,
+    "units": 50,
+    "unitType": "section"
+  },
+  "registers": [
+    "critics-and-archimboldi",
+    "literature-and-violence",
+    "santa-teresa-border",
+    "femicide-and-impunity",
+    "exile-and-madness",
+    "journalism-and-witness",
+    "war-and-history",
+    "form-and-fragment"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Part 1, Section 1 — Four critics find Archimboldi (The Part About the Critics)"
+    },
+    {
+      "unit": 2,
+      "title": "Part 1, Section 2 — Careers, translations and reputation"
+    },
+    {
+      "unit": 3,
+      "title": "Part 1, Section 3 — Norton, Pelletier, Espinoza, Morini"
+    },
+    {
+      "unit": 4,
+      "title": "Part 1, Section 4 — London and the taxi driver"
+    },
+    {
+      "unit": 5,
+      "title": "Part 1, Section 5 — Traces, publishers and a rumour from Mexico"
+    },
+    {
+      "unit": 6,
+      "title": "Part 1, Section 6 — Arrival in Santa Teresa"
+    },
+    {
+      "unit": 7,
+      "title": "Part 1, Section 7 — The critics in the border city"
+    },
+    {
+      "unit": 8,
+      "title": "Part 1, Section 8 — Departure without Archimboldi"
+    },
+    {
+      "unit": 9,
+      "title": "Part 1, Section 9 — Bookends: critics and the final part"
+    },
+    {
+      "unit": 10,
+      "title": "Part 2, Section 1 — Amalfitano, Rosa and exile (The Part About Amalfitano)"
+    },
+    {
+      "unit": 11,
+      "title": "Part 2, Section 2 — The geometry book on the clothesline"
+    },
+    {
+      "unit": 12,
+      "title": "Part 2, Section 3 — The voice"
+    },
+    {
+      "unit": 13,
+      "title": "Part 2, Section 4 — Fear for Rosa"
+    },
+    {
+      "unit": 14,
+      "title": "Part 3, Section 1 — Oscar Fate in New York (The Part About Fate)"
+    },
+    {
+      "unit": 15,
+      "title": "Part 3, Section 2 — Journey to Santa Teresa"
+    },
+    {
+      "unit": 16,
+      "title": "Part 3, Section 3 — The fight and the journalists"
+    },
+    {
+      "unit": 17,
+      "title": "Part 3, Section 4 — Rosa and danger"
+    },
+    {
+      "unit": 18,
+      "title": "Part 3, Section 5 — Klaus Haas in prison"
+    },
+    {
+      "unit": 19,
+      "title": "Part 3, Section 6 — Getting Rosa out"
+    },
+    {
+      "unit": 20,
+      "title": "Part 3, Section 7 — Fate as hinge"
+    },
+    {
+      "unit": 21,
+      "title": "Part 4, Section 1 — 1993: the catalogue begins (The Part About the Crimes)"
+    },
+    {
+      "unit": 22,
+      "title": "Part 4, Section 2 — 1993 continued: dumps, lots, maquiladoras"
+    },
+    {
+      "unit": 23,
+      "title": "Part 4, Section 3 — Investigators: Martinez and Elvira"
+    },
+    {
+      "unit": 24,
+      "title": "Part 4, Section 4 — 1994: the new dump and unidentified remains"
+    },
+    {
+      "unit": 25,
+      "title": "Part 4, Section 5 — Klaus Haas arrested"
+    },
+    {
+      "unit": 26,
+      "title": "Part 4, Section 6 — Haas press conference and the Uribe claim"
+    },
+    {
+      "unit": 27,
+      "title": "Part 4, Section 7 — Sergio, the press and the power system"
+    },
+    {
+      "unit": 28,
+      "title": "Part 4, Section 8 — Lalo Cura"
+    },
+    {
+      "unit": 29,
+      "title": "Part 4, Section 9 — Los Bisontes"
+    },
+    {
+      "unit": 30,
+      "title": "Part 4, Section 10 — 1995: the list lengthens"
+    },
+    {
+      "unit": 31,
+      "title": "Part 4, Section 11 — 1996: fifty-seven and counting"
+    },
+    {
+      "unit": 32,
+      "title": "Part 4, Section 12 — Kessler and outside expertise"
+    },
+    {
+      "unit": 33,
+      "title": "Part 4, Section 13 — Police, protection and corruption"
+    },
+    {
+      "unit": 34,
+      "title": "Part 4, Section 14 — 1997: cases closed, list unfinished"
+    },
+    {
+      "unit": 35,
+      "title": "Part 4, Section 15 — Form: catalogue, reportage, mercy"
+    },
+    {
+      "unit": 36,
+      "title": "Part 4, Section 16 — Juarez behind Santa Teresa"
+    },
+    {
+      "unit": 37,
+      "title": "Part 5, Section 1 — Hans Reiter, Prussian childhood (The Part About Archimboldi)"
+    },
+    {
+      "unit": 38,
+      "title": "Part 5, Section 2 — Lotte and the Zumpe estate"
+    },
+    {
+      "unit": 39,
+      "title": "Part 5, Section 3 — Berlin and Ingeborg"
+    },
+    {
+      "unit": 40,
+      "title": "Part 5, Section 4 — The Eastern Front"
+    },
+    {
+      "unit": 41,
+      "title": "Part 5, Section 5 — Ansky's notebook"
+    },
+    {
+      "unit": 42,
+      "title": "Part 5, Section 6 — POW camp and Sammer"
+    },
+    {
+      "unit": 43,
+      "title": "Part 5, Section 7 — Cologne and Ingeborg again"
+    },
+    {
+      "unit": 44,
+      "title": "Part 5, Section 8 — Becoming Archimboldi"
+    },
+    {
+      "unit": 45,
+      "title": "Part 5, Section 9 — Ingeborg's death and the travelling writer"
+    },
+    {
+      "unit": 46,
+      "title": "Part 5, Section 10 — Fame, Mrs Bubis and disappearance"
+    },
+    {
+      "unit": 47,
+      "title": "Part 5, Section 11 — Lotte, Werner and Klaus"
+    },
+    {
+      "unit": 48,
+      "title": "Part 5, Section 12 — Klaus in America and Mexico"
+    },
+    {
+      "unit": 49,
+      "title": "Part 5, Section 13 — Lotte finds her brother"
+    },
+    {
+      "unit": 50,
+      "title": "Part 5, Section 14 — Departure for Santa Teresa: the novel stops"
+    }
+  ],
+  "notes": "Sequential mapper sections: the novel has five titled parts and no numbered chapters (Lopez-Prieto: parts, not traditional chapters), so units are sequential sections allocated in proportion to Picador part lengths 161/68/122/284/260pp = 9/4/7/16/14 = 50 sections. section_NN/page_NNN.json, page_number=global section 1-50, part=1-5, line_number spread 1/19/37/55/73/91. Section boundaries are mapper-imposed topic ranges, not authorial divisions; an EPUB mapper must split each part sequentially by length/topic and validate manually. All target_phrase values are original topic anchors (names, places, motifs); verbatim=0, no pirated text consulted. Glosses are original, from the scholarship/summaries cited per annotation.",
+  "epub": {
+    "filename": "2666.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

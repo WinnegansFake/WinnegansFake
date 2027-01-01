@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 5,
+  "part": 1,
+  "page_number": 5,
+  "unit_title": "Part 1, Section 5 — Traces, publishers and a rumour from Mexico",
+  "annotations": [
+    {
+      "id": "005.01-b025",
+      "line_number": 1,
+      "target_phrase": "publisher traces",
+      "annotation_text": "publisher traces: letters and publishers give the critics paper, never the man. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-b026",
+      "line_number": 19,
+      "target_phrase": "Archimboldi in Mexico",
+      "annotation_text": "Archimboldi in Mexico: a rumour places an old German matching Archimboldi near Santa Teresa. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-b027",
+      "line_number": 37,
+      "target_phrase": "quest structure",
+      "annotation_text": "quest structure: the search borrows detective form while withholding detection. The five-part form, each part a different genre, refuses a centre that would explain the rest. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-b028",
+      "line_number": 55,
+      "target_phrase": "Morini stays behind",
+      "annotation_text": "Morini stays behind: poor health keeps Morini in Europe, splitting the quartet. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-b029",
+      "line_number": 73,
+      "target_phrase": "three travellers",
+      "annotation_text": "three travellers: Pelletier, Espinoza and Norton fly to Mexico on a rumour. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-b030",
+      "line_number": 91,
+      "target_phrase": "Europe to the border",
+      "annotation_text": "Europe to the border: the journey reverses the usual literary pilgrimage, toward a killing ground. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ]
+}

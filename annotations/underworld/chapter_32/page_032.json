@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 32,
+  "part": 5,
+  "page_number": 32,
+  "unit_title": "Part 5, Chapter 4 — Better Things: Hoover and Tolson, 1966",
+  "annotations": [
+    {
+      "id": "032.01-u187",
+      "line_number": 1,
+      "target_phrase": "J. Edgar Hoover 1966",
+      "annotation_text": "J. Edgar Hoover 1966: Hoover prepares for a gala in New York. Cold War nuclear fear shadows ballparks, deserts and landfills alike. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "cold-war-nuclear"
+      ],
+      "sources": [
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)",
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.19-u188",
+      "line_number": 19,
+      "target_phrase": "Clyde Tolson Junior",
+      "annotation_text": "Clyde Tolson Junior: Hoover's companion Tolson attends him. Cold War nuclear fear shadows ballparks, deserts and landfills alike. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "cold-war-nuclear"
+      ],
+      "sources": [
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)",
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.37-u189",
+      "line_number": 37,
+      "target_phrase": "files on everyone",
+      "annotation_text": "files on everyone: the FBI director's archive is the state's underworld. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.55-u190",
+      "line_number": 55,
+      "target_phrase": "gala America",
+      "annotation_text": "gala America: power dresses for dinner while files accumulate. Art reclaims discarded matter while the market prices the reclamation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "art-and-commodity"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.73-u191",
+      "line_number": 73,
+      "target_phrase": "Hoover at the ballgame",
+      "annotation_text": "Hoover at the ballgame: the prologue's spectator becomes a fragment subject. The Thomson baseball carries memory from hand to hand, an object history strangers can share. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "baseball-and-memory"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    },
+    {
+      "id": "032.91-u192",
+      "line_number": 91,
+      "target_phrase": "surveillance state",
+      "annotation_text": "surveillance state: watching is the century's other national pastime. Video, film and replay mediate violence until watching becomes participation. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "033.01"
+      ]
+    }
+  ]
+}

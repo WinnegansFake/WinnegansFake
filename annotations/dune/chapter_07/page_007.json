@@ -9,7 +9,7 @@
       "id": "007.01-dune037",
       "line_number": 1,
       "target_phrase": "Shadout Mapes",
-      "annotation_text": "The Fremen housekeeper Mapes tests Jessica with fragments of planted prophecy; Jessica's correct answers convince her the expected Reverend Mother has come to free Arrakis. Desert discipline turns scarcity into a civilisation's operating system. Ecology is never scenery here; it is the medium every act must survive.",
+      "annotation_text": "The Fremen housekeeper Mapes tests Jessica with fragments of planted prophecy; Jessica's correct answers convince her the expected Reverend Mother has come to free Arrakis.",
       "categories": [
         "fremen-desert-ecology"
       ],
@@ -28,7 +28,7 @@
       "id": "007.19-dune038",
       "line_number": 19,
       "target_phrase": "crysknife",
-      "annotation_text": "Mapes gives Jessica a crysknife, blade made from a sandworm's tooth, and offers her blood to sanctify its unsheathing; Fremen law travels with the weapon. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "annotation_text": "Mapes gives Jessica a crysknife, blade made from a sandworm's tooth, and offers her blood to sanctify its unsheathing; Fremen law travels with the weapon.",
       "categories": [
         "fremen-desert-ecology"
       ],
@@ -47,7 +47,7 @@
       "id": "007.37-dune039",
       "line_number": 37,
       "target_phrase": "Missionaria Protectiva",
-      "annotation_text": "The Bene Gesserit arm that seeds protective myths on primitive worlds planted the Lisan al-Gaib legend generations ago; Jessica now spends that manufactured faith. Legend is a technology, and Herbert shows both its makers and its costs. Manufactured prophecy works because genuine need receives it.",
+      "annotation_text": "The Bene Gesserit arm that seeds protective myths on primitive worlds planted the Lisan al-Gaib legend generations ago; Jessica now spends that manufactured faith.",
       "categories": [
         "religion-manufactured-prophecy"
       ],
@@ -66,7 +66,7 @@
       "id": "007.55-dune040",
       "line_number": 55,
       "target_phrase": "Lisan al-Gaib",
-      "annotation_text": "The title, Voice from the Outer World, is Arabic-flavoured terminology doing political work: a name waiting for a person, which Paul will grow into and be trapped by. Herbert's terminology does political work: a name can be a claim. The Arabic-derived lexicon ties Arrakis to real desert histories.",
+      "annotation_text": "The title, Voice from the Outer World, is Arabic-flavoured terminology doing political work: a name waiting for a person, which Paul will grow into and be trapped by.",
       "categories": [
         "language-terminology"
       ],
@@ -85,7 +85,7 @@
       "id": "007.73-dune041",
       "line_number": 73,
       "target_phrase": "old Duke's portrait",
-      "annotation_text": "The Arrakeen residence holds the previous Duke's portrait and the bull that killed him, Atreides death displayed as decoration in a house built by enemies. Every courtesy at court is a move in a game whose board is a planet.",
+      "annotation_text": "The Arrakeen residence holds the previous Duke's portrait and the bull that killed him, Atreides death displayed as decoration in a house built by enemies.",
       "categories": [
         "houses-imperium-politics"
       ],
@@ -104,7 +104,7 @@
       "id": "007.91-dune042",
       "line_number": 91,
       "target_phrase": "water discipline begins",
-      "annotation_text": "Arrakeen's water customs, stillsuits, and sealed rooms teach the Atreides that on Arrakis every drop is accounted; ecology here is etiquette with lethal penalties. Ecology is never scenery here; it is the medium every act must survive. Desert discipline turns scarcity into a civilisation's operating system.",
+      "annotation_text": "Arrakeen's water customs, stillsuits, and sealed rooms teach the Atreides that on Arrakis every drop is accounted; ecology here is etiquette with lethal penalties.",
       "categories": [
         "fremen-desert-ecology"
       ],

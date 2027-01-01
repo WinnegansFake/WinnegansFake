@@ -1,0 +1,126 @@
+{
+  "id": "the-two-towers",
+  "title": "The Two Towers",
+  "author": "J. R. R. Tolkien",
+  "year": 1954,
+  "pagination": {
+    "totalPages": 21,
+    "startPage": 1,
+    "endPage": 21,
+    "citationFormat": "Two Towers {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-21), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1954 J. R. R. Tolkien. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 126,
+    "verbatim": 21,
+    "anchors": 105,
+    "units": 21,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "rohan",
+    "ents-and-isengard",
+    "gollum",
+    "war-and-kingship",
+    "journey-landscape",
+    "shadow-enemy",
+    "companionship-and-pity",
+    "ring-temptation"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book III · Chapter 1 — The Departure of Boromir"
+    },
+    {
+      "unit": 2,
+      "title": "Book III · Chapter 2 — The Riders of Rohan"
+    },
+    {
+      "unit": 3,
+      "title": "Book III · Chapter 3 — The Uruk-hai"
+    },
+    {
+      "unit": 4,
+      "title": "Book III · Chapter 4 — Treebeard"
+    },
+    {
+      "unit": 5,
+      "title": "Book III · Chapter 5 — The White Rider"
+    },
+    {
+      "unit": 6,
+      "title": "Book III · Chapter 6 — The King of the Golden Hall"
+    },
+    {
+      "unit": 7,
+      "title": "Book III · Chapter 7 — Helm's Deep"
+    },
+    {
+      "unit": 8,
+      "title": "Book III · Chapter 8 — The Road to Isengard"
+    },
+    {
+      "unit": 9,
+      "title": "Book III · Chapter 9 — Flotsam and Jetsam"
+    },
+    {
+      "unit": 10,
+      "title": "Book III · Chapter 10 — The Voice of Saruman"
+    },
+    {
+      "unit": 11,
+      "title": "Book III · Chapter 11 — The Palantír"
+    },
+    {
+      "unit": 12,
+      "title": "Book IV · Chapter 1 — The Taming of Sméagol"
+    },
+    {
+      "unit": 13,
+      "title": "Book IV · Chapter 2 — The Passage of the Marshes"
+    },
+    {
+      "unit": 14,
+      "title": "Book IV · Chapter 3 — The Black Gate is Closed"
+    },
+    {
+      "unit": 15,
+      "title": "Book IV · Chapter 4 — Of Herbs and Stewed Rabbit"
+    },
+    {
+      "unit": 16,
+      "title": "Book IV · Chapter 5 — The Window on the West"
+    },
+    {
+      "unit": 17,
+      "title": "Book IV · Chapter 6 — The Forbidden Pool"
+    },
+    {
+      "unit": 18,
+      "title": "Book IV · Chapter 7 — Journey to the Cross-roads"
+    },
+    {
+      "unit": 19,
+      "title": "Book IV · Chapter 8 — The Stairs of Cirith Ungol"
+    },
+    {
+      "unit": 20,
+      "title": "Book IV · Chapter 9 — Shelob's Lair"
+    },
+    {
+      "unit": 21,
+      "title": "Book IV · Chapter 10 — The Choices of Master Samwise"
+    }
+  ],
+  "notes": "In copyright (Tolkien estate; George Allen & Unwin 1954): no reproduced text; original glosses from chapter summaries, Tolkien Gateway, Encyclopedia of Arda and reference contents as cited per annotation. Books III-IV of The Lord of the Rings: Book III 11 chapters, Book IV 10 chapters, 21 x 6 = 126, chapter.line with page_number = global chapter 1-21 within this volume (Book III 1-11, Book IV 12-21), line_number spread 1/19/37/55/73/91. Chapter titles verbatim as printed. No prologue or appendices in this volume; synopsis/front matter dossier-level. Verbatim count = 21, the chapter titles used as line-1 target_phrases; all other 105 target_phrases are original topic anchors, no passage quoted. epub:null - commercial EPUB is DRM'd and spine uninspected; mapper needs sequential counter with 11/10 book count validation and chapter-title fingerprint, no checksum pin.",
+  "epub": {
+    "filename": "the-two-towers.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

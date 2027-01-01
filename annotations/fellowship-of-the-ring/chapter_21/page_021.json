@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 21,
+  "page_number": 21,
+  "unit_title": "Book II · Chapter 9 — The Great River",
+  "annotations": [
+    {
+      "id": "021.01-fellowship121",
+      "line_number": 1,
+      "target_phrase": "The Great River",
+      "annotation_text": "The Company travels the Anduin past the Argonath, is shadowed by Gollum and by Orcs, and reaches the falls of Rauros where the road must be chosen. The river journey is a held breath before the breaking.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.19-fellowship122",
+      "line_number": 19,
+      "target_phrase": "Gollum on their trail",
+      "annotation_text": "Sam spots a log with eyes: Gollum is following by water. Frodo's pity at the Council — sparing Gollum's life in discussion — now has a physical presence astern of them.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.37-fellowship123",
+      "line_number": 37,
+      "target_phrase": "the Argonath",
+      "annotation_text": "Two vast statues of Isildur and Anárion guard the river gate of Gondor's old realm. The Company passes under the kings' hands into a land where Aragorn's claim will be tested.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.55-fellowship124",
+      "line_number": 55,
+      "target_phrase": "Boromir's growing pressure",
+      "annotation_text": "Boromir urges the road to Minas Tirith and watches Frodo with increasing hunger. The chapter lets the reader see temptation gather without making Boromir a villain in advance.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.73-fellowship125",
+      "line_number": 73,
+      "target_phrase": "the winged shadow",
+      "annotation_text": "A great shadow passes overhead and Legolas shoots at it; a Nazgûl's steed falls. The Enemy's air power enters the war, and the Company's secrecy is thinning.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.91-fellowship126",
+      "line_number": 91,
+      "target_phrase": "Amon Hen approached",
+      "annotation_text": "They land below the hill of Amon Hen, seat of the kings of old, where Frodo must decide the road. The place of seeing is chosen, by the story's logic, for the decision that breaks the Fellowship.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

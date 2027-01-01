@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Chapter 2 — Leto II, God Emperor",
+  "annotations": [
+    {
+      "id": "002.01-chapt007",
+      "line_number": 1,
+      "target_phrase": "Those who would repeat the past",
+      "annotation_text": "The chapter opens under Leto II, God Emperor, its burden the Golden Path lesson in bones; in the Odrade's Chapterhouse movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-chapt008",
+      "line_number": 19,
+      "target_phrase": "Odrade's Chapterhouse: no-ship prison",
+      "annotation_text": "Within Odrade's Chapterhouse, Odrade raises a Teg ghola, holds Duncan and Murbella, and turns Chapterhouse toward desert. The pressure point here, under an epigraph on the Golden Path lesson in bones, is no-ship prison, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-chapt009",
+      "line_number": 37,
+      "target_phrase": "Miles Teg ghola",
+      "annotation_text": "Miles Teg ghola carries this unit's share of the Odrade's Chapterhouse arc; Herbert keeps the figure legible as person and as instrument of sandtrout seeding in the unit headed by Leto II, God Emperor. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-chapt010",
+      "line_number": 55,
+      "target_phrase": "sandtrout seeding",
+      "annotation_text": "Sandtrout seeding is not background colour in chapter 2 of Chapterhouse: it constrains what Murbella can choose and what the epigraph on the Golden Path lesson in bones can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-chapt011",
+      "line_number": 73,
+      "target_phrase": "Murbella and no-ship prison",
+      "annotation_text": "The pairing of Murbella with no-ship prison sharpens the volume's central bargain in this Leto II, God Emperor unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-chapt012",
+      "line_number": 91,
+      "target_phrase": "aftermath in Odrade's Chapterhouse",
+      "annotation_text": "By the unit's close the Odrade's Chapterhouse movement has shifted the board for Miles Teg ghola and Murbella alike; later chapters inherit this the Golden Path lesson in bones settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Book VI · Chapter 9 — The Grey Havens",
+  "annotations": [
+    {
+      "id": "019.01-return109",
+      "line_number": 1,
+      "target_phrase": "The Grey Havens",
+      "annotation_text": "Frodo, wounded in body and spirit, sails from the Grey Havens with Bilbo, Gandalf, and the Elves, leaving Sam the Red Book and the Shire. The novel ends with departure and with Sam coming home to his family.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "019.19-return110",
+      "line_number": 19,
+      "target_phrase": "Frodo's wounds",
+      "annotation_text": "Frodo sickens on the anniversaries of his wounds and cannot settle to the Shire's peace. The book is honest that some injuries do not heal in the world, even the saved one.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "019.37-return111",
+      "line_number": 37,
+      "target_phrase": "the Red Book",
+      "annotation_text": "Frodo gives Sam the book of their journey, with pages left for Sam to finish. Authorship passes to the companion, as the Ring once did, and the story's survival is entrusted to him.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "019.55-return112",
+      "line_number": 55,
+      "target_phrase": "the ride to the Havens",
+      "annotation_text": "Frodo and Sam meet the Elven company riding west in the autumn, singing. The departure has been approaching since Gildor's company in Book I; now Frodo joins it.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "019.73-return113",
+      "line_number": 73,
+      "target_phrase": "the ship and the sea",
+      "annotation_text": "At the Grey Havens, Círdan's ship waits; Bilbo, Gandalf, Elrond, and Galadriel embark, and Frodo with them. The bearers of the Three Rings and the Ring-bearer leave together, and the Third Age ends.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    },
+    {
+      "id": "019.91-return114",
+      "line_number": 91,
+      "target_phrase": "Sam comes home",
+      "annotation_text": "Sam returns to Bag End, to Rosie and his daughter, and the book's last words are his: he is back. The epic closes in a lamplit room, which is where Tolkien always said it was aimed.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "001.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

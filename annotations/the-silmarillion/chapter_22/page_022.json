@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 22,
+  "page_number": 22,
+  "unit_title": "Quenta Silmarillion · Chapter 20 — Of the Fifth Battle: Nirnaeth Arnoediad",
+  "annotations": [
+    {
+      "id": "022.01-silmarillion127",
+      "line_number": 1,
+      "target_phrase": "Of the Fifth Battle: Nirnaeth Arnoediad",
+      "annotation_text": "Maedhros forges a great union of Elves, Men, and Dwarves to assault Angband; treachery and pride turn it into the Nirnaeth Arnoediad, the Battle of Unnumbered Tears. After it, the Elvish kingdoms are effectively finished.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.19-silmarillion128",
+      "line_number": 19,
+      "target_phrase": "the Union of Maedhros",
+      "annotation_text": "Maedhros, stung by Lúthien's success, builds an alliance including Easterlings of doubtful loyalty. The Oath drives strategy: recovering the Silmarils, not merely defeating Morgoth, sets the war's terms.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.37-silmarillion129",
+      "line_number": 37,
+      "target_phrase": "Gwindor's rash charge",
+      "annotation_text": "Provoked by the mutilated corpse of his brother, Gwindor charges before the signal and the western host is drawn into battle early. Morgoth's cruelty is tactical: he aims at his enemies' honour and grief.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.55-silmarillion130",
+      "line_number": 55,
+      "target_phrase": "the treachery of Ulfang",
+      "annotation_text": "Easterlings under Ulfang turn on Maedhros's host mid-battle, while Bór's sons die faithful. Tolkien distinguishes the Easterlings carefully: treachery is a choice of some, not a nature of a people.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.73-silmarillion131",
+      "line_number": 73,
+      "target_phrase": "Húrin's last stand",
+      "annotation_text": "Húrin holds the rearguard so Turgon can retreat, crying defiance as he is taken alive. Morgoth curses him and his children and sets him to watch their ruin — the curse that drives the next chapter.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.91-silmarillion132",
+      "line_number": 91,
+      "target_phrase": "the field of tears",
+      "annotation_text": "The dead are heaped into a great mound, Haudh-en-Ndengin, which no Orc dares tread. After the Nirnaeth, hope in Beleriand is no longer a strategy but a memory.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

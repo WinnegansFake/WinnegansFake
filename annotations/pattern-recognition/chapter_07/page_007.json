@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pattern-recognition",
+  "chapter": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-pr037",
+      "line_number": 1,
+      "target_phrase": "THE PROPOSITION",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In Cayce's London assignment, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, footage and apophenia, colours the chapter: Pattern Recognition builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "footage-and-apophenia"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "virtual-light:007.01"
+      ]
+    },
+    {
+      "id": "007.19-pr038",
+      "line_number": 19,
+      "target_phrase": "Cayce Pollard",
+      "annotation_text": "Cayce, a freelance coolhunter whose body revolts at certain logos, turns market intuition into a physical symptom. Gibson makes her sensitivity both professional instrument and wound: she reads the semiotics of capital the way earlier Gibson heroes read cyberspace, involuntarily and at personal cost. Read against this chapter, \"THE PROPOSITION\" (Cayce's London assignment), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "grief-and-september-11",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "idoru:008.01"
+      ]
+    },
+    {
+      "id": "007.37-pr039",
+      "line_number": 37,
+      "target_phrase": "the footage",
+      "annotation_text": "The anonymous film clips are the novel's sacred object and MacGuffin, fragments whose maker, sequence and purpose organise an online congregation. Their power lies in withholding: meaning is projected onto them by viewers who need the pattern to be intended. Read against this chapter, \"THE PROPOSITION\" (Cayce's London assignment), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "mona-lisa-overdrive:009.01"
+      ]
+    },
+    {
+      "id": "007.55-pr040",
+      "line_number": 55,
+      "target_phrase": "Fetish:Footage:Forum",
+      "annotation_text": "The forum is an early portrait of internet fandom as hermeneutic community, part scholarship, part cult, part lonely-hearts club. Gibson treats message-board exegesis with the seriousness earlier trilogies gave to deck cowboys and bridge dwellers. Read against this chapter, \"THE PROPOSITION\" (Cayce's London assignment), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "all-tomorrows-parties:010.01"
+      ]
+    },
+    {
+      "id": "007.73-pr041",
+      "line_number": 73,
+      "target_phrase": "Hubertus Bigend",
+      "annotation_text": "Bigend, founder of Blue Ant, hires other people's obsessions and monetises the search itself. He is the trilogy's constant: a man who wants to know what is cool before it knows itself, and who treats secrets as the root of value. Read against this chapter, \"THE PROPOSITION\" (Cayce's London assignment), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "corporate-and-state-power",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "count-zero:011.01"
+      ]
+    },
+    {
+      "id": "007.91-pr042",
+      "line_number": 91,
+      "target_phrase": "Blue Ant",
+      "annotation_text": "Blue Ant is advertising reimagined as intelligence work, a small, distributed agency that sells anticipation. Where Sprawl zaibatsus owned territory and hardware, Blue Ant owns timing: the moment before a trend becomes visible. Read against this chapter, \"THE PROPOSITION\" (Cayce's London assignment), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "bodies-and-identity",
+        "footage-and-apophenia"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "virtual-light:012.01"
+      ]
+    }
+  ]
+}

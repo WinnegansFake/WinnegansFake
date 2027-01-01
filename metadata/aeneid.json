@@ -1,0 +1,93 @@
+{
+  "id": "aeneid",
+  "title": "The Aeneid",
+  "author": "Virgil (trans. J. W. Mackail)",
+  "year": 1885,
+  "pagination": {
+    "totalPages": 12,
+    "startPage": 1,
+    "endPage": 12,
+    "citationFormat": "AEN {page}.{line}",
+    "note": "book.paragraph: page_number = book (1-12), line_number = paragraph within the book in Gutenberg #22456 (book subtitle and '* * *' separators excluded; bracketed Latin line-range markers are not paragraphs)."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "isPublicDomain": true,
+    "notice": "Virgil (70-19 BCE); J. W. Mackail's prose translation (1885; Mackail d. 1945) and Project Gutenberg #22456 text are in the public domain in the US. Scholarly annotations distributed under CC BY-SA 4.0."
+  },
+  "annotations": {
+    "total": 72,
+    "verbatim": 72,
+    "anchors": 0,
+    "units": 12,
+    "unitType": "book"
+  },
+  "registers": [
+    "pietas-and-duty",
+    "fate-and-prophecy",
+    "empire-and-rome",
+    "war-and-rage",
+    "love-and-loss",
+    "gods-and-juno",
+    "underworld-and-ancestors",
+    "homers-shadow"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book 1 — The Coming of Aeneas to Carthage"
+    },
+    {
+      "unit": 2,
+      "title": "Book 2 — The Story of the Sack of Troy"
+    },
+    {
+      "unit": 3,
+      "title": "Book 3 — The Story of the Seven Years' Wandering"
+    },
+    {
+      "unit": 4,
+      "title": "Book 4 — The Love of Dido, and Her End"
+    },
+    {
+      "unit": 5,
+      "title": "Book 5 — The Games of the Fleet"
+    },
+    {
+      "unit": 6,
+      "title": "Book 6 — The Vision of the Under World"
+    },
+    {
+      "unit": 7,
+      "title": "Book 7 — The Landing in Latium, and the Roll of the Armies of Italy"
+    },
+    {
+      "unit": 8,
+      "title": "Book 8 — The Embassage to Evander"
+    },
+    {
+      "unit": 9,
+      "title": "Book 9 — The Siege of the Trojan Camp"
+    },
+    {
+      "unit": 10,
+      "title": "Book 10 — The Battle On the Beach"
+    },
+    {
+      "unit": 11,
+      "title": "Book 11 — The Council of the Latins, and the Life and Death of Camilla"
+    },
+    {
+      "unit": 12,
+      "title": "Book 12 — The Slaying of Turnus"
+    }
+  ],
+  "notes": "Translation choice: Mackail prose (1885, PG #22456) over Dryden verse (1697, PG #228). Rationale: readable modern prose parallel to Butler's Iliad/Odyssey, so all three epics share book.paragraph citation; Dryden's couplets run past the schema line_number cap of 1000 in most books (approx. II 1108, IV 1022, V 1153, VI 1254, VII 1121, IX 1113, X 1320, XI 1326, XII 1383 lines in PG #228) and his Augustan inversions date faster than Mackail's prose. annotations/aeneid/book_NN/page_NNN.json, page_number=book, chapter=book, line_number=blank-line-separated body paragraph in PG #22456 plain text; ALL-CAPS book subtitle excluded from counting and used (title-cased) as unit_title; '* * *' separator paragraphs excluded; Mackail's preface and endnotes (after THE END) excluded; bracketed Latin line-range markers [nn-nn] embedded in paragraphs are not counted and no target phrase spans one. 6 annotations/book = 72, all verbatim target phrases verified in the claimed paragraph (curly apostrophes normalised). year=translation year 1885 per odyssey precedent. Validator/metadata wiring still needed outside this slice: UNIT_WORKS entry aeneid {unit:'book',min:1,max:12,maxLine:1000} and metadata/aeneid.json. Cross-references are named intertexts (Iliad/Odyssey/Inferno), as in odyssey files.",
+  "epub": {
+    "filename": "pg22456.epub",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.epub",
+    "sha256": "3bbbf3be6655f56eb627ab12a5be2e14d4516e6278f08edd8aaa7636e1b4d78a",
+    "size_bytes": 326410,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

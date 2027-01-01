@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pattern-recognition",
+  "chapter": 12,
+  "page_number": 12,
+  "annotations": [
+    {
+      "id": "012.01-pr067",
+      "line_number": 1,
+      "target_phrase": "APOPHENIA",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In the footage hunt widening, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, bodies and identity, colours the chapter: Pattern Recognition builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01",
+        "virtual-light:012.01"
+      ]
+    },
+    {
+      "id": "012.19-pr068",
+      "line_number": 19,
+      "target_phrase": "coolhunting",
+      "annotation_text": "Coolhunting is divination professionalised, the search for the next pattern before it can be sold. Cayce's gift embarrasses rational marketing because it works like allergy, dream and prayer at once. Read against this chapter, \"APOPHENIA\" (the footage hunt widening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "grief-and-september-11"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "idoru:013.01"
+      ]
+    },
+    {
+      "id": "012.37-pr069",
+      "line_number": 37,
+      "target_phrase": "the Dream Academy",
+      "annotation_text": "The privatised prison where inmates render footage frames fuses art production with incarceration. Gibson's darkest joke: the cult object's supply chain is forced labour with good branding. Read against this chapter, \"APOPHENIA\" (the footage hunt widening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "street-tech-and-slang",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "mona-lisa-overdrive:014.01"
+      ]
+    },
+    {
+      "id": "012.55-pr070",
+      "line_number": 55,
+      "target_phrase": "rendering farm",
+      "annotation_text": "The rendering farm literalises digital art's hidden workforce. Behind the footage's aura stands piecework, debt and confinement, an early image of platform labour's invisible hands. Read against this chapter, \"APOPHENIA\" (the footage hunt widening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "footage-and-apophenia",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "all-tomorrows-parties:015.01"
+      ]
+    },
+    {
+      "id": "012.73-pr071",
+      "line_number": 73,
+      "target_phrase": "mirror-world",
+      "annotation_text": "The mirror-world idea, London or Tokyo as reversed America, makes globalisation uncanny rather than smooth. Sameness arrives with the handedness wrong, and Cayce navigates by the difference. Read against this chapter, \"APOPHENIA\" (the footage hunt widening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "grief-and-september-11",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "count-zero:016.01"
+      ]
+    },
+    {
+      "id": "012.91-pr072",
+      "line_number": 91,
+      "target_phrase": "mail and messages",
+      "annotation_text": "Email, forum posts and finally literal mail carry the novel's resolutions. Gibson closes a book about footage with correspondence, as if pattern finally resolves into address: someone writing to someone. Read against this chapter, \"APOPHENIA\" (the footage hunt widening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01",
+        "virtual-light:017.01"
+      ]
+    }
+  ]
+}

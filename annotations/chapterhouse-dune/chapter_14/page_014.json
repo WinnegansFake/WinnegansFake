@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Chapter 14 — Bene Gesserit Credo",
+  "annotations": [
+    {
+      "id": "014.01-chapt079",
+      "line_number": 1,
+      "target_phrase": "epigraph: Bene Gesserit Credo",
+      "annotation_text": "The chapter opens under Bene Gesserit Credo, its burden religion encysting past mythologies; in the Junction and Gammu movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-chapt080",
+      "line_number": 19,
+      "target_phrase": "Junction and Gammu: Tleilaxu prisoner Scytale",
+      "annotation_text": "Within Junction and Gammu, Honored Matres rule from Junction under Dama while the Sisterhood seeds a sanctuary on Gammu. The pressure point here, under an epigraph on religion encysting past mythologies, is Tleilaxu prisoner Scytale, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-chapt081",
+      "line_number": 37,
+      "target_phrase": "Logno",
+      "annotation_text": "Logno carries this unit's share of the Junction and Gammu arc; Herbert keeps the figure legible as person and as instrument of Great Honored Matre in the unit headed by Bene Gesserit Credo. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-chapt082",
+      "line_number": 55,
+      "target_phrase": "Great Honored Matre",
+      "annotation_text": "Great honored matre is not background colour in chapter 14 of Chapterhouse: it constrains what Scytale can choose and what the epigraph on religion encysting past mythologies can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-chapt083",
+      "line_number": 73,
+      "target_phrase": "Scytale and Tleilaxu prisoner Scytale",
+      "annotation_text": "The pairing of Scytale with Tleilaxu prisoner Scytale sharpens the volume's central bargain in this Bene Gesserit Credo unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-chapt084",
+      "line_number": 91,
+      "target_phrase": "aftermath in Junction and Gammu",
+      "annotation_text": "By the unit's close the Junction and Gammu movement has shifted the board for Logno and Scytale alike; later chapters inherit this religion encysting past mythologies settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

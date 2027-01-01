@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 1,
+  "part": 1,
+  "page_number": 1,
+  "unit_title": "Part 1, Section 1 — Four critics find Archimboldi (The Part About the Critics)",
+  "annotations": [
+    {
+      "id": "001.01-b001",
+      "line_number": 1,
+      "target_phrase": "Jean-Claude Pelletier",
+      "annotation_text": "Jean-Claude Pelletier: the French scholar builds a career translating and championing Archimboldi. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.19-b002",
+      "line_number": 19,
+      "target_phrase": "Piero Morini",
+      "annotation_text": "Piero Morini: the Italian critic, ill and using a wheelchair, shares the devotion from Turin. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.37-b003",
+      "line_number": 37,
+      "target_phrase": "Manuel Espinoza",
+      "annotation_text": "Manuel Espinoza: the Spanish critic carries a failed novelist's bitterness into scholarship. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.55-b004",
+      "line_number": 55,
+      "target_phrase": "Liz Norton",
+      "annotation_text": "Liz Norton: the younger English critic is drawn by the books and by the author's absence. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.73-b005",
+      "line_number": 73,
+      "target_phrase": "Benno von Archimboldi",
+      "annotation_text": "Benno von Archimboldi: the reclusive German novelist is famous, unread by the public and unseen for decades. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    },
+    {
+      "id": "001.91-b006",
+      "line_number": 91,
+      "target_phrase": "conference circuit",
+      "annotation_text": "conference circuit: conferences turn a private reading passion into a shared professional world. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "002.01"
+      ]
+    }
+  ]
+}

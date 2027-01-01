@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Book II · Chapter 5 — The Bridge of Khazad-dûm",
+  "annotations": [
+    {
+      "id": "017.01-fellowship097",
+      "line_number": 1,
+      "target_phrase": "The Bridge of Khazad-dûm",
+      "annotation_text": "Orcs and a Balrog attack in the Chamber of Mazarbul; Gandalf holds the Bridge of Khazad-dûm and falls with the Balrog into the abyss. The Fellowship loses its guide at the moment of escape.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-fellowship098",
+      "line_number": 19,
+      "target_phrase": "the fight in the chamber",
+      "annotation_text": "Frodo is speared and saved by the mithril shirt; Sam and Aragorn fight at the door. Bilbo's gifts and the hobbits' small swords earn their place in a battle of legends.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-fellowship099",
+      "line_number": 37,
+      "target_phrase": "the Balrog revealed",
+      "annotation_text": "The Balrog is a Maia of Morgoth's service, fire and shadow in man-shape, against which Gandalf names himself servant of the Secret Fire. The confrontation is between beings of the same order, and both know it.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-fellowship100",
+      "line_number": 55,
+      "target_phrase": "Gandalf's stand",
+      "annotation_text": "On the narrow bridge Gandalf breaks the span and is dragged down by the Balrog's whip. His last words are an order — fly — and the Company obeys through grief.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-fellowship101",
+      "line_number": 73,
+      "target_phrase": "Aragorn takes command",
+      "annotation_text": "Aragorn leads them out into daylight and will not let them stop to mourn within bowshot of the doors. Leadership passes by necessity, and his reluctance to take it is part of his fitness.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-fellowship102",
+      "line_number": 91,
+      "target_phrase": "grief and the road to Lothlórien",
+      "annotation_text": "They run for the woods of Lothlórien with Orcs behind. The chapter ends in exhausted sorrow, and the golden wood ahead is promised as rest, not safety.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

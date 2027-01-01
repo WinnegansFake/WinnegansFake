@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Book VI · Chapter 8 — The Scouring of the Shire",
+  "annotations": [
+    {
+      "id": "018.01-return103",
+      "line_number": 1,
+      "target_phrase": "The Scouring of the Shire",
+      "annotation_text": "The hobbits rouse the Shire, defeat Saruman's ruffians at Bywater, and find Sharkey is Saruman himself, whom Gríma kills before being shot. The chapter is the war's last battle, fought for home by those who left it.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.19-return104",
+      "line_number": 19,
+      "target_phrase": "the Shire under Sharkey",
+      "annotation_text": "Trees felled, mills rebuilt ugly, goods 'gathered' and never returned: Saruman's regime is petty tyranny and spite, industrialisation as revenge. The Shire's wounds are ecological and social together.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.37-return105",
+      "line_number": 37,
+      "target_phrase": "the hobbits rouse the Shire",
+      "annotation_text": "Merry and Pippin, as captains, raise the Shire and plan the Battle of Bywater with professional competence. The quest's education is spent at home, which is what it was for.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.55-return106",
+      "line_number": 55,
+      "target_phrase": "Frodo's mercy in battle",
+      "annotation_text": "Frodo forbids killing hobbits and spares ruffians who surrender, trying to prevent the Shire's liberation from becoming a slaughter. His mercy is now policy for a whole people, and it costs him popularity.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.73-return107",
+      "line_number": 73,
+      "target_phrase": "Saruman's end",
+      "annotation_text": "Saruman, exposed as Sharkey, tries to stab Frodo, is spared, and is killed by Gríma, whom hobbit archers then shoot despite Frodo's cry. The fallen wizard ends in squalor, his spirit rejected by the West.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.91-return108",
+      "line_number": 91,
+      "target_phrase": "the restoration begins",
+      "annotation_text": "Sam plants Galadriel's seed and distributes her earth, and the Shire's healing — the mallorn at the Party Field, the great year of plenty — begins. Restoration is slow, planted, and Sam's work above all.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

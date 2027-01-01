@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Book IV · Chapter 8 — The Stairs of Cirith Ungol",
+  "annotations": [
+    {
+      "id": "019.01-towers109",
+      "line_number": 1,
+      "target_phrase": "The Stairs of Cirith Ungol",
+      "annotation_text": "The hobbits climb the endless stairs beside Minas Morgul, and Gollum, returning from a secret errand, finds them asleep and nearly repents. The chapter holds the book's most poignant might-have-been.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.19-towers110",
+      "line_number": 19,
+      "target_phrase": "the Straight Stair and the Winding Stair",
+      "annotation_text": "Two flights of stairs climb the Ephel Dúath, steep and exposed. The ascent is physical misery rendered precisely, and the hobbits' endurance is the only heroism available.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.37-towers111",
+      "line_number": 37,
+      "target_phrase": "the Morgul Vale's poison",
+      "annotation_text": "The valley's light and vapours sicken them; the very air of the Enemy's country works on the will. Mordor's defence is environmental before it is military.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.55-towers112",
+      "line_number": 55,
+      "target_phrase": "Gollum's errand",
+      "annotation_text": "Gollum has slipped away to visit Shelob and arrange the hobbits' delivery to her. His plan is to let the spider kill them and take the Ring from their bones, which he calls keeping his promise.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.73-towers113",
+      "line_number": 73,
+      "target_phrase": "the near-repentance",
+      "annotation_text": "Finding Frodo asleep, Gollum touches his knee and for a moment looks like an old, weary hobbit; Sam wakes and speaks harshly, and the moment is lost. Tolkien marks it as the turning that might have saved him.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    },
+    {
+      "id": "019.91-towers114",
+      "line_number": 91,
+      "target_phrase": "the tunnel mouth",
+      "annotation_text": "They come to the dark opening of Torech Ungol, Shelob's lair, breathing a stench. Gollum urges them in, and Frodo, with the phial in his hand, goes first.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "020.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

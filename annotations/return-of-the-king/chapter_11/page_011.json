@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Book VI · Chapter 1 — The Tower of Cirith Ungol",
+  "annotations": [
+    {
+      "id": "011.01-return061",
+      "line_number": 1,
+      "target_phrase": "The Tower of Cirith Ungol",
+      "annotation_text": "Sam enters the tower of Cirith Ungol, finds its Orcs have slaughtered each other over Frodo's mithril shirt, and rescues Frodo from the topmost cell. The chapter is a rescue made possible by the Enemy's own greed.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-return062",
+      "line_number": 19,
+      "target_phrase": "Sam and the Ring's burden",
+      "annotation_text": "Sam, wearing the Ring to pass the watchers, feels its weight and its temptation to claim the tower. He takes it off: the Ring is not his, and his clarity about ownership is his armour.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-return063",
+      "line_number": 37,
+      "target_phrase": "the Orcs' quarrel",
+      "annotation_text": "Shagrat and Gorbag's companies fight over the mithril shirt until the tower's garrison is nearly wiped out. Sauron's servants destroy themselves for loot, as Gandalf's strategy assumed they might.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-return064",
+      "line_number": 55,
+      "target_phrase": "the song in the tower",
+      "annotation_text": "Sam, searching, sings a hobbit song in the dark and Frodo answers faintly from above. Music as a locating signal is the chapter's tender mechanism: the Shire finds its own.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-return065",
+      "line_number": 73,
+      "target_phrase": "Frodo rescued",
+      "annotation_text": "Sam finds Frodo naked, whipped, and despairing, believing the Ring taken. The reunion is the emotional centre of Book VI: the quest is restored by companionship before it is restored by plan.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-return066",
+      "line_number": 91,
+      "target_phrase": "the escape disguised",
+      "annotation_text": "They dress as Orcs and slip from the tower, Sam giving back the Ring. Frodo's relief and horror at receiving it again are both plain: he needs it and it is killing him.",
+      "categories": [
+        "ring"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

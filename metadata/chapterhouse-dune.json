@@ -1,0 +1,234 @@
+{
+  "id": "chapterhouse-dune",
+  "title": "Chapterhouse: Dune",
+  "author": "Frank Herbert",
+  "year": 1985,
+  "pagination": {
+    "totalPages": 48,
+    "startPage": 1,
+    "endPage": 48,
+    "citationFormat": "Chapterhouse {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-48), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1985 Frank Herbert. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 288,
+    "verbatim": 5,
+    "anchors": 283,
+    "units": 48,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "houses-imperium-politics",
+    "bene-gesserit-breeding",
+    "fremen-desert-ecology",
+    "spice-guild-choam",
+    "religion-manufactured-prophecy",
+    "epigraphs-histories",
+    "honored-matres-scattering",
+    "odrade-murbella-net"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Chapter 1 — Bene Gesserit Coda"
+    },
+    {
+      "unit": 2,
+      "title": "Chapter 2 — Leto II, God Emperor"
+    },
+    {
+      "unit": 3,
+      "title": "Chapter 3 — Zensufi Master"
+    },
+    {
+      "unit": 4,
+      "title": "Chapter 4 — Bene Gesserit Coda"
+    },
+    {
+      "unit": 5,
+      "title": "Chapter 5 — Bene Gesserit Coda"
+    },
+    {
+      "unit": 6,
+      "title": "Chapter 6 — Leto II via Vether Bebe"
+    },
+    {
+      "unit": 7,
+      "title": "Chapter 7 — Zensunni Whip"
+    },
+    {
+      "unit": 8,
+      "title": "Chapter 8 — Darwi Odrade"
+    },
+    {
+      "unit": 9,
+      "title": "Chapter 9 — Missionaria Protectiva Text QIV"
+    },
+    {
+      "unit": 10,
+      "title": "Chapter 10 — The Bashar Teg"
+    },
+    {
+      "unit": 11,
+      "title": "Chapter 11 — Tleilaxu Thu-zen"
+    },
+    {
+      "unit": 12,
+      "title": "Chapter 12 — Mentat Text One"
+    },
+    {
+      "unit": 13,
+      "title": "Chapter 13 — Mentat Text Two"
+    },
+    {
+      "unit": 14,
+      "title": "Chapter 14 — Bene Gesserit Credo"
+    },
+    {
+      "unit": 15,
+      "title": "Chapter 15 — Bene Gesserit Coda"
+    },
+    {
+      "unit": 16,
+      "title": "Chapter 16 — Bene Gesserit Panoplia Propheticus"
+    },
+    {
+      "unit": 17,
+      "title": "Chapter 17 — Darwi Odrade"
+    },
+    {
+      "unit": 18,
+      "title": "Chapter 18 — Octun Politicus, BG Archives"
+    },
+    {
+      "unit": 19,
+      "title": "Chapter 19 — Alma Mavis Taraza"
+    },
+    {
+      "unit": 20,
+      "title": "Chapter 20 — Bene Gesserit Commentary"
+    },
+    {
+      "unit": 21,
+      "title": "Chapter 21 — Mentat Fixe"
+    },
+    {
+      "unit": 22,
+      "title": "Chapter 22 — Darwi Odrade"
+    },
+    {
+      "unit": 23,
+      "title": "Chapter 23 — Leto II, the Tyrant"
+    },
+    {
+      "unit": 24,
+      "title": "Chapter 24 — Missionaria Protectiva Text"
+    },
+    {
+      "unit": 25,
+      "title": "Chapter 25 — Darwi Odrade"
+    },
+    {
+      "unit": 26,
+      "title": "Chapter 26 — Mentat Zensufi"
+    },
+    {
+      "unit": 27,
+      "title": "Chapter 27 — The Coda"
+    },
+    {
+      "unit": 28,
+      "title": "Chapter 28 — Darwi Odrade"
+    },
+    {
+      "unit": 29,
+      "title": "Chapter 29 — The Coda"
+    },
+    {
+      "unit": 30,
+      "title": "Chapter 30 — Missionaria Protectiva Primary Teaching"
+    },
+    {
+      "unit": 31,
+      "title": "Chapter 31 — Archival Summary"
+    },
+    {
+      "unit": 32,
+      "title": "Chapter 32 — Darwi Odrade"
+    },
+    {
+      "unit": 33,
+      "title": "Chapter 33 — Bene Gesserit Commentary, Dortujla Record"
+    },
+    {
+      "unit": 34,
+      "title": "Chapter 34 — The Bashar Teg"
+    },
+    {
+      "unit": 35,
+      "title": "Chapter 35 — Missionaria Protectiva Primary Teaching"
+    },
+    {
+      "unit": 36,
+      "title": "Chapter 36 — Darwi Odrade"
+    },
+    {
+      "unit": 37,
+      "title": "Chapter 37 — Tylwyth Waff, Master of Masters"
+    },
+    {
+      "unit": 38,
+      "title": "Chapter 38 — The Coda"
+    },
+    {
+      "unit": 39,
+      "title": "Chapter 39 — Darwi Odrade"
+    },
+    {
+      "unit": 40,
+      "title": "Chapter 40 — Zensunni koan"
+    },
+    {
+      "unit": 41,
+      "title": "Chapter 41 — Zensunni Whip"
+    },
+    {
+      "unit": 42,
+      "title": "Chapter 42 — The Bashar Teg"
+    },
+    {
+      "unit": 43,
+      "title": "Chapter 43 — BG Advice to Postulants"
+    },
+    {
+      "unit": 44,
+      "title": "Chapter 44 — Stories from Gammu"
+    },
+    {
+      "unit": 45,
+      "title": "Chapter 45 — Tleilaxu Doctrine"
+    },
+    {
+      "unit": 46,
+      "title": "Chapter 46 — Darwi Odrade"
+    },
+    {
+      "unit": 47,
+      "title": "Chapter 47 — Darwi Odrade"
+    },
+    {
+      "unit": 48,
+      "title": "Chapter 48 — Zensunni Whip"
+    }
+  ],
+  "notes": "In copyright (Herbert 1985): no reproduced/pirated text. Units=48 epigraph chapters (Dune Notes 1-48, SuperSummary chapters 38-48); PagePosse/Navigator 46 merges final units - discrepancy in research file. No prologue/epilogue/books/parts; dedication dossier-level. page_number=chapter 1-48, lines 1/19/37/55/73/91, 6/ch=288. Verbatim=5 short fragments read in Dune Notes. epub:null no pin; epigraph-sequential mapper validating 48, Coda/Odrade attribution fingerprint.",
+  "epub": {
+    "filename": "chapterhouse-dune.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

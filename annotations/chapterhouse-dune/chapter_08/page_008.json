@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 8,
+  "page_number": 8,
+  "unit_title": "Chapter 8 — Darwi Odrade",
+  "annotations": [
+    {
+      "id": "008.01-chapt043",
+      "line_number": 1,
+      "target_phrase": "epigraph: Darwi Odrade",
+      "annotation_text": "The chapter opens under Darwi Odrade, its burden observing and missing one's own life; in the Odrade's Chapterhouse movement that framing is tested against events rather than merely illustrated. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.19-chapt044",
+      "line_number": 19,
+      "target_phrase": "Odrade's Chapterhouse: climate engineered to Dune",
+      "annotation_text": "Within Odrade's Chapterhouse, Odrade raises a Teg ghola, holds Duncan and Murbella, and turns Chapterhouse toward desert. The pressure point here, under an epigraph on observing and missing one's own life, is climate engineered to Dune, where private motive and imperial design stop being separable. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.37-chapt045",
+      "line_number": 37,
+      "target_phrase": "Miles Teg ghola",
+      "annotation_text": "Miles Teg ghola carries this unit's share of the Odrade's Chapterhouse arc; Herbert keeps the figure legible as person and as instrument of Honored Matre novice in the unit headed by Darwi Odrade. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.55-chapt046",
+      "line_number": 55,
+      "target_phrase": "Honored Matre novice",
+      "annotation_text": "Honored matre novice is not background colour in chapter 8 of Chapterhouse: it constrains what Murbella can choose and what the epigraph on observing and missing one's own life can honestly claim. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.73-chapt047",
+      "line_number": 73,
+      "target_phrase": "Murbella and climate engineered to Dune",
+      "annotation_text": "The pairing of Murbella with climate engineered to Dune sharpens the volume's central bargain in this Darwi Odrade unit — control purchased by surrendering a future. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    },
+    {
+      "id": "008.91-chapt048",
+      "line_number": 91,
+      "target_phrase": "aftermath in Odrade's Chapterhouse",
+      "annotation_text": "By the unit's close the Odrade's Chapterhouse movement has shifted the board for Miles Teg ghola and Murbella alike; later chapters inherit this observing and missing one's own life settlement, not the intention behind it. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "009.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

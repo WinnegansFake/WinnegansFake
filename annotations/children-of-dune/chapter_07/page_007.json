@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Chapter 7 — C.E.T. Commentaries",
+  "annotations": [
+    {
+      "id": "007.01-child037",
+      "line_number": 1,
+      "target_phrase": "The Universe is God's",
+      "annotation_text": "The chapter opens under C.E.T. Commentaries, its burden the universe is God's; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-child038",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Corrino exile on Salusa",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on the universe is God's, is Corrino exile on Salusa, where private motive and imperial design stop being separable. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-child039",
+      "line_number": 37,
+      "target_phrase": "Alia",
+      "annotation_text": "Alia carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Muad'Dib's church in the unit headed by C.E.T. Commentaries. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-child040",
+      "line_number": 55,
+      "target_phrase": "Muad'Dib's church",
+      "annotation_text": "Muad'dib's church is not background colour in chapter 7 of Children: it constrains what the Preacher can choose and what the epigraph on the universe is God's can honestly claim. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-child041",
+      "line_number": 73,
+      "target_phrase": "the Preacher and Corrino exile on Salusa",
+      "annotation_text": "The pairing of the Preacher with Corrino exile on Salusa sharpens the volume's central bargain in this C.E.T. Commentaries unit — control purchased by surrendering a future. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-child042",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for Alia and the Preacher alike; later chapters inherit this the universe is God's settlement, not the intention behind it. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 26,
+  "page_number": 26,
+  "unit_title": "Quenta Silmarillion · Chapter 24 — Of the Voyage of Eärendil and the War of Wrath",
+  "annotations": [
+    {
+      "id": "026.01-silmarillion151",
+      "line_number": 1,
+      "target_phrase": "Of the Voyage of Eärendil and the War of Wrath",
+      "annotation_text": "Eärendil, bearing the Silmaril, sails to Valinor to plead for Elves and Men; the Valar at last make war on Morgoth. The Quenta ends not with the Oath fulfilled but with intercession answered.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.19-silmarillion152",
+      "line_number": 19,
+      "target_phrase": "the Havens and the third Kinslaying",
+      "annotation_text": "The sons of Fëanor attack the Havens of Sirion for Elwing's Silmaril; she casts herself into the sea and is borne up as a bird to Eärendil's ship. The Oath's last crime drives the jewel out of their reach forever.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.37-silmarillion153",
+      "line_number": 37,
+      "target_phrase": "Eärendil's plea",
+      "annotation_text": "Eärendil, half-elven, speaks for both kindreds before the Valar and is forbidden to return to Middle-earth. The embassy succeeds because he asks pardon for others, not possession for himself — the Oath's exact opposite.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.55-silmarillion154",
+      "line_number": 55,
+      "target_phrase": "the War of Wrath",
+      "annotation_text": "The host of Valinor breaks Angband; Morgoth is chained and thrust into the void, and Beleriand is drowned in the upheaval. Victory costs a continent: the First Age ends in ruin even for the winners.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.73-silmarillion155",
+      "line_number": 73,
+      "target_phrase": "the Silmarils' fates",
+      "annotation_text": "Maedhros and Maglor steal the recovered Silmarils and are burned by them; Maedhros casts himself into a chasm, Maglor casts his jewel into the sea. The third rides the sky with Eärendil as the Morning Star.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    },
+    {
+      "id": "026.91-silmarillion156",
+      "line_number": 91,
+      "target_phrase": "the choice of the Half-elven",
+      "annotation_text": "Eärendil and Elwing, and their sons Elrond and Elros, are given the choice of kindreds. From that choice descend the lines of Rivendell and of Númenor, and so the whole later legendarium.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "027.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

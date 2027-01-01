@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Chapter 3 — Bene Gesserit Analysis",
+  "annotations": [
+    {
+      "id": "003.01-heret013",
+      "line_number": 1,
+      "target_phrase": "epigraph: Bene Gesserit Analysis",
+      "annotation_text": "The chapter opens under Bene Gesserit Analysis, its burden no-ships and planet-killing without retaliation; in the Taraza's design movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.19-heret014",
+      "line_number": 19,
+      "target_phrase": "Taraza's design: Tleilaxu axlotl tanks",
+      "annotation_text": "Within Taraza's design, fifteen centuries after Leto, Taraza orders a Duncan ghola from the Tleilaxu and plans around Rakis and Sheeana. The pressure point here, under an epigraph on no-ships and planet-killing without retaliation, is Tleilaxu axlotl tanks, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.37-heret015",
+      "line_number": 37,
+      "target_phrase": "Duncan Idaho ghola",
+      "annotation_text": "Duncan Idaho ghola carries this unit's share of the Taraza's design arc; Herbert keeps the figure legible as person and as instrument of no-ships in the unit headed by Bene Gesserit Analysis. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.55-heret016",
+      "line_number": 55,
+      "target_phrase": "no-ships",
+      "annotation_text": "No-ships is not background colour in chapter 3 of Heretics: it constrains what Schwangyu can choose and what the epigraph on no-ships and planet-killing without retaliation can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.73-heret017",
+      "line_number": 73,
+      "target_phrase": "Schwangyu and Tleilaxu axlotl tanks",
+      "annotation_text": "The pairing of Schwangyu with Tleilaxu axlotl tanks sharpens the volume's central bargain in this Bene Gesserit Analysis unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    },
+    {
+      "id": "003.91-heret018",
+      "line_number": 91,
+      "target_phrase": "aftermath in Taraza's design",
+      "annotation_text": "By the unit's close the Taraza's design movement has shifted the board for Duncan Idaho ghola and Schwangyu alike; later chapters inherit this no-ships and planet-killing without retaliation settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "004.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

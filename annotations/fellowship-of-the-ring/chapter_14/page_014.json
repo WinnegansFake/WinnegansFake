@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Book II · Chapter 2 — The Council of Elrond",
+  "annotations": [
+    {
+      "id": "014.01-fellowship079",
+      "line_number": 1,
+      "target_phrase": "The Council of Elrond",
+      "annotation_text": "The Council assembles the whole history — Ring, Gondor's dream, Saruman's treason, Gollum's escape — and decides the Ring must be destroyed in Mordor. It is the novel's hinge, and its longest chapter of talk.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-fellowship080",
+      "line_number": 19,
+      "target_phrase": "Boromir's dream",
+      "annotation_text": "Boromir has come from Gondor seeking the meaning of a dream-verse about Isildur's Bane. Gondor's need is urgent and military, which sets his counsel against the Council's from the start.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-fellowship081",
+      "line_number": 37,
+      "target_phrase": "Gandalf's account of Saruman",
+      "annotation_text": "Gandalf tells how Saruman imprisoned him on Orthanc, having fallen to the desire for the Ring. The Wise are not immune; the head of their order is the first great casualty of temptation.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-fellowship082",
+      "line_number": 55,
+      "target_phrase": "the Ring cannot be used or hidden",
+      "annotation_text": "Elrond and Gandalf reject using the Ring, hiding it, or giving it to Bombadil. Every alternative is examined and closed, so the quest is chosen by elimination as much as by hope.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-fellowship083",
+      "line_number": 73,
+      "target_phrase": "Frodo volunteers",
+      "annotation_text": "Into the silence Frodo says he will take the Ring, though he does not know the way. The offer is unheroic in manner and absolute in effect; Sam, listening at the door, insists on going too.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-fellowship084",
+      "line_number": 91,
+      "target_phrase": "the Fellowship chosen",
+      "annotation_text": "Nine companions are appointed to match the Nine Riders. The number is symbolic and practical: a company small enough for secrecy, large enough for the road's dangers.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

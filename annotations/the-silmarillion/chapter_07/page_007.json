@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Quenta Silmarillion · Chapter 5 — Of Eldamar and the Princes of the Eldalië",
+  "annotations": [
+    {
+      "id": "007.01-silmarillion037",
+      "line_number": 1,
+      "target_phrase": "Of Eldamar and the Princes of the Eldalië",
+      "annotation_text": "A genealogical and geographical chapter: the Vanyar, Noldor, and Teleri settle in Aman, and Finwë's house is set out. The family tree is the plot in waiting — nearly every later catastrophe is a quarrel inside it.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-silmarillion038",
+      "line_number": 19,
+      "target_phrase": "Tirion and Alqualondë",
+      "annotation_text": "The Noldor build Tirion on the hill of Túna; the Teleri, latecomers, dwell at Alqualondë by the sea. The two cities' different loves — craft and ships — will collide at the Kinslaying.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-silmarillion039",
+      "line_number": 37,
+      "target_phrase": "Finwë and his sons",
+      "annotation_text": "Finwë's sons Fëanor, Fingolfin, and Finarfin head houses whose rivalry structures the First Age. Half-brotherhood, and the remarriage that produced it, is presented as a wound in a deathless society.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-silmarillion040",
+      "line_number": 55,
+      "target_phrase": "Míriel's death",
+      "annotation_text": "Fëanor's mother Míriel, spent by his birth, refuses to return to life — the first death in Aman. An undying land discovers grief it has no customs for, and Finwë's remarriage follows from it.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-silmarillion041",
+      "line_number": 73,
+      "target_phrase": "Fëanor's gifts",
+      "annotation_text": "Fëanor is mightiest of the Noldor in craft and lore, inventor of the tengwar script. The chapter insists on his greatness before his fall, so the tragedy is of gifts turned possessive, not of mediocrity.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-silmarillion042",
+      "line_number": 91,
+      "target_phrase": "the Noldor learn craft",
+      "annotation_text": "Under Aulë's teaching the Noldor surpass all in smithwork and gemcraft. Skill itself is honoured; the danger, flagged early, is when making becomes owning and owning becomes oath.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 20,
+  "page_number": 20,
+  "unit_title": "Quenta Silmarillion · Chapter 18 — Of the Ruin of Beleriand and the Fall of Fingolfin",
+  "annotations": [
+    {
+      "id": "020.01-silmarillion115",
+      "line_number": 1,
+      "target_phrase": "Of the Ruin of Beleriand and the Fall of Fingolfin",
+      "annotation_text": "Morgoth breaks the Siege with rivers of fire in the Dagor Bragollach, the Battle of Sudden Flame. The long peace ends in a night, and Fingolfin, despairing, rides alone to challenge Morgoth himself.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.19-silmarillion116",
+      "line_number": 19,
+      "target_phrase": "the Dagor Bragollach",
+      "annotation_text": "Fire and Balrogs pour from Angband; the northern defences collapse and many princes die. The chapter measures how much of the Siege's strength was habit: once broken, it cannot be re-formed.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.37-silmarillion117",
+      "line_number": 37,
+      "target_phrase": "Fingolfin's duel with Morgoth",
+      "annotation_text": "The High King wounds Morgoth seven times before being crushed, and Thorondor scars Morgoth's face rescuing the body. It is the First Age's emblem of hopeless valour — and Morgoth limps ever after.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.55-silmarillion118",
+      "line_number": 55,
+      "target_phrase": "Barahir's rescue of Finrod",
+      "annotation_text": "Barahir saves Finrod in the rout and receives his ring, the Ring of Barahir. The token binds Finrod's house to Barahir's, and the debt will be called in by Beren at the cost of Finrod's life.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.73-silmarillion119",
+      "line_number": 73,
+      "target_phrase": "the loss of the north",
+      "annotation_text": "Dorthonion and the northern marches fall; Hador and his son die holding the rearguard. The map of chapter 14 is undone realm by realm, and refugees stream south.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.91-silmarillion120",
+      "line_number": 91,
+      "target_phrase": "Húrin and Huor at Gondolin",
+      "annotation_text": "The brothers Húrin and Huor are carried by eagles to Gondolin and later released, sworn to secrecy. Their glimpse of the hidden city plants the hope and the danger that converge a generation later.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 38,
+  "page_number": 38,
+  "unit_title": "Chapter 38 — The Coda",
+  "annotations": [
+    {
+      "id": "038.01-chapt223",
+      "line_number": 1,
+      "target_phrase": "epigraph: The Coda",
+      "annotation_text": "The chapter opens under The Coda, its burden seeking freedom, finding captivity; in the the web and the trap movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.19-chapt224",
+      "line_number": 19,
+      "target_phrase": "the web and the trap: the Net",
+      "annotation_text": "Within the web and the trap, Odrade prepares the Junction trap, names Murbella successor, and Duncan reads the net closing around the no-ship. The pressure point here, under an epigraph on seeking freedom, finding captivity, is the Net, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.37-chapt225",
+      "line_number": 37,
+      "target_phrase": "Murbella",
+      "annotation_text": "Murbella carries this unit's share of the the web and the trap arc; Herbert keeps the figure legible as person and as instrument of Mentat projection in the unit headed by The Coda. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.55-chapt226",
+      "line_number": 55,
+      "target_phrase": "Mentat projection",
+      "annotation_text": "Mentat projection is not background colour in chapter 38 of Chapterhouse: it constrains what Miles Teg can choose and what the epigraph on seeking freedom, finding captivity can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.73-chapt227",
+      "line_number": 73,
+      "target_phrase": "Miles Teg and the Net",
+      "annotation_text": "The pairing of Miles Teg with the Net sharpens the volume's central bargain in this The Coda unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    },
+    {
+      "id": "038.91-chapt228",
+      "line_number": 91,
+      "target_phrase": "aftermath in the web and the trap",
+      "annotation_text": "By the unit's close the the web and the trap movement has shifted the board for Murbella and Miles Teg alike; later chapters inherit this seeking freedom, finding captivity settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "039.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

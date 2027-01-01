@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 27,
+  "page_number": 27,
+  "unit_title": "Akallabêth — The Downfall of Númenor",
+  "annotations": [
+    {
+      "id": "027.01-silmarillion157",
+      "line_number": 1,
+      "target_phrase": "Akallabêth",
+      "annotation_text": "The Second Age tale of Númenor: Men rewarded with a great island kingdom fall through fear of death into Morgoth-worship and are drowned. It is Tolkien's Atlantis, told as a warning about the refusal of mortality.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.19-silmarillion158",
+      "line_number": 19,
+      "target_phrase": "the gift of Númenor",
+      "annotation_text": "The Edain who survived the First Age are given Númenor within sight, on clear days, of the Undying Lands, and longer life than other Men. The gift contains its temptation: nearness to immortality without possessing it.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.37-silmarillion159",
+      "line_number": 37,
+      "target_phrase": "the Ban of the Valar",
+      "annotation_text": "The Númenóreans are forbidden to sail west out of sight of their island. The Ban is a boundary meant to teach acceptance of death; over centuries it comes to feel like a withholding, which Sauron exploits.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.55-silmarillion160",
+      "line_number": 55,
+      "target_phrase": "the Shadow falls",
+      "annotation_text": "Kings grow proud, colonise Middle-earth, and envy the Elves; the White Tree is neglected and human sacrifice begins under Sauron's priesthood. Decline is gradual and institutional before it is catastrophic.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.73-silmarillion161",
+      "line_number": 73,
+      "target_phrase": "Sauron brought to Númenor",
+      "annotation_text": "Ar-Pharazôn captures Sauron, who in captivity becomes the king's chief counsellor and corrupts the realm. The prisoner conquers by flattery what he could not take by arms — his characteristic method.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.91-silmarillion162",
+      "line_number": 91,
+      "target_phrase": "the Downfall",
+      "annotation_text": "Ar-Pharazôn sails against Valinor itself; Ilúvatar reshapes the world, Númenor sinks, and the Undying Lands are removed from the circles of the earth. The Faithful under Elendil escape to found Arnor and Gondor.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ],
+  "book": "Akallabêth"
+}

@@ -37,7 +37,7 @@ const WORK = {
       "description": "Enfield Tennis Academy: drills, rankings, Eschaton, urine tests and the conversion of children into spectacle."
     },
     {
-      "id": "entertainment-and-the-samzidat",
+      "id": "entertainment-and-the-samizdat",
       "name": "The Entertainment and the Samizdat",
       "description": "James Incandenza's lethal cartridge, its copies, viewers and hunters, and entertainment that abolishes choice."
     },

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 49,
+  "part": 5,
+  "page_number": 49,
+  "unit_title": "Part 5, Section 13 — Lotte finds her brother",
+  "annotations": [
+    {
+      "id": "049.01-b289",
+      "line_number": 1,
+      "target_phrase": "detail in a novel",
+      "annotation_text": "detail in a novel: Lotte reads a detail in a German novel that identifies Hans. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    },
+    {
+      "id": "049.19-b290",
+      "line_number": 19,
+      "target_phrase": "decades apart",
+      "annotation_text": "decades apart: brother and sister have not seen each other for decades. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    },
+    {
+      "id": "049.37-b291",
+      "line_number": 37,
+      "target_phrase": "contact renewed",
+      "annotation_text": "contact renewed: the reclusive author is reached through his own fiction. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    },
+    {
+      "id": "049.55-b292",
+      "line_number": 55,
+      "target_phrase": "plea for Klaus",
+      "annotation_text": "plea for Klaus: she asks him to help her imprisoned son. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    },
+    {
+      "id": "049.73-b293",
+      "line_number": 73,
+      "target_phrase": "old man deciding",
+      "annotation_text": "old man deciding: the elderly writer chooses to travel to Santa Teresa. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    },
+    {
+      "id": "049.91-b294",
+      "line_number": 91,
+      "target_phrase": "literature as address",
+      "annotation_text": "literature as address: a book succeeds where critics, publishers and police failed. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "050.01"
+      ]
+    }
+  ]
+}

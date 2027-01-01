@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "underworld",
+  "chapter": 10,
+  "part": 2,
+  "page_number": 10,
+  "unit_title": "Part 2, Chapter 1 — Elegy for Left Hand Alone: Texas Highway Killer video",
+  "annotations": [
+    {
+      "id": "010.01-u055",
+      "line_number": 1,
+      "target_phrase": "Texas Highway Killer",
+      "annotation_text": "Texas Highway Killer: a serial killer shoots a driver on a Texas highway. Video, film and replay mediate violence until watching becomes participation. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)",
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-u056",
+      "line_number": 19,
+      "target_phrase": "child's video",
+      "annotation_text": "child's video: the shooting is taped by an unsuspecting little girl. Video, film and replay mediate violence until watching becomes participation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "EBSCO Research Starters, Underworld by Don DeLillo (eleven sections incl. Manx Martin)",
+        "GradeSaver, Underworld introduction (plot summary by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-u057",
+      "line_number": 37,
+      "target_phrase": "videotape described",
+      "annotation_text": "videotape described: the tape is replayed and described until watching implicates. Video, film and replay mediate violence until watching becomes participation. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "Perival, Underworld - Don DeLillo - 1997 (eight main sections listed)",
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-u058",
+      "line_number": 55,
+      "target_phrase": "mid-1980s opening",
+      "annotation_text": "mid-1980s opening: Part 2 opens in the mid-1980s to early 1990s. Connection is DeLillo's wager and his suspicion: everything linked, or only believed linked. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "history-and-connection"
+      ],
+      "sources": [
+        "AmerLit, Analysis: DeLillo, Don, Underworld (1997) (baseball, waste, Klara Sax)",
+        "Course Hero, Underworld study guide: chapter summaries (prologue, parts, Manx Martin, epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-u059",
+      "line_number": 73,
+      "target_phrase": "random violence",
+      "annotation_text": "random violence: the killing has no motive the tape can supply. Video, film and replay mediate violence until watching becomes participation. Reverse chronology makes the detail echo both earlier and later units.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "GradeSaver, Underworld introduction (plot summary by part)",
+        "Wikipedia, Underworld (DeLillo novel) (plot summary, six parts and epilogue)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-u060",
+      "line_number": 91,
+      "target_phrase": "media underworld",
+      "annotation_text": "media underworld: home video becomes evidence, entertainment and dread. Video, film and replay mediate violence until watching becomes participation. DeLillo lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "media-and-video"
+      ],
+      "sources": [
+        "SummaryBook, Underworld summary (chapter-by-chapter by part)",
+        "BookRags, Underworld study guide plot summary (part/chapter page ranges)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ]
+}

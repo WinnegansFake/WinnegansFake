@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 27,
+  "page_number": 27,
+  "unit_title": "Chapter 27 — The Coda",
+  "annotations": [
+    {
+      "id": "027.01-chapt157",
+      "line_number": 1,
+      "target_phrase": "epigraph: The Coda",
+      "annotation_text": "The chapter opens under The Coda, its burden susceptibility to self-deception; in the Murbella remade movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.19-chapt158",
+      "line_number": 19,
+      "target_phrase": "Murbella remade: sexual imprinting reversed",
+      "annotation_text": "Within Murbella remade, Murbella survives the Agony and becomes Reverend Mother while Teg's memories are restored by trauma. The pressure point here, under an epigraph on susceptibility to self-deception, is sexual imprinting reversed, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.37-chapt159",
+      "line_number": 37,
+      "target_phrase": "Miles Teg",
+      "annotation_text": "Miles Teg carries this unit's share of the Murbella remade arc; Herbert keeps the figure legible as person and as instrument of ghola memory restoration in the unit headed by The Coda. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.55-chapt160",
+      "line_number": 55,
+      "target_phrase": "ghola memory restoration",
+      "annotation_text": "Ghola memory restoration is not background colour in chapter 27 of Chapterhouse: it constrains what Sheeana can choose and what the epigraph on susceptibility to self-deception can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.73-chapt161",
+      "line_number": 73,
+      "target_phrase": "Sheeana and sexual imprinting reversed",
+      "annotation_text": "The pairing of Sheeana with sexual imprinting reversed sharpens the volume's central bargain in this The Coda unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    },
+    {
+      "id": "027.91-chapt162",
+      "line_number": 91,
+      "target_phrase": "aftermath in Murbella remade",
+      "annotation_text": "By the unit's close the Murbella remade movement has shifted the board for Miles Teg and Sheeana alike; later chapters inherit this susceptibility to self-deception settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "028.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 24,
+  "page_number": 24,
+  "unit_title": "Quenta Silmarillion · Chapter 22 — Of the Ruin of Doriath",
+  "annotations": [
+    {
+      "id": "024.01-silmarillion139",
+      "line_number": 1,
+      "target_phrase": "Of the Ruin of Doriath",
+      "annotation_text": "The Silmaril Beren won comes to Doriath, and Thingol has it set in the Nauglamír, the Dwarves' necklace. Desire for the jewel breaks the oldest Elf-Dwarf friendship and brings Doriath down from inside its Girdle.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.19-silmarillion140",
+      "line_number": 19,
+      "target_phrase": "Húrin brings the Nauglamír",
+      "annotation_text": "Released by Morgoth, Húrin brings the necklace from ruined Nargothrond and casts it at Thingol's feet in bitterness. Melian's counsel recalls him to himself, but the treasure remains, and with it the danger.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.37-silmarillion141",
+      "line_number": 37,
+      "target_phrase": "Thingol and the Dwarves of Nogrod",
+      "annotation_text": "Thingol commissions Dwarven smiths to set the Silmaril in the Nauglamír, then withholds payment and insults them. The smiths murder him in his own halls — the Girdle never guarded against greed within.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.55-silmarillion142",
+      "line_number": 55,
+      "target_phrase": "Melian departs",
+      "annotation_text": "Grieving, Melian leaves Middle-earth, and her Girdle is withdrawn from Doriath. A kingdom defended by one Maia's presence discovers it has no other defence prepared.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.73-silmarillion143",
+      "line_number": 73,
+      "target_phrase": "the sack of Menegroth",
+      "annotation_text": "Dwarves of Nogrod invade and sack Menegroth; Beren and the Green-elves ambush them on the return and recover the necklace. Vengeance succeeds and changes nothing: Doriath is already ruined.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.91-silmarillion144",
+      "line_number": 91,
+      "target_phrase": "Dior and the second Kinslaying",
+      "annotation_text": "Dior, Beren and Lúthien's son, inherits the Silmaril and refuses the sons of Fëanor's demand for it. They attack Doriath and kill him; his daughter Elwing escapes with the jewel to the Havens.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

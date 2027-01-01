@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Chapter 18 — Leto II, Dar-es-Balat Records",
+  "annotations": [
+    {
+      "id": "018.01-heret103",
+      "line_number": 1,
+      "target_phrase": "epigraph: Leto II, Dar-es-Balat Records",
+      "annotation_text": "The chapter opens under Leto II, Dar-es-Balat Records, its burden complexity of the human mind; in the Gammu and Teg movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.19-heret104",
+      "line_number": 19,
+      "target_phrase": "Gammu and Teg: imprinting danger",
+      "annotation_text": "Within Gammu and Teg, Miles Teg is recalled to guard the ghola on Gammu while Honored Matres hunt Sisterhood worlds. The pressure point here, under an epigraph on complexity of the human mind, is imprinting danger, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.37-heret105",
+      "line_number": 37,
+      "target_phrase": "Odrade",
+      "annotation_text": "Odrade carries this unit's share of the Gammu and Teg arc; Herbert keeps the figure legible as person and as instrument of Bashar's reputation in the unit headed by Leto II, Dar-es-Balat Records. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.55-heret106",
+      "line_number": 55,
+      "target_phrase": "Bashar's reputation",
+      "annotation_text": "Bashar's reputation is not background colour in chapter 18 of Heretics: it constrains what Duncan Idaho can choose and what the epigraph on complexity of the human mind can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.73-heret107",
+      "line_number": 73,
+      "target_phrase": "Duncan Idaho and imprinting danger",
+      "annotation_text": "The pairing of Duncan Idaho with imprinting danger sharpens the volume's central bargain in this Leto II, Dar-es-Balat Records unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.91-heret108",
+      "line_number": 91,
+      "target_phrase": "aftermath in Gammu and Teg",
+      "annotation_text": "By the unit's close the Gammu and Teg movement has shifted the board for Odrade and Duncan Idaho alike; later chapters inherit this complexity of the human mind settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

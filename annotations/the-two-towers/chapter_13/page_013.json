@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 13,
+  "page_number": 13,
+  "unit_title": "Book IV · Chapter 2 — The Passage of the Marshes",
+  "annotations": [
+    {
+      "id": "013.01-towers073",
+      "line_number": 1,
+      "target_phrase": "The Passage of the Marshes",
+      "annotation_text": "Gollum leads the hobbits through the Dead Marshes, where the faces of the long-dead stare from the pools. The chapter is the war's memory made landscape: an ancient battlefield that will not let its dead sink.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.19-towers074",
+      "line_number": 19,
+      "target_phrase": "the Dead Marshes",
+      "annotation_text": "The marshes have crept over the graves of the Last Alliance's dead, Elves, Men, and Orcs together. Tolkien's battlefields do not stay buried; the past is visible just under the surface.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.37-towers075",
+      "line_number": 37,
+      "target_phrase": "the corpse-lights",
+      "annotation_text": "Pale flames flicker over the pools and Gollum warns the hobbits not to follow them or look at the faces. The dead are a temptation to despair, which is a way of stopping.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.55-towers076",
+      "line_number": 55,
+      "target_phrase": "Gollum's knowledge",
+      "annotation_text": "Gollum knows the marsh paths because he has hidden here, eating what he could catch. His degradation and his usefulness are the same fact, which the hobbits must live with.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.73-towers077",
+      "line_number": 73,
+      "target_phrase": "the Nazgûl overhead",
+      "annotation_text": "A winged Nazgûl passes and Gollum cowers, naming the terror he has felt in Mordor. The Enemy's servants are afraid of one another; Mordor is a hierarchy of fear.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.91-towers078",
+      "line_number": 91,
+      "target_phrase": "Sam and the Ring's weight",
+      "annotation_text": "Sam notices Frodo's growing weariness and the Ring's increasing burden as they near Mordor. The quest's cost is measured in the bearer's body, chapter by chapter.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

@@ -8,7 +8,7 @@
     "startPage": 1,
     "endPage": 129,
     "citationFormat": "PF {page}.{line}",
-    "note": "note.line: page_number = Kinbote commentary note-fragment (1-129), line_number = canonical poem line the note addresses (1-1000; canto ranges 1-166/167-500/501-834/835-999). Anchor cap: at most one short verbatim heading anchor (<=4 words) per note unit, so target phrases cannot reconstruct the poem."
+    "note": "note.line: page_number = Kinbote commentary note-fragment (1-129), line_number = canonical poem line the note addresses (1-1000; canto ranges 1-166/167-500/501-872/873-999). Anchor cap: at most one short verbatim heading anchor (<=4 words) per note unit, so target phrases cannot reconstruct the poem."
   },
   "copyright": {
     "status": "Protected by Copyright",
@@ -459,7 +459,7 @@
     },
     {
       "unit": 107,
-      "title": "Note 107 (line 835-838): Now I shall spy: Canto Four opens"
+      "title": "Note 107 (line 835-838): Now I shall spy"
     },
     {
       "unit": 108,

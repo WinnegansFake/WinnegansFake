@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "zero-history",
+  "chapter": 64,
+  "page_number": 64,
+  "annotations": [
+    {
+      "id": "064.01-zh379",
+      "line_number": 1,
+      "target_phrase": "Threat Management",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In Gracie, Garreth and the military contract, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, street tech and slang, colours the chapter: Zero History builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "065.01",
+        "mona-lisa-overdrive:019.01"
+      ]
+    },
+    {
+      "id": "064.19-zh380",
+      "line_number": 19,
+      "target_phrase": "Heidi Hyde",
+      "annotation_text": "Heidi, Hollis's former drummer, anchors the Curfew past in present London life. Gibson's bands, like his agencies, are families that outlast their commercial moment. Read against this chapter, \"Threat Management\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01",
+        "all-tomorrows-parties:065.01"
+      ]
+    },
+    {
+      "id": "064.37-zh381",
+      "line_number": 37,
+      "target_phrase": "Foley and the couriers",
+      "annotation_text": "Motorcycle couriers, Foley among them, move goods and information through London traffic. The trilogy's courier motif, from Tito's iPods, persists: bodies still carry what networks cannot be trusted with. Read against this chapter, \"Threat Management\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01",
+        "count-zero:030.01"
+      ]
+    },
+    {
+      "id": "064.55-zh382",
+      "line_number": 55,
+      "target_phrase": "darknets",
+      "annotation_text": "Down the darknets, the hunt follows Gabriel Hounds into unindexed space. Gibson updates the forum of Pattern Recognition into onion-routed secrecy, fandom become infrastructure. Read against this chapter, \"Threat Management\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "corporate-and-state-power",
+        "secret-brand-and-fashion"
+      ],
+      "sources": [
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01",
+        "virtual-light:028.01"
+      ]
+    },
+    {
+      "id": "064.73-zh383",
+      "line_number": 73,
+      "target_phrase": "facial recognition",
+      "annotation_text": "Facial recognition as chapter and theme marks surveillance becoming biometric. Hollis's recognisable face, once her passport, is now machine-readable, celebrity inverted into exposure. Read against this chapter, \"Threat Management\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "bodies-and-identity",
+        "military-contracting"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01",
+        "idoru:022.01"
+      ]
+    },
+    {
+      "id": "064.91-zh384",
+      "line_number": 91,
+      "target_phrase": "dazzle",
+      "annotation_text": "Dazzle camouflage, pattern that defeats recognition, is the novel's counter-spell. Gibson's trilogy ends by teaching its heroes to be misread on purpose. Read against this chapter, \"Threat Management\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "064.01",
+        "mona-lisa-overdrive:024.01"
+      ]
+    }
+  ]
+}

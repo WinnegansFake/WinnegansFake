@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "spook-country",
+  "chapter": 7,
+  "page_number": 7,
+  "annotations": [
+    {
+      "id": "007.01-sc037",
+      "line_number": 1,
+      "target_phrase": "BUENOS AIRES",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In the three strands opening, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, espionage and surveillance, colours the chapter: Spook Country builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "espionage-and-surveillance"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01",
+        "virtual-light:007.01"
+      ]
+    },
+    {
+      "id": "007.19-sc038",
+      "line_number": 19,
+      "target_phrase": "Hollis Henry",
+      "annotation_text": "Hollis, former singer of the Curfew turned freelance journalist, is hired to write about locative art for a magazine that may not exist. Her minor celebrity is a passport: recognised by exactly the people who matter, invisible to everyone else. Read against this chapter, \"BUENOS AIRES\" (the three strands opening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "idoru:008.01"
+      ]
+    },
+    {
+      "id": "007.37-sc039",
+      "line_number": 37,
+      "target_phrase": "Tito",
+      "annotation_text": "Tito, a young Cuban-Chinese courier in New York, moves iPods through choreographed tradecraft for his family firm. His strand grounds the novel in embodied skill: routes, timing, systema, Santeria, the city read at street level. Read against this chapter, \"BUENOS AIRES\" (the three strands opening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)",
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "mona-lisa-overdrive:009.01"
+      ]
+    },
+    {
+      "id": "007.55-sc040",
+      "line_number": 55,
+      "target_phrase": "Milgrim",
+      "annotation_text": "Milgrim, a translator addicted to anti-anxiety medication, is held by Brown and forced to interpret intercepted messages. He is Gibson's most vulnerable protagonist, a man whose gift is language and whose leash is pharmaceutical. Read against this chapter, \"BUENOS AIRES\" (the three strands opening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "all-tomorrows-parties:010.01"
+      ]
+    },
+    {
+      "id": "007.73-sc041",
+      "line_number": 73,
+      "target_phrase": "Hubertus Bigend",
+      "annotation_text": "Bigend returns as patron of Node magazine, using journalism as cover for intelligence. In Spook Country his curiosity targets a shipping container and the man who can track it, secrets again priced as cool. Read against this chapter, \"BUENOS AIRES\" (the three strands opening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "corporate-and-state-power",
+        "locative-and-everted-cyberspace"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "count-zero:011.01"
+      ]
+    },
+    {
+      "id": "007.91-sc042",
+      "line_number": 91,
+      "target_phrase": "Blue Ant",
+      "annotation_text": "Blue Ant's viral agency here wears a magazine as camouflage. Gibson extends Pattern Recognition's premise: marketing, espionage and publishing are one continuous practice of managed attention. Read against this chapter, \"BUENOS AIRES\" (the three strands opening), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "bodies-and-identity",
+        "espionage-and-surveillance"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01",
+        "virtual-light:012.01"
+      ]
+    }
+  ]
+}

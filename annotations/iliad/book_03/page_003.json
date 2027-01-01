@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 3,
+  "chapter": 3,
+  "page_number": 3,
+  "unit_title": "Book 3 — Alexandria, also called Paris, challenges Menelaus—Helen and Priam view the Achaeans from the wall—The covenant—Paris and Menelaus fight, and Paris is worsted—Venus carries him off to save him—Scene between him and Helen.",
+  "annotations": [
+    {
+      "id": "003.01-il013",
+      "line_number": 1,
+      "target_phrase": "as a flight of wild-fowl or cranes",
+      "annotation_text": "The Trojans advance with clamour like cranes fleeing winter; the Achaeans come on in silence, breathing valour. Butler's simile sets the poem's acoustic contrast: Trojan noise against Greek discipline, a difference the single combat is meant to settle without the armies clashing at all.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 2 (the host as leaves)"
+      ]
+    },
+    {
+      "id": "003.11-il014",
+      "line_number": 11,
+      "target_phrase": "working at a great web of purple linen",
+      "annotation_text": "Iris finds Helen weaving the battles fought for her sake into purple cloth. She is the war's cause turned its first artist, embroidering Trojans and Achaeans as pattern — an image of the poem itself, which also converts slaughter into something made, ordered and looked at.",
+      "categories": [
+        "women-and-the-prize",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 4 (Helen at Sparta)",
+        "Inferno canto 5 (Helen among the lustful)"
+      ]
+    },
+    {
+      "id": "003.14-il015",
+      "line_number": 14,
+      "target_phrase": "I lay no blame upon you",
+      "annotation_text": "Priam absolves Helen on the wall: the gods, not she, brought the war. The teichoscopia makes her the poem's first internal narrator, naming the Achaean captains for the old king — and for us — while the men below prepare to kill each other over her.",
+      "categories": [
+        "women-and-the-prize",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 4 (Helen at Sparta)"
+      ]
+    },
+    {
+      "id": "003.23-il016",
+      "line_number": 23,
+      "target_phrase": "the holy oath-offerings",
+      "annotation_text": "Lambs, wine and cut wool seal the truce: winner takes Helen, war ends. The ritual is exact and the gods are invoked as witnesses, which is why Pandarus' arrow in the next book is not tactics but perjury, and why Troy's doom becomes legally certain.",
+      "categories": [
+        "supplication-and-ransom",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 4 (the truce broken)"
+      ]
+    },
+    {
+      "id": "003.32-il017",
+      "line_number": 32,
+      "target_phrase": "caught him by the horse-hair plume of his helmet",
+      "annotation_text": "Menelaus drags Paris by the helmet plume toward the Achaeans, choking him with his own chin-strap — the war nearly ended by a strap. Venus snaps it and whisks Paris to Helen's bedroom, cheating the duel's verdict and keeping the poem, and the war, alive.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Hector dragged behind the chariot)"
+      ]
+    },
+    {
+      "id": "003.35-il018",
+      "line_number": 35,
+      "target_phrase": "Bold hussy, do not provoke me",
+      "annotation_text": "Helen rebukes Venus for fetching her to Paris, and the goddess threatens to make both armies hate her. Helen goes anyway. The scene refuses her any clean agency: she sees her situation clearly, speaks bitterly, and is moved like a piece regardless.",
+      "categories": [
+        "gods-and-fate",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 4 (Dido confronts Aeneas)"
+      ]
+    }
+  ]
+}

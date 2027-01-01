@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Book II · Chapter 4 — A Journey in the Dark",
+  "annotations": [
+    {
+      "id": "016.01-fellowship091",
+      "line_number": 1,
+      "target_phrase": "A Journey in the Dark",
+      "annotation_text": "The Fellowship enters Moria through the Doors of Durin, finds the dwarf-kingdom a tomb, and is tracked by Orcs and something worse. The chapter turns a shortcut into the book's first descent into the deep past.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-fellowship092",
+      "line_number": 19,
+      "target_phrase": "the Doors of Durin",
+      "annotation_text": "The west door bears an inscription whose riddle — speak 'friend' and enter — Gandalf misreads for hours. The password is the Elvish word for friend, an emblem of the alliance that built the doors.",
+      "categories": [
+        "language-song"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-fellowship093",
+      "line_number": 37,
+      "target_phrase": "the Watcher in the Water",
+      "annotation_text": "A many-armed thing in the lake seizes Frodo and seals the doors behind them. Whether it was drawn by the Ring is left open; the Company is committed, with no road back.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-fellowship094",
+      "line_number": 55,
+      "target_phrase": "the darkness of Moria",
+      "annotation_text": "Gandalf's staff-light leads them through halls built for a kingdom now emptied. Moria is the Dwarves' great work and great loss, and Gimli walks through it as through a family graveyard.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-fellowship095",
+      "line_number": 73,
+      "target_phrase": "drums in the deep",
+      "annotation_text": "A hammering from below answers Pippin's dropped stone in the well. The chapter's dread is acoustic: the mine is listening, and something is coming up.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-fellowship096",
+      "line_number": 91,
+      "target_phrase": "the Chamber of Mazarbul",
+      "annotation_text": "They find Balin's tomb and the Book of Mazarbul, its last entries recording the colony's destruction. The found document is Tolkien's documentary mode at its bleakest: 'we cannot get out'.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

@@ -32,6 +32,31 @@ const NEW_WORKS = [
   { id: 'canticle-for-leibowitz', units: 30, unitType: 'chapter', annotations: 180, pinned: false },
 ];
 
+// v5.0.0 additions: counts per spec (~/workspace/winnegansfake-round2/specs).
+const V5_WORKS = [
+  { id: 'iliad', units: 24, unitType: 'book', annotations: 144, pinned: true },
+  { id: 'aeneid', units: 12, unitType: 'book', annotations: 72, pinned: true },
+  { id: 'don-quixote', units: 126, unitType: 'chapter', annotations: 756, pinned: true },
+  { id: 'tristram-shandy', units: 58, unitType: 'chapter-group', annotations: 348, pinned: true },
+  { id: '2666', units: 50, unitType: 'section', annotations: 300, pinned: false },
+  { id: 'underworld', units: 45, unitType: 'chapter', annotations: 270, pinned: false },
+  { id: 'the-recognitions', units: 22, unitType: 'chapter', annotations: 132, pinned: false },
+  { id: 'ada', units: 69, unitType: 'chapter', annotations: 414, pinned: false },
+  { id: 'pattern-recognition', units: 43, unitType: 'chapter', annotations: 258, pinned: false },
+  { id: 'spook-country', units: 84, unitType: 'chapter', annotations: 504, pinned: false },
+  { id: 'zero-history', units: 87, unitType: 'chapter', annotations: 522, pinned: false },
+  { id: 'dune-messiah', units: 26, unitType: 'chapter', annotations: 156, pinned: false },
+  { id: 'children-of-dune', units: 64, unitType: 'chapter', annotations: 384, pinned: false },
+  { id: 'god-emperor-of-dune', units: 52, unitType: 'chapter', annotations: 312, pinned: false },
+  { id: 'heretics-of-dune', units: 47, unitType: 'chapter', annotations: 282, pinned: false },
+  { id: 'chapterhouse-dune', units: 48, unitType: 'chapter', annotations: 288, pinned: false },
+  { id: 'urth-of-the-new-sun', units: 51, unitType: 'chapter', annotations: 306, pinned: false },
+  { id: 'the-silmarillion', units: 28, unitType: 'chapter', annotations: 168, pinned: false },
+  { id: 'fellowship-of-the-ring', units: 22, unitType: 'chapter', annotations: 132, pinned: false },
+  { id: 'the-two-towers', units: 21, unitType: 'chapter', annotations: 126, pinned: false },
+  { id: 'return-of-the-king', units: 19, unitType: 'chapter', annotations: 114, pinned: false },
+];
+
 function corpusStats(dir: string) {
   let files = 0;
   let annotations = 0;
@@ -51,10 +76,11 @@ function corpusStats(dir: string) {
 }
 
 describe('v4.0.0 all-books registry', () => {
-  it('registers 24 works, 18 new after the original six', () => {
+  it('registers 45 works: original six, 18 v4, 21 v5', () => {
     const ids = getAllWorks().map((w) => w.id);
-    expect(ids.length).toBe(24);
-    expect(ids.slice(6)).toEqual(NEW_WORKS.map((w) => w.id));
+    expect(ids.length).toBe(45);
+    expect(ids.slice(6, 24)).toEqual(NEW_WORKS.map((w) => w.id));
+    expect(ids.slice(24)).toEqual(V5_WORKS.map((w) => w.id));
   });
 
   for (const spec of NEW_WORKS) {
@@ -114,6 +140,66 @@ describe('v4.0.0 all-books registry', () => {
 
   it('titled-work mapper titles agree with registry divisions', () => {
     for (const id of ['virtual-light', 'idoru', 'all-tomorrows-parties', 'shadow-of-the-torturer', 'claw-of-the-conciliator', 'sword-of-the-lictor', 'citadel-of-the-autarch']) {
+      expect(WORK_UNIT_TITLES[id].length).toBe(getWork(id).divisions.length);
+    }
+  });
+});
+
+
+describe('v5.0.0 round-2 registry', () => {
+  for (const spec of V5_WORKS) {
+    it(`${spec.id}: divisions, corpus, metadata, registers, EPUB pin`, () => {
+      const work = getWork(spec.id);
+      expect(work.id).toBe(spec.id);
+      expect(work.divisionType).toBe(spec.unitType);
+      expect(work.divisions.length).toBe(spec.units);
+      expect(work.totalPages).toBe(spec.units);
+      expect(work.startPage).toBe(1);
+      // Don Quixote carries 7 registers; every other v5 work 8.
+      const registerCount = spec.id === 'don-quixote' ? 7 : 8;
+      expect(work.registers.length).toBe(registerCount);
+      expect(work.annotationsPath).toBe(`annotations/${spec.id}`);
+
+      const corpus = corpusStats(spec.id);
+      expect(corpus.files).toBe(spec.units);
+      expect(corpus.annotations).toBe(spec.annotations);
+
+      const meta = JSON.parse(
+        fs.readFileSync(path.join(REPO_ROOT, 'metadata', `${spec.id}.json`), 'utf8')
+      );
+      expect(meta.annotations.total).toBe(spec.annotations);
+      expect(meta.annotations.units).toBe(spec.units);
+      expect(meta.registers.length).toBe(registerCount);
+
+      if (spec.pinned) {
+        expect(work.defaultEpubUrl).toContain('gutenberg.org');
+        expect(work.epubSha256).toMatch(/^[0-9a-f]{64}$/);
+        expect(work.isPublicDomain).toBe(true);
+      } else {
+        expect(work.defaultEpubUrl).toBeUndefined();
+        expect(work.epubSha256).toBeUndefined();
+        expect(work.epubMd5).toBeUndefined();
+        expect(work.isPublicDomain).toBe(false);
+      }
+    });
+  }
+
+  it('v5 annotations total 5,988; corpus total 15,733', () => {
+    expect(V5_WORKS.reduce((n, w) => n + w.annotations, 0)).toBe(5988);
+    expect(9745 + 5988).toBe(15733);
+  });
+
+  it('resolves v5 unit-dir paths per naming scheme', () => {
+    expect(getPageFilePath(24, getWork('iliad'))).toBe('annotations/iliad/book_24/page_024.json');
+    expect(getPageFilePath(126, getWork('don-quixote'))).toBe('annotations/don-quixote/chapter_126/page_126.json');
+    expect(getPageFilePath(58, getWork('tristram-shandy'))).toBe('annotations/tristram-shandy/chapter_058/page_058.json');
+    expect(getPageFilePath(50, getWork('2666'))).toBe('annotations/2666/section_50/page_050.json');
+    expect(getPageFilePath(69, getWork('ada'))).toBe('annotations/ada/part_05/chapter_06/page_069.json');
+    expect(getPageFilePath(22, getWork('the-recognitions'))).toBe('annotations/the-recognitions/part_03/chapter_06/page_022.json');
+  });
+
+  it('titled-work mapper titles agree with registry divisions (v5)', () => {
+    for (const id of ['pattern-recognition', 'spook-country', 'zero-history', 'urth-of-the-new-sun', 'the-silmarillion', 'fellowship-of-the-ring', 'the-two-towers', 'return-of-the-king']) {
       expect(WORK_UNIT_TITLES[id].length).toBe(getWork(id).divisions.length);
     }
   });

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 7,
+  "part": 1,
+  "page_number": 7,
+  "unit_title": "Part 1, Section 7 — The critics in the border city",
+  "annotations": [
+    {
+      "id": "007.01-b037",
+      "line_number": 1,
+      "target_phrase": "university of Santa Teresa",
+      "annotation_text": "university of Santa Teresa: the local university links Amalfitano to the visitors' world. Exile here is mental as well as geographic, a mind losing the partitions that keep dread at bay. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "exile-and-madness"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-b038",
+      "line_number": 19,
+      "target_phrase": "looking down on Amalfitano",
+      "annotation_text": "looking down on Amalfitano: condescension marks what the critics cannot see about exile. Exile here is mental as well as geographic, a mind losing the partitions that keep dread at bay. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "exile-and-madness"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-b039",
+      "line_number": 37,
+      "target_phrase": "two hundred dead",
+      "annotation_text": "two hundred dead: a boy's estimate of murdered women dwarfs the critics' quest. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-b040",
+      "line_number": 55,
+      "target_phrase": "not seeing",
+      "annotation_text": "not seeing: reading as a way of not seeing is the part's quiet verdict. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-b041",
+      "line_number": 73,
+      "target_phrase": "Norton and Morini",
+      "annotation_text": "Norton and Morini: Norton's choice leans back toward the absent Morini. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-b042",
+      "line_number": 91,
+      "target_phrase": "failed pilgrimage",
+      "annotation_text": "failed pilgrimage: failure, not discovery, is what the border gives the academy. The five-part form, each part a different genre, refuses a centre that would explain the rest. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ]
+}

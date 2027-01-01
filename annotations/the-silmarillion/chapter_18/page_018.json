@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 18,
+  "page_number": 18,
+  "unit_title": "Quenta Silmarillion · Chapter 16 — Of Maeglin",
+  "annotations": [
+    {
+      "id": "018.01-silmarillion103",
+      "line_number": 1,
+      "target_phrase": "Of Maeglin",
+      "annotation_text": "Maeglin, son of Aredhel and Eöl, grows up in Nan Elmoth's shadow and hungers for Gondolin and for Idril, his cousin. The chapter is a character study of a doom that works through temperament, not just fate.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.19-silmarillion104",
+      "line_number": 19,
+      "target_phrase": "Eöl's smithcraft and hatred",
+      "annotation_text": "Eöl, a smith who devised galvorn, hates the Noldor for taking Beleriand and keeps his wife and son from the sun. His possessiveness mirrors Fëanor's at a smaller, darker scale.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.37-silmarillion105",
+      "line_number": 37,
+      "target_phrase": "Aredhel's escape and death",
+      "annotation_text": "Aredhel flees with Maeglin to Gondolin; Eöl follows and kills her with a poisoned javelin meant for their son. Turgon executes Eöl, and Maeglin watches — the wound that never closes.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.55-silmarillion106",
+      "line_number": 55,
+      "target_phrase": "Maeglin in Gondolin",
+      "annotation_text": "Maeglin rises to lordship, delving for ore in the Echoriath, and desires Idril, who perceives his darkness and avoids him. Unrequited desire curdles into the treason that will open Gondolin's gates.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.73-silmarillion107",
+      "line_number": 73,
+      "target_phrase": "the law of Gondolin",
+      "annotation_text": "None who finds Gondolin may leave, a secrecy that protects and imprisons. Aredhel's restlessness and Maeglin's resentment are both products of a city that cannot let its people go.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    },
+    {
+      "id": "018.91-silmarillion108",
+      "line_number": 91,
+      "target_phrase": "Eöl's curse",
+      "annotation_text": "Dying, Eöl curses his son to die as he did. Tolkien's curses are often simply accurate descriptions of character: Maeglin will indeed be cast from the walls he betrayed.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "019.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

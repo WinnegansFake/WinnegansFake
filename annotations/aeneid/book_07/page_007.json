@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "aeneid",
+  "book": 7,
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Book 7 — The Landing in Latium, and the Roll of the Armies of Italy",
+  "annotations": [
+    {
+      "id": "007.03-ae037",
+      "line_number": 3,
+      "target_phrase": "Forth now, Erato!",
+      "annotation_text": "A second invocation opens the poem's second half: Erato is called to unfold the kings and armies of Italy, a greater work, a greater order of events. The Odyssey-half ends; the Iliad-half begins, and Virgil marks the hinge as formally as a second proem.",
+      "categories": [
+        "war-and-rage",
+        "empire-and-rome"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Sing, O goddess)"
+      ]
+    },
+    {
+      "id": "007.05-ae038",
+      "line_number": 5,
+      "target_phrase": "Are we eating our tables",
+      "annotation_text": "On the Tiber bank the Trojans eat their wheaten-cake trenchers, and Ascanius jokes: ha, are we eating our tables? Celaeno's Harpy-prophecy is fulfilled as a picnic joke. Aeneas hails the promised land. Dread omens in this poem sometimes resolve into lunch.",
+      "categories": [
+        "fate-and-prophecy",
+        "pietas-and-duty"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 3 (Celaeno's prophecy)"
+      ]
+    },
+    {
+      "id": "007.14-ae039",
+      "line_number": 14,
+      "target_phrase": "Ah, hated brood, and doom of the Phrygians",
+      "annotation_text": "Juno, seeing the Trojans peacefully received in Latium, resolves that if heaven will not bend she will move hell — Acheron itself. The line became the motto of every will thwarted by fate. She summons Allecto, and the war in Italy is her manufacture.",
+      "categories": [
+        "gods-and-juno",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (Juno's anger)"
+      ]
+    },
+    {
+      "id": "007.17-ae040",
+      "line_number": 17,
+      "target_phrase": "Allecto, steeped in Gorgonian venom",
+      "annotation_text": "Allecto infects Queen Amata with a serpent of madness, maddens Turnus with a torch in his breast, and engineers the killing of Silvia's pet stag by Ascanius' hounds. War begins not by policy but by a Fury's three errands: a mother, a suitor, a deer.",
+      "categories": [
+        "gods-and-juno",
+        "war-and-rage"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Inferno canto 9 (the Furies)"
+      ]
+    },
+    {
+      "id": "007.35-ae041",
+      "line_number": 35,
+      "target_phrase": "Open now the gates of Helicon",
+      "annotation_text": "The catalogue of Italian forces answers Homer's catalogue of ships: Mezentius the god-scorner, Messapus tamer of horses, Clausus of the Sabines, Turnus towering a head above his men, Camilla last. Italy assembles in splendour to resist the future, and the poem honours it.",
+      "categories": [
+        "war-and-rage",
+        "homers-shadow"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 2 (the catalogue of ships)"
+      ]
+    },
+    {
+      "id": "007.48-ae042",
+      "line_number": 48,
+      "target_phrase": "Camilla the Volscian",
+      "annotation_text": "Camilla closes the catalogue, a warrior maiden who never used her hands to Minerva's distaff, outrunning the wind over fields and sea. Placing her last, after Turnus, is Virgil's signature: the most vivid Italian is a woman, and her death will close book 11.",
+      "categories": [
+        "war-and-rage",
+        "love-and-loss"
+      ],
+      "sources": [
+        "Virgil, The Aeneid, trans. J. W. Mackail (1885), Project Gutenberg #22456",
+        "Mackail's notes to The Aeneid, Project Gutenberg #22456"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 11 (the death of Camilla)"
+      ]
+    }
+  ]
+}

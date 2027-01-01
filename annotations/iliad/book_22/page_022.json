@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 22,
+  "chapter": 22,
+  "page_number": 22,
+  "unit_title": "Book 22 — The death of Hector.",
+  "annotations": [
+    {
+      "id": "022.05-il127",
+      "line_number": 5,
+      "target_phrase": "they moved not the heart of Hector",
+      "annotation_text": "Priam and Hecuba beg Hector from the wall, baring breast and tearing hair, and do not move him. Shame before Polydamas and the Trojans, whose trust his refusal of retreat created, holds him outside the gates. Honour, which made him Troy's defender, now forbids him to survive.",
+      "categories": [
+        "kleos-and-mortality",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 6 (Hector and Andromache)"
+      ]
+    },
+    {
+      "id": "022.06-il128",
+      "line_number": 6,
+      "target_phrase": "if I go within the gates, Polydamas",
+      "annotation_text": "Hector debates with himself: go in and be shamed, lay down arms and bargain, or fight. He knows Achilles will kill him unarmed as a woman. The interior monologue is the poem's most modern moment — a man reasoning clearly inside a code that leaves no exit.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Polydamas advises retreat)"
+      ]
+    },
+    {
+      "id": "022.13-il129",
+      "line_number": 13,
+      "target_phrase": "as a hound chasing a fawn",
+      "annotation_text": "Thrice round Troy's walls Achilles chases Hector, as a hound a fawn, past the fig tree and the springs where Trojan women once washed clothes in peacetime. The pursuit is for no prize but a life, and the landscape remembers the peace both men destroyed.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (Achilles in the river)"
+      ]
+    },
+    {
+      "id": "022.17-il130",
+      "line_number": 17,
+      "target_phrase": "Thus did Minerva inveigle him by her cunning",
+      "annotation_text": "Athena comes as Deiphobus, Hector's dearest brother, promising to stand with him; he turns to fight, throws, misses, and calls for another spear to a brother who is not there. The gods do not merely permit Hector's death; they stage-manage his courage.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 13 (Minerva and Ulysses)"
+      ]
+    },
+    {
+      "id": "022.18-il131",
+      "line_number": 18,
+      "target_phrase": "There can be no covenants",
+      "annotation_text": "Hector proposes terms — winner returns the loser's body — and Achilles refuses: no covenants between lions and men, wolves and lambs. The refusal defines the second wrath. What he will grant Priam in book 24, he cannot yet grant the man who killed Patroclus.",
+      "categories": [
+        "wrath-and-honour",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (Lycaon supplicates Achilles)"
+      ]
+    },
+    {
+      "id": "022.28-il132",
+      "line_number": 28,
+      "target_phrase": "he pierced the sinews at the back of both",
+      "annotation_text": "Achilles pierces Hector's ankles, threads thongs through, and drags the body behind his chariot, head in the dust. Vengeance overshoots into desecration, and the poem marks it: gods will preserve the corpse, and Apollo will protest. Even justified wrath becomes the thing it hated.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (the body ransomed)"
+      ]
+    }
+  ]
+}

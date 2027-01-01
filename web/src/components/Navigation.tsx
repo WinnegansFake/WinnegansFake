@@ -86,7 +86,7 @@ export function Navigation() {
         {
           href: '/library',
           label: 'Works Catalog',
-          description: 'Browse all 24 works: Joyce, Dante, Homer, Melville, Eliot, Gibson, Pynchon, Wallace, Nabokov, Danielewski, Herbert, Wolfe & Miller',
+          description: 'Browse all 45 works: Joyce, Dante, Homer, Virgil, Cervantes, Sterne, Gibson, Herbert, Wolfe, Tolkien, Bolaño, DeLillo & Gaddis',
           icon: Library,
           badge: '6 Editions',
         },

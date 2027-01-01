@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Book IV · Chapter 3 — The Black Gate is Closed",
+  "annotations": [
+    {
+      "id": "014.01-towers079",
+      "line_number": 1,
+      "target_phrase": "The Black Gate is Closed",
+      "annotation_text": "At the Morannon, the Black Gate of Mordor, Frodo finds the way shut and guarded; Gollum proposes another path, by Cirith Ungol. The chapter is a decision made in despair at a closed door.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-towers080",
+      "line_number": 19,
+      "target_phrase": "the Morannon",
+      "annotation_text": "The Black Gate and its towers guard the only road into Mordor, built by Gondor in its strength and now held by Sauron. The architecture of vigilance has changed hands, as much else has.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-towers081",
+      "line_number": 37,
+      "target_phrase": "the desolation before Mordor",
+      "annotation_text": "The land before the Gate is a poisoned waste of slag and ash. Mordor's border is an ecological statement: the Enemy's realm begins by ruining the ground.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-towers082",
+      "line_number": 55,
+      "target_phrase": "Frodo's despair",
+      "annotation_text": "Frodo sees no way in and will not turn back; the quest appears simply impossible. Tolkien lets the plan fail completely before providing the alternative, and the alternative is worse.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-towers083",
+      "line_number": 73,
+      "target_phrase": "Gollum's other way",
+      "annotation_text": "Gollum reveals a secret stair and tunnel by Minas Morgul, the way he escaped Mordor. His knowledge is genuine and his motives are not; both facts must be carried together.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-towers084",
+      "line_number": 91,
+      "target_phrase": "the choice of Cirith Ungol",
+      "annotation_text": "Frodo accepts Gollum's path, knowing it is likely a trap and having no other. The chapter ends with the quest committed to the road its guide intends for betrayal.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

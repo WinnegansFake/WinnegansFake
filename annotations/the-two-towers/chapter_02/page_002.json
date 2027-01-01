@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Book III · Chapter 2 — The Riders of Rohan",
+  "annotations": [
+    {
+      "id": "002.01-towers007",
+      "line_number": 1,
+      "target_phrase": "The Riders of Rohan",
+      "annotation_text": "Éomer's riders surround the hunters on the plain, and Aragorn reveals himself as heir of Isildur to win horses and passage. Rohan enters the story as a proud horse-people under a failing king.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-towers008",
+      "line_number": 19,
+      "target_phrase": "Éomer's challenge",
+      "annotation_text": "Éomer, Third Marshal, demands their names and business with spears levelled. Rohan's law and hospitality are both on display: strangers are questioned hard, then aided generously.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-towers009",
+      "line_number": 37,
+      "target_phrase": "Aragorn revealed",
+      "annotation_text": "Aragorn casts back his cloak and names himself Elessar, heir of Isildur, and the riders fall back. The revelation is a political act, staking his claim where it will be remembered.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-towers010",
+      "line_number": 55,
+      "target_phrase": "news of Rohan's troubles",
+      "annotation_text": "Éomer tells of Saruman's raids, Théoden's decline under Gríma's counsel, and his own banishment for disobedience. The kingdom's sickness is diagnosed before we see its court.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-towers011",
+      "line_number": 73,
+      "target_phrase": "horses lent",
+      "annotation_text": "Éomer lends them horses against the king's law, taking the risk on his own judgment of the strangers. Rohan's honour code lets a man stake himself on a reading of character.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-towers012",
+      "line_number": 91,
+      "target_phrase": "the burning of the Orcs",
+      "annotation_text": "The riders have already destroyed the Orc band, but no hobbit bodies were found. Hope and dread are left exactly balanced as the hunters ride to the battlefield's edge.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

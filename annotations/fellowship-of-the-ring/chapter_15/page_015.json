@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 15,
+  "page_number": 15,
+  "unit_title": "Book II · Chapter 3 — The Ring Goes South",
+  "annotations": [
+    {
+      "id": "015.01-fellowship085",
+      "line_number": 1,
+      "target_phrase": "The Ring Goes South",
+      "annotation_text": "The Fellowship leaves Rivendell, attempts the Redhorn Pass, and is driven back by snow and watching malice toward the Mines of Moria. The chapter is the education of the company as a travelling unit.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.19-fellowship086",
+      "line_number": 19,
+      "target_phrase": "Bilbo's gifts",
+      "annotation_text": "Bilbo gives Frodo Sting and a mithril shirt, gifts whose value will be proved in Moria and beyond. Inheritance again: the old adventurer equips the new one from his own story.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.37-fellowship087",
+      "line_number": 37,
+      "target_phrase": "the Company on the road",
+      "annotation_text": "Elves, Dwarf, Men, and hobbits learn one another's pace and tempers. Tolkien builds the Fellowship through watches, meals, and weather before he tests it in battle.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.55-fellowship088",
+      "line_number": 55,
+      "target_phrase": "the crebain",
+      "annotation_text": "A flock of crebain, Saruman's spy-birds, forces them to hide by day. Surveillance is a weapon in this war, and the sky itself is not neutral.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.73-fellowship089",
+      "line_number": 73,
+      "target_phrase": "the Redhorn snowstorm",
+      "annotation_text": "Snow and a voice on the wind defeat the pass; whether it is Sauron's malice or the mountain's own, Gandalf cannot say. The ambiguity is characteristic: evil works through weather without owning it.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    },
+    {
+      "id": "015.91-fellowship090",
+      "line_number": 91,
+      "target_phrase": "the decision for Moria",
+      "annotation_text": "Gandalf proposes the Mines, Aragorn warns against them, and Gimli longs for them. The choice is made under pressure, with Gandalf's unease plain — a leader choosing the least bad road.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "016.01"
+      ]
+    }
+  ],
+  "book": "Book II"
+}

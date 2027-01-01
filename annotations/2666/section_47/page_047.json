@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 47,
+  "part": 5,
+  "page_number": 47,
+  "unit_title": "Part 5, Section 11 — Lotte, Werner and Klaus",
+  "annotations": [
+    {
+      "id": "047.01-b277",
+      "line_number": 1,
+      "target_phrase": "Lotte grown",
+      "annotation_text": "Lotte grown: the sister's romantic life is told in its own right. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.19-b278",
+      "line_number": 19,
+      "target_phrase": "Werner Haas",
+      "annotation_text": "Werner Haas: she eventually marries Werner after refusing him once. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.37-b279",
+      "line_number": 37,
+      "target_phrase": "Klaus Haas born",
+      "annotation_text": "Klaus Haas born: their son Klaus is the future Santa Teresa suspect. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.55-b280",
+      "line_number": 55,
+      "target_phrase": "searching for Hans",
+      "annotation_text": "searching for Hans: during pregnancy she tries and fails to find her brother. The Archimboldi thread makes reading itself a plot: devotion, careerism and desire all organise themselves around an absent author. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "critics-and-archimboldi"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.73-b281",
+      "line_number": 73,
+      "target_phrase": "wayward Klaus",
+      "annotation_text": "wayward Klaus: the child is uninterested in studying and hard to hold. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    },
+    {
+      "id": "047.91-b282",
+      "line_number": 91,
+      "target_phrase": "family thread",
+      "annotation_text": "family thread: the Haas line joins Prussia to the prison in Mexico. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "048.01"
+      ]
+    }
+  ]
+}

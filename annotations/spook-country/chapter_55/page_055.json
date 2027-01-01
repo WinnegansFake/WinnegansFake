@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "spook-country",
+  "chapter": 55,
+  "page_number": 55,
+  "annotations": [
+    {
+      "id": "055.01-sc325",
+      "line_number": 1,
+      "target_phrase": "PHANTOM GUN SYNDROME",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In pursuit, capture and convergence, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, espionage and surveillance, colours the chapter: Spook Country builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "espionage-and-surveillance"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "056.01",
+        "all-tomorrows-parties:055.01"
+      ]
+    },
+    {
+      "id": "055.19-sc326",
+      "line_number": 19,
+      "target_phrase": "Hollis Henry",
+      "annotation_text": "Hollis, former singer of the Curfew turned freelance journalist, is hired to write about locative art for a magazine that may not exist. Her minor celebrity is a passport: recognised by exactly the people who matter, invisible to everyone else. Read against this chapter, \"PHANTOM GUN SYNDROME\" (pursuit, capture and convergence), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "055.01",
+        "count-zero:020.01"
+      ]
+    },
+    {
+      "id": "055.37-sc327",
+      "line_number": 37,
+      "target_phrase": "Tito",
+      "annotation_text": "Tito, a young Cuban-Chinese courier in New York, moves iPods through choreographed tradecraft for his family firm. His strand grounds the novel in embodied skill: routes, timing, systema, Santeria, the city read at street level. Read against this chapter, \"PHANTOM GUN SYNDROME\" (pursuit, capture and convergence), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)",
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "055.01",
+        "virtual-light:018.01"
+      ]
+    },
+    {
+      "id": "055.55-sc328",
+      "line_number": 55,
+      "target_phrase": "Milgrim",
+      "annotation_text": "Milgrim, a translator addicted to anti-anxiety medication, is held by Brown and forced to interpret intercepted messages. He is Gibson's most vulnerable protagonist, a man whose gift is language and whose leash is pharmaceutical. Read against this chapter, \"PHANTOM GUN SYNDROME\" (pursuit, capture and convergence), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikipedia, Spook Country: plot, themes, eversion of cyberspace (en.wikipedia.org/wiki/Spook_Country)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "055.01",
+        "idoru:012.01"
+      ]
+    },
+    {
+      "id": "055.73-sc329",
+      "line_number": 73,
+      "target_phrase": "Hubertus Bigend",
+      "annotation_text": "Bigend returns as patron of Node magazine, using journalism as cover for intelligence. In Spook Country his curiosity targets a shipping container and the man who can track it, secrets again priced as cool. Read against this chapter, \"PHANTOM GUN SYNDROME\" (pursuit, capture and convergence), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "corporate-and-state-power",
+        "locative-and-everted-cyberspace"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "055.01",
+        "mona-lisa-overdrive:014.01"
+      ]
+    },
+    {
+      "id": "055.91-sc330",
+      "line_number": 91,
+      "target_phrase": "Blue Ant",
+      "annotation_text": "Blue Ant's viral agency here wears a magazine as camouflage. Gibson extends Pattern Recognition's premise: marketing, espionage and publishing are one continuous practice of managed attention. Read against this chapter, \"PHANTOM GUN SYNDROME\" (pursuit, capture and convergence), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "bodies-and-identity",
+        "espionage-and-surveillance"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Spook Country summary (supersummary.com/spook-country/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "055.01",
+        "all-tomorrows-parties:060.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 14,
+  "page_number": 14,
+  "unit_title": "Chapter 14 — Testament of Arrakis, Harq al-Ada",
+  "annotations": [
+    {
+      "id": "014.01-child079",
+      "line_number": 1,
+      "target_phrase": "epigraph: Testament of Arrakis, Harq al-Ada",
+      "annotation_text": "The chapter opens under Testament of Arrakis, Harq al-Ada, its burden Muad'Dib's achievement; in the twins under threat movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-child080",
+      "line_number": 19,
+      "target_phrase": "twins under threat: self-hypnosis against possession",
+      "annotation_text": "Within twins under threat, Leto and Ghanima, pre-born with ancestral memory, evade Alia's and Wensicia's plots while Farad'n is groomed. The pressure point here, under an epigraph on Muad'Dib's achievement, is self-hypnosis against possession, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-child081",
+      "line_number": 37,
+      "target_phrase": "Ghanima",
+      "annotation_text": "Ghanima carries this unit's share of the twins under threat arc; Herbert keeps the figure legible as person and as instrument of tiger assassins in the unit headed by Testament of Arrakis, Harq al-Ada. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-child082",
+      "line_number": 55,
+      "target_phrase": "tiger assassins",
+      "annotation_text": "Tiger assassins is not background colour in chapter 14 of Children: it constrains what Wensicia can choose and what the epigraph on Muad'Dib's achievement can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-child083",
+      "line_number": 73,
+      "target_phrase": "Wensicia and self-hypnosis against possession",
+      "annotation_text": "The pairing of Wensicia with self-hypnosis against possession sharpens the volume's central bargain in this Testament of Arrakis, Harq al-Ada unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-child084",
+      "line_number": 91,
+      "target_phrase": "aftermath in twins under threat",
+      "annotation_text": "By the unit's close the twins under threat movement has shifted the board for Ghanima and Wensicia alike; later chapters inherit this Muad'Dib's achievement settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

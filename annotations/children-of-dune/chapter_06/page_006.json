@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Chapter 6 — Hayt Chronicle, Book of Diatribes",
+  "annotations": [
+    {
+      "id": "006.01-child031",
+      "line_number": 1,
+      "target_phrase": "epigraph: Hayt Chronicle, Book of Diatribes",
+      "annotation_text": "The chapter opens under Hayt Chronicle, Book of Diatribes, its burden the desert chameleon; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-child032",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Muad'Dib's church",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on the desert chameleon, is Muad'Dib's church, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-child033",
+      "line_number": 37,
+      "target_phrase": "Gurney",
+      "annotation_text": "Gurney carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Abomination doctrine in the unit headed by Hayt Chronicle, Book of Diatribes. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-child034",
+      "line_number": 55,
+      "target_phrase": "Abomination doctrine",
+      "annotation_text": "Abomination doctrine is not background colour in chapter 6 of Children: it constrains what Jessica can choose and what the epigraph on the desert chameleon can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-child035",
+      "line_number": 73,
+      "target_phrase": "Jessica and Muad'Dib's church",
+      "annotation_text": "The pairing of Jessica with Muad'Dib's church sharpens the volume's central bargain in this Hayt Chronicle, Book of Diatribes unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-child036",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for Gurney and Jessica alike; later chapters inherit this the desert chameleon settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

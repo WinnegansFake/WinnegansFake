@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Chapter 16 — Bene Gesserit Panoplia Propheticus",
+  "annotations": [
+    {
+      "id": "016.01-chapt091",
+      "line_number": 1,
+      "target_phrase": "epigraph: Bene Gesserit Panoplia Propheticus",
+      "annotation_text": "The chapter opens under Bene Gesserit Panoplia Propheticus, its burden recreating experience, not teaching history; in the Junction and Gammu movement that framing is tested against events rather than merely illustrated. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-chapt092",
+      "line_number": 19,
+      "target_phrase": "Junction and Gammu: Face Dancer visions of Daniel and Marty",
+      "annotation_text": "Within Junction and Gammu, Honored Matres rule from Junction under Dama while the Sisterhood seeds a sanctuary on Gammu. The pressure point here, under an epigraph on recreating experience, not teaching history, is Face Dancer visions of Daniel and Marty, where private motive and imperial design stop being separable. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-chapt093",
+      "line_number": 37,
+      "target_phrase": "Scytale",
+      "annotation_text": "Scytale carries this unit's share of the Junction and Gammu arc; Herbert keeps the figure legible as person and as instrument of Jews of Gammu sanctuary in the unit headed by Bene Gesserit Panoplia Propheticus. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-chapt094",
+      "line_number": 55,
+      "target_phrase": "Jews of Gammu sanctuary",
+      "annotation_text": "Jews of gammu sanctuary is not background colour in chapter 16 of Chapterhouse: it constrains what Murbella can choose and what the epigraph on recreating experience, not teaching history can honestly claim. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-chapt095",
+      "line_number": 73,
+      "target_phrase": "Murbella and Face Dancer visions of Daniel and Marty",
+      "annotation_text": "The pairing of Murbella with Face Dancer visions of Daniel and Marty sharpens the volume's central bargain in this Bene Gesserit Panoplia Propheticus unit — control purchased by surrendering a future. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-chapt096",
+      "line_number": 91,
+      "target_phrase": "aftermath in Junction and Gammu",
+      "annotation_text": "By the unit's close the Junction and Gammu movement has shifted the board for Scytale and Murbella alike; later chapters inherit this recreating experience, not teaching history settlement, not the intention behind it. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

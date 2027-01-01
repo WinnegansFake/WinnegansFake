@@ -1,0 +1,318 @@
+{
+  "id": "ada",
+  "title": "Ada, or Ardor: A Family Chronicle",
+  "author": "Vladimir Nabokov",
+  "year": 1969,
+  "pagination": {
+    "totalPages": 69,
+    "startPage": 1,
+    "endPage": 69,
+    "citationFormat": "Ada {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-69), line_number = synthetic coordinate spread through the chapter. Part 1: 43 chapters (1863-1888) + Part 2: 11 (1888-1893) + Part 3: 8 (1893-1922) + Part 4: unsubdivided, 1 unit (1922) + Part 5: 6 (1922-1967) = 69 units. Part 1 = 43 VERIFIED."
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1969 Vladimir Nabokov. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 414,
+    "verbatim": 1,
+    "anchors": 413,
+    "units": 69,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "ardis-and-memory",
+    "time-and-texture",
+    "terra-and-antiterra",
+    "family-and-incest",
+    "lucette-and-loss",
+    "wordplay-and-languages",
+    "art-film-and-stage",
+    "nature-and-lepidoptera"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Part 1 · Chapter 1 — Genealogy and the attic discovery"
+    },
+    {
+      "unit": 2,
+      "title": "Part 1 · Chapter 2 — Demon and Marina — the parents' affair"
+    },
+    {
+      "unit": 3,
+      "title": "Part 1 · Chapter 3 — Aqua — Terra, water and madness"
+    },
+    {
+      "unit": 4,
+      "title": "Part 1 · Chapter 4 — Van's first love and schooling"
+    },
+    {
+      "unit": 5,
+      "title": "Part 1 · Chapter 5 — Arrival at Ardis, 1884"
+    },
+    {
+      "unit": 6,
+      "title": "Part 1 · Chapter 6 — Ada's tour of the manor"
+    },
+    {
+      "unit": 7,
+      "title": "Part 1 · Chapter 7 — Blanche and the servants' world"
+    },
+    {
+      "unit": 8,
+      "title": "Part 1 · Chapter 8 — Ardis days — games, botany, desire"
+    },
+    {
+      "unit": 9,
+      "title": "Part 1 · Chapter 9 — The library and forbidden reading"
+    },
+    {
+      "unit": 10,
+      "title": "Part 1 · Chapter 10 — Lucette intruding — the third child"
+    },
+    {
+      "unit": 11,
+      "title": "Part 1 · Chapter 11 — Nights at Ardis — longing"
+    },
+    {
+      "unit": 12,
+      "title": "Part 1 · Chapter 12 — First breakfast alone — nearness"
+    },
+    {
+      "unit": 13,
+      "title": "Part 1 · Chapter 13 — Ada's twelfth birthday picnic"
+    },
+    {
+      "unit": 14,
+      "title": "Part 1 · Chapter 14 — After the picnic — Greg Erminin"
+    },
+    {
+      "unit": 15,
+      "title": "Part 1 · Chapter 15 — Ardis the First — deepening summer"
+    },
+    {
+      "unit": 16,
+      "title": "Part 1 · Chapter 16 — Mlle Larivière and the governess world"
+    },
+    {
+      "unit": 17,
+      "title": "Part 1 · Chapter 17 — Marina and the film world"
+    },
+    {
+      "unit": 18,
+      "title": "Part 1 · Chapter 18 — The burning barn — consummation approached"
+    },
+    {
+      "unit": 19,
+      "title": "Part 1 · Chapter 19 — Lovers at Ardis — the idyll at full stretch"
+    },
+    {
+      "unit": 20,
+      "title": "Part 1 · Chapter 20 — Kim Beauharnais — the camera"
+    },
+    {
+      "unit": 21,
+      "title": "Part 1 · Chapter 21 — Ardis rituals — orchids and albums"
+    },
+    {
+      "unit": 22,
+      "title": "Part 1 · Chapter 22 — End of the first summer approaches"
+    },
+    {
+      "unit": 23,
+      "title": "Part 1 · Chapter 23 — Lucette foreshadowed — water and falling"
+    },
+    {
+      "unit": 24,
+      "title": "Part 1 · Chapter 24 — Parting from Ardis, 1884"
+    },
+    {
+      "unit": 25,
+      "title": "Part 1 · Chapter 25 — Close of Ardis the First"
+    },
+    {
+      "unit": 26,
+      "title": "Part 1 · Chapter 26 — School years — letters and distance"
+    },
+    {
+      "unit": 27,
+      "title": "Part 1 · Chapter 27 — Van's studies and other women"
+    },
+    {
+      "unit": 28,
+      "title": "Part 1 · Chapter 28 — Ada's schooling and suitors"
+    },
+    {
+      "unit": 29,
+      "title": "Part 1 · Chapter 29 — Between summers — the family disperses"
+    },
+    {
+      "unit": 30,
+      "title": "Part 1 · Chapter 30 — Return to Ardis, 1888"
+    },
+    {
+      "unit": 31,
+      "title": "Part 1 · Chapter 31 — Ardis replayed — Lucette at twelve"
+    },
+    {
+      "unit": 32,
+      "title": "Part 1 · Chapter 32 — Jealousy — Percy de Prey"
+    },
+    {
+      "unit": 33,
+      "title": "Part 1 · Chapter 33 — Ada's secrets — Rack and the music lessons"
+    },
+    {
+      "unit": 34,
+      "title": "Part 1 · Chapter 34 — Lucette the pest — shooting gallery and pavilion"
+    },
+    {
+      "unit": 35,
+      "title": "Part 1 · Chapter 35 — Games replayed — leaptoad and surveillance"
+    },
+    {
+      "unit": 36,
+      "title": "Part 1 · Chapter 36 — Demon visits — the father at Ardis"
+    },
+    {
+      "unit": 37,
+      "title": "Part 1 · Chapter 37 — The sixteenth birthday approaches"
+    },
+    {
+      "unit": 38,
+      "title": "Part 1 · Chapter 38 — The 1888 picnic — ride home with Lucette"
+    },
+    {
+      "unit": 39,
+      "title": "Part 1 · Chapter 39 — Percy's assault and Van's rage"
+    },
+    {
+      "unit": 40,
+      "title": "Part 1 · Chapter 40 — Film-party dinner — the note and the necklace"
+    },
+    {
+      "unit": 41,
+      "title": "Part 1 · Chapter 41 — Discovery and flight from Ardis"
+    },
+    {
+      "unit": 42,
+      "title": "Part 1 · Chapter 42 — Duel, hospital, Rack dying"
+    },
+    {
+      "unit": 43,
+      "title": "Part 1 · Chapter 43 — Cordula in Manhattan — recovery"
+    },
+    {
+      "unit": 44,
+      "title": "Part 2 · Chapter 1 — Ada's letters — the desperate correspondence"
+    },
+    {
+      "unit": 45,
+      "title": "Part 2 · Chapter 2 — Letters from Terra — Van's novel"
+    },
+    {
+      "unit": 46,
+      "title": "Part 2 · Chapter 3 — Villa Venus — the brothel chain"
+    },
+    {
+      "unit": 47,
+      "title": "Part 2 · Chapter 4 — Lectures on dreams — Van's career"
+    },
+    {
+      "unit": 48,
+      "title": "Part 2 · Chapter 5 — Lucette brings Ada's letter — Vinelander's offer"
+    },
+    {
+      "unit": 49,
+      "title": "Part 2 · Chapter 6 — Manhattan together — Cordula's apartment"
+    },
+    {
+      "unit": 50,
+      "title": "Part 2 · Chapter 7 — Kim's blackmail — Jones the policeman"
+    },
+    {
+      "unit": 51,
+      "title": "Part 2 · Chapter 8 — Van, Ada, Lucette — Ursus dinner"
+    },
+    {
+      "unit": 52,
+      "title": "Part 2 · Chapter 9 — Ada the actress — films and Chekhov"
+    },
+    {
+      "unit": 53,
+      "title": "Part 2 · Chapter 10 — Demon discovers them — Dan's death"
+    },
+    {
+      "unit": 54,
+      "title": "Part 2 · Chapter 11 — Demon's ultimatum — separation imposed"
+    },
+    {
+      "unit": 55,
+      "title": "Part 3 · Chapter 1 — Empty years — travel, work, Marina's death"
+    },
+    {
+      "unit": 56,
+      "title": "Part 3 · Chapter 2 — Ada married — Vinelander and distance"
+    },
+    {
+      "unit": 57,
+      "title": "Part 3 · Chapter 3 — Lucette in England — 1901"
+    },
+    {
+      "unit": 58,
+      "title": "Part 3 · Chapter 4 — Admiral Tobakoff — Don Juan's Last Fling"
+    },
+    {
+      "unit": 59,
+      "title": "Part 3 · Chapter 5 — Lucette's suicide — pills and the Atlantic"
+    },
+    {
+      "unit": 60,
+      "title": "Part 3 · Chapter 6 — Demon's death — plane crash, 1905"
+    },
+    {
+      "unit": 61,
+      "title": "Part 3 · Chapter 7 — Switzerland 1905 — affair resumed, Andrey ill"
+    },
+    {
+      "unit": 62,
+      "title": "Part 3 · Chapter 8 — Seventeen years — Andrey's illness and death"
+    },
+    {
+      "unit": 63,
+      "title": "Part 4 · Chapter 1 — The Texture of Time — lecture and reunion drive"
+    },
+    {
+      "unit": 64,
+      "title": "Part 5 · Chapter 1 — Old age together — the memoir completed"
+    },
+    {
+      "unit": 65,
+      "title": "Part 5 · Chapter 2 — Marginalia — Ada in the margins"
+    },
+    {
+      "unit": 66,
+      "title": "Part 5 · Chapter 3 — Death discussed — the lovers' conversation"
+    },
+    {
+      "unit": 67,
+      "title": "Part 5 · Chapter 4 — Vaniada — names merging"
+    },
+    {
+      "unit": 68,
+      "title": "Part 5 · Chapter 5 — The book as body — pain and persistence"
+    },
+    {
+      "unit": 69,
+      "title": "Part 5 · Chapter 6 — Coda — family chronicle closed"
+    }
+  ],
+  "notes": "page_number = global unit 1-69 in reading order; part/chapter = novel part/chapter (Part 4 = part_04/chapter_01 sole unit); line_number = annotation slot 1-6 within unit, NOT a text line; citation Ada {page}.{line}. No checksum pin.",
+  "epub": {
+    "filename": "ada.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

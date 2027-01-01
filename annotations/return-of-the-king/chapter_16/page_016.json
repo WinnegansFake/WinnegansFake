@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 16,
+  "page_number": 16,
+  "unit_title": "Book VI · Chapter 6 — Many Partings",
+  "annotations": [
+    {
+      "id": "016.01-return091",
+      "line_number": 1,
+      "target_phrase": "Many Partings",
+      "annotation_text": "The Fellowship travels north, parting by stages from Aragorn, Éomer, and the Elves, and the hobbits find the road home altered by war. The chapter is leave-taking as a journey in itself.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.19-return092",
+      "line_number": 19,
+      "target_phrase": "the funeral of Théoden",
+      "annotation_text": "Théoden is borne to Edoras and laid in his mound among the kings of Rohan, with song. Rohan's grief and honour are given full ceremonial weight before the story moves on.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.37-return093",
+      "line_number": 37,
+      "target_phrase": "partings at Isengard",
+      "annotation_text": "At Isengard they find Treebeard, who has let Saruman go; Gandalf is displeased but the Ents' mercy stands. Saruman, diminished and spiteful, is heading for the Shire, though the hobbits do not know it.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.55-return094",
+      "line_number": 55,
+      "target_phrase": "Galadriel and Celeborn",
+      "annotation_text": "The hobbits ride a while with the Elves of Lothlórien, who are already fading from Middle-earth. Galadriel's farewell is to a world she is leaving; the Elves' departure is the price of the victory.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.73-return095",
+      "line_number": 73,
+      "target_phrase": "Bilbo at Rivendell",
+      "annotation_text": "Bilbo, very old and sleepy, asks after his Ring and gives Frodo his book to finish. The inheritance passes again: the story itself is now Frodo's to complete.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    },
+    {
+      "id": "016.91-return096",
+      "line_number": 91,
+      "target_phrase": "the road home",
+      "annotation_text": "The four hobbits ride toward the Shire in autumn, changed and unrecognised by the country they saved. The chapter ends with home near and wrong, though they do not yet see how.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "017.01"
+      ]
+    }
+  ],
+  "book": "Book VI"
+}

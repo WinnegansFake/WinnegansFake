@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 22,
+  "part": 4,
+  "page_number": 22,
+  "unit_title": "Part 4, Section 2 — 1993 continued: dumps, lots, maquiladoras",
+  "annotations": [
+    {
+      "id": "022.01-b127",
+      "line_number": 1,
+      "target_phrase": "Isabel Cansino",
+      "annotation_text": "Isabel Cansino: a sex worker found by a knife sharpener enters the file. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.19-b128",
+      "line_number": 19,
+      "target_phrase": "woman in a dump",
+      "annotation_text": "woman in a dump: an assumed migrant found in a dump is reduced to a location. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.37-b129",
+      "line_number": 37,
+      "target_phrase": "maquiladora shifts",
+      "annotation_text": "maquiladora shifts: factory shift times structure when young women travel and vanish. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.55-b130",
+      "line_number": 55,
+      "target_phrase": "vacant lots",
+      "annotation_text": "vacant lots: lots, alleys and desert margins are the catalogue's geography. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.73-b131",
+      "line_number": 73,
+      "target_phrase": "Emilia Mena Mena",
+      "annotation_text": "Emilia Mena Mena: her case stalls as the boyfriend-suspect disappears. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.91-b132",
+      "line_number": 91,
+      "target_phrase": "Margarita Lopez Santos",
+      "annotation_text": "Margarita Lopez Santos: missing over forty days before discovery, she closes June 1993. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ]
+}

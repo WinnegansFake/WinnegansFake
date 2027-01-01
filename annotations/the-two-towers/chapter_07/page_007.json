@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 7,
+  "page_number": 7,
+  "unit_title": "Book III · Chapter 7 — Helm's Deep",
+  "annotations": [
+    {
+      "id": "007.01-towers037",
+      "line_number": 1,
+      "target_phrase": "Helm's Deep",
+      "annotation_text": "Saruman's army besieges Helm's Deep through a night of rain and fire; at dawn Gandalf arrives with Erkenbrand's men and the Ents' Huorns destroy the fleeing Orcs. The book's set-piece battle is won by endurance and timing.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.19-towers038",
+      "line_number": 19,
+      "target_phrase": "the Deeping Wall",
+      "annotation_text": "The fortress's wall and culvert are its strength and its flaw; Saruman's blasting fire breaches it. Tolkien's sieges turn on engineering, and Saruman's industry is a weapon in itself.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.37-towers039",
+      "line_number": 37,
+      "target_phrase": "Legolas and Gimli's tally",
+      "annotation_text": "The Elf and Dwarf keep count of their kills in friendly rivalry through the night. The contest is the Fellowship's friendship surviving inside a battle, and it ends in Gimli's favour by one.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.55-towers040",
+      "line_number": 55,
+      "target_phrase": "Aragorn and Éomer on the wall",
+      "annotation_text": "Aragorn and Éomer fight side by side and are driven back step by step. Rohan and Gondor's heir are bound in the defence before any treaty is spoken.",
+      "categories": [
+        "rohan"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.73-towers041",
+      "line_number": 73,
+      "target_phrase": "the king rides out",
+      "annotation_text": "At dawn Théoden rides out with Aragorn at his side, the horn of Helm sounding. The sortie is a king reclaiming his story: he will not die besieged in a cave.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    },
+    {
+      "id": "007.91-towers042",
+      "line_number": 91,
+      "target_phrase": "the Huorns",
+      "annotation_text": "A forest has appeared overnight behind the Orcs, and none who enter it return. The Ents' war and Rohan's meet at the battle's edge, and nature collects its debt.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "008.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

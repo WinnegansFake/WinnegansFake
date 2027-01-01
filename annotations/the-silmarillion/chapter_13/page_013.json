@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 13,
+  "page_number": 13,
+  "unit_title": "Quenta Silmarillion · Chapter 11 — Of the Sun and Moon and the Hiding of Valinor",
+  "annotations": [
+    {
+      "id": "013.01-silmarillion073",
+      "line_number": 1,
+      "target_phrase": "Of the Sun and Moon and the Hiding of Valinor",
+      "annotation_text": "From the Trees' last flower and fruit the Valar make the Moon and Sun, guided by Tilion and Arien. Time itself changes: the Years of the Trees end and the reckoning of the Sun begins, under which all later ages live.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.19-silmarillion074",
+      "line_number": 19,
+      "target_phrase": "the last flower and fruit",
+      "annotation_text": "Yavanna and Nienna coax one silver flower and one golden fruit from the dying Trees. Salvage, not restoration, is the pattern: light survives diminished and in vessels.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.37-silmarillion075",
+      "line_number": 37,
+      "target_phrase": "Tilion and Arien",
+      "annotation_text": "Tilion, a hunter of Oromë's following, steers the Moon erratically; Arien, a spirit of fire whom Melkor could not corrupt, guides the Sun. Their characters explain the lights' behaviour — myth as natural philosophy.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.55-silmarillion076",
+      "line_number": 55,
+      "target_phrase": "Morgoth fears the Sun",
+      "annotation_text": "The first sunrise routs Morgoth's hosts and he hides in Angband, hating the light he cannot master. The Sun is a weapon the Valar did not have to aim; simply rising, it changes the war.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.73-silmarillion077",
+      "line_number": 73,
+      "target_phrase": "the Hiding of Valinor",
+      "annotation_text": "The Valar raise the Pelóri and set enchantments about Aman so that no ship may find it. Protection and abandonment are the same act seen from opposite shores, and Middle-earth feels the second.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    },
+    {
+      "id": "013.91-silmarillion078",
+      "line_number": 91,
+      "target_phrase": "Men awake under the Sun",
+      "annotation_text": "The rising of the Sun coincides with the awakening of Men in the east. Tolkien ties human history to the new light: Men are the children of the Sun's age, brief-lived under a faster clock.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "014.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

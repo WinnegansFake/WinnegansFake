@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "chapterhouse-dune",
+  "chapter": 24,
+  "page_number": 24,
+  "unit_title": "Chapter 24 — Missionaria Protectiva Text",
+  "annotations": [
+    {
+      "id": "024.01-chapt139",
+      "line_number": 1,
+      "target_phrase": "epigraph: Missionaria Protectiva Text",
+      "annotation_text": "The chapter opens under Missionaria Protectiva Text, its burden manipulating masses through purposeful instruction; in the Murbella remade movement that framing is tested against events rather than merely illustrated. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "odrade-murbella-net"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.19-chapt140",
+      "line_number": 19,
+      "target_phrase": "Murbella remade: Bene Gesserit and Matre synthesis",
+      "annotation_text": "Within Murbella remade, Murbella survives the Agony and becomes Reverend Mother while Teg's memories are restored by trauma. The pressure point here, under an epigraph on manipulating masses through purposeful instruction, is Bene Gesserit and Matre synthesis, where private motive and imperial design stop being separable. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.37-chapt141",
+      "line_number": 37,
+      "target_phrase": "Streggi",
+      "annotation_text": "Streggi carries this unit's share of the Murbella remade arc; Herbert keeps the figure legible as person and as instrument of sexual imprinting reversed in the unit headed by Missionaria Protectiva Text. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.55-chapt142",
+      "line_number": 55,
+      "target_phrase": "sexual imprinting reversed",
+      "annotation_text": "Sexual imprinting reversed is not background colour in chapter 24 of Chapterhouse: it constrains what Odrade can choose and what the epigraph on manipulating masses through purposeful instruction can honestly claim. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.73-chapt143",
+      "line_number": 73,
+      "target_phrase": "Odrade and Bene Gesserit and Matre synthesis",
+      "annotation_text": "The pairing of Odrade with Bene Gesserit and Matre synthesis sharpens the volume's central bargain in this Missionaria Protectiva Text unit — control purchased by surrendering a future. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    },
+    {
+      "id": "024.91-chapt144",
+      "line_number": 91,
+      "target_phrase": "aftermath in Murbella remade",
+      "annotation_text": "By the unit's close the Murbella remade movement has shifted the board for Streggi and Odrade alike; later chapters inherit this manipulating masses through purposeful instruction settlement, not the intention behind it. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "025.01"
+      ]
+    }
+  ],
+  "book": "Chapterhouse: Dune"
+}

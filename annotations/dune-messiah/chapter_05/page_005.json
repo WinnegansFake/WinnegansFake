@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Chapter 4 — Stilgar Chronicle, War College lecture",
+  "annotations": [
+    {
+      "id": "005.01-dmess025",
+      "line_number": 1,
+      "target_phrase": "epigraph: Stilgar Chronicle, War College lecture",
+      "annotation_text": "The chapter opens under Stilgar Chronicle, War College lecture, its burden shield, lasgun and atomics; in the conspiracy assembled movement that framing is tested against events rather than merely illustrated. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-dmess026",
+      "line_number": 19,
+      "target_phrase": "conspiracy assembled: jihad's dead",
+      "annotation_text": "Within conspiracy assembled, the Wallach IX conspirators weaponise a Duncan ghola while Paul rules an empire his jihad made ungovernable. The pressure point here, under an epigraph on shield, lasgun and atomics, is jihad's dead, where private motive and imperial design stop being separable. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-dmess027",
+      "line_number": 37,
+      "target_phrase": "Mohiam",
+      "annotation_text": "Mohiam carries this unit's share of the conspiracy assembled arc; Herbert keeps the figure legible as person and as instrument of Qizarate priesthood in the unit headed by Stilgar Chronicle, War College lecture. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-dmess028",
+      "line_number": 55,
+      "target_phrase": "Qizarate priesthood",
+      "annotation_text": "Qizarate priesthood is not background colour in chapter 5 of Messiah: it constrains what Paul can choose and what the epigraph on shield, lasgun and atomics can honestly claim. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "prescience-and-jihad"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-dmess029",
+      "line_number": 73,
+      "target_phrase": "Paul and jihad's dead",
+      "annotation_text": "The pairing of Paul with jihad's dead sharpens the volume's central bargain in this Stilgar Chronicle, War College lecture unit — control purchased by surrendering a future. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-dmess030",
+      "line_number": 91,
+      "target_phrase": "aftermath in conspiracy assembled",
+      "annotation_text": "By the unit's close the conspiracy assembled movement has shifted the board for Mohiam and Paul alike; later chapters inherit this shield, lasgun and atomics settlement, not the intention behind it. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Book IV · Chapter 6 — The Forbidden Pool",
+  "annotations": [
+    {
+      "id": "017.01-towers097",
+      "line_number": 1,
+      "target_phrase": "The Forbidden Pool",
+      "annotation_text": "Frodo persuades Faramir to spare Gollum, who feels betrayed by his capture, and Faramir warns them against Cirith Ungol. Mercy and warning are given together, and neither can be fully used.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-towers098",
+      "line_number": 19,
+      "target_phrase": "Frodo pleads for Gollum",
+      "annotation_text": "Frodo asks that Gollum be spared and taken into his charge, accepting responsibility for the creature. The pity Gandalf counselled is now a formal obligation Frodo assumes before witnesses.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-towers099",
+      "line_number": 37,
+      "target_phrase": "Gollum's sense of betrayal",
+      "annotation_text": "Gollum, bound and blindfolded by the Rangers, believes Frodo tricked him. The fragile trust between them cracks here, and Sam's harshness helps it crack.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-towers100",
+      "line_number": 55,
+      "target_phrase": "Faramir's warning",
+      "annotation_text": "Faramir names Cirith Ungol with dread and begs Frodo not to go that way, but can offer no other road. Knowledge without alternative is the chapter's recurring condition.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-towers101",
+      "line_number": 73,
+      "target_phrase": "the parting gifts",
+      "annotation_text": "Faramir gives them food, staves, and his blessing, and lets them go against the law's letter. Gondor's honour is upheld by the man willing to bend its rules for its spirit.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-towers102",
+      "line_number": 91,
+      "target_phrase": "the road to Minas Morgul",
+      "annotation_text": "They turn toward the Morgul Vale, and the light changes. The chapter ends at the border of the Enemy's country in earnest.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

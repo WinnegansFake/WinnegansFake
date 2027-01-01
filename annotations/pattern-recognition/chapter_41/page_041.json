@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "pattern-recognition",
+  "chapter": 41,
+  "page_number": 41,
+  "annotations": [
+    {
+      "id": "041.01-pr241",
+      "line_number": 1,
+      "target_phrase": "A TOAST TO MR. POLLARD",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In the maker, the prison and the reckoning, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, pattern and data, colours the chapter: Pattern Recognition builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "pattern-and-data"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01",
+        "count-zero:005.01"
+      ]
+    },
+    {
+      "id": "041.19-pr242",
+      "line_number": 19,
+      "target_phrase": "Voytek and Ngemi",
+      "annotation_text": "Voytek's ZX81 sculptures and Ngemi's collecting form a London underground of dead technology lovingly kept. Against Blue Ant's futurity, they practise salvage, and the plot rewards their network. Read against this chapter, \"A TOAST TO MR. POLLARD\" (the maker, the prison and the reckoning), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "041.01",
+        "virtual-light:003.01"
+      ]
+    },
+    {
+      "id": "041.37-pr243",
+      "line_number": 37,
+      "target_phrase": "Hobbs Baranov",
+      "annotation_text": "Baranov, retired cryptographer, trades decipherment for a collector's prize. Signals intelligence here is a cottage industry, one old man and a watermark, which is precisely Gibson's point about expertise. Read against this chapter, \"A TOAST TO MR. POLLARD\" (the maker, the prison and the reckoning), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "corporate-and-state-power",
+        "street-tech-and-slang"
+      ],
+      "sources": [
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "041.01",
+        "idoru:043.01"
+      ]
+    },
+    {
+      "id": "041.55-pr244",
+      "line_number": 55,
+      "target_phrase": "Damien's flat",
+      "annotation_text": "The borrowed flat, with its booby-trapped privacy and absent owner, stages Cayce's rootlessness. Home is a friend's apartment, a laptop, a forum login: the coolhunter's habitat is temporary by design. Read against this chapter, \"A TOAST TO MR. POLLARD\" (the maker, the prison and the reckoning), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "bodies-and-identity",
+        "footage-and-apophenia"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "041.01",
+        "mona-lisa-overdrive:044.01"
+      ]
+    },
+    {
+      "id": "041.73-pr245",
+      "line_number": 73,
+      "target_phrase": "Buzz Rickson's MA-1",
+      "annotation_text": "Cayce's black MA-1, a reproduction of a military jacket that never existed in black, is authenticity as curated fiction. The garment prefigures Zero History's Gabriel Hounds: clothing as secret brand and armour. Read against this chapter, \"A TOAST TO MR. POLLARD\" (the maker, the prison and the reckoning), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "hardboiled-noir-intertext",
+        "grief-and-september-11"
+      ],
+      "sources": [
+        "SuperSummary, Pattern Recognition summary (supersummary.com/pattern-recognition/summary/)",
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "041.01",
+        "all-tomorrows-parties:045.01"
+      ]
+    },
+    {
+      "id": "041.91-pr246",
+      "line_number": 91,
+      "target_phrase": "soul delay",
+      "annotation_text": "Jet lag as soul lag gives the novel its metaphysics of travel: the self arrives after the body. Gibson finds the uncanny not in cyberspace but in time zones, a sign of the trilogy's turn to the contemporary. Read against this chapter, \"A TOAST TO MR. POLLARD\" (the maker, the prison and the reckoning), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "street-tech-and-slang",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Wikiquote, Blue Ant trilogy: chapter-tagged quotations (en.wikiquote.org/wiki/Spook_Country)",
+        "MacDonald, Symbols and the Soul: hyperreality and sacred humanism in Pattern Recognition, Dalhousie thesis 2017"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "041.01",
+        "count-zero:010.01"
+      ]
+    }
+  ]
+}

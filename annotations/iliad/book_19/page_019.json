@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 19,
+  "chapter": 19,
+  "page_number": 19,
+  "unit_title": "Book 19 — Achilles is reconciled with Agamemnon, puts on the armour which Vulcan had made him, and goes out to fight.",
+  "annotations": [
+    {
+      "id": "019.04-il109",
+      "line_number": 4,
+      "target_phrase": "dropped ambrosia and red nectar into the wounds of Patroclus",
+      "annotation_text": "Thetis preserves Patroclus' body with ambrosia and nectar so it will not change while Achilles delays the funeral for vengeance. Meanwhile Athena will feed Achilles himself the same way, unseen. The living hero and the dead friend are kept, briefly, outside decay together.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 23 (the funeral of Patroclus)"
+      ]
+    },
+    {
+      "id": "019.07-il110",
+      "line_number": 7,
+      "target_phrase": "he had put away his anger",
+      "annotation_text": "Achilles renounces his wrath in assembly and the Achaeans rejoice — but the renunciation is formal, not felt. He wants battle now, not gifts, and must sit through Agamemnon's long self-exculpation. The first wrath ends; the second, for Patroclus, is already burning hotter.",
+      "categories": [
+        "wrath-and-honour",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the quarrel)"
+      ]
+    },
+    {
+      "id": "019.09-il111",
+      "line_number": 9,
+      "target_phrase": "she fooled Jove himself",
+      "annotation_text": "Agamemnon blames Ate, Folly, who fooled even Zeus into the oath that made Heracles serve Eurystheus; Zeus hurled her from Olympus. It is a magnificent non-apology: the king was blinded by a goddess. Achilles lets it pass because he no longer cares.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Agamemnon takes Briseis)"
+      ]
+    },
+    {
+      "id": "019.13-il112",
+      "line_number": 13,
+      "target_phrase": "send not the Achaeans thus against Ilius to fight the Trojans fasting",
+      "annotation_text": "Ulysses insists the army eat before battle and the gifts be displayed and sworn over; Achilles would fight unfed until sunset. Counsel against heroic impatience is Ulysses' function, and the poem sides with him: even vengeance runs on bread and procedure.",
+      "categories": [
+        "odysseys-shadow",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 12 (the cattle of the Sun)"
+      ]
+    },
+    {
+      "id": "019.21-il113",
+      "line_number": 21,
+      "target_phrase": "Briseis, fair as Venus, when she saw the mangled body",
+      "annotation_text": "Returned at last, Briseis laments Patroclus, who had promised to make her Achilles' wedded wife. The prize of book 1 speaks, and her grief is for the kind man, not the hero. The women who join her lament are, Butler notes, weeping each for her own sorrows.",
+      "categories": [
+        "women-and-the-prize",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Briseis taken)"
+      ]
+    },
+    {
+      "id": "019.29-il114",
+      "line_number": 29,
+      "target_phrase": "white-armed Juno had endowed him with human speech",
+      "annotation_text": "Xanthus the immortal horse speaks to warn Achilles: we will bring you home this time, but your death is near, by a god and a man. The Erinyes silence him. Even the horses know the timetable, and Achilles answers that he knows it too.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 17 (the weeping horses)"
+      ]
+    }
+  ]
+}

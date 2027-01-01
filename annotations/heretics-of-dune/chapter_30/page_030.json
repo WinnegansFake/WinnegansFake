@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 30,
+  "page_number": 30,
+  "unit_title": "Chapter 30 — Dar-es-Balat museum guide",
+  "annotations": [
+    {
+      "id": "030.01-heret175",
+      "line_number": 1,
+      "target_phrase": "epigraph: Dar-es-Balat museum guide",
+      "annotation_text": "The chapter opens under Dar-es-Balat museum guide, its burden the reconstructed desert room; in the Sheeana and the worm movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.19-heret176",
+      "line_number": 19,
+      "target_phrase": "Sheeana and the worm: Atreides Manifesto",
+      "annotation_text": "Within Sheeana and the worm, Sheeana rides and commands a Rakian worm, Teg's latent speed wakes under torture, and the Atreides Manifesto spreads. The pressure point here, under an epigraph on the reconstructed desert room, is Atreides Manifesto, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.37-heret177",
+      "line_number": 37,
+      "target_phrase": "Taraza",
+      "annotation_text": "Taraza carries this unit's share of the Sheeana and the worm arc; Herbert keeps the figure legible as person and as instrument of sandworm language in the unit headed by Dar-es-Balat museum guide. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.55-heret178",
+      "line_number": 55,
+      "target_phrase": "sandworm language",
+      "annotation_text": "Sandworm language is not background colour in chapter 30 of Heretics: it constrains what Miles Teg can choose and what the epigraph on the reconstructed desert room can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.73-heret179",
+      "line_number": 73,
+      "target_phrase": "Miles Teg and Atreides Manifesto",
+      "annotation_text": "The pairing of Miles Teg with Atreides Manifesto sharpens the volume's central bargain in this Dar-es-Balat museum guide unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    },
+    {
+      "id": "030.91-heret180",
+      "line_number": 91,
+      "target_phrase": "aftermath in Sheeana and the worm",
+      "annotation_text": "By the unit's close the Sheeana and the worm movement has shifted the board for Taraza and Miles Teg alike; later chapters inherit this the reconstructed desert room settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "031.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

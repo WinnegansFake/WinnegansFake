@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 4,
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Book 4 — A quarrel in Olympus—Minerva goes down and persuades Pandarus to violate the oaths by wounding Menelaus with an arrow—Agamemnon makes a speech and sends for Machaon—He then goes about among his captains and upbraids Ulysses and Sthenelus, who each of them retort fiercely—Diomed checks Sthenelus, and the two hosts then engage, with great slaughter on either side.",
+  "annotations": [
+    {
+      "id": "004.01-il019",
+      "line_number": 1,
+      "target_phrase": "Hebe went round pouring out nectar",
+      "annotation_text": "The gods drink nectar on a golden floor and watch Troy like spectators, while Zeus teases Hera that Menelaus has won and peace might follow. Olympus is a court where the war is entertainment and policy at once; human oaths are pieces in a marital quarrel.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the feast on Olympus)"
+      ]
+    },
+    {
+      "id": "004.08-il020",
+      "line_number": 8,
+      "target_phrase": "His fool’s heart was persuaded",
+      "annotation_text": "Athena, disguised as Laodocus, talks Pandarus into shooting Menelaus for glory and Trojan gratitude. Butler's 'fool's heart' catches the Greek: the archer is both culpable and duped, and the truce dies by a god's suggestion working through a man's vanity.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 3 (the oath-offerings)"
+      ]
+    },
+    {
+      "id": "004.10-il021",
+      "line_number": 10,
+      "target_phrase": "strains purple dye on to a piece of ivory",
+      "annotation_text": "Menelaus' blood on his thigh is compared to purple dye worked into ivory by a Maeonian or Carian woman, a cheek-piece treasured by a king. The simile beautifies a wound that is barely a wound, holding the war's glamour and its obscenity in one image.",
+      "categories": [
+        "similes-and-the-natural-world",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 11 (Agamemnon wounded)"
+      ]
+    },
+    {
+      "id": "004.30-il022",
+      "line_number": 30,
+      "target_phrase": "tell no lies, for you can speak truth if you will",
+      "annotation_text": "On his tour of the ranks Agamemnon taunts Diomed as a shirker; Sthenelus answers that their generation took seven-gated Thebes with fewer men. Diomed silences him — kings must urge, soldiers obey — but the exchange shows honour being negotiated even under fire.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Diomed answers Agamemnon)"
+      ]
+    },
+    {
+      "id": "004.35-il023",
+      "line_number": 35,
+      "target_phrase": "First Antilochus slew an armed warrior",
+      "annotation_text": "The first kill of the resumed battle is Antilochus spearing Echepolus through the brow, darkness veiling his eyes. After three books of talk, dream and duel, the poem's killing begins in earnest, and the named-dead pattern that structures every battle is established.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 5 (the exploits of Diomed)"
+      ]
+    },
+    {
+      "id": "004.39-il024",
+      "line_number": 39,
+      "target_phrase": "no man would have made light of the fighting",
+      "annotation_text": "The book closes with armies locked like wolves, the earth running with blood, and the narrator insisting no unwounded man led by Athena could scorn this fighting. Battle is rendered as weather and appetite, not strategy: a system that, once restarted, feeds itself.",
+      "categories": [
+        "war-craft-and-duels",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 10 (the battle on the beach)"
+      ]
+    }
+  ]
+}

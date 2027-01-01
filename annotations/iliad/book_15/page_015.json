@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 15,
+  "chapter": 15,
+  "page_number": 15,
+  "unit_title": "Book 15 — Jove awakes, tells Apollo to heal Hector, and the Trojans again become victorious.",
+  "annotations": [
+    {
+      "id": "015.02-il085",
+      "line_number": 2,
+      "target_phrase": "I see, Juno",
+      "annotation_text": "Zeus wakes to Hector down and the Trojans routed, and threatens Hera with the golden chain and anvils on her feet. She swears she did not prompt Poseidon. The marriage of heaven runs on threat and perjury, and the war's timetable is renegotiated in bed.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 14 (the deception of Jove)"
+      ]
+    },
+    {
+      "id": "015.08-il086",
+      "line_number": 8,
+      "target_phrase": "Mars smote his two sturdy thighs",
+      "annotation_text": "Hearing his son Ascalaphus is dead, Mars arms to avenge him against Zeus' ban, until Athena talks him down: many better men have died. Even the war god must swallow a son's death unavenged, because the plan of Zeus outranks every father's grief but one.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 5 (Mars wounded)"
+      ]
+    },
+    {
+      "id": "015.14-il087",
+      "line_number": 14,
+      "target_phrase": "Great heavens! strong as Jove may be",
+      "annotation_text": "Ordered off the field, Poseidon protests that the earth was divided by lot among three brothers and Zeus has no right to command him. Iris asks if he really means defiance, and he yields, grumbling. Cosmic order is a family settlement, resented by the losers.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 13 (Neptune rallies the Achaeans)"
+      ]
+    },
+    {
+      "id": "015.21-il088",
+      "line_number": 21,
+      "target_phrase": "he infused great strength into the shepherd of his people",
+      "annotation_text": "Apollo breathes strength into the revived Hector, who springs up like a stabled horse breaking its halter. The shepherd-of-the-people formula turns sinister: Hector's renewed vigour will kill Patroclus. Divine healing here is not mercy but reloading, and the shepherd will lead his flock to slaughter.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Apollo leaves Hector)"
+      ]
+    },
+    {
+      "id": "015.37-il089",
+      "line_number": 37,
+      "target_phrase": "there would have been no more fighting at the ships",
+      "annotation_text": "Teucer aims at Hector and Zeus snaps his bowstring, as he has thwarted every attempt on Hector's life. Ajax tells him to take spear and shield instead. Hector is under a stay of execution that only Achilles can lift, and the poem keeps showing the stay.",
+      "categories": [
+        "war-craft-and-duels",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 8 (Teucer shoots at Hector)"
+      ]
+    },
+    {
+      "id": "015.50-il090",
+      "line_number": 50,
+      "target_phrase": "strode from deck to deck",
+      "annotation_text": "Ajax fights along the ships with a huge pike, leaping deck to deck, killing twelve men who bring fire, while Hector grips a stern and calls for torches. The book ends mid-blaze, the Achaean world literally alight — and Patroclus already running to Achilles.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (fire on the ship of Protesilaus)"
+      ]
+    }
+  ]
+}

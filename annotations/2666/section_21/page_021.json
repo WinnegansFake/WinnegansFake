@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 21,
+  "part": 4,
+  "page_number": 21,
+  "unit_title": "Part 4, Section 1 — 1993: the catalogue begins (The Part About the Crimes)",
+  "annotations": [
+    {
+      "id": "021.01-b121",
+      "line_number": 1,
+      "target_phrase": "Esperanza Gomez Saldana",
+      "annotation_text": "Esperanza Gomez Saldana: the first named victim of January 1993 opens the chronicle. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.19-b122",
+      "line_number": 19,
+      "target_phrase": "surely others in 1992",
+      "annotation_text": "surely others in 1992: the list admits earlier deaths it does not record. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.37-b123",
+      "line_number": 37,
+      "target_phrase": "Luisa Celina Vazquez",
+      "annotation_text": "Luisa Celina Vazquez: a pregnant sixteen-year-old found at home follows five days later. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.55-b124",
+      "line_number": 55,
+      "target_phrase": "unidentified woman, February",
+      "annotation_text": "unidentified woman, February: a stabbed woman with a Tucson bus ticket cannot be named. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.73-b125",
+      "line_number": 73,
+      "target_phrase": "Isabel Urrea",
+      "annotation_text": "Isabel Urrea: the radio reporter shot in the head links press to victims. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.91-b126",
+      "line_number": 91,
+      "target_phrase": "police-report language",
+      "annotation_text": "police-report language: flat forensic syntax replaces narrative suspense. The five-part form, each part a different genre, refuses a centre that would explain the rest. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    }
+  ]
+}

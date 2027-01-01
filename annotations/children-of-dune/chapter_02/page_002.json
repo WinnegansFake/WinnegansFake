@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Chapter 2 — Riddles of Arrakis, Harq al-Ada",
+  "annotations": [
+    {
+      "id": "002.01-child007",
+      "line_number": 1,
+      "target_phrase": "Have you seen The Preacher?",
+      "annotation_text": "The chapter opens under Riddles of Arrakis, Harq al-Ada, its burden have you seen the Preacher; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-child008",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Muad'Dib's church",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on have you seen the Preacher, is Muad'Dib's church, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-child009",
+      "line_number": 37,
+      "target_phrase": "Jessica",
+      "annotation_text": "Jessica carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Abomination doctrine in the unit headed by Riddles of Arrakis, Harq al-Ada. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-child010",
+      "line_number": 55,
+      "target_phrase": "Abomination doctrine",
+      "annotation_text": "Abomination doctrine is not background colour in chapter 2 of Children: it constrains what Stilgar can choose and what the epigraph on have you seen the Preacher can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-child011",
+      "line_number": 73,
+      "target_phrase": "Stilgar and Muad'Dib's church",
+      "annotation_text": "The pairing of Stilgar with Muad'Dib's church sharpens the volume's central bargain in this Riddles of Arrakis, Harq al-Ada unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-child012",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for Jessica and Stilgar alike; later chapters inherit this have you seen the Preacher settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Quenta Silmarillion · Chapter 7 — Of the Silmarils and the Unrest of the Noldor",
+  "annotations": [
+    {
+      "id": "009.01-silmarillion049",
+      "line_number": 1,
+      "target_phrase": "Of the Silmarils and the Unrest of the Noldor",
+      "annotation_text": "Fëanor captures the light of the Two Trees in three jewels, the Silmarils, which no craft can repeat. The chapter makes the book's central object: beauty so concentrated that possession of it becomes a curse.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.19-silmarillion050",
+      "line_number": 19,
+      "target_phrase": "the making of the Silmarils",
+      "annotation_text": "The jewels hold the Trees' blended light and are hallowed by Varda so that evil hands are burned by them. Sanctity and desirability in one object is the engine of the whole Quenta.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.37-silmarillion051",
+      "line_number": 37,
+      "target_phrase": "Melkor covets the jewels",
+      "annotation_text": "Melkor's lust for the Silmarils, and his spreading of the rumour that the Valar covet them too, turns admiration into suspicion. Fëanor begins wearing them rarely and guarding them jealously.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.55-silmarillion052",
+      "line_number": 55,
+      "target_phrase": "Finwë follows his son",
+      "annotation_text": "Finwë leaves Tirion to share Fëanor's exile at Formenos, leaving Fingolfin to rule. A father's love ratifies a son's pride, and the Noldor acquire two kings in practice.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.73-silmarillion053",
+      "line_number": 73,
+      "target_phrase": "Melkor at Formenos",
+      "annotation_text": "Melkor comes to Formenos seeking alliance and is refused, Fëanor perceiving his hunger. It is Fëanor's finest moment of insight, which makes his later blindness to his own possessiveness the sharper.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.91-silmarillion054",
+      "line_number": 91,
+      "target_phrase": "the unrest named",
+      "annotation_text": "The chapter closes with the Noldor divided and Melkor fled from Valinor's watch. Tolkien structures the fall as slow corrosion — rumour, rivalry, arms, exile — before any single catastrophic act.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

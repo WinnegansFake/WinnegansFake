@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 17,
+  "page_number": 17,
+  "unit_title": "Quenta Silmarillion · Chapter 15 — Of the Noldor in Beleriand",
+  "annotations": [
+    {
+      "id": "017.01-silmarillion097",
+      "line_number": 1,
+      "target_phrase": "Of the Noldor in Beleriand",
+      "annotation_text": "The exiles settle, build, and quarrel; Galadriel, Finrod, and others take shape as rulers, and the first Men reach Beleriand. It is the chapter of the long peace's texture — courts, friendships, and the slow working of the Doom.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.19-silmarillion098",
+      "line_number": 19,
+      "target_phrase": "Galadriel in Doriath",
+      "annotation_text": "Galadriel dwells with Melian and learns much, while withholding the full tale of the Kinslaying. Her ambition and her restraint are both established here, ages before Lothlórien.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.37-silmarillion099",
+      "line_number": 37,
+      "target_phrase": "Finrod's friendships",
+      "annotation_text": "Finrod, most beloved of the princes, befriends Dwarves, Men, and the Sindar alike. His openness is the counter-model to Thingol's pride and Fëanor's possessiveness.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.55-silmarillion100",
+      "line_number": 55,
+      "target_phrase": "the coming of the Edain foreshadowed",
+      "annotation_text": "Tidings reach the Elves of Men moving west. The chapter prepares the meeting of kindreds as a turning point: the Elves' war will be sustained, and their story continued, by mortal allies.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.73-silmarillion101",
+      "line_number": 73,
+      "target_phrase": "Aredhel and Eöl",
+      "annotation_text": "Aredhel, Turgon's sister, leaves Gondolin against counsel and is taken by Eöl the Dark Elf. Their son Maeglin's story begins in this chapter's margins and ends in Gondolin's fall.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    },
+    {
+      "id": "017.91-silmarillion102",
+      "line_number": 91,
+      "target_phrase": "the leaguer and its strains",
+      "annotation_text": "The princes' rivalries — over land, precedence, and the Oath's shadow — strain the Siege from within. Morgoth need only wait and probe; the confederation's seams are visible to him.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "018.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

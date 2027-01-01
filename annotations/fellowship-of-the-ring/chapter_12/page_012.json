@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 12,
+  "page_number": 12,
+  "unit_title": "Book I · Chapter 12 — Flight to the Ford",
+  "annotations": [
+    {
+      "id": "012.01-fellowship067",
+      "line_number": 1,
+      "target_phrase": "Flight to the Ford",
+      "annotation_text": "Glorfindel finds the party and lends Frodo his horse; at the Ford of Bruinen the Riders are swept away by a flood Elrond and Gandalf have prepared. Book I ends with Frodo collapsing in safety he cannot yet feel.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.19-fellowship068",
+      "line_number": 19,
+      "target_phrase": "Glorfindel",
+      "annotation_text": "An Elf-lord of Rivendell, shining in the wraith-world Frodo now perceives, rides to meet them. The Elves' power, mostly glimpsed, is here direct and military.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.37-fellowship069",
+      "line_number": 37,
+      "target_phrase": "Frodo's defiance at the Ford",
+      "annotation_text": "Alone on the far bank, Frodo raises his sword and defies the Riders in Elvish, though his voice falters. It is a small, real courage: he cannot fight them, and he does not yield.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.55-fellowship070",
+      "line_number": 55,
+      "target_phrase": "the flood of Bruinen",
+      "annotation_text": "The river rises in white horses and unhorses the Riders, a defence built into Rivendell's borders. Elrond's power is hydraulic and prepared, the opposite of the Enemy's improvisation.",
+      "categories": [
+        "ancient-world"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.73-fellowship071",
+      "line_number": 73,
+      "target_phrase": "the wound and the splinter",
+      "annotation_text": "Frodo wakes in Rivendell to learn the splinter has been removed. Healing is real but incomplete; the wound will ache on anniversaries for the rest of his life.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    },
+    {
+      "id": "012.91-fellowship072",
+      "line_number": 91,
+      "target_phrase": "Gandalf's absence explained in part",
+      "annotation_text": "Gandalf was delayed by treachery and imprisonment, to be told in full at the Council. Book I closes by gathering the threads — and the people — for that reckoning.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "013.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

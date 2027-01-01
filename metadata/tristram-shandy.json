@@ -1,0 +1,277 @@
+{
+  "id": "tristram-shandy",
+  "title": "The Life and Opinions of Tristram Shandy, Gentleman",
+  "author": "Laurence Sterne",
+  "year": 1759,
+  "pagination": {
+    "totalPages": 58,
+    "startPage": 1,
+    "endPage": 58,
+    "citationFormat": "TS {page}.{line}",
+    "note": "chapter-group.line: page_number = sequential chapter-group unit 1-58 (never crossing a volume boundary), line_number = synthetic coordinate 1/16/31/46/61/76. Folder chapter_NNN = group unit; unit_title and book field carry volume and chapter range."
+  },
+  "copyright": {
+    "status": "Public Domain",
+    "notice": "Laurence Sterne, vols. I-IX 1759-1767; Everyman (1912) text with George Saintsbury introduction, Project Gutenberg #39270, public domain in the United States. Scholarly annotations distributed under CC BY-SA 4.0.",
+    "isPublicDomain": true
+  },
+  "annotations": {
+    "total": 348,
+    "verbatim": 348,
+    "anchors": 0,
+    "units": 58,
+    "unitType": "chapter-group"
+  },
+  "registers": [
+    "digression-and-time",
+    "hobby-horses",
+    "association-of-ideas",
+    "typographic-play",
+    "learned-wit-and-sermons",
+    "toby-trim-and-fortification",
+    "body-accidents-and-names",
+    "reader-address"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Volume I · Chapters I–VII"
+    },
+    {
+      "unit": 2,
+      "title": "Volume I · Chapters VIII–X"
+    },
+    {
+      "unit": 3,
+      "title": "Volume I · Chapters XI–XII"
+    },
+    {
+      "unit": 4,
+      "title": "Volume I · Chapters XIII–XVI"
+    },
+    {
+      "unit": 5,
+      "title": "Volume I · Chapters XVII–XIX"
+    },
+    {
+      "unit": 6,
+      "title": "Volume I · Chapters XX–XXI"
+    },
+    {
+      "unit": 7,
+      "title": "Volume I · Chapters XXII–XXV"
+    },
+    {
+      "unit": 8,
+      "title": "Volume II · Chapters I–III"
+    },
+    {
+      "unit": 9,
+      "title": "Volume II · Chapters IV–V"
+    },
+    {
+      "unit": 10,
+      "title": "Volume II · Chapters VI–X"
+    },
+    {
+      "unit": 11,
+      "title": "Volume II · Chapters XI–XIV"
+    },
+    {
+      "unit": 12,
+      "title": "Volume II · Chapters XV–XVII"
+    },
+    {
+      "unit": 13,
+      "title": "Volume II · Chapters XVIII–XIX"
+    },
+    {
+      "unit": 14,
+      "title": "Volume III · Chapters I–VIII"
+    },
+    {
+      "unit": 15,
+      "title": "Volume III · Chapters IX–XI"
+    },
+    {
+      "unit": 16,
+      "title": "Volume III · Chapters XII–XVIII"
+    },
+    {
+      "unit": 17,
+      "title": "Volume III · Chapters XIX–XX"
+    },
+    {
+      "unit": 18,
+      "title": "Volume III · Chapters XXI–XXIV"
+    },
+    {
+      "unit": 19,
+      "title": "Volume III · Chapters XXV–XXXIII"
+    },
+    {
+      "unit": 20,
+      "title": "Volume III · Chapters XXXIV–XXXVIII"
+    },
+    {
+      "unit": 21,
+      "title": "Volume III · Chapters XXXIX–XLII"
+    },
+    {
+      "unit": 22,
+      "title": "Volume IV · Slawkenbergius’s Tale"
+    },
+    {
+      "unit": 23,
+      "title": "Volume IV · Chapters I–IX"
+    },
+    {
+      "unit": 24,
+      "title": "Volume IV · Chapters X–XV"
+    },
+    {
+      "unit": 25,
+      "title": "Volume IV · Chapters XVI–XXI"
+    },
+    {
+      "unit": 26,
+      "title": "Volume IV · Chapters XXII–XXVII"
+    },
+    {
+      "unit": 27,
+      "title": "Volume IV · Chapters XXVIII–XXXII"
+    },
+    {
+      "unit": 28,
+      "title": "Volume V · Chapters I–II"
+    },
+    {
+      "unit": 29,
+      "title": "Volume V · Chapters III–VI"
+    },
+    {
+      "unit": 30,
+      "title": "Volume V · Chapters VII–XII"
+    },
+    {
+      "unit": 31,
+      "title": "Volume V · Chapters XIII–XIX"
+    },
+    {
+      "unit": 32,
+      "title": "Volume V · Chapters XX–XXIX"
+    },
+    {
+      "unit": 33,
+      "title": "Volume V · Chapters XXX–XXXVII"
+    },
+    {
+      "unit": 34,
+      "title": "Volume V · Chapters XXXVIII–XLIII"
+    },
+    {
+      "unit": 35,
+      "title": "Volume VI · Chapters I–VI"
+    },
+    {
+      "unit": 36,
+      "title": "Volume VI · Chapters VII–X"
+    },
+    {
+      "unit": 37,
+      "title": "Volume VI · Chapters XI–XVII"
+    },
+    {
+      "unit": 38,
+      "title": "Volume VI · Chapters XVIII–XXII"
+    },
+    {
+      "unit": 39,
+      "title": "Volume VI · Chapters XXIII–XXIX"
+    },
+    {
+      "unit": 40,
+      "title": "Volume VI · Chapters XXX–XXXIV"
+    },
+    {
+      "unit": 41,
+      "title": "Volume VI · Chapters XXXV–XL"
+    },
+    {
+      "unit": 42,
+      "title": "Volume VII · Chapters I–VII"
+    },
+    {
+      "unit": 43,
+      "title": "Volume VII · Chapters VIII–XVI"
+    },
+    {
+      "unit": 44,
+      "title": "Volume VII · Chapters XVII–XXI"
+    },
+    {
+      "unit": 45,
+      "title": "Volume VII · Chapters XXII–XXIX"
+    },
+    {
+      "unit": 46,
+      "title": "Volume VII · Chapters XXX–XXXV"
+    },
+    {
+      "unit": 47,
+      "title": "Volume VII · Chapters XXXVI–XLIII"
+    },
+    {
+      "unit": 48,
+      "title": "Volume VIII · Chapters I–IX"
+    },
+    {
+      "unit": 49,
+      "title": "Volume VIII · Chapters X–XVIII"
+    },
+    {
+      "unit": 50,
+      "title": "Volume VIII · Chapter XIX"
+    },
+    {
+      "unit": 51,
+      "title": "Volume VIII · Chapters XX–XXV"
+    },
+    {
+      "unit": 52,
+      "title": "Volume VIII · Chapters XXVI–XXXIII"
+    },
+    {
+      "unit": 53,
+      "title": "Volume VIII · Chapters XXXIV–XXXV"
+    },
+    {
+      "unit": 54,
+      "title": "Volume IX · Chapters I–VII"
+    },
+    {
+      "unit": 55,
+      "title": "Volume IX · Chapters VIII–XIV"
+    },
+    {
+      "unit": 56,
+      "title": "Volume IX · Chapters XV–XXIV"
+    },
+    {
+      "unit": 57,
+      "title": "Volume IX · Chapters XXV–XXX"
+    },
+    {
+      "unit": 58,
+      "title": "Volume IX · Chapters XXXI–XXXIII"
+    }
+  ],
+  "notes": "Public domain (Sterne 1759-1767); base text Project Gutenberg #39270 (Everyman 1912). 311 printed chapter headings across nine volumes (25/19/42/31/43/40/43/35/33; IV numbered to XXXII with XXIV wanting) grouped length-scaled into 58 chapter-group units x 6 = 348 verbatim-phrase annotations.",
+  "epub": {
+    "filename": "pg39270.epub",
+    "url": "https://www.gutenberg.org/cache/epub/39270/pg39270.epub",
+    "sha256": "2bccb9b4e9a893dc1df47b2708c28f9e4c8794bf8776aa1fbbe452e362195fb2",
+    "size_bytes": 594677,
+    "note": "Canonical checksum pin hashed 2026-12-28; Gutenberg regenerates EPUBs occasionally, so a future download may checksum-mismatch until the pin is refreshed."
+  }
+}

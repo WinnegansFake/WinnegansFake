@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Chapter 4 — Bene Gesserit Teaching",
+  "annotations": [
+    {
+      "id": "004.01-heret019",
+      "line_number": 1,
+      "target_phrase": "epigraph: Bene Gesserit Teaching",
+      "annotation_text": "The chapter opens under Bene Gesserit Teaching, its burden each human's place to stand; in the Taraza's design movement that framing is tested against events rather than merely illustrated. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-heret020",
+      "line_number": 19,
+      "target_phrase": "Taraza's design: Bene Gesserit archives",
+      "annotation_text": "Within Taraza's design, fifteen centuries after Leto, Taraza orders a Duncan ghola from the Tleilaxu and plans around Rakis and Sheeana. The pressure point here, under an epigraph on each human's place to stand, is Bene Gesserit archives, where private motive and imperial design stop being separable. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-heret021",
+      "line_number": 37,
+      "target_phrase": "Sheeana",
+      "annotation_text": "Sheeana carries this unit's share of the Taraza's design arc; Herbert keeps the figure legible as person and as instrument of Tleilaxu axlotl tanks in the unit headed by Bene Gesserit Teaching. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-heret022",
+      "line_number": 55,
+      "target_phrase": "Tleilaxu axlotl tanks",
+      "annotation_text": "Tleilaxu axlotl tanks is not background colour in chapter 4 of Heretics: it constrains what Bellonda can choose and what the epigraph on each human's place to stand can honestly claim. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-heret023",
+      "line_number": 73,
+      "target_phrase": "Bellonda and Bene Gesserit archives",
+      "annotation_text": "The pairing of Bellonda with Bene Gesserit archives sharpens the volume's central bargain in this Bene Gesserit Teaching unit — control purchased by surrendering a future. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-heret024",
+      "line_number": 91,
+      "target_phrase": "aftermath in Taraza's design",
+      "annotation_text": "By the unit's close the Taraza's design movement has shifted the board for Sheeana and Bellonda alike; later chapters inherit this each human's place to stand settlement, not the intention behind it. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

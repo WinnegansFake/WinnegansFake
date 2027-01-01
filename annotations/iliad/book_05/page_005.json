@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 5,
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book 5 — The exploits of Diomed, who, though wounded by Pandarus, continues fighting—He kills Pandarus and wounds AEneas—Venus rescues AEneas, but being wounded by Diomed, commits him to the care of Apollo and goes to Olympus, where she is tended by her mother Dione—Mars encourages the Trojans, and AEneas returns to the fight cured of his wound—Minerva and Juno help the Achaeans, and by the advice of the former Diomed wounds Mars, who returns to Olympus to get cured.",
+  "annotations": [
+    {
+      "id": "005.01-il025",
+      "line_number": 1,
+      "target_phrase": "put valour into the heart of Diomed",
+      "annotation_text": "With Achilles withdrawn, Athena makes Diomed blaze, fire streaming from his helmet and shield. Book 5 is the aristeia of a substitute hero: the poem shows what the Achaeans can do without Achilles, so that his absence, and its cost, can be measured.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 22 (Minerva deceives Hector)"
+      ]
+    },
+    {
+      "id": "005.13-il026",
+      "line_number": 13,
+      "target_phrase": "she made his limbs supple",
+      "annotation_text": "Wounded by Pandarus, Diomed prays and Athena heals and licences him: he may now fight even gods, except Aphrodite. The permission is a trap of categories — he will wound Venus and Mars, testing exactly where mortal excellence ends and impiety begins.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 19 (Minerva feeds Achilles nectar)"
+      ]
+    },
+    {
+      "id": "005.29-il027",
+      "line_number": 29,
+      "target_phrase": "he knew her to be feeble",
+      "annotation_text": "Diomed pursues Venus as she rescues Aeneas, knowing she is no war goddess, and spears her wrist; ichor flows. A mortal wounds a goddess and survives because she is the wrong kind of god for battle — the poem's theology has jurisdictions, and Diomed exploits them.",
+      "categories": [
+        "gods-and-fate",
+        "women-and-the-prize"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 1 (Venus saves Aeneas)"
+      ]
+    },
+    {
+      "id": "005.33-il028",
+      "line_number": 33,
+      "target_phrase": "Bear it, my child",
+      "annotation_text": "Dione comforts the wounded Venus with a catalogue of gods hurt by mortals: Mars bound in a jar, Hera shot, Hades pierced. Divine suffering is real but never final, which is precisely what makes it obscene beside the men dying unhealed below.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Thetis and Vulcan)"
+      ]
+    },
+    {
+      "id": "005.39-il029",
+      "line_number": 39,
+      "target_phrase": "Sarpedon rebuked Hector very sternly",
+      "annotation_text": "Sarpedon, fighting far from Lycia for a city not his own, shames Hector for hanging back while allies die. The rebuke defines the ally's bargain: honour is owed where the fighting is, and Hector's caution reads, to those paying for Troy, as debt unpaid.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (the death of Sarpedon)"
+      ]
+    },
+    {
+      "id": "005.67-il030",
+      "line_number": 67,
+      "target_phrase": "put a stop to the murderous doings of Mars",
+      "annotation_text": "Athena guides Diomed's spear into Mars' belly, and the war god bellows like ten thousand men before fleeing to Olympus to complain. Zeus calls him the most hateful of gods. Even war itself, personified, can be wounded, routed and scolded by its father.",
+      "categories": [
+        "gods-and-fate",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 21 (the gods fight among themselves)"
+      ]
+    }
+  ]
+}

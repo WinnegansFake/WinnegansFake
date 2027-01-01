@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 20,
+  "page_number": 20,
+  "unit_title": "Book IV · Chapter 9 — Shelob's Lair",
+  "annotations": [
+    {
+      "id": "020.01-towers115",
+      "line_number": 1,
+      "target_phrase": "Shelob's Lair",
+      "annotation_text": "In the tunnels of Cirith Ungol, Shelob the great spider hunts the hobbits; Frodo drives her off with the phial's light and is stung as he escapes. The chapter is the book's purest horror, older than Sauron himself.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.19-towers116",
+      "line_number": 19,
+      "target_phrase": "Shelob's antiquity",
+      "annotation_text": "Shelob is the last child of Ungoliant, older than the Rings and indifferent to Sauron's war; he tolerates her as a guard he does not feed. Evil in Tolkien is not one thing, and its oldest forms owe the Dark Lord nothing.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.37-towers117",
+      "line_number": 37,
+      "target_phrase": "the darkness of the tunnel",
+      "annotation_text": "The lair's darkness is a substance the phial must push against. Galadriel's gift, light of Eärendil's star, is the Silmarillion answering the descendant of the Trees' killer.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.55-towers118",
+      "line_number": 55,
+      "target_phrase": "Gollum's attack on Sam",
+      "annotation_text": "Gollum springs on Sam in the tunnel to separate him from Frodo, and Sam fights him off. The betrayal is complete and physical at last, and Sam's fury nearly kills him.",
+      "categories": [
+        "gollum"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.73-towers119",
+      "line_number": 73,
+      "target_phrase": "Frodo stung",
+      "annotation_text": "Shelob stings Frodo from behind as he runs for the pass, and he falls as if dead. The quest appears ended by a creature who does not know or care what the Ring is.",
+      "categories": [
+        "shadow-enemy"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    },
+    {
+      "id": "020.91-towers120",
+      "line_number": 91,
+      "target_phrase": "Sam drives Shelob off",
+      "annotation_text": "Sam takes up Sting and the phial and wounds Shelob, driving her back into her darkness. The gardener's stand against an ancient horror is the chapter's transformation of Sam into a hero of the old tales.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "021.01"
+      ]
+    }
+  ],
+  "book": "Book IV"
+}

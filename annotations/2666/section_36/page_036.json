@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 36,
+  "part": 4,
+  "page_number": 36,
+  "unit_title": "Part 4, Section 16 — Juarez behind Santa Teresa",
+  "annotations": [
+    {
+      "id": "036.01-b211",
+      "line_number": 1,
+      "target_phrase": "Ciudad Juarez model",
+      "annotation_text": "Ciudad Juarez model: Santa Teresa is modelled on Juarez, moved to Sonora. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.19-b212",
+      "line_number": 19,
+      "target_phrase": "Chihuahua femicides",
+      "annotation_text": "Chihuahua femicides: hundreds of women murdered since 1993 ground the fiction. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.37-b213",
+      "line_number": 37,
+      "target_phrase": "430 women",
+      "annotation_text": "430 women: contemporary reporting counted over 430 dead in Chihuahua. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.55-b214",
+      "line_number": 55,
+      "target_phrase": "young poor women",
+      "annotation_text": "young poor women: victims are largely young, poor and working. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.73-b215",
+      "line_number": 73,
+      "target_phrase": "border industry",
+      "annotation_text": "border industry: maquiladoras and migration supply the victim pool. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    },
+    {
+      "id": "036.91-b216",
+      "line_number": 91,
+      "target_phrase": "fiction and record",
+      "annotation_text": "fiction and record: the catalogue honours real dead without claiming their files. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "037.01"
+      ]
+    }
+  ]
+}

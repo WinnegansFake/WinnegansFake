@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Book I · Chapter 5 — A Conspiracy Unmasked",
+  "annotations": [
+    {
+      "id": "005.01-fellowship025",
+      "line_number": 1,
+      "target_phrase": "A Conspiracy Unmasked",
+      "annotation_text": "At Crickhollow, Merry and Pippin reveal they have long known about the Ring and mean to come with Frodo. The conspiracy of friends replaces Frodo's plan of solitary flight with chosen companionship.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-fellowship026",
+      "line_number": 19,
+      "target_phrase": "the friends' knowledge",
+      "annotation_text": "Merry has read Bilbo's book and watched the Ring's use for years. Hobbit friendship in Tolkien is observant and unsentimental: they know, they wait, and they act when needed.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-fellowship027",
+      "line_number": 37,
+      "target_phrase": "Frodo's reluctance",
+      "annotation_text": "Frodo tries to refuse their company for their safety and is overruled. The pattern recurs throughout: the Ring-bearer must be accompanied against his own protective instinct.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-fellowship028",
+      "line_number": 55,
+      "target_phrase": "the bath and the house",
+      "annotation_text": "Baths, supper, and a song about bathing ground the chapter in domestic comfort on the edge of departure. Tolkien lingers on ordinary pleasures precisely because they are what is being defended.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-fellowship029",
+      "line_number": 73,
+      "target_phrase": "the Old Forest plan",
+      "annotation_text": "To throw off pursuit they will go through the Old Forest, which even the Shire's maps treat as hostile. The decision trades a known danger, Riders, for an older and stranger one.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-fellowship030",
+      "line_number": 91,
+      "target_phrase": "Fatty Bolger stays behind",
+      "annotation_text": "Fatty remains at Crickhollow to keep up appearances, a brave and thankless post. The novel honours those who hold the home front and are frightened doing it.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

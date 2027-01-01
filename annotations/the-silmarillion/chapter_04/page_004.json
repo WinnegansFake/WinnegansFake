@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 4,
+  "page_number": 4,
+  "unit_title": "Quenta Silmarillion · Chapter 2 — Of Aulë and Yavanna",
+  "annotations": [
+    {
+      "id": "004.01-silmarillion019",
+      "line_number": 1,
+      "target_phrase": "Of Aulë and Yavanna",
+      "annotation_text": "A small chapter with the legendarium's whole theology of making inside it: Aulë, impatient for pupils, fashions the Dwarves in secret. It is the clearest statement that sub-creation is permitted and usurpation is not.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.19-silmarillion020",
+      "line_number": 19,
+      "target_phrase": "Aulë makes the Dwarves",
+      "annotation_text": "Aulë makes the seven Fathers of the Dwarves from earth and stone, teaching them speech. Because the Flame is not his to give, they move only when his thought is on them — puppets until Ilúvatar intervenes.",
+      "categories": [
+        "creation-music"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.37-silmarillion021",
+      "line_number": 37,
+      "target_phrase": "Ilúvatar's rebuke and mercy",
+      "annotation_text": "Ilúvatar confronts Aulë, who offers to destroy his work; instead the Dwarves are adopted and given true life, but must sleep until after the Elves awake. Repentance, not the making itself, is what is rewarded.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.55-silmarillion022",
+      "line_number": 55,
+      "target_phrase": "Yavanna's fear for the trees",
+      "annotation_text": "Yavanna grieves that Dwarves will fell trees for their forges, and pleads for her growing things. The chapter balances craft against husbandry, a tension Tolkien never resolves cheaply.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.73-silmarillion023",
+      "line_number": 73,
+      "target_phrase": "the Ents promised",
+      "annotation_text": "Manwë reveals that shepherds of the trees, the Ents, were already in the Music. Yavanna's consolation is real but deferred — protection for forests will arrive, and will still not save most of them.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    },
+    {
+      "id": "004.91-silmarillion024",
+      "line_number": 91,
+      "target_phrase": "Dwarvish secrecy",
+      "annotation_text": "The Dwarves' maker teaches them a language of their own, kept guarded from outsiders. Khuzdul's secrecy, noted here in embryo, becomes a cultural constant through The Lord of the Rings.",
+      "categories": [
+        "language-names"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "005.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

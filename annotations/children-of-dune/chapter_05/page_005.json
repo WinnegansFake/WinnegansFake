@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "children-of-dune",
+  "chapter": 5,
+  "page_number": 5,
+  "unit_title": "Chapter 5 — The Preacher at Arrakeen",
+  "annotations": [
+    {
+      "id": "005.01-child025",
+      "line_number": 1,
+      "target_phrase": "epigraph: The Preacher at Arrakeen",
+      "annotation_text": "The chapter opens under The Preacher at Arrakeen, its burden return to original Fremen faith; in the regency and Preacher movement that framing is tested against events rather than merely illustrated. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.19-child026",
+      "line_number": 19,
+      "target_phrase": "regency and Preacher: Abomination doctrine",
+      "annotation_text": "Within regency and Preacher, Alia's regency hardens as the blind Preacher denounces her church and Jessica returns to Arrakis. The pressure point here, under an epigraph on return to original Fremen faith, is Abomination doctrine, where private motive and imperial design stop being separable. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.37-child027",
+      "line_number": 37,
+      "target_phrase": "Irulan",
+      "annotation_text": "Irulan carries this unit's share of the regency and Preacher arc; Herbert keeps the figure legible as person and as instrument of Fremen disillusion in the unit headed by The Preacher at Arrakeen. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "abomination-and-possession"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.55-child028",
+      "line_number": 55,
+      "target_phrase": "Fremen disillusion",
+      "annotation_text": "Fremen disillusion is not background colour in chapter 5 of Children: it constrains what Alia can choose and what the epigraph on return to original Fremen faith can honestly claim. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "twins-and-golden-path"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.73-child029",
+      "line_number": 73,
+      "target_phrase": "Alia and Abomination doctrine",
+      "annotation_text": "The pairing of Alia with Abomination doctrine sharpens the volume's central bargain in this The Preacher at Arrakeen unit — control purchased by surrendering a future. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    },
+    {
+      "id": "005.91-child030",
+      "line_number": 91,
+      "target_phrase": "aftermath in regency and Preacher",
+      "annotation_text": "By the unit's close the regency and Preacher movement has shifted the board for Irulan and Alia alike; later chapters inherit this return to original Fremen faith settlement, not the intention behind it. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "006.01"
+      ]
+    }
+  ],
+  "book": "Children of Dune"
+}

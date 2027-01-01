@@ -20,7 +20,7 @@ const WORK = {
   "verbatim": 65,
   "anchors": 709,
   "description": "Nabokov's poem-plus-commentary machine: Shade's 999-line poem in four cantos glossed through Kinbote's 129 commentary note-fragments, indexed by note unit with line_number = the poem line addressed (to line 1000).",
-  "indexing": "note.line: page_number = Kinbote commentary note-fragment (1-129), line_number = canonical poem line the note addresses (1-1000; canto ranges 1-166/167-500/501-834/835-999). Anchor cap: at most one short verbatim heading anchor (<=4 words) per note unit, so target phrases cannot reconstruct the poem.",
+  "indexing": "note.line: page_number = Kinbote commentary note-fragment (1-129), line_number = canonical poem line the note addresses (1-1000; canto ranges 1-166/167-500/501-872/873-999). Anchor cap: at most one short verbatim heading anchor (<=4 words) per note unit, so target phrases cannot reconstruct the poem.",
   "rights": "Copyright © 1962 Vladimir Nabokov. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
   "art": "Original generated hero artwork for this dossier (no text, logos, cover compositions, or copyrighted characters).",
   "notes": "129 Kinbote note-fragments verified as the unit count (incl. line-1000 note; double notes at lines 502, 681 and 949); this slice writes notes 66-129 (line 470 to line 1000, following sibling part 1 notes 1-65 ending at line 469), 64 units x 6 = 384 annotations. Guide headings after line 469 enumerate 61 incl. double notes at 502, 681 and 949; three long notes (841-872, 991, 1000) are split into paired units to reach the 129-fragment total and sibling remaining count of 64 - flagged for edition check. Sibling part 1 unit titles merged. page_number = note unit (66-129), line_number = poem line addressed. Nabokov in copyright: original glosses only, sources Boyd/scholarship/wikis.",
@@ -494,7 +494,7 @@ const WORK = {
     },
     {
       "n": 107,
-      "title": "Note 107 (line 835-838): Now I shall spy: Canto Four opens"
+      "title": "Note 107 (line 835-838): Now I shall spy"
     },
     {
       "n": 108,

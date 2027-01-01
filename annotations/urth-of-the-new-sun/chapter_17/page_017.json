@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 17,
+  "page_number": 17,
+  "annotations": [
+    {
+      "id": "017.01-uons097",
+      "line_number": 1,
+      "target_phrase": "The Isle",
+      "annotation_text": "The titled chapter XVII opens the Yesod and examination movement: through skirmish and semblance to Yesod, the Epitome and Isle, Severian is examined and meets Tzadkiel. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.16-uons098",
+      "line_number": 16,
+      "target_phrase": "Yesod and examination: higher universe Yesod",
+      "annotation_text": "Here, in The Isle, higher universe Yesod carries the chapter's weight within Yesod and examination; Wolfe lets wonder and dread share the same mechanism. Wolfe layers starfaring past over feudal present; every return crosses an earlier civilisation still exerting force.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.31-uons099",
+      "line_number": 31,
+      "target_phrase": "Gunnie",
+      "annotation_text": "Gunnie is this unit's human measure against white fountain promised in The Isle; Severian's regard for the figure says as much about the narrator as the figure. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.46-uons100",
+      "line_number": 46,
+      "target_phrase": "white fountain promised",
+      "annotation_text": "White fountain promised links chapter XVII back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.61-uons101",
+      "line_number": 61,
+      "target_phrase": "Severian and higher universe Yesod",
+      "annotation_text": "The pairing of Severian with higher universe Yesod tests whether Severian in The Isle is agent, eidolon, or instrument of the Hierogrammates' design. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "017.76-uons102",
+      "line_number": 76,
+      "target_phrase": "aftermath in Yesod and examination",
+      "annotation_text": "The unit closes the Yesod and examination arc one notch tighter: what Severian claims to remember of The Isle and what the chapter shows are not the same ledger. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Valaquenta — Account of the Valar and Maiar According to the Lore of the Eldar",
+  "annotations": [
+    {
+      "id": "002.01-silmarillion007",
+      "line_number": 1,
+      "target_phrase": "Valaquenta",
+      "annotation_text": "A catalogue, not a narrative: the Valar and Maiar are listed with their provinces, spouses, and temperaments, as Elvish lore remembers them. The subtitle's attribution matters — this is transmitted knowledge, not an omniscient roster.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-silmarillion008",
+      "line_number": 19,
+      "target_phrase": "Manwë and Varda",
+      "annotation_text": "Manwë, chief of the Valar and brother in the thought of Ilúvatar to Melkor, rules air and wind; Varda kindles the stars. Their pairing sets kingship as stewardship under Ilúvatar rather than possession.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-silmarillion009",
+      "line_number": 37,
+      "target_phrase": "Ulmo, lord of waters",
+      "annotation_text": "Ulmo dwells in the deep and rarely comes to Valinor, yet his music runs through all waters of the world. He is the Vala most consistently aiding Elves and Men in exile, help arriving by river and sea.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-silmarillion010",
+      "line_number": 55,
+      "target_phrase": "Aulë the smith",
+      "annotation_text": "Aulë delights in making and in the substances of the earth; from him come the Dwarves and, by defection, Sauron and the Balrogs' kind. Craft in Tolkien is morally neutral and therefore dangerous in impatient hands.",
+      "categories": [
+        "valar-maiar"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-silmarillion011",
+      "line_number": 73,
+      "target_phrase": "Mandos and Nienna",
+      "annotation_text": "Mandos keeps the houses of the dead and speaks dooms; Nienna mourns and teaches pity and endurance through grief. Between them the Valar contain judgment and compassion as distinct, sometimes competing, offices.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-silmarillion012",
+      "line_number": 91,
+      "target_phrase": "the Enemies",
+      "annotation_text": "The account closes with Melkor, renamed Morgoth by the Elves, and Sauron his servant. Naming is judgment: 'Morgoth', the Black Enemy, is an Elvish verdict, not a birth name, and the text keeps both registers in play.",
+      "categories": [
+        "language-names"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Valaquenta"
+}

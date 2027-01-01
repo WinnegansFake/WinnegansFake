@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Chapter 1 — Muad'dib Concordance dedication",
+  "annotations": [
+    {
+      "id": "002.01-dmess007",
+      "line_number": 1,
+      "target_phrase": "Such a rich store of myths",
+      "annotation_text": "The chapter opens under Muad'dib Concordance dedication, its burden myth enfolding Paul; in the conspiracy assembled movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-dmess008",
+      "line_number": 19,
+      "target_phrase": "conspiracy assembled: contraceptive treachery",
+      "annotation_text": "Within conspiracy assembled, the Wallach IX conspirators weaponise a Duncan ghola while Paul rules an empire his jihad made ungovernable. The pressure point here, under an epigraph on myth enfolding Paul, is contraceptive treachery, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-dmess009",
+      "line_number": 37,
+      "target_phrase": "Alia",
+      "annotation_text": "Alia carries this unit's share of the conspiracy assembled arc; Herbert keeps the figure legible as person and as instrument of jihad's dead in the unit headed by Muad'dib Concordance dedication. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-dmess010",
+      "line_number": 55,
+      "target_phrase": "jihad's dead",
+      "annotation_text": "Jihad's dead is not background colour in chapter 2 of Messiah: it constrains what Scytale can choose and what the epigraph on myth enfolding Paul can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-dmess011",
+      "line_number": 73,
+      "target_phrase": "Scytale and contraceptive treachery",
+      "annotation_text": "The pairing of Scytale with contraceptive treachery sharpens the volume's central bargain in this Muad'dib Concordance dedication unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-dmess012",
+      "line_number": 91,
+      "target_phrase": "aftermath in conspiracy assembled",
+      "annotation_text": "By the unit's close the conspiracy assembled movement has shifted the board for Alia and Scytale alike; later chapters inherit this myth enfolding Paul settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

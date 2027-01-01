@@ -1,0 +1,118 @@
+{
+  "id": "return-of-the-king",
+  "title": "The Return of the King",
+  "author": "J. R. R. Tolkien",
+  "year": 1955,
+  "pagination": {
+    "totalPages": 19,
+    "startPage": 1,
+    "endPage": 19,
+    "citationFormat": "Return of the King {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-19), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1955 J. R. R. Tolkien. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 114,
+    "verbatim": 19,
+    "anchors": 95,
+    "units": 19,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "gondor",
+    "kingship",
+    "war",
+    "rohan",
+    "shadow",
+    "companionship",
+    "ring",
+    "doom"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Book V · Chapter 1 — Minas Tirith"
+    },
+    {
+      "unit": 2,
+      "title": "Book V · Chapter 2 — The Passing of the Grey Company"
+    },
+    {
+      "unit": 3,
+      "title": "Book V · Chapter 3 — The Muster of Rohan"
+    },
+    {
+      "unit": 4,
+      "title": "Book V · Chapter 4 — The Siege of Gondor"
+    },
+    {
+      "unit": 5,
+      "title": "Book V · Chapter 5 — The Ride of the Rohirrim"
+    },
+    {
+      "unit": 6,
+      "title": "Book V · Chapter 6 — The Battle of the Pelennor Fields"
+    },
+    {
+      "unit": 7,
+      "title": "Book V · Chapter 7 — The Pyre of Denethor"
+    },
+    {
+      "unit": 8,
+      "title": "Book V · Chapter 8 — The Houses of Healing"
+    },
+    {
+      "unit": 9,
+      "title": "Book V · Chapter 9 — The Last Debate"
+    },
+    {
+      "unit": 10,
+      "title": "Book V · Chapter 10 — The Black Gate Opens"
+    },
+    {
+      "unit": 11,
+      "title": "Book VI · Chapter 1 — The Tower of Cirith Ungol"
+    },
+    {
+      "unit": 12,
+      "title": "Book VI · Chapter 2 — The Land of Shadow"
+    },
+    {
+      "unit": 13,
+      "title": "Book VI · Chapter 3 — Mount Doom"
+    },
+    {
+      "unit": 14,
+      "title": "Book VI · Chapter 4 — The Field of Cormallen"
+    },
+    {
+      "unit": 15,
+      "title": "Book VI · Chapter 5 — The Steward and the King"
+    },
+    {
+      "unit": 16,
+      "title": "Book VI · Chapter 6 — Many Partings"
+    },
+    {
+      "unit": 17,
+      "title": "Book VI · Chapter 7 — Homeward Bound"
+    },
+    {
+      "unit": 18,
+      "title": "Book VI · Chapter 8 — The Scouring of the Shire"
+    },
+    {
+      "unit": 19,
+      "title": "Book VI · Chapter 9 — The Grey Havens"
+    }
+  ],
+  "notes": "In copyright (Tolkien estate; George Allen & Unwin 1955): no reproduced text; original glosses from chapter summaries, Tolkien Gateway, Encyclopedia of Arda and reference contents as cited per annotation. Books V-VI of The Lord of the Rings: Book V 10 chapters, Book VI 9 chapters, 19 x 6 = 114, chapter.line with page_number = global chapter 1-19 within this volume (Book V 1-10, Book VI 11-19), line_number spread 1/19/37/55/73/91. Chapter titles verbatim as printed. Appendices A-F (annals of kings and rulers, tale of years, family trees, calendars, writing and spelling, pronunciation and indexes) are printed with this volume and are dossier-level, not chapter units; no appendix annotations in this slice. Verbatim count = 19, the chapter titles used as line-1 target_phrases; all other 95 target_phrases are original topic anchors, no passage quoted. epub:null - commercial EPUB is DRM'd and spine uninspected; mapper needs sequential counter with 10/9 book count validation and chapter-title fingerprint, no checksum pin, and must stop at Book VI chapter 9 before the Appendices.",
+  "epub": {
+    "filename": "return-of-the-king.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

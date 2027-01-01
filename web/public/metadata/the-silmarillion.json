@@ -1,0 +1,154 @@
+{
+  "id": "the-silmarillion",
+  "title": "The Silmarillion",
+  "author": "J. R. R. Tolkien",
+  "year": 1977,
+  "pagination": {
+    "totalPages": 28,
+    "startPage": 1,
+    "endPage": 28,
+    "citationFormat": "Silmarillion {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-28), line_number = synthetic coordinate spread through the chapter. "
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1977 J. R. R. Tolkien. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 168,
+    "verbatim": 28,
+    "anchors": 140,
+    "units": 28,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "creation-music",
+    "valar-maiar",
+    "elves-exile",
+    "feanor-oath",
+    "men-mortality",
+    "beleriand-wars",
+    "language-names",
+    "doom-providence"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Ainulindalë — The Music of the Ainur"
+    },
+    {
+      "unit": 2,
+      "title": "Valaquenta — Account of the Valar and Maiar According to the Lore of the Eldar"
+    },
+    {
+      "unit": 3,
+      "title": "Quenta Silmarillion · Chapter 1 — Of the Beginning of Days"
+    },
+    {
+      "unit": 4,
+      "title": "Quenta Silmarillion · Chapter 2 — Of Aulë and Yavanna"
+    },
+    {
+      "unit": 5,
+      "title": "Quenta Silmarillion · Chapter 3 — Of the Coming of the Elves and the Captivity of Melkor"
+    },
+    {
+      "unit": 6,
+      "title": "Quenta Silmarillion · Chapter 4 — Of Thingol and Melian"
+    },
+    {
+      "unit": 7,
+      "title": "Quenta Silmarillion · Chapter 5 — Of Eldamar and the Princes of the Eldalië"
+    },
+    {
+      "unit": 8,
+      "title": "Quenta Silmarillion · Chapter 6 — Of Fëanor and the Unchaining of Melkor"
+    },
+    {
+      "unit": 9,
+      "title": "Quenta Silmarillion · Chapter 7 — Of the Silmarils and the Unrest of the Noldor"
+    },
+    {
+      "unit": 10,
+      "title": "Quenta Silmarillion · Chapter 8 — Of the Darkening of Valinor"
+    },
+    {
+      "unit": 11,
+      "title": "Quenta Silmarillion · Chapter 9 — Of the Flight of the Noldor"
+    },
+    {
+      "unit": 12,
+      "title": "Quenta Silmarillion · Chapter 10 — Of the Sindar"
+    },
+    {
+      "unit": 13,
+      "title": "Quenta Silmarillion · Chapter 11 — Of the Sun and Moon and the Hiding of Valinor"
+    },
+    {
+      "unit": 14,
+      "title": "Quenta Silmarillion · Chapter 12 — Of Men"
+    },
+    {
+      "unit": 15,
+      "title": "Quenta Silmarillion · Chapter 13 — Of the Return of the Noldor"
+    },
+    {
+      "unit": 16,
+      "title": "Quenta Silmarillion · Chapter 14 — Of Beleriand and Its Realms"
+    },
+    {
+      "unit": 17,
+      "title": "Quenta Silmarillion · Chapter 15 — Of the Noldor in Beleriand"
+    },
+    {
+      "unit": 18,
+      "title": "Quenta Silmarillion · Chapter 16 — Of Maeglin"
+    },
+    {
+      "unit": 19,
+      "title": "Quenta Silmarillion · Chapter 17 — Of the Coming of Men into the West"
+    },
+    {
+      "unit": 20,
+      "title": "Quenta Silmarillion · Chapter 18 — Of the Ruin of Beleriand and the Fall of Fingolfin"
+    },
+    {
+      "unit": 21,
+      "title": "Quenta Silmarillion · Chapter 19 — Of Beren and Lúthien"
+    },
+    {
+      "unit": 22,
+      "title": "Quenta Silmarillion · Chapter 20 — Of the Fifth Battle: Nirnaeth Arnoediad"
+    },
+    {
+      "unit": 23,
+      "title": "Quenta Silmarillion · Chapter 21 — Of Túrin Turambar"
+    },
+    {
+      "unit": 24,
+      "title": "Quenta Silmarillion · Chapter 22 — Of the Ruin of Doriath"
+    },
+    {
+      "unit": 25,
+      "title": "Quenta Silmarillion · Chapter 23 — Of Tuor and the Fall of Gondolin"
+    },
+    {
+      "unit": 26,
+      "title": "Quenta Silmarillion · Chapter 24 — Of the Voyage of Eärendil and the War of Wrath"
+    },
+    {
+      "unit": 27,
+      "title": "Akallabêth — The Downfall of Númenor"
+    },
+    {
+      "unit": 28,
+      "title": "Of the Rings of Power and the Third Age"
+    }
+  ],
+  "notes": "In copyright (Tolkien estate; ed. Christopher Tolkien, George Allen & Unwin 1977): no reproduced text; original glosses from chapter summaries, Tolkien Gateway, Encyclopedia of Arda and reference contents as cited per annotation. Scheme stated: page_number = global unit 1-28, where unit 1 = Ainulindale, unit 2 = Valaquenta, units 3-26 = Quenta Silmarillion chapters 1-24, unit 27 = Akallabeth, unit 28 = Of the Rings of Power and the Third Age; chapter.line with line_number spread 1/19/37/55/73/91, 6 per unit, 28 x 6 = 168. Foreword, Preface, the Waldman letter, genealogies/tables, pronunciation note, index and name-elements appendix are dossier-level, not units. Verbatim count = 28, the unit/chapter titles used as line-1 target_phrases; all other 140 target_phrases are original topic anchors, no passage quoted. epub:null - commercial EPUB is DRM'd and spine uninspected; mapper needs sequential counter over the five parts with 1/1/24/1/1 count validation and title fingerprint, no checksum pin.",
+  "epub": {
+    "filename": "the-silmarillion.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-two-towers",
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Book III · Chapter 10 — The Voice of Saruman",
+  "annotations": [
+    {
+      "id": "010.01-towers055",
+      "line_number": 1,
+      "target_phrase": "The Voice of Saruman",
+      "annotation_text": "Gandalf parleys with Saruman from the steps of Orthanc; Saruman's voice nearly sways the company before Gandalf breaks his staff and casts him from the order. The battle is rhetorical, and mercy is offered and refused.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-towers056",
+      "line_number": 19,
+      "target_phrase": "the power of Saruman's voice",
+      "annotation_text": "Saruman's speech makes his arguments seem wise and his listeners feel small for doubting. Tolkien, who distrusted propaganda, gives the demagogue's gift a literal, magical form.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-towers057",
+      "line_number": 37,
+      "target_phrase": "Théoden's refusal",
+      "annotation_text": "Théoden, who has most cause to hate Saruman, refuses his flattery and names his crimes. The healed king is the parley's moral anchor, proof of chapter 6's work.",
+      "categories": [
+        "war-and-kingship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Two Towers (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-towers058",
+      "line_number": 55,
+      "target_phrase": "Gandalf's offer",
+      "annotation_text": "Gandalf offers Saruman freedom and a share in the work if he will repent and surrender his keys and staff. The offer is genuine; the tragedy is that Saruman can no longer imagine accepting it.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Wikipedia, The Two Towers (contents and chapter list)",
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-towers059",
+      "line_number": 73,
+      "target_phrase": "the staff broken",
+      "annotation_text": "Gandalf breaks Saruman's staff and expels him from the White Council. Authority in Tolkien is conferred and can be withdrawn; Saruman remains in Orthanc, diminished and dangerous.",
+      "categories": [
+        "ents-and-isengard"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Two Towers entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-towers060",
+      "line_number": 91,
+      "target_phrase": "Gríma's missile",
+      "annotation_text": "Gríma hurls a heavy sphere from the tower that nearly kills Gandalf: the palantír of Orthanc. Treachery's throw delivers the seeing-stone into the Company's hands.",
+      "categories": [
+        "companionship-and-pity"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Two Towers chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ],
+  "book": "Book III"
+}

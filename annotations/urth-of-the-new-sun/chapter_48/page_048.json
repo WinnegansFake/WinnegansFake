@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 48,
+  "page_number": 48,
+  "annotations": [
+    {
+      "id": "048.01-uons283",
+      "line_number": 1,
+      "target_phrase": "Old Lands and New",
+      "annotation_text": "The titled chapter XLVIII opens the flood, Apu-Punchau, Ushas movement: tides drown old lands, Severian becomes Apu-Punchau to a primitive tribe, dies, and wakes on Ushas as the Sleeper. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "048.16-uons284",
+      "line_number": 16,
+      "target_phrase": "flood, Apu-Punchau, Ushas: appendix miracle retold",
+      "annotation_text": "Here, in Old Lands and New, appendix miracle retold carries the chapter's weight within flood, Apu-Punchau, Ushas; Wolfe lets wonder and dread share the same mechanism. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "048.31-uons285",
+      "line_number": 31,
+      "target_phrase": "the priest of Ushas",
+      "annotation_text": "the priest of Ushas is this unit's human measure against darkness in the House of Day in Old Lands and New; Severian's regard for the figure says as much about the narrator as the figure. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "048.46-uons286",
+      "line_number": 46,
+      "target_phrase": "darkness in the House of Day",
+      "annotation_text": "Darkness in the house of day links chapter XLVIII back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "048.61-uons287",
+      "line_number": 61,
+      "target_phrase": "Juturna and appendix miracle retold",
+      "annotation_text": "The pairing of Juturna with appendix miracle retold tests whether Severian in Old Lands and New is agent, eidolon, or instrument of the Hierogrammates' design. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "archaic-lexicon",
+        "women-of-urth"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "048.76-uons288",
+      "line_number": 76,
+      "target_phrase": "aftermath in flood, Apu-Punchau, Ushas",
+      "annotation_text": "The unit closes the flood, Apu-Punchau, Ushas arc one notch tighter: what Severian claims to remember of Old Lands and New and what the chapter shows are not the same ledger. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "religion-and-conciliator",
+        "unreliable-narration"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "work": "zero-history",
+  "chapter": 61,
+  "page_number": 61,
+  "annotations": [
+    {
+      "id": "061.01-zh361",
+      "line_number": 1,
+      "target_phrase": "Facial Recognition",
+      "annotation_text": "Chapter title, quoted verbatim as the anchor for this unit. In Gracie, Garreth and the military contract, Gibson's titled chapters, as in Count Zero and Virtual Light, let the reader navigate by emblem rather than number alone. The title's register, hardboiled noir intertext, colours the chapter: Zero History builds its present-tense thriller from such found phrases, brand names, tradecraft slang and place-names treated as poetry. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "062.01",
+        "count-zero:025.01"
+      ]
+    },
+    {
+      "id": "061.19-zh362",
+      "line_number": 19,
+      "target_phrase": "Hollis Henry",
+      "annotation_text": "Hollis returns to Bigend's employ broke after the financial crash, her book neglected, her ex-boyfriend Garreth vanished into BASE jumping. Zero History tests whether her wariness can survive needing the money. Read against this chapter, \"Facial Recognition\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Bridge trilogy's virtual light and idoru fandom prefigure this mediated present, screens everted onto streets and bodies.",
+      "categories": [
+        "secret-brand-and-fashion",
+        "pattern-and-data"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "061.01",
+        "virtual-light:023.01"
+      ]
+    },
+    {
+      "id": "061.37-zh363",
+      "line_number": 37,
+      "target_phrase": "Milgrim",
+      "annotation_text": "Milgrim, detoxed in a Swiss clinic at Bigend's expense, starts the novel with no credit, no address, no history. His recovery is the title's ground zero: a self rebuilt from paperwork upward. Read against this chapter, \"Facial Recognition\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Count Zero's loa and boxes, systems that speak through people, echo in these networks that speak through brands and coordinates.",
+      "categories": [
+        "military-contracting",
+        "media-and-celebrity"
+      ],
+      "sources": [
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)",
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "061.01",
+        "idoru:017.01"
+      ]
+    },
+    {
+      "id": "061.55-zh364",
+      "line_number": 55,
+      "target_phrase": "Hubertus Bigend",
+      "annotation_text": "Bigend, outmanoeuvred by arms dealers and facing a corporate coup, wants Gabriel Hounds and a military clothing contract. The trilogy's puppet-master finally meets players who can out-Bigend him. Read against this chapter, \"Facial Recognition\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Idoru's virtual celebrity and All Tomorrow's Parties' nodal patterning are the direct forebears of this book's secret signals.",
+      "categories": [
+        "street-tech-and-slang",
+        "corporate-and-state-power"
+      ],
+      "sources": [
+        "Penguin Random House, Blue Ant series page (penguinrandomhouse.com/series/3BA/blue-ant/)",
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "061.01",
+        "mona-lisa-overdrive:019.01"
+      ]
+    },
+    {
+      "id": "061.73-zh365",
+      "line_number": 73,
+      "target_phrase": "Blue Ant",
+      "annotation_text": "Blue Ant in Zero History is both weapon and target, its founder's curiosity now a liability. The agency that sold anticipation must survive being anticipated. Read against this chapter, \"Facial Recognition\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. Mona Lisa Overdrive's aleph and simstim celebrity complete the lineage: mediated experience as environment, not entertainment.",
+      "categories": [
+        "pattern-and-data",
+        "bodies-and-identity"
+      ],
+      "sources": [
+        "Kirkus Reviews, Zero History (kirkusreviews.com/book-reviews/william-gibson/zero-history/)",
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "061.01",
+        "all-tomorrows-parties:065.01"
+      ]
+    },
+    {
+      "id": "061.91-zh366",
+      "line_number": 91,
+      "target_phrase": "Gabriel Hounds",
+      "annotation_text": "The secret clothing brand, sold by emailed drops, one per person, no shops, no advertising, is anti-marketing as marketing perfected. Bigend wants its maker the way he wanted the footage's: to own the secret of the secret. Read against this chapter, \"Facial Recognition\" (Gracie, Garreth and the military contract), the motif sharpens: Gibson keeps the Blue Ant books in the recognisable present, so the strangeness is diagnostic rather than escapist. The Sprawl trilogy's extractions and zaibatsu contracts are the ancestry here, corporate power now wearing an agency's smile.",
+      "categories": [
+        "media-and-celebrity",
+        "hardboiled-noir-intertext"
+      ],
+      "sources": [
+        "Publishers Weekly, Zero History (publishersweekly.com/9780399156823)",
+        "Finnish Society for Science Fiction and Fantasy, Agents or Pawns? Power relations in Gibson's Bigend trilogy (journal.finfar.org)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "061.01",
+        "count-zero:030.01"
+      ]
+    }
+  ]
+}

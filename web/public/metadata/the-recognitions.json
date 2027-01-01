@@ -1,0 +1,130 @@
+{
+  "id": "the-recognitions",
+  "title": "The Recognitions",
+  "author": "William Gaddis",
+  "year": 1955,
+  "pagination": {
+    "totalPages": 22,
+    "startPage": 1,
+    "endPage": 22,
+    "citationFormat": "TR {page}.{line}",
+    "note": "chapter.line: page_number = chapter (1-22), line_number = synthetic coordinate spread through the chapter. Part I 7 chapters + Part II 9 + Part III 5 + unnumbered Epilogue (indexed part_03/chapter_06 pseudo-chapter) = 22 units"
+  },
+  "copyright": {
+    "status": "Protected by Copyright",
+    "notice": "Copyright © 1955 William Gaddis. Scholarly annotations distributed under CC BY-SA 4.0. Source EPUB must be supplied locally by the reader; no canonical edition or checksum pin is registered, so any supplied file loads without a hash refusal.",
+    "isPublicDomain": false
+  },
+  "annotations": {
+    "total": 132,
+    "verbatim": 2,
+    "anchors": 130,
+    "units": 22,
+    "unitType": "chapter"
+  },
+  "registers": [
+    "forgery-and-authenticity",
+    "religion-and-mithraism",
+    "art-and-old-masters",
+    "counterfeit-money",
+    "village-and-parties",
+    "alchemy-and-allusion",
+    "identity-and-recognition",
+    "music-and-stanley"
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "title": "Part 1 · Chapter 1 — The First Turn of the Screw — Camilla's death and Wyatt's childhood"
+    },
+    {
+      "unit": 2,
+      "title": "Part 1 · Chapter 2 — Paris — the apprentice painter"
+    },
+    {
+      "unit": 3,
+      "title": "Part 1 · Chapter 3 — New York marriage — hack work"
+    },
+    {
+      "unit": 4,
+      "title": "Part 1 · Chapter 4 — Otto in Central America — the play"
+    },
+    {
+      "unit": 5,
+      "title": "Part 1 · Chapter 5 — The Village party — everyone an artist"
+    },
+    {
+      "unit": 6,
+      "title": "Part 1 · Chapter 6 — Otto and Esme — the morning after"
+    },
+    {
+      "unit": 7,
+      "title": "Part 1 · Chapter 7 — Wyatt's return — Brown's proposal"
+    },
+    {
+      "unit": 8,
+      "title": "Part 2 · Chapter 1 — Esme working — the model as Virgin"
+    },
+    {
+      "unit": 9,
+      "title": "Part 2 · Chapter 2 — The forgery business — production"
+    },
+    {
+      "unit": 10,
+      "title": "Part 2 · Chapter 3 — Otto's father — the green scarf"
+    },
+    {
+      "unit": 11,
+      "title": "Part 2 · Chapter 4 — Stanley and his mother — the organ work"
+    },
+    {
+      "unit": 12,
+      "title": "Part 2 · Chapter 5 — Village entanglements — Anselm and after"
+    },
+    {
+      "unit": 13,
+      "title": "Part 2 · Chapter 6 — Valentine's criticism — authentication"
+    },
+    {
+      "unit": 14,
+      "title": "Part 2 · Chapter 7 — The long middle — parties and pressures"
+    },
+    {
+      "unit": 15,
+      "title": "Part 2 · Chapter 8 — Wyatt's crisis — canvas fragments"
+    },
+    {
+      "unit": 16,
+      "title": "Part 2 · Chapter 9 — Collapse at Brown's — armour and flight"
+    },
+    {
+      "unit": 17,
+      "title": "Part 3 · Chapter 1 — Otto as Gordon — revolution witnessed"
+    },
+    {
+      "unit": 18,
+      "title": "Part 3 · Chapter 2 — Home — the father's Mithraic sermon"
+    },
+    {
+      "unit": 19,
+      "title": "Part 3 · Chapter 3 — The Last Turn of the Screw — Spain"
+    },
+    {
+      "unit": 20,
+      "title": "Part 3 · Chapter 4 — Stanley at sea — palimpsests"
+    },
+    {
+      "unit": 21,
+      "title": "Part 3 · Chapter 5 — Aftermath — Esme and the dispersed cast"
+    },
+    {
+      "unit": 22,
+      "title": "Part 3 · Chapter 6 — Epilogue — Stanley at Fenestrula"
+    }
+  ],
+  "notes": "page_number = global unit 1-22 in reading order; part/chapter = novel part/chapter (Epilogue pseudo-chapter III.6, flagged in title/gloss); line_number = annotation slot 1-6 within unit, NOT a text line; citation TR {page}.{line}. No checksum pin.",
+  "epub": {
+    "filename": "the-recognitions.epub",
+    "note": "Reader-supplied file only. No canonical EPUB is registered and no SHA-256 checksum pin is set, so any user-supplied EPUB loads without a hash refusal."
+  }
+}

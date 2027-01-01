@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 43,
+  "page_number": 43,
+  "unit_title": "Chapter 43 — Lessons of Arrakis",
+  "annotations": [
+    {
+      "id": "043.01-heret253",
+      "line_number": 1,
+      "target_phrase": "epigraph: Lessons of Arrakis",
+      "annotation_text": "The chapter opens under Lessons of Arrakis, its burden the worst competition from one's own kind; in the Rakis destroyed movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    },
+    {
+      "id": "043.19-heret254",
+      "line_number": 19,
+      "target_phrase": "Rakis destroyed: Chapterhouse seeding planned",
+      "annotation_text": "Within Rakis destroyed, Taraza dies, Teg rescues Sheeana and one worm, Honored Matres burn Rakis, and Odrade becomes Mother Superior. The pressure point here, under an epigraph on the worst competition from one's own kind, is Chapterhouse seeding planned, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    },
+    {
+      "id": "043.37-heret255",
+      "line_number": 37,
+      "target_phrase": "Odrade",
+      "annotation_text": "Odrade carries this unit's share of the Rakis destroyed arc; Herbert keeps the figure legible as person and as instrument of single worm preserved in the unit headed by Lessons of Arrakis. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    },
+    {
+      "id": "043.55-heret256",
+      "line_number": 55,
+      "target_phrase": "single worm preserved",
+      "annotation_text": "Single worm preserved is not background colour in chapter 43 of Heretics: it constrains what Sheeana can choose and what the epigraph on the worst competition from one's own kind can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    },
+    {
+      "id": "043.73-heret257",
+      "line_number": 73,
+      "target_phrase": "Sheeana and Chapterhouse seeding planned",
+      "annotation_text": "The pairing of Sheeana with Chapterhouse seeding planned sharpens the volume's central bargain in this Lessons of Arrakis unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    },
+    {
+      "id": "043.91-heret258",
+      "line_number": 91,
+      "target_phrase": "aftermath in Rakis destroyed",
+      "annotation_text": "By the unit's close the Rakis destroyed movement has shifted the board for Odrade and Sheeana alike; later chapters inherit this the worst competition from one's own kind settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "044.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

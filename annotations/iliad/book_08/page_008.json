@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 8,
+  "chapter": 8,
+  "page_number": 8,
+  "unit_title": "Book 8 — Jove forbids the gods to interfere further—There is an even fight till midday, but then Jove inclines the scales of victory in favour of the Trojans, who eventually chase the Achaeans within their wall—Juno and Minerva set out to help the Trojans: Jove sends Iris to turn them back, but later on he promises Juno that she shall have her way in the end—Hector’s triumph is stayed by nightfall—The Trojans bivouac on the plain.",
+  "annotations": [
+    {
+      "id": "008.01-il043",
+      "line_number": 1,
+      "target_phrase": "called the gods in council on the topmost crest",
+      "annotation_text": "Zeus forbids the gods to help either side, on pain of Tartarus, and boasts he could haul earth and sea up by a golden chain. The ban is the wrath's mechanism: with Athena benched, Hector's day can happen, and Achilles' honour can be proved in Achaean blood.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 20 (the gods take sides)"
+      ]
+    },
+    {
+      "id": "008.06-il044",
+      "line_number": 6,
+      "target_phrase": "shield clashed with shield",
+      "annotation_text": "Battle joins with shield on shield and spear on spear, earth running red. Until midday the killing is even; then Zeus lifts his golden scales and the Achaean lot sinks. Butler keeps the machinery plain: fate is a balance, and today it tips.",
+      "categories": [
+        "war-craft-and-duels",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Aeneid book 10 (the battle on the beach)"
+      ]
+    },
+    {
+      "id": "008.13-il045",
+      "line_number": 13,
+      "target_phrase": "there is a grief however which pierces me",
+      "annotation_text": "Diomed, who wounded gods yesterday, must flee Hector today on Nestor's advice, grieving that Hector will call him a coward. Nestor answers that no Trojan will believe it. Reputation is managed even in retreat; the hero's real wound is to his name.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 5 (the exploits of Diomed)"
+      ]
+    },
+    {
+      "id": "008.24-il046",
+      "line_number": 24,
+      "target_phrase": "Which of the Trojans did brave Teucer first kill?",
+      "annotation_text": "Teucer shoots from behind Ajax's shield like a child behind his mother, killing eight men while aiming at Hector and missing, Apollo turning the arrows. The archer's aristeia is real and futile at once: Hector is not yet killable by anyone but Achilles.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 15 (Teucer's bowstring cut)"
+      ]
+    },
+    {
+      "id": "008.34-il047",
+      "line_number": 34,
+      "target_phrase": "I am not for fighting men’s battles further in defiance of Jove",
+      "annotation_text": "Hera and Athena arm to intervene and Zeus sends Iris to threaten them with his thunderbolt; Athena yields, furious. The goddesses' obedience is not agreement but arithmetic. Olympus runs on superior force politely phrased, exactly like the Achaean camp below.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Juno and Jove quarrel)"
+      ]
+    },
+    {
+      "id": "008.40-il048",
+      "line_number": 40,
+      "target_phrase": "held a council on the open space near the river",
+      "annotation_text": "Hector camps on the plain, fires burning like stars around Troy, and promises to burn the ships tomorrow. The Trojans sleep in triumph within sight of the Achaean camp — the high-water mark of the wrath, and the night that sends the embassy to Achilles.",
+      "categories": [
+        "war-craft-and-duels",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 18 (Polydamas advises retreat)"
+      ]
+    }
+  ]
+}

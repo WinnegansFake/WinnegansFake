@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 10,
+  "page_number": 10,
+  "unit_title": "Chapter 10 — Taraza conversational record",
+  "annotations": [
+    {
+      "id": "010.01-heret055",
+      "line_number": 1,
+      "target_phrase": "epigraph: Taraza conversational record",
+      "annotation_text": "The chapter opens under Taraza conversational record, its burden reformers creating misery; in the Taraza's design movement that framing is tested against events rather than merely illustrated. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.19-heret056",
+      "line_number": 19,
+      "target_phrase": "Taraza's design: no-ships",
+      "annotation_text": "Within Taraza's design, fifteen centuries after Leto, Taraza orders a Duncan ghola from the Tleilaxu and plans around Rakis and Sheeana. The pressure point here, under an epigraph on reformers creating misery, is no-ships, where private motive and imperial design stop being separable. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.37-heret057",
+      "line_number": 37,
+      "target_phrase": "Sheeana",
+      "annotation_text": "Sheeana carries this unit's share of the Taraza's design arc; Herbert keeps the figure legible as person and as instrument of Honored Matres returning in the unit headed by Taraza conversational record. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.55-heret058",
+      "line_number": 55,
+      "target_phrase": "Honored Matres returning",
+      "annotation_text": "Honored matres returning is not background colour in chapter 10 of Heretics: it constrains what Bellonda can choose and what the epigraph on reformers creating misery can honestly claim. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.73-heret059",
+      "line_number": 73,
+      "target_phrase": "Bellonda and no-ships",
+      "annotation_text": "The pairing of Bellonda with no-ships sharpens the volume's central bargain in this Taraza conversational record unit — control purchased by surrendering a future. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    },
+    {
+      "id": "010.91-heret060",
+      "line_number": 91,
+      "target_phrase": "aftermath in Taraza's design",
+      "annotation_text": "By the unit's close the Taraza's design movement has shifted the board for Sheeana and Bellonda alike; later chapters inherit this reformers creating misery settlement, not the intention behind it. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "011.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

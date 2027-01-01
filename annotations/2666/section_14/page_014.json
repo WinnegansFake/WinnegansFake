@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 14,
+  "part": 3,
+  "page_number": 14,
+  "unit_title": "Part 3, Section 1 — Oscar Fate in New York (The Part About Fate)",
+  "annotations": [
+    {
+      "id": "014.01-b079",
+      "line_number": 1,
+      "target_phrase": "Oscar Fate",
+      "annotation_text": "Oscar Fate: the Black American journalist works for a Harlem magazine in New York. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.19-b080",
+      "line_number": 19,
+      "target_phrase": "mother's death",
+      "annotation_text": "mother's death: bereavement precedes the assignment that displaces him. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.37-b081",
+      "line_number": 37,
+      "target_phrase": "boxing assignment",
+      "annotation_text": "boxing assignment: sent to cover a prizefight, he is not a sports correspondent. Witnessing is tested against editors, markets and fear; seeing does not guarantee telling. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "journalism-and-witness"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.55-b082",
+      "line_number": 55,
+      "target_phrase": "filling in",
+      "annotation_text": "filling in: he replaces a colleague, an accidental traveller like the critics. The five-part form, each part a different genre, refuses a centre that would explain the rest. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.73-b083",
+      "line_number": 73,
+      "target_phrase": "name Fate",
+      "annotation_text": "name Fate: the surname advertises chance as the part's engine. The five-part form, each part a different genre, refuses a centre that would explain the rest. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    },
+    {
+      "id": "014.91-b084",
+      "line_number": 91,
+      "target_phrase": "American road story",
+      "annotation_text": "American road story: the genre shifts to a road narrative with thriller edges. The five-part form, each part a different genre, refuses a centre that would explain the rest. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "form-and-fragment"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "015.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "return-of-the-king",
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Book V · Chapter 2 — The Passing of the Grey Company",
+  "annotations": [
+    {
+      "id": "002.01-return007",
+      "line_number": 1,
+      "target_phrase": "The Passing of the Grey Company",
+      "annotation_text": "Aragorn, having looked in the palantír and wrested it from Sauron, rides the Paths of the Dead with the Grey Company to summon the oathbreakers. The chapter is Aragorn's claim made deed: only Isildur's heir can call the Dead.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.19-return008",
+      "line_number": 19,
+      "target_phrase": "Aragorn and the palantír",
+      "annotation_text": "Aragorn reveals himself to Sauron in the stone, showing the sword reforged, to draw the Enemy's eye and haste. It is a calculated provocation by the one man with the right to use the stone.",
+      "categories": [
+        "kingship"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.37-return009",
+      "line_number": 37,
+      "target_phrase": "the Grey Company",
+      "annotation_text": "Thirty Rangers of the North, Aragorn's kin, ride south with Elladan and Elrohir. The Dúnedain of Arnor arrive as a small, grey company that carries the North-kingdom's whole remaining strength.",
+      "categories": [
+        "companionship"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Return of the King (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.55-return010",
+      "line_number": 55,
+      "target_phrase": "the Paths of the Dead",
+      "annotation_text": "Aragorn leads them through the Dwimorberg by the door under the mountain, where the Dead of Dunharrow wait. The horror is managed by will: Aragorn commands, and the Company follows because he does.",
+      "categories": [
+        "shadow"
+      ],
+      "sources": [
+        "Wikipedia, The Return of the King (contents and chapter list)",
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.73-return011",
+      "line_number": 73,
+      "target_phrase": "the oathbreakers summoned",
+      "annotation_text": "At the Stone of Erech Aragorn summons the Dead to fulfil their broken oath to Isildur by fighting Sauron. The curse becomes a muster; the past's debt is collected for the present war.",
+      "categories": [
+        "doom"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Return of the King entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    },
+    {
+      "id": "002.91-return012",
+      "line_number": 91,
+      "target_phrase": "the ride to Pelargir",
+      "annotation_text": "The Grey Company rides through southern Gondor with the Dead streaming behind, emptying the land before them. Aragorn's road to the Pelennor runs through terror he has conscripted, not created.",
+      "categories": [
+        "war"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Return of the King chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "003.01"
+      ]
+    }
+  ],
+  "book": "Book V"
+}

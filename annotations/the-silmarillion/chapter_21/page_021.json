@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 21,
+  "page_number": 21,
+  "unit_title": "Quenta Silmarillion · Chapter 19 — Of Beren and Lúthien",
+  "annotations": [
+    {
+      "id": "021.01-silmarillion121",
+      "line_number": 1,
+      "target_phrase": "Of Beren and Lúthien",
+      "annotation_text": "The tale Tolkien called the chief of the stories of the Elder Days: Beren, a mortal outlaw, loves Lúthien of Doriath, and Thingol demands a Silmaril as bride-price. It is the legendarium's central love story and its first successful theft from Morgoth.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.19-silmarillion122",
+      "line_number": 19,
+      "target_phrase": "Thingol's bride-price",
+      "annotation_text": "Thingol, scornful of a mortal suitor, demands a Silmaril from Morgoth's crown, expecting the quest to kill Beren. Pride sets a price it thinks unpayable; the Doom ensures it is paid, at ruinous cost to Doriath itself.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.37-silmarillion123",
+      "line_number": 37,
+      "target_phrase": "Finrod's debt repaid",
+      "annotation_text": "Finrod honours his oath to Barahir's house, abandons his crown, and dies in Sauron's pits saving Beren from a werewolf. Kingship laid down for friendship is set against every other king in the book.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.55-silmarillion124",
+      "line_number": 55,
+      "target_phrase": "Lúthien's rescue and Huan",
+      "annotation_text": "Lúthien escapes Doriath with the hound Huan, defeats Sauron, and frees Beren. She is the active hero of the tale's second half, and her songs do what swords cannot.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.73-silmarillion125",
+      "line_number": 73,
+      "target_phrase": "the Silmaril taken",
+      "annotation_text": "Disguised as wolf and bat, they enter Angband; Lúthien sings Morgoth to sleep and Beren cuts a Silmaril from his crown. The quest succeeds by enchantment and humility of form, not by force.",
+      "categories": [
+        "feanor-oath"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    },
+    {
+      "id": "021.91-silmarillion126",
+      "line_number": 91,
+      "target_phrase": "the choice of Lúthien",
+      "annotation_text": "Beren dies of his wounds; Lúthien follows him to Mandos and sings before him, winning a unique choice: to return with Beren as a mortal. She chooses death and a second life together over undying grief.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "022.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}

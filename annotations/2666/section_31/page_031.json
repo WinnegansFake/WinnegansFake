@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 31,
+  "part": 4,
+  "page_number": 31,
+  "unit_title": "Part 4, Section 11 — 1996: fifty-seven and counting",
+  "annotations": [
+    {
+      "id": "031.01-b181",
+      "line_number": 1,
+      "target_phrase": "1996 murders",
+      "annotation_text": "1996 murders: the chronicle continues into a fourth year without resolution. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)",
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "031.19-b182",
+      "line_number": 19,
+      "target_phrase": "counting the dead",
+      "annotation_text": "counting the dead: scholarly counts reach 112 women across 1993-1997. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)",
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "031.37-b183",
+      "line_number": 37,
+      "target_phrase": "upwards of three hundred",
+      "annotation_text": "upwards of three hundred: the wider novel speaks of three hundred or more victims. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "031.55-b184",
+      "line_number": 55,
+      "target_phrase": "maquiladora city",
+      "annotation_text": "maquiladora city: border assembly plants employ the young women most at risk. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "031.73-b185",
+      "line_number": 73,
+      "target_phrase": "desert margins",
+      "annotation_text": "desert margins: bodies are found where city, industry and desert meet. Santa Teresa, modelled on Ciudad Juárez, is less backdrop than system: border industry, desert, police and press in one circuit. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "santa-teresa-border"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    },
+    {
+      "id": "031.91-b186",
+      "line_number": 91,
+      "target_phrase": "no single pattern",
+      "annotation_text": "no single pattern: cases refuse one investigative pattern or one killer. The femicides are presented as a structure of impunity, not a puzzle awaiting a single culprit. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "femicide-and-impunity"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "032.01"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "fellowship-of-the-ring",
+  "chapter": 9,
+  "page_number": 9,
+  "unit_title": "Book I · Chapter 9 — At the Sign of The Prancing Pony",
+  "annotations": [
+    {
+      "id": "009.01-fellowship049",
+      "line_number": 1,
+      "target_phrase": "At the Sign of The Prancing Pony",
+      "annotation_text": "At Bree, the hobbits reach the inn where Gandalf was to meet them and find instead a roomful of strangers and a weather-beaten Ranger watching. The Shire's edge gives way to a wider, mixed world of Men and hobbits.",
+      "categories": [
+        "journey-landscape"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.19-fellowship050",
+      "line_number": 19,
+      "target_phrase": "Bree and its people",
+      "annotation_text": "Bree is a crossroads village where Big Folk and Little Folk live together and news travels. Its inn is an information market, which is why both Gandalf and the Enemy's spies use it.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.37-fellowship051",
+      "line_number": 37,
+      "target_phrase": "Barliman Butterbur",
+      "annotation_text": "The innkeeper is kind, forgetful, and overwhelmed; Gandalf's letter has sat undelivered for months. Much of the plot turns on such ordinary failures of memory and post.",
+      "categories": [
+        "shire-hobbits"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.55-fellowship052",
+      "line_number": 55,
+      "target_phrase": "Strider in the corner",
+      "annotation_text": "A hooded Ranger watches Frodo with interest that looks like menace. Tolkien introduces Aragorn through the hobbits' suspicion, so the reader must learn to read him as they do.",
+      "categories": [
+        "fellowship-company"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.73-fellowship053",
+      "line_number": 73,
+      "target_phrase": "Frodo's song and fall",
+      "annotation_text": "Frodo, showing off with a comic song, falls and the Ring slips onto his finger, vanishing him before the room. Accident, not intention, betrays him — the Ring helps accidents happen.",
+      "categories": [
+        "ring-temptation"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Fellowship of the Ring chapter articles (tolkiengateway.net)",
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    },
+    {
+      "id": "009.91-fellowship054",
+      "line_number": 91,
+      "target_phrase": "the letter at last",
+      "annotation_text": "Butterbur produces Gandalf's letter warning them to trust Strider and leave at once. The chapter ends with counsel arriving late but in time, a rhythm the novel repeats.",
+      "categories": [
+        "pity-and-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Fellowship of the Ring (contents and chapter list)",
+        "The Encyclopedia of Arda, Fellowship entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "010.01"
+      ]
+    }
+  ],
+  "book": "Book I"
+}

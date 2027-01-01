@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "heretics-of-dune",
+  "chapter": 22,
+  "page_number": 22,
+  "unit_title": "Chapter 22 — Assessment of Ix, BG Archives",
+  "annotations": [
+    {
+      "id": "022.01-heret127",
+      "line_number": 1,
+      "target_phrase": "The world is for the living",
+      "annotation_text": "The chapter opens under Assessment of Ix, BG Archives, its burden suppressing wild research; in the Sheeana and the worm movement that framing is tested against events rather than merely illustrated. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.19-heret128",
+      "line_number": 19,
+      "target_phrase": "Sheeana and the worm: Atreides Manifesto",
+      "annotation_text": "Within Sheeana and the worm, Sheeana rides and commands a Rakian worm, Teg's latent speed wakes under torture, and the Atreides Manifesto spreads. The pressure point here, under an epigraph on suppressing wild research, is Atreides Manifesto, where private motive and imperial design stop being separable. Survival of the species is set against survival of any person in it.",
+      "categories": [
+        "honored-matres-scattering"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.37-heret129",
+      "line_number": 37,
+      "target_phrase": "Lucilla",
+      "annotation_text": "Lucilla carries this unit's share of the Sheeana and the worm arc; Herbert keeps the figure legible as person and as instrument of sandworm language in the unit headed by Assessment of Ix, BG Archives. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "teg-sheeana-no-ships"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.55-heret130",
+      "line_number": 55,
+      "target_phrase": "sandworm language",
+      "annotation_text": "Sandworm language is not background colour in chapter 22 of Heretics: it constrains what Taraza can choose and what the epigraph on suppressing wild research can honestly claim. Prescience narrows rather than liberates, and the chapter prices that narrowing.",
+      "categories": [
+        "houses-imperium-politics"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.73-heret131",
+      "line_number": 73,
+      "target_phrase": "Taraza and Atreides Manifesto",
+      "annotation_text": "The pairing of Taraza with Atreides Manifesto sharpens the volume's central bargain in this Assessment of Ix, BG Archives unit — control purchased by surrendering a future. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "bene-gesserit-breeding"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    },
+    {
+      "id": "022.91-heret132",
+      "line_number": 91,
+      "target_phrase": "aftermath in Sheeana and the worm",
+      "annotation_text": "By the unit's close the Sheeana and the worm movement has shifted the board for Lucilla and Taraza alike; later chapters inherit this suppressing wild research settlement, not the intention behind it. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "023.01"
+      ]
+    }
+  ],
+  "book": "Heretics of Dune"
+}

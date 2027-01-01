@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 23,
+  "chapter": 23,
+  "page_number": 23,
+  "unit_title": "Book 23 — The funeral of Patroclus, and the funeral games.",
+  "annotations": [
+    {
+      "id": "023.06-il133",
+      "line_number": 6,
+      "target_phrase": "You sleep, Achilles, and have forgotten me",
+      "annotation_text": "Patroclus' ghost stands over Achilles asking for burial so he can pass the gates of Hades, and that their bones lie together in one urn. Achilles reaches to embrace him and clasps air. The dead here are not symbols; they have errands, and the living owe them.",
+      "categories": [
+        "kleos-and-mortality",
+        "gods-and-fate"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (the unburied Elpenor)"
+      ]
+    },
+    {
+      "id": "023.13-il134",
+      "line_number": 13,
+      "target_phrase": "he placed the lock in the hands of his dear comrade",
+      "annotation_text": "Achilles cuts the lock of hair he had vowed to the river Spercheius if he came home, and gives it to Patroclus instead. A vow for safe return is redirected to the dead: he has accepted, in ritual form, that he is not going home.",
+      "categories": [
+        "kleos-and-mortality",
+        "supplication-and-ransom"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the sceptre dashed down)"
+      ]
+    },
+    {
+      "id": "023.16-il135",
+      "line_number": 16,
+      "target_phrase": "the pyre about dead Patroclus would not kindle",
+      "annotation_text": "Achilles prays to Boreas and Zephyrus, pouring libations, and the winds rise roaring to burn the pyre, on which he has slaughtered sheep, horses, dogs and twelve Trojan youths. Funeral honour and atrocity share the fire; the poem does not separate them for our comfort.",
+      "categories": [
+        "gods-and-fate",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 24 (Hector's funeral)"
+      ]
+    },
+    {
+      "id": "023.21-il136",
+      "line_number": 21,
+      "target_phrase": "these are the prizes that lie waiting the winners",
+      "annotation_text": "The funeral games redistribute honour in play: chariot race, boxing, wrestling, running, duelling, throwing, archery, spear. Achilles presides as generous judge, the anti-Agamemnon, giving prizes even to losers and the old. Competition without killing rehearses the peace the army cannot have.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 8 (the games of the Phaeacians)"
+      ]
+    },
+    {
+      "id": "023.43-il137",
+      "line_number": 43,
+      "target_phrase": "Forgive me; I am much younger",
+      "annotation_text": "Antilochus, having fouled Menelaus in the chariot race, apologises with a gift and the plea of youth; Menelaus' anger melts. It is the quarrel of book 1 replayed correctly — insult, protest, compensation, reconciliation — proof the code can work when men let it.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the quarrel)"
+      ]
+    },
+    {
+      "id": "023.65-il138",
+      "line_number": 65,
+      "target_phrase": "King Agamemnon assented",
+      "annotation_text": "Achilles awards Agamemnon the spear prize without contest, since all know he excels, and Agamemnon assents, giving the cauldron to Talthybius. The games end with the two kings courteous at last. Honour freely given costs nothing; that was always the lesson.",
+      "categories": [
+        "kleos-and-mortality",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 19 (the reconciliation)"
+      ]
+    }
+  ]
+}

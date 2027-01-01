@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "2666",
+  "section": 41,
+  "part": 5,
+  "page_number": 41,
+  "unit_title": "Part 5, Section 5 — Ansky's notebook",
+  "annotations": [
+    {
+      "id": "041.01-b241",
+      "line_number": 1,
+      "target_phrase": "Boris Abramovich Ansky",
+      "annotation_text": "Boris Abramovich Ansky: in a Russian village he finds a Jewish writer's hidden pages. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)",
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "041.19-b242",
+      "line_number": 19,
+      "target_phrase": "notebook of biographies",
+      "annotation_text": "notebook of biographies: Ansky's writings mix biography, literature and desperation. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Publishers Weekly, 2666 review (five parts, critics, Amalfitano, Fate, crimes, Archimboldi)",
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "041.37-b243",
+      "line_number": 37,
+      "target_phrase": "literary awakening",
+      "annotation_text": "literary awakening: the dead man's notebook helps make Hans a writer. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Bolaño lets the detail accumulate rather than explain itself.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "Valdes, Alone Among the Ghosts: Roberto Bolano's 2666, The Nation, 8 Dec 2008 (via Anagrama PDF)",
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "041.55-b244",
+      "line_number": 55,
+      "target_phrase": "Ukrainian house",
+      "annotation_text": "Ukrainian house: winter quarters and a hidden manuscript join war to literature. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. Read against the part's other anchors, the detail carries more than local colour.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "Lethem, 2666 review, New York Times (via Anagrama PDF; five autonomous sections)",
+        "Booknomics, 2666 summary (five parts, Hans Reiter, Klaus Haas)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "041.73-b245",
+      "line_number": 73,
+      "target_phrase": "reading the murdered",
+      "annotation_text": "reading the murdered: to read Ansky is to inherit a murdered culture's voice. The European war past is set beside the border present so mass killing has a genealogy, not an alibi. The gloss is a topic anchor only; no passage is reproduced.",
+      "categories": [
+        "war-and-history"
+      ],
+      "sources": [
+        "Lopez-Prieto, A Discourse Analysis of Roberto Bolano's 2666, Indiana University (parts not traditional chapters)",
+        "SuperSummary, 2666 summary and part summaries (Picador 2009, trans. Wimmer)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    },
+    {
+      "id": "041.91-b246",
+      "line_number": 91,
+      "target_phrase": "writer from witness",
+      "annotation_text": "writer from witness: authorship begins as custody of another's pages. Bolaño keeps asking what literature can witness without turning violence into a consumable mystery. Its placement in the five-part design matters as much as its content.",
+      "categories": [
+        "literature-and-violence"
+      ],
+      "sources": [
+        "LitSensei, 2666 chapter summary (five parts, Santa Teresa)",
+        "Wikipedia, 2666 (five parts, Santa Teresa, 112 murders 1993-1997)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "042.01"
+      ]
+    }
+  ]
+}

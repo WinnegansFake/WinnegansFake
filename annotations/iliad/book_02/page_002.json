@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "work": "iliad",
+  "book": 2,
+  "chapter": 2,
+  "page_number": 2,
+  "unit_title": "Book 2 — Jove sends a lying dream to Agamemnon, who thereon calls the chiefs in assembly, and proposes to sound the mind of his army—In the end they march to fight—Catalogue of the Achaean and Trojan forces.",
+  "annotations": [
+    {
+      "id": "002.01-il007",
+      "line_number": 1,
+      "target_phrase": "send a lying dream to King Agamemnon",
+      "annotation_text": "Zeus honours Thetis' request by deceiving Agamemnon with a dream promising Troy will fall today. The king who would not bend is manipulated through his own ambition, and the army is marched out to be beaten — the wrath's first instalment, paid by ordinary soldiers.",
+      "categories": [
+        "gods-and-fate",
+        "wrath-and-honour"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (Thetis supplicates Jove)"
+      ]
+    },
+    {
+      "id": "002.10-il008",
+      "line_number": 10,
+      "target_phrase": "moved the hearts of the multitude",
+      "annotation_text": "Agamemnon tests the army by proposing flight, expecting refusal; instead the men surge for the ships like waves and wind-bent corn. The scene exposes how thin morale is after nine years, and how much of kingship is theatre that can misfire before its audience.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 9 (Agamemnon proposes flight again)"
+      ]
+    },
+    {
+      "id": "002.17-il009",
+      "line_number": 17,
+      "target_phrase": "Thersites still went on wagging his unbridled tongue",
+      "annotation_text": "Thersites, the one commoner given a voice, says aloud what the army thinks: Agamemnon hoards prizes while others fight. Ulysses beats him with the sceptre to general laughter. The poem lets the critique be heard, then shows the violence that keeps it from counting.",
+      "categories": [
+        "wrath-and-honour",
+        "kleos-and-mortality"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 1 (the quarrel over Briseis)"
+      ]
+    },
+    {
+      "id": "002.23-il010",
+      "line_number": 23,
+      "target_phrase": "there was a fine plane-tree",
+      "annotation_text": "Ulysses recalls the omen at Aulis: a serpent devoured eight sparrow chicks and their mother, and Calchas read nine years of war, Troy falling in the tenth. Memory of prophecy steadies the army — and quietly dates the poem to the war's final, promised year.",
+      "categories": [
+        "gods-and-fate",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 12 (the eagle and the snake)"
+      ]
+    },
+    {
+      "id": "002.32-il011",
+      "line_number": 32,
+      "target_phrase": "tell me—for you are goddesses",
+      "annotation_text": "Before the catalogue the poet confesses he could not name the common soldiers with ten tongues and a heart of bronze. The muster-roll that follows is thus framed as an act of rescue: leaders, towns and ship-counts preserved against the anonymity the simile of leaves threatens.",
+      "categories": [
+        "kleos-and-mortality",
+        "similes-and-the-natural-world"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Odyssey book 11 (the catalogue of heroines)"
+      ]
+    },
+    {
+      "id": "002.83-il012",
+      "line_number": 83,
+      "target_phrase": "Sarpedon and Glaucus led the Lycians",
+      "annotation_text": "The catalogue ends not with Greeks but with Troy's allies, closing on Sarpedon and Glaucus of Lycia. Ending the muster-roll on the enemy's finest gives the war its scale: this is a coalition of peoples, and its best men stand on both sides.",
+      "categories": [
+        "kleos-and-mortality",
+        "war-craft-and-duels"
+      ],
+      "sources": [
+        "Homer, The Iliad, trans. Samuel Butler (1898), Project Gutenberg #2199",
+        "M. L. West, The Making of the Iliad (Oxford University Press, 2011)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "Iliad book 16 (the death of Sarpedon)"
+      ]
+    }
+  ]
+}

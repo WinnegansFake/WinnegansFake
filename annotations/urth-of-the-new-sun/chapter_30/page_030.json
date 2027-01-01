@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "work": "urth-of-the-new-sun",
+  "chapter": 30,
+  "page_number": 30,
+  "annotations": [
+    {
+      "id": "030.01-uons175",
+      "line_number": 1,
+      "target_phrase": "Ceryx",
+      "annotation_text": "The titled chapter XXX opens the return and Alcyone movement: Severian returns to a past Urth, lives among villagers, meets Ceryx and Zama, and sails the Alcyone with its tale. Its title is a compass, not a summary, and Severian's second manuscript keeps re-aiming it. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "alzabo-and-identity",
+        "severian-and-memory"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.16-uons176",
+      "line_number": 16,
+      "target_phrase": "return and Alcyone: village beside the stream",
+      "annotation_text": "Here, in Ceryx, village beside the stream carries the chapter's weight within return and Alcyone; Wolfe lets wonder and dread share the same mechanism. Severian's claimed perfect memory coexists with omission; reread the emphasis, not only the event.",
+      "categories": [
+        "women-of-urth",
+        "torturers-and-guilds"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.31-uons177",
+      "line_number": 31,
+      "target_phrase": "the Alcyone crew",
+      "annotation_text": "the Alcyone crew is this unit's human measure against time displacement in Ceryx; Severian's regard for the figure says as much about the narrator as the figure. Religion on Urth survives as orders, relics and awaited renewal, now tested literally.",
+      "categories": [
+        "unreliable-narration",
+        "urth-and-dying-sun"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28.",
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries)."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.46-uons178",
+      "line_number": 46,
+      "target_phrase": "time displacement",
+      "annotation_text": "Time displacement links chapter XXX back to the tetralogy and forward to the flood; Wolfe's coda revises causes, not merely endings. Identity in Wolfe is composite: eidolon, memory and role pull against one another.",
+      "categories": [
+        "severian-and-memory",
+        "archaic-lexicon"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Andre-Driussi, Lexicon Urthus (reference for terms; glosses here are original paraphrase, not copied entries).",
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.61-uons179",
+      "line_number": 61,
+      "target_phrase": "Ceryx and village beside the stream",
+      "annotation_text": "The pairing of Ceryx with village beside the stream tests whether Severian in Ceryx is agent, eidolon, or instrument of the Hierogrammates' design. The archaic word is a translation choice, slowing reading until the concept is earned.",
+      "categories": [
+        "torturers-and-guilds",
+        "religion-and-conciliator"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Wikipedia, The Urth of the New Sun, plot and reception (en.wikipedia.org), consulted 2026-12-28.",
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    },
+    {
+      "id": "030.76-uons180",
+      "line_number": 76,
+      "target_phrase": "aftermath in return and Alcyone",
+      "annotation_text": "The unit closes the return and Alcyone arc one notch tighter: what Severian claims to remember of Ceryx and what the chapter shows are not the same ledger. Women expose failures in Severian's seeing and forms of agency under constraint.",
+      "categories": [
+        "urth-and-dying-sun",
+        "alzabo-and-identity"
+      ],
+      "cross_references": [],
+      "sources": [
+        "Guide of the New Sun / Alzabo Soup chapter discussions (newsun.guide; alzabosoup.com), consulted 2026-12-28.",
+        "Contents listing, Book of the New Sun readers' contents (jehlp.net/readers/book-of-the-new-sun/contents.html), Urth titles I-LI consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ]
+    }
+  ]
+}

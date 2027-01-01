@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "dune-messiah",
+  "chapter": 11,
+  "page_number": 11,
+  "unit_title": "Chapter 10 — Tleilaxu Epigram",
+  "annotations": [
+    {
+      "id": "011.01-dmess061",
+      "line_number": 1,
+      "target_phrase": "epigraph: Tleilaxu Epigram",
+      "annotation_text": "The chapter opens under Tleilaxu Epigram, its burden the toppled god; in the the gift and the cell movement that framing is tested against events rather than merely illustrated. The politics here are inseparable from ecology and breeding; no lever moves alone.",
+      "categories": [
+        "fremen-desert-ecology"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.19-dmess062",
+      "line_number": 19,
+      "target_phrase": "the gift and the cell: Fremen veterans",
+      "annotation_text": "Within the gift and the cell, Hayt enters the Keep, Mohiam is imprisoned beneath it, and Alia and Hayt read a corpse for a Face Dancer's signature. The pressure point here, under an epigraph on the toppled god, is Fremen veterans, where private motive and imperial design stop being separable. Institutions preserve themselves by converting persons into functions; the gloss marks the cost.",
+      "categories": [
+        "spice-guild-choam"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.37-dmess063",
+      "line_number": 37,
+      "target_phrase": "Stilgar",
+      "annotation_text": "Stilgar carries this unit's share of the the gift and the cell arc; Herbert keeps the figure legible as person and as instrument of Mentat reasoning in the unit headed by Tleilaxu Epigram. Herbert's terminology does political work: a name can be a claim to rule.",
+      "categories": [
+        "religion-manufactured-prophecy"
+      ],
+      "sources": [
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28.",
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.55-dmess064",
+      "line_number": 55,
+      "target_phrase": "Mentat reasoning",
+      "annotation_text": "Mentat reasoning is not background colour in chapter 11 of Messiah: it constrains what Hayt can choose and what the epigraph on the toppled god can honestly claim. Herbert makes the frame do analytic work: the document judges the scene before the scene can defend itself.",
+      "categories": [
+        "epigraphs-histories"
+      ],
+      "sources": [
+        "Dune Navigator, Epigraphs of Dune: the core canon (dunenavigator.com), epigraph counts consulted 2026-12-28.",
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.73-dmess065",
+      "line_number": 73,
+      "target_phrase": "Hayt and Fremen veterans",
+      "annotation_text": "The pairing of Hayt with Fremen veterans sharpens the volume's central bargain in this Tleilaxu Epigram unit — control purchased by surrendering a future. The epigraph's hindsight is itself a power claim, not a neutral summary.",
+      "categories": [
+        "conspiracy-gholas-face-dancers"
+      ],
+      "sources": [
+        "Wikipedia, this volume and Dune (franchise) plot/terminology articles, consulted 2026-12-28.",
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    },
+    {
+      "id": "011.91-dmess066",
+      "line_number": 91,
+      "target_phrase": "aftermath in the gift and the cell",
+      "annotation_text": "By the unit's close the the gift and the cell movement has shifted the board for Stilgar and Hayt alike; later chapters inherit this the toppled god settlement, not the intention behind it. Read against the earlier volumes, the unit shows a designed system escaping its designers.",
+      "categories": [
+        "prescience-and-jihad"
+      ],
+      "sources": [
+        "Dune Notes, Dune Chronicles chapters and opening quotations index (dunenotes.wordpress.com/books-dune-chronicles-chapters-quotes/), consulted 2026-12-28.",
+        "SuperSummary, chapter summaries and analyses for this volume (supersummary.com), consulted 2026-12-28."
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "012.01"
+      ]
+    }
+  ],
+  "book": "Dune Messiah"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "work": "the-silmarillion",
+  "chapter": 6,
+  "page_number": 6,
+  "unit_title": "Quenta Silmarillion · Chapter 4 — Of Thingol and Melian",
+  "annotations": [
+    {
+      "id": "006.01-silmarillion031",
+      "line_number": 1,
+      "target_phrase": "Of Thingol and Melian",
+      "annotation_text": "Elwë, lord of the Teleri, meets the Maia Melian in the woods of Nan Elmoth and is lost to his people for years. Their marriage founds Doriath and puts a strain of the Ainur into Elvish royal blood.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.19-silmarillion032",
+      "line_number": 19,
+      "target_phrase": "the trance in Nan Elmoth",
+      "annotation_text": "Elwë stands entranced while his people search and at last depart without him. Love here is not a subplot but a historical force: a people's migration turns on one man's stillness.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.37-silmarillion033",
+      "line_number": 37,
+      "target_phrase": "Thingol, Greycloak",
+      "annotation_text": "Renamed Thingol, he becomes king of the Sindar, the Grey-elves who remained in Beleriand. His kingship is proud, rooted, and increasingly possessive — the seed of Doriath's later tragedy.",
+      "categories": [
+        "elves-exile"
+      ],
+      "sources": [
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)",
+        "Wikipedia, The Silmarillion (contents and chapter list)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.55-silmarillion034",
+      "line_number": 55,
+      "target_phrase": "Melian's Girdle",
+      "annotation_text": "Melian sets an enchantment about Doriath that none may pass without her leave or greater power. It is defence as withdrawal, and it works — until the Doom works around it through kinship and desire.",
+      "categories": [
+        "doom-providence"
+      ],
+      "sources": [
+        "Wikipedia, The Silmarillion (contents and chapter list)",
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.73-silmarillion035",
+      "line_number": 73,
+      "target_phrase": "Lúthien born",
+      "annotation_text": "Their daughter Lúthien, fairest of the Children of Ilúvatar in Elvish reckoning, inherits her mother's nature. Her later choice of mortality is prepared here: she is never wholly of one kindred.",
+      "categories": [
+        "men-mortality"
+      ],
+      "sources": [
+        "The Encyclopedia of Arda, Silmarillion entries (glyphweb.com/arda)",
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    },
+    {
+      "id": "006.91-silmarillion036",
+      "line_number": 91,
+      "target_phrase": "Doriath's splendour",
+      "annotation_text": "Menegroth, the Thousand Caves, is delved with Dwarvish help, its halls carved like a forest underground. The alliance of Sindar and Dwarves is old and fruitful, which makes its eventual breaking over treasure the bitterer.",
+      "categories": [
+        "beleriand-wars"
+      ],
+      "sources": [
+        "Round-2 Tolkien research notes (winnegansfake-round2/research-tolkien.md)",
+        "Tolkien Gateway, The Silmarillion chapter and part articles (tolkiengateway.net)"
+      ],
+      "contributors": [
+        "open-wake-editor"
+      ],
+      "cross_references": [
+        "007.01"
+      ]
+    }
+  ],
+  "book": "Quenta Silmarillion"
+}
